@@ -1527,12 +1527,13 @@
     {
       "id": "ma-tinh-lang-cave",
       "name": "Hang Ma Tinh Lang — exterior",
-      "revision": 1,
-      "grounded_through_turn": 515,
+      "revision": 2,
+      "grounded_through_turn": 534,
       "extent": "local schematic, cave interior unknown",
       "evidence_level": "SCHEMATIC",
       "evidence_sources": [
-        "events/0496-0515.md"
+        "events/0496-0515.md",
+        "events/0516-0535.md"
       ],
       "objects": [
         {
@@ -1551,7 +1552,43 @@
         }
       ],
       "known_limitations": [
-        "No current exact camp coordinates; no interior survey; no inferred remaining occupants"
+        "Interior explored through Ma Mạch Điện; no measured global coordinates; NE crack and maintenance tunnel unexplored"
+      ],
+      "last_visit_notes": "T517 entered ~35m; T534 exited, gate closed; 4h route to temple."
+    },
+    {
+      "id": "ma-mach-dien",
+      "name": "Ma Mạch Điện",
+      "revision": 1,
+      "grounded_through_turn": 534,
+      "extent": "topological schematic, nonmetric",
+      "evidence_level": "SCHEMATIC",
+      "evidence_sources": [
+        "events/0516-0535.md"
+      ],
+      "objects": [
+        {
+          "id": "thu-mon",
+          "status": "gate closed T534; authenticates seal; guard removed"
+        },
+        {
+          "id": "ma-van-hanh-lang",
+          "status": "three stelae/table explored"
+        },
+        {
+          "id": "dai-truyen-thua",
+          "status": "four pillars repaired, Tier III activated; NE crack uninvestigated"
+        },
+        {
+          "id": "tran-tam",
+          "status": "active core, desk/files, partial rubble tunnel"
+        }
+      ],
+      "connections": [
+        "cave→Thu Mon→Ma Van Hanh Lang (~50m from gate)→Dai Truyen Thua→stairs→Tran Tam"
+      ],
+      "known_limitations": [
+        "No direct Tử Mạch passage confirmed; lower seal/current status unknown; external geography schematic only"
       ]
     }
   ],

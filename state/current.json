@@ -1,9 +1,9 @@
 {
-  "snapshot_version": "HN-T515-IN-CHAT-CHECKPOINT",
-  "last_completed_turn": 515,
-  "next_turn": 516,
-  "as_of": "2026-12-09",
-  "location": "Điểm nghỉ có che chắn ngoài hang Ma Tinh Lang",
+  "snapshot_version": "HN-T535-IN-CHAT-CHECKPOINT",
+  "last_completed_turn": 535,
+  "next_turn": 536,
+  "as_of": "2026-12-10",
+  "location": "Điện Tế Huyết — căn cứ",
   "player": {
     "name": "Vô Danh",
     "class": "Huyết Ma Kiếm Sư",
@@ -19,7 +19,9 @@
       "post_T375_physical_attack_bonus": 3,
       "HuyetNha_effective_ATK_min": 52,
       "HuyetNha_effective_ATK_max": 64,
-      "DEF_status": "Huyết Cốt Hắc Thiết Giáp Rare equipped T441; total DEF32"
+      "DEF_status": "Huyết Cốt Hắc Thiết Giáp Rare equipped T441; total DEF32",
+      "MR_total": 10,
+      "MR_source": "Ma Kháng Cường Thể T524, no DEF increase"
     },
     "resources": {
       "HP": {
@@ -27,16 +29,16 @@
         "max": 170
       },
       "STA": {
-        "current": 100,
+        "current": 110,
         "max": 110
       },
       "BLOOD": {
-        "current": 9,
+        "current": 50,
         "max": 50
       },
       "souls": 283,
       "MANA": {
-        "current": 45,
+        "current": 65,
         "max": 65
       }
     },
@@ -200,6 +202,74 @@
           "STA": 15
         },
         "trial_minutes": 60
+      },
+      "MaMachCuongHoa": {
+        "name": "Ma Mạch Cường Hóa",
+        "rarity": "Rare",
+        "level": 1,
+        "trigger": "PASSIVE",
+        "learned_turn": 516,
+        "skill_exp_current": 0,
+        "next_threshold": 60,
+        "mastery_receipts": [],
+        "use_receipts": {},
+        "next_level_effect_approved": false,
+        "MANA_cost_multiplier": 0.8,
+        "rounding": "CEIL_ON_ORIGINAL_COST",
+        "no_STA_BLOOD_discount": true,
+        "trial_cost": {
+          "MaLangTinhHach": 1,
+          "MaTinhTho": 4,
+          "MANA": 10,
+          "STA": 15
+        },
+        "trial_minutes": 60
+      },
+      "MaVuongChiMach": {
+        "name": "Ma Vương Chi Mạch",
+        "rarity": "Epic",
+        "level": 1,
+        "trigger": "PASSIVE",
+        "learned_turn": 516,
+        "skill_exp_current": 0,
+        "next_threshold": 90,
+        "mastery_receipts": [],
+        "use_receipts": {},
+        "next_level_effect_approved": false,
+        "MANA_end_of_genuine_combat_turn": 3,
+        "max_MANA_regenerated_per_encounter": 30,
+        "requires_conscious": true,
+        "no_artificial_combat_farming": true,
+        "stack_with_MaMachHapNap": true,
+        "trial_cost": {
+          "VuongMaTinhHach": 1,
+          "MANA": 20,
+          "STA": 25
+        },
+        "trial_minutes": 120,
+        "first_live_combat_test": "NOT_YET",
+        "current_encounter_regen_used": 0
+      },
+      "MaKhangCuongThe": {
+        "name": "Ma Kháng Cường Thể",
+        "rarity": "Rare",
+        "level": 1,
+        "trigger": "PASSIVE",
+        "learned_turn": 524,
+        "skill_exp_current": 0,
+        "next_threshold": 60,
+        "mastery_receipts": [],
+        "use_receipts": {},
+        "next_level_effect_approved": false,
+        "MR_bonus": 10,
+        "flat_reduction_of_normal_magic_damage": true,
+        "no_immunity": true,
+        "trial_cost": {
+          "MaTinhTinhLuyen": 2,
+          "MANA": 12,
+          "STA": 15
+        },
+        "trial_minutes": 60
       }
     },
     "active_skill_upgrades": {
@@ -312,7 +382,7 @@
         "rarity": "Rare",
         "level": 1,
         "trigger": "ACTIVE",
-        "skill_exp_current": 10,
+        "skill_exp_current": 15,
         "next_threshold": 60,
         "mastery_receipts": [
           {
@@ -334,6 +404,16 @@
             "bonus_status": "PENDING_UNROLLED",
             "source": "events/0496-0515.md",
             "practice_context_id": "T499-HuyetMachNghichChuyen"
+          },
+          {
+            "turn": 517,
+            "action_id": "T517/V13/HuyetMachNghichChuyen/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T517-HuyetMachNghichChuyen"
           }
         ],
         "use_receipts": {
@@ -358,6 +438,17 @@
             "practice_context_id": "T499-HuyetMachNghichChuyen",
             "effective": true,
             "note": "Narrated effective use; no random bonus awarded"
+          },
+          "T517/V13/HuyetMachNghichChuyen/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T517-HuyetMachNghichChuyen",
+            "effective": true,
+            "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
           }
         },
         "next_level_effect_approved": false,
@@ -429,7 +520,7 @@
         "rarity": "Rare",
         "level": 1,
         "trigger": "ACTIVE",
-        "skill_exp_current": 15,
+        "skill_exp_current": 40,
         "next_threshold": 60,
         "mastery_receipts": [
           {
@@ -461,6 +552,56 @@
             "bonus_status": "PENDING_UNROLLED",
             "source": "events/0476-0495.md",
             "practice_context_id": "T491-TuLucDanTruyen-2"
+          },
+          {
+            "turn": 520,
+            "action_id": "T520/V13/MaLucDanTruyen/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T520-MaLucDanTruyen"
+          },
+          {
+            "turn": 527,
+            "action_id": "T527/V13/MaLucDanTruyen/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T527-MaLucDanTruyen"
+          },
+          {
+            "turn": 528,
+            "action_id": "T528/V13/MaLucDanTruyen/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T528-MaLucDanTruyen"
+          },
+          {
+            "turn": 529,
+            "action_id": "T529/V13/MaLucDanTruyen/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T529-MaLucDanTruyen"
+          },
+          {
+            "turn": 530,
+            "action_id": "T530/V13/MaLucDanTruyen/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T530-MaLucDanTruyen"
           }
         ],
         "use_receipts": {
@@ -496,6 +637,61 @@
             "practice_context_id": "T491-TuLucDanTruyen-2",
             "effective": true,
             "note": "external HacToa prototype test"
+          },
+          "T520/V13/MaLucDanTruyen/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T520-MaLucDanTruyen",
+            "effective": true,
+            "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+          },
+          "T527/V13/MaLucDanTruyen/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T527-MaLucDanTruyen",
+            "effective": true,
+            "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+          },
+          "T528/V13/MaLucDanTruyen/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T528-MaLucDanTruyen",
+            "effective": true,
+            "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+          },
+          "T529/V13/MaLucDanTruyen/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T529-MaLucDanTruyen",
+            "effective": true,
+            "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+          },
+          "T530/V13/MaLucDanTruyen/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T530-MaLucDanTruyen",
+            "effective": true,
+            "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
           }
         },
         "next_level_effect_approved": false,
@@ -505,6 +701,7 @@
         "effect": "compatible item conduction, no direct damage, no duplicate integrated charge",
         "converted_turn": 497,
         "cost_MANA": 3,
+        "base_cost_MANA": 3,
         "cooldown_remaining": 0
       },
       "MaLucCamTri": {
@@ -512,7 +709,7 @@
         "rarity": "UNVERIFIED",
         "level": null,
         "trigger": "ACTIVE",
-        "skill_exp_current": 27,
+        "skill_exp_current": 42,
         "next_threshold": null,
         "mastery_receipts": [
           {
@@ -575,6 +772,36 @@
             "bonus_status": "PENDING_UNROLLED",
             "source": "events/0496-0515.md",
             "practice_context_id": "T514-MaLucCamTri"
+          },
+          {
+            "turn": 517,
+            "action_id": "T517/V13/MaLucCamTri/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T517-MaLucCamTri"
+          },
+          {
+            "turn": 518,
+            "action_id": "T518/V13/MaLucCamTri/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T518-MaLucCamTri"
+          },
+          {
+            "turn": 523,
+            "action_id": "T523/V13/MaLucCamTri/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T523-MaLucCamTri"
           }
         ],
         "next_level_effect_approved": false,
@@ -647,6 +874,39 @@
             "practice_context_id": "T514-MaLucCamTri",
             "effective": true,
             "note": "Narrated effective use; no random bonus awarded"
+          },
+          "T517/V13/MaLucCamTri/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T517-MaLucCamTri",
+            "effective": true,
+            "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+          },
+          "T518/V13/MaLucCamTri/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T518-MaLucCamTri",
+            "effective": true,
+            "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+          },
+          "T523/V13/MaLucCamTri/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0516-0535.md",
+            "practice_context_id": "T523-MaLucCamTri",
+            "effective": true,
+            "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
           }
         },
         "converted_turn": 497,
@@ -667,9 +927,10 @@
         "rarity_note": "Existing canon did not establish a Common or Rare classification for this ability. Track earned Skill EXP normally but do not apply class-specific promotion threshold until rarity is verified/approved.",
         "use_receipts": {},
         "converted_turn": 497,
-        "cost_MANA": 5,
+        "cost_MANA": 4,
         "cost_STA": 5,
         "heal_HP": 12,
+        "base_cost_MANA": 5,
         "cooldown_remaining": 0
       },
       "HuyetLoi": {
@@ -749,7 +1010,7 @@
         },
         "next_level_effect_approved": false,
         "cost_BLOOD": 10,
-        "cost_MANA": 12,
+        "cost_MANA": 10,
         "cost_STA": 10,
         "CD": 3,
         "range_m": 15,
@@ -764,6 +1025,7 @@
         "ordinary_BLOOD_bonus": false,
         "lifesteal": false,
         "situational_interrupt": true,
+        "base_cost_MANA": 12,
         "cooldown_remaining": 0
       },
       "MaKiemKhi": {
@@ -842,7 +1104,7 @@
           }
         },
         "next_level_effect_approved": false,
-        "cost_MANA": 8,
+        "cost_MANA": 7,
         "cost_STA": 8,
         "CD": 1,
         "range_m": 12,
@@ -855,6 +1117,63 @@
         },
         "ordinary_BLOOD_bonus": false,
         "lifesteal": false,
+        "base_cost_MANA": 8,
+        "cooldown_remaining": 0
+      },
+      "HacViemBao": {
+        "name": "Hắc Viêm Bạo",
+        "rarity": "Rare",
+        "level": 1,
+        "trigger": "ACTIVE",
+        "learned_turn": 524,
+        "skill_exp_current": 0,
+        "next_threshold": 60,
+        "mastery_receipts": [],
+        "use_receipts": {},
+        "next_level_effect_approved": false,
+        "damage_type": "magic",
+        "multiplier": 1.4,
+        "formula": "max(0,floor(ATK*1.4)-MR) per affected target",
+        "range_m": 12,
+        "radius_m": 3,
+        "base_cost_MANA": 15,
+        "cost_MANA": 12,
+        "cost_STA": 10,
+        "CD": 3,
+        "friendly_fire_possible": true,
+        "no_default_DOT": true,
+        "trial_cost": {
+          "MANA": 12,
+          "STA": 15
+        },
+        "trial_minutes": 30,
+        "cooldown_remaining": 0
+      },
+      "MaLucHoThuan": {
+        "name": "Ma Lực Hộ Thuẫn",
+        "rarity": "Rare",
+        "level": 1,
+        "trigger": "ACTIVE",
+        "learned_turn": 524,
+        "skill_exp_current": 0,
+        "next_threshold": 60,
+        "mastery_receipts": [],
+        "use_receipts": {},
+        "next_level_effect_approved": false,
+        "shield_HP": 40,
+        "base_cost_MANA": 10,
+        "cost_MANA": 8,
+        "cost_STA": 8,
+        "duration_combat_turns": 3,
+        "CD": 4,
+        "absorb_after_defense": true,
+        "nonstack_with_HuyetMacHoThe": true,
+        "trial_cost": {
+          "MANA": 8,
+          "STA": 12
+        },
+        "trial_minutes": 30,
+        "active_shield": 0,
         "cooldown_remaining": 0
       }
     },
@@ -2800,7 +3119,7 @@
           "rarity": "Rare",
           "level": 1,
           "trigger": "ACTIVE",
-          "skill_exp_current": 10,
+          "skill_exp_current": 15,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -2822,6 +3141,16 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0496-0515.md",
               "practice_context_id": "T499-HuyetMachNghichChuyen"
+            },
+            {
+              "turn": 517,
+              "action_id": "T517/V13/HuyetMachNghichChuyen/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T517-HuyetMachNghichChuyen"
             }
           ],
           "use_receipts": {
@@ -2846,6 +3175,17 @@
               "practice_context_id": "T499-HuyetMachNghichChuyen",
               "effective": true,
               "note": "Narrated effective use; no random bonus awarded"
+            },
+            "T517/V13/HuyetMachNghichChuyen/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T517-HuyetMachNghichChuyen",
+              "effective": true,
+              "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
             }
           },
           "next_level_effect_approved": false,
@@ -2943,7 +3283,7 @@
           "rarity": "Rare",
           "level": 1,
           "trigger": "ACTIVE",
-          "skill_exp_current": 15,
+          "skill_exp_current": 40,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -2975,6 +3315,56 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0476-0495.md",
               "practice_context_id": "T491-TuLucDanTruyen-2"
+            },
+            {
+              "turn": 520,
+              "action_id": "T520/V13/MaLucDanTruyen/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T520-MaLucDanTruyen"
+            },
+            {
+              "turn": 527,
+              "action_id": "T527/V13/MaLucDanTruyen/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T527-MaLucDanTruyen"
+            },
+            {
+              "turn": 528,
+              "action_id": "T528/V13/MaLucDanTruyen/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T528-MaLucDanTruyen"
+            },
+            {
+              "turn": 529,
+              "action_id": "T529/V13/MaLucDanTruyen/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T529-MaLucDanTruyen"
+            },
+            {
+              "turn": 530,
+              "action_id": "T530/V13/MaLucDanTruyen/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T530-MaLucDanTruyen"
             }
           ],
           "use_receipts": {
@@ -3010,6 +3400,61 @@
               "practice_context_id": "T491-TuLucDanTruyen-2",
               "effective": true,
               "note": "external HacToa prototype test"
+            },
+            "T520/V13/MaLucDanTruyen/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T520-MaLucDanTruyen",
+              "effective": true,
+              "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+            },
+            "T527/V13/MaLucDanTruyen/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T527-MaLucDanTruyen",
+              "effective": true,
+              "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+            },
+            "T528/V13/MaLucDanTruyen/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T528-MaLucDanTruyen",
+              "effective": true,
+              "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+            },
+            "T529/V13/MaLucDanTruyen/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T529-MaLucDanTruyen",
+              "effective": true,
+              "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+            },
+            "T530/V13/MaLucDanTruyen/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T530-MaLucDanTruyen",
+              "effective": true,
+              "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
             }
           },
           "next_level_effect_approved": false,
@@ -3018,7 +3463,8 @@
           "range": "direct contact",
           "effect": "compatible item conduction, no direct damage, no duplicate integrated charge",
           "converted_turn": 497,
-          "cost_MANA": 3
+          "cost_MANA": 3,
+          "base_cost_MANA": 3
         },
         "MaLucHoiPhuc": {
           "name": "Ma Lực Hồi Phục",
@@ -3033,16 +3479,17 @@
           "rarity_note": "Existing canon did not establish a Common or Rare classification for this ability. Track earned Skill EXP normally but do not apply class-specific promotion threshold until rarity is verified/approved.",
           "use_receipts": {},
           "converted_turn": 497,
-          "cost_MANA": 5,
+          "cost_MANA": 4,
           "cost_STA": 5,
-          "heal_HP": 12
+          "heal_HP": 12,
+          "base_cost_MANA": 5
         },
         "MaLucCamTri": {
           "name": "Ma Lực Cảm Tri",
           "rarity": "UNVERIFIED",
           "level": null,
           "trigger": "ACTIVE",
-          "skill_exp_current": 27,
+          "skill_exp_current": 42,
           "next_threshold": null,
           "mastery_receipts": [
             {
@@ -3105,6 +3552,36 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0496-0515.md",
               "practice_context_id": "T514-MaLucCamTri"
+            },
+            {
+              "turn": 517,
+              "action_id": "T517/V13/MaLucCamTri/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T517-MaLucCamTri"
+            },
+            {
+              "turn": 518,
+              "action_id": "T518/V13/MaLucCamTri/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T518-MaLucCamTri"
+            },
+            {
+              "turn": 523,
+              "action_id": "T523/V13/MaLucCamTri/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T523-MaLucCamTri"
             }
           ],
           "next_level_effect_approved": false,
@@ -3177,6 +3654,39 @@
               "practice_context_id": "T514-MaLucCamTri",
               "effective": true,
               "note": "Narrated effective use; no random bonus awarded"
+            },
+            "T517/V13/MaLucCamTri/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T517-MaLucCamTri",
+              "effective": true,
+              "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+            },
+            "T518/V13/MaLucCamTri/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T518-MaLucCamTri",
+              "effective": true,
+              "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+            },
+            "T523/V13/MaLucCamTri/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0516-0535.md",
+              "practice_context_id": "T523-MaLucCamTri",
+              "effective": true,
+              "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
             }
           },
           "converted_turn": 497,
@@ -3260,7 +3770,7 @@
           },
           "next_level_effect_approved": false,
           "cost_BLOOD": 10,
-          "cost_MANA": 12,
+          "cost_MANA": 10,
           "cost_STA": 10,
           "CD": 3,
           "range_m": 15,
@@ -3274,7 +3784,8 @@
           },
           "ordinary_BLOOD_bonus": false,
           "lifesteal": false,
-          "situational_interrupt": true
+          "situational_interrupt": true,
+          "base_cost_MANA": 12
         },
         "MaKiemKhi": {
           "name": "Ma Kiếm Khí",
@@ -3352,7 +3863,7 @@
             }
           },
           "next_level_effect_approved": false,
-          "cost_MANA": 8,
+          "cost_MANA": 7,
           "cost_STA": 8,
           "CD": 1,
           "range_m": 12,
@@ -3364,7 +3875,8 @@
             "STA": 15
           },
           "ordinary_BLOOD_bonus": false,
-          "lifesteal": false
+          "lifesteal": false,
+          "base_cost_MANA": 8
         },
         "MaMachKhaiMo": {
           "name": "Ma Mạch Khai Mở",
@@ -3403,6 +3915,128 @@
           "trial_cost": {
             "MaLangTinhHach": 1,
             "MANA": 10,
+            "STA": 15
+          },
+          "trial_minutes": 60
+        },
+        "MaMachCuongHoa": {
+          "name": "Ma Mạch Cường Hóa",
+          "rarity": "Rare",
+          "level": 1,
+          "trigger": "PASSIVE",
+          "learned_turn": 516,
+          "skill_exp_current": 0,
+          "next_threshold": 60,
+          "mastery_receipts": [],
+          "use_receipts": {},
+          "next_level_effect_approved": false,
+          "MANA_cost_multiplier": 0.8,
+          "rounding": "CEIL_ON_ORIGINAL_COST",
+          "no_STA_BLOOD_discount": true,
+          "trial_cost": {
+            "MaLangTinhHach": 1,
+            "MaTinhTho": 4,
+            "MANA": 10,
+            "STA": 15
+          },
+          "trial_minutes": 60
+        },
+        "MaVuongChiMach": {
+          "name": "Ma Vương Chi Mạch",
+          "rarity": "Epic",
+          "level": 1,
+          "trigger": "PASSIVE",
+          "learned_turn": 516,
+          "skill_exp_current": 0,
+          "next_threshold": 90,
+          "mastery_receipts": [],
+          "use_receipts": {},
+          "next_level_effect_approved": false,
+          "MANA_end_of_genuine_combat_turn": 3,
+          "max_MANA_regenerated_per_encounter": 30,
+          "requires_conscious": true,
+          "no_artificial_combat_farming": true,
+          "stack_with_MaMachHapNap": true,
+          "trial_cost": {
+            "VuongMaTinhHach": 1,
+            "MANA": 20,
+            "STA": 25
+          },
+          "trial_minutes": 120,
+          "first_live_combat_test": "NOT_YET",
+          "current_encounter_regen_used": 0
+        },
+        "HacViemBao": {
+          "name": "Hắc Viêm Bạo",
+          "rarity": "Rare",
+          "level": 1,
+          "trigger": "ACTIVE",
+          "learned_turn": 524,
+          "skill_exp_current": 0,
+          "next_threshold": 60,
+          "mastery_receipts": [],
+          "use_receipts": {},
+          "next_level_effect_approved": false,
+          "damage_type": "magic",
+          "multiplier": 1.4,
+          "formula": "max(0,floor(ATK*1.4)-MR) per affected target",
+          "range_m": 12,
+          "radius_m": 3,
+          "base_cost_MANA": 15,
+          "cost_MANA": 12,
+          "cost_STA": 10,
+          "CD": 3,
+          "friendly_fire_possible": true,
+          "no_default_DOT": true,
+          "trial_cost": {
+            "MANA": 12,
+            "STA": 15
+          },
+          "trial_minutes": 30
+        },
+        "MaLucHoThuan": {
+          "name": "Ma Lực Hộ Thuẫn",
+          "rarity": "Rare",
+          "level": 1,
+          "trigger": "ACTIVE",
+          "learned_turn": 524,
+          "skill_exp_current": 0,
+          "next_threshold": 60,
+          "mastery_receipts": [],
+          "use_receipts": {},
+          "next_level_effect_approved": false,
+          "shield_HP": 40,
+          "base_cost_MANA": 10,
+          "cost_MANA": 8,
+          "cost_STA": 8,
+          "duration_combat_turns": 3,
+          "CD": 4,
+          "absorb_after_defense": true,
+          "nonstack_with_HuyetMacHoThe": true,
+          "trial_cost": {
+            "MANA": 8,
+            "STA": 12
+          },
+          "trial_minutes": 30,
+          "active_shield": 0
+        },
+        "MaKhangCuongThe": {
+          "name": "Ma Kháng Cường Thể",
+          "rarity": "Rare",
+          "level": 1,
+          "trigger": "PASSIVE",
+          "learned_turn": 524,
+          "skill_exp_current": 0,
+          "next_threshold": 60,
+          "mastery_receipts": [],
+          "use_receipts": {},
+          "next_level_effect_approved": false,
+          "MR_bonus": 10,
+          "flat_reduction_of_normal_magic_damage": true,
+          "no_immunity": true,
+          "trial_cost": {
+            "MaTinhTinhLuyen": 2,
+            "MANA": 12,
             "STA": 15
           },
           "trial_minutes": 60
@@ -3455,7 +4089,8 @@
       "safe_rest_STA_per_full_hour": 20,
       "safe_rest_MANA_per_full_hour": 15,
       "combat_auto_MANA": 0,
-      "auto_HP_BLOOD": false
+      "auto_HP_BLOOD": false,
+      "status": "HISTORICAL; combat regen superseded T516"
     },
     "skill_aliases_T497": {
       "TuMachPheLinh": "MaMachHapNap",
@@ -3804,6 +4439,15 @@
         "passive": null,
         "combat": null
       }
+    },
+    "title_T531": "Chủ Ấn Ma Mạch Điện",
+    "recovery_T535": {
+      "safe_rest_STA_per_full_hour": 20,
+      "safe_rest_MANA_per_full_hour": 15,
+      "combat_MANA_regen": 3,
+      "combat_MANA_regen_cap_per_encounter": 30,
+      "combat_MANA_regen_used_current_encounter": 0,
+      "auto_HP_BLOOD": false
     }
   },
   "equipment": {
@@ -4019,16 +4663,18 @@
     "Maela_ArrowStatus_T515": "17 ordinary, 9 armor piercing; Maela personal custody",
     "MaTinhLoot_T515": {
       "MaLangTinhHach": {
-        "quantity": 1,
+        "quantity": 0,
         "rarity": "Rare",
         "acquired": 3,
-        "consumed_T515": 2
+        "consumed_T515": 2,
+        "consumed_T516": 1
       },
       "VuongMaTinhHach": {
-        "quantity": 1,
-        "rarity": "Epic"
+        "quantity": 0,
+        "rarity": "Epic",
+        "consumed_T516": 1
       },
-      "MaTinhTho": 8,
+      "MaTinhTho": 10,
       "HuyetTinhTho": 5,
       "NanhMaLangThuLinh": 2,
       "VuotMaLangThuLinh": 4,
@@ -4040,9 +4686,56 @@
       "NanhMaTinhLangVuong": 2,
       "VuotMaTinhLangVuong": 4,
       "DaMaTinhLangVuong": 1,
-      "MaTinhGiapPhien": 6
+      "MaTinhGiapPhien": 6,
+      "MaTinhTinhLuyen": 2,
+      "latest_update_turn": 535
     },
-    "carried_rations_T515": 4
+    "carried_rations_T515": 1,
+    "carried_rations_last_updated_T534": 1,
+    "MaMachDien_T535": {
+      "PhiếnLệnhThủMôn": {
+        "quantity": 1,
+        "rarity": "Rare",
+        "turn": 519
+      },
+      "MaVanDanKhi": {
+        "quantity": 1,
+        "rarity": "Rare",
+        "turn": 519,
+        "verified_use": [
+          528,
+          529
+        ]
+      },
+      "MaMachCoDien": {
+        "quantity": 1,
+        "rarity": "Epic",
+        "turn": 523,
+        "read_T525": true
+      },
+      "ButKyAldrekTapI": {
+        "quantity": 1,
+        "turn": 523,
+        "read_T524": true,
+        "shown_Edran_T535": true,
+        "custody": "Vô Danh, not transferred"
+      },
+      "MaVanDanPhien": {
+        "quantity": 0,
+        "acquired_T528": 2,
+        "consumed_T529": 2
+      },
+      "KhopNoiHacThiet": {
+        "quantity": 1,
+        "acquired_T528": 3,
+        "consumed_T529": 2
+      },
+      "cracked_crystal": {
+        "quantity": 1,
+        "status": "unusable; found T528, no functional value"
+      },
+      "AnHacThiet": "same complete carried seal, updated Tier III mark T531; no duplicate item"
+    }
   },
   "base_storage": {
     "NanhLangVuong": 2,
@@ -4259,6 +4952,130 @@
       "cave_pack": "3 dead, first loot T514",
       "cave_interior": "unexplored",
       "camp": "safe rest verified T515; future safety unknown"
+    },
+    "ma_mach_dien_T535": {
+      "title": "Ma Mạch Điện",
+      "owner": "Vô Danh",
+      "tier": 3,
+      "authority_acquired_T531": true,
+      "authority_control_verified_T532": true,
+      "seal": "T531 marked, returned and carried",
+      "Tâm": "embedded Huyết Ma Chi Tâm validated T527; retained",
+      "oath": {
+        "preserve_site": true,
+        "maintain_lower_seal": true,
+        "no_arbitrary_unseal": true,
+        "responsibility_for_guard_orders": true,
+        "not_required_to_reside": true,
+        "transfer_allowed": true,
+        "no_soul_compulsion_detected": true
+      },
+      "guard": {
+        "id": "npc:ma-tinh-khoi-loi-T517",
+        "name": "Ma Tinh Khôi Lỗi",
+        "rank": "Mini-Boss",
+        "level": 10,
+        "HP": {
+          "current": 420,
+          "max": 420
+        },
+        "MANA": {
+          "current": 52,
+          "max": 60
+        },
+        "ATK": [
+          52,
+          65
+        ],
+        "DEF": 38,
+        "MR": 28,
+        "bloodless": true,
+        "controller": "Vô Danh",
+        "control_verified_T532": true,
+        "party_joined_T533": true,
+        "current_order": "escort Vô Danh; standing still in temple courtyard T534-T535",
+        "location": "Điện Tế Huyết",
+        "skills": {
+          "MaTinhTrongTram": {
+            "rarity": "Rare",
+            "physical_multiplier": 1.5,
+            "melee": true,
+            "MANA": 5,
+            "CD": 2,
+            "current_CD": 0
+          },
+          "MaLucPhao": {
+            "rarity": "Rare",
+            "magic_multiplier": 1.8,
+            "range_m": 15,
+            "MANA": 12,
+            "CD": 3,
+            "current_CD": 0
+          },
+          "MaTinhHoThuan": {
+            "rarity": "Rare",
+            "shield_HP": 50,
+            "duration": 3,
+            "after_DEF": true,
+            "MANA": 10,
+            "CD": 4,
+            "current_CD": 0
+          },
+          "ThuVeHoChu": {
+            "rarity": "Rare",
+            "range_m": 3,
+            "requires_feasible_position_and_reaction": true,
+            "MANA": 5,
+            "CD": 2,
+            "current_CD": 0
+          }
+        },
+        "operating_cost": {
+          "ordinary_attack_MANA": 1,
+          "combat_upkeep_MANA_per_turn": 1,
+          "outside_travel_MANA_per_hour": 2,
+          "hibernation": 0
+        },
+        "repair_required_for_HP": true,
+        "outside_auto_regen": false,
+        "charging": {
+          "tested_dock_T533": 12,
+          "unit": "MANA/hour",
+          "before": 36,
+          "after": 60,
+          "hours": 2,
+          "player_transfer": "UNTESTED",
+          "raw_crystal": "UNTESTED",
+          "core_capacity": "UNKNOWN"
+        },
+        "travel_T534": {
+          "hours": 4,
+          "cost": 8
+        },
+        "independent_action_economy": true,
+        "live_combat_test": "NOT_YET"
+      },
+      "gate": {
+        "closed_T534": true,
+        "authentication_remains": true,
+        "direct_guard_absent": true
+      },
+      "rooms": {
+        "ThuMon": "access verified T520, gate closed on departure T534",
+        "MaVanHanhLang": "three stelae inspected T523",
+        "DaiTruyenThua": "SW connection repaired T529, technical test T530, succession T531",
+        "TranTam": "active core, accessed T532, files/control desk/partially blocked maintenance tunnel uninspected"
+      },
+      "unknown_tracks": {
+        "first_seen_T526": "bootlike prints in wet mud toward NE crack; faint pebble sound, no entity seen",
+        "last_seen_T529": "still present, no further sound",
+        "status": "UNINVESTIGATED",
+        "possible_cut_T528": "straight cut on metal conduit; intentional sabotage not proven"
+      },
+      "lower_seal": "not opened; condition and connection unknown; no proof direct tunnel to tomb",
+      "ancient_link": "Aldrek prior Tier III controller verified by guard archive T521; old journal confirms two separate systems connected to foreign energy and living vessel research; modern Dung Linh affiliation unproven",
+      "core": "operational infrastructure, not loot; supply capacity unknown; backup damage suspected",
+      "last_verified_turn": 534
     }
   },
   "npc_last_verified_T93": {
@@ -4915,6 +5732,86 @@
     "T515": {
       "source": "events/0496-0515.md",
       "summary": "User selected Ma Mạch Khai Mở then Ma Tức Tuần Hoàn. Two independent successful Vaelthar rituals each 1 Rare core10MANA15STA60min; cap50→65 no refill, safe rest rate10→15/hour no combat regen. One-hour test +15MANA20STA. HP170 STA100 BLOOD9 MANA45/65 EXP465 Souls283, 1 Rare1 Epic core8 raw mana5 raw blood, 4 rations. No mastery freebies; no additional skills learned."
+    },
+    "T516": {
+      "source": "events/0516-0535.md",
+      "summary": "Learn Ma Mạch Cường Hóa Rare: 1 Rare core+4 raw mana+10 MANA15STA,60min, ceil(.8*base MANA). Learn Ma Vương Chi Mạch Epic: 1 Epic core+20MANA25STA,120min; +3 MANA end genuine conscious combat turn cap30/encounter, no fake combat; stack finite Hấp Nạp, mastery0/90. Rest4h, consume2 rations. HP170 STA110 B9 M65 EXP465 Souls283; cores0 raw mana4 carried rations2. No free mastery; contracts fixed, not combat-tested."
+    },
+    "T517": {
+      "source": "events/0516-0535.md",
+      "summary": "Nghịch×3 spaced30min HP−60 STA−15 B+41 (overflow4), +5 mastery→15; heal5×12 −20MANA−25STA, rest3h restores full. Explore cave ~35m, collect6 raw mana+2 refined mana; totals10/2. Cảm Tri−5STA +5 mastery32; discover dormant artificial guard and ancient gate, range12m, no hostility, mana compatibility not yet established. HP170 STA105 B50 M65."
+    },
+    "T518": {
+      "source": "events/0516-0535.md",
+      "summary": "Vaelthar identifies Tụ Ma/Hộ Ấn/Thủ Môn runes. Cảm Tri−5STA mastery37; three circuits control/attack/motion, compatible finite mana36. Guard public stats Mini-Boss Lv10 HP420 ATK52–65 DEF38 MR28, bloodless, dormant; no hidden precommit. Potential Ma Lực Hộ Thuẫn, Phân Lưu, Ma Vương Ma Giáp not learned. STA100."
+    },
+    "T519": {
+      "source": "events/0516-0535.md",
+      "summary": "Read 3 privilege layers: guard I, seal-holder II passage/temporary standdown, owner III commands/seal. Find Phiến Lệnh Thủ Môn Rare and Ma Văn Dẫn Khí Rare. Ấn resonates with pillar; no authority or combat yet. Text: bearer of seal may pass, Tâm may rewrite order. Similarity to Aldrek not yet proof."
+    },
+    "T520": {
+      "source": "events/0516-0535.md",
+      "summary": "Authenticate Tier II via seal and tablet; seal returned, door opened, guard neutral. Dẫn Truyền−3MANA−5STA +5 mastery20; embedded Huyết Ma Chi Tâm resonates but write permission denied. Research control requirements only. STA95 M62."
+    },
+    "T521": {
+      "source": "events/0516-0535.md",
+      "summary": "Guard archive identifies Aldrek Vorn, prior Tier III Chủ Ấn, duty seal Hạ Tầng, life unknown, succession incomplete. Linked to T481 tag. Succession at Đài Truyền Thừa; quest offered. No direct passage between tomb and site confirmed."
+    },
+    "T522": {
+      "source": "events/0516-0535.md",
+      "summary": "Query location (inner hall→inheritance dais→core), lower seal for Tử Mạch instability and foreign entity, classified identity. Guard stats MANA36/60, skills and running costs publicly specified (state contract). Accept Người Kế Nhiệm Aldrek quest, walk50m into Ma Văn Hành Lang, three stelae, stone table, round gate; guard stays. No stat/loot change."
+    },
+    "T523": {
+      "source": "events/0516-0535.md",
+      "summary": "Cảm Tri−5STA +5 mastery42, no attacking mana signal. Read three stelae; Hắc Viêm Bạo, Ma Băng Lao, Ma Lực Hộ Thuẫn, Ma Kháng Cường Thể and Epic/Legendary backlog proposals. Recover Epic Ma Mạch Cổ Điển, 3 refined mana (total5), Aldrek journal vol1. Gate eligibility but trial not activated. STA90 M62."
+    },
+    "T524": {
+      "source": "events/0516-0535.md",
+      "summary": "Learn Hắc Viêm Bạo trial12MANA15STA30min, 140% magic range12 radius3 friendly fire, cost12MANA10STA CD3 no DOT. Learn Ma Lực Hộ Thuẫn trial8MANA12STA30min, shield40 after defense duration3 CD4 cost8MANA8STA, nonstack with Huyết Mạc. Learn Ma Kháng Cường Thể trial2 refined mana12MANA15STA60min, MR+10. No mastery from unlock. Read journal: Tử Mạch and Ma Mạch separate; old attempted foreign energy link, living vessel research, seal ordered, do not open until understood; missing pages. No proof modern affiliation. STA48 M30 refined3."
+    },
+    "T525": {
+      "source": "events/0516-0535.md",
+      "summary": "Rest4h full. Read ancient book and propose Epic Ma Mạch Hợp Nhất (replace four passives), Legendary Ma Vương Thần Mạch (100max,30/hr,6/turn cap60,35% discount on original cost); no final recipe. Phân Lưu Epic proposal second shield60% capacity, requires Dẫn2+Thuẫn2+Epic material+trial. All backlog, no unlock/cost. Owner then directs slower progression, living world, preserve backlog and learned state, effective T526 not a gameplay turn."
+    },
+    "T526": {
+      "source": "events/0516-0535.md",
+      "summary": "Enter Đài Truyền Thừa, deteriorated room, wet mud bootlike prints NE crack, slight airflow/pebble noise, unknown source; central dais four pillars, SW damaged, rubble, water, roots. No enemy seen, no loot or cost."
+    },
+    "T527": {
+      "source": "events/0516-0535.md",
+      "summary": "Clean dais30min, three components Ấn/Tâm/Thệ. Dẫn−3MANA−5STA mastery25, both seal and embedded core validated, trial blocked by broken SW conduit. Oath responsibilities revealed, seal returned. STA105 M62."
+    },
+    "T528": {
+      "source": "events/0516-0535.md",
+      "summary": "Find2 usable dẫn phiến,3 Hắc Thiết connectors,1 cracked unusable crystal; straight cut possible tool damage not proven. Dẫn with tool −3MANA−5STA mastery30; three paths good, SW connection and stabilizer faulty. Repair requires2 plates2 connectors1 refined mana, procedure queried from guard: isolate, replace, align, test4. Return to gate; STA100 M59."
+    },
+    "T529": {
+      "source": "events/0516-0535.md",
+      "summary": "Return dais, repair90min consuming2 plates2 connectors1 refined mana, −3MANA−15STA (10 work+5 conduction), mastery35. Four pillars stable, trial ready. Remaining connectors1 refined2. STA85 M56. Tracks unchanged, no new sound."
+    },
+    "T530": {
+      "source": "events/0516-0535.md",
+      "summary": "Read trial and oath: technical Tâm/Ấn stability then voluntary oath. 3 controlled conductions cost9MANA15STA, +5 mastery40 once; technical tests pass, final consent pending. Oath preserve site/maintain seal, no arbitrary unseal, command responsibility, transfer permitted, residency not required, no compulsion detected. STA70 M47. No reward yet."
+    },
+    "T531": {
+      "source": "events/0516-0535.md",
+      "summary": "Explicit owner chooses oath. Tier III authority transferred, mark on same seal; quest complete8/8, reward authority only, no EXP/Souls/stats. Guard not yet redirected. Seal/sword retained. Stats unchanged."
+    },
+    "T532": {
+      "source": "events/0516-0535.md",
+      "summary": "Access core via stairs; active infrastructure, no removal/loot, unknown capacity, backup damage, desk/files/partly blocked maintenance tunnel; lower route unknown. Return guard, direct controller authenticated, old guard order retained. HP420 MANA36 last known. No costs."
+    },
+    "T533": {
+      "source": "events/0516-0535.md",
+      "summary": "Test docking at gate: 36→60 MANA in2h, 12/hr observed, player/crystal charging untested; V rest2h full STA/MANA. Order escort, join party, no outside travel yet. Gate authentication remains, guard removed from post."
+    },
+    "T534": {
+      "source": "events/0516-0535.md",
+      "summary": "Close gate, travel4h back to Điện Tế Huyết, no combat; golem−8MANA→52, V ration−1→1. Observe deer near stream, black birds west hills; route schematic only. Edran well, Lyria stable two seals ambulatory locally, Kharzug blind stable, pup healthy, Durgan absent not verified. Golem stands still courtyard. Edran relays unverified western merchant robbery rumor; bounty unpaid."
+    },
+    "T535": {
+      "source": "events/0516-0535.md",
+      "summary": "Show Edran journal/command tablet/seal, discuss old research similarities but no direct modern affiliation established. No transfer, no new treatment trial, lower seal not opened. Care for Kharzug and pup: grooming, water, bedding; no new external injury, no training/evolution/stats. All resources unchanged; V HP170 STA110 B50 M65 EXP465 Souls283, MR10; Maela17 ordinary9AP; golem420HP52MANA. At temple."
     }
   },
   "provenance": {
@@ -5161,7 +6058,8 @@
           ],
           "verification": "MOTIF_SIMILARITY_ONLY"
         }
-      ]
+      ],
+      "report_T534": "Edran relays wagoner rumor of merchants avoiding western route due to robbery; unverified; no chief identification or bounty completion"
     },
     "black_claw_hyenas_east_scrapyard": {
       "id": "quest:black-claw-hyenas-east-scrapyard",
@@ -5341,6 +6239,24 @@
         "payout_receipt": "quest_reward:T240:wandering-remains",
         "paid_once": true
       }
+    },
+    "nguoi_ke_nhiem_aldrek": {
+      "name": "Người Kế Nhiệm Aldrek",
+      "id": "quest:aldrek-successor",
+      "accepted_turn": 522,
+      "completion_turn": 531,
+      "status": "RESOLVED",
+      "objectives_completed": 8,
+      "objectives_total": 8,
+      "reward_received": true,
+      "reward_on_verified_completion": {
+        "authority": "Tier III Chủ Ấn, access and command",
+        "souls": 0,
+        "EXP": 0
+      },
+      "no_repeat_reward": true,
+      "source": "events/0516-0535.md",
+      "ongoing_responsibility": "maintain site and lower seal, guard orders; distinct from resolved succession quest"
     }
   },
   "archery_training": {
@@ -6269,12 +7185,12 @@
     }
   },
   "checkpoint": {
-    "id": "HN-T515-IN-CHAT-CHECKPOINT",
-    "last_completed_turn": 515,
-    "previous_verified_commit": "bbf7f2155d337417cc966ef99df07dc630d44524",
-    "previous_verified_turn": 495,
+    "id": "HN-T535-IN-CHAT-CHECKPOINT",
+    "last_completed_turn": 535,
+    "previous_verified_commit": "dd6e8ebe0e88aa2a326aa52f0a98e3fc30d1ce43",
+    "previous_verified_turn": 515,
     "source_events": [
-      "events/0496-0515.md"
+      "events/0516-0535.md"
     ],
     "status": "CHECKPOINT_CREATED_FROM_NARRATED_TURNS",
     "gameplay_retcon": false
@@ -6438,8 +7354,8 @@
     "checkpoint_every_completed_turns": 20,
     "effective_from_owner_instruction_turn": 363,
     "early_flush": "Explicit save or session handoff/imminent context loss; no automatic early flush for routine combat or ordinary stat changes",
-    "last_saved_turn": 515,
-    "next_periodic_save_turn": 535,
+    "last_saved_turn": 535,
+    "next_periodic_save_turn": 555,
     "batch_action_turn_effective": 484
   },
   "scene_state_T395": {
@@ -7190,8 +8106,8 @@
       "HuyetMaPhaCuong": "145% ignore45%;10BLOOD5MANA20STA;PháGiáp2",
       "ThienHuyetLoi": "250% magic 20m potential chain; Lôi3; costs unknown",
       "VanMaKiemVu": "MaKiếm3; cost unknown",
-      "MaMachCuongHoa": "1 Rare core+4 raw mana crystals; proposed ceil(0.8*cost) MANA; unlearned",
-      "MaVuongChiMach": "Epic core, combat regeneration research only",
+      "MaMachCuongHoa": "LEARNED_T516; see active contract",
+      "MaVuongChiMach": "LEARNED_T516; see active contract",
       "MaTinhHacThietGiap": "potential Epic armor, Durgan recipe unknown",
       "MaMachHapNapLv2": "+5 MANA/turn cap15/entity, mastery60; not approved",
       "MaVuongThonPhe": "Epic locked"
@@ -7281,5 +8197,417 @@
     "tomb_current_status": "UNKNOWN; last stable T487",
     "base_current_status": "last verified T499 departure; Lyria two seals intact",
     "T516_NOT_PLAYED": true
+  },
+  "skill_research_T523_T525": {
+    "status": "BACKLOG_ONLY_OWNER_SLOW_PROGRESSION_T526",
+    "MaBangLao": {
+      "rarity": "Rare",
+      "magic_multiplier": 1.1,
+      "move_slow": 0.4,
+      "duration": 2,
+      "range_m": 12,
+      "base_MANA": 10,
+      "effective_MANA": 8,
+      "STA": 8,
+      "CD": 3,
+      "resistance_applies": true
+    },
+    "ThienHuyetLoi": {
+      "rarity": "Epic",
+      "main_multiplier": 2.5,
+      "requires": "Huyết Lôi3 + trial",
+      "chain_details_unset": true
+    },
+    "HuyetMaHoGioi": {
+      "rarity": "Epic",
+      "shield_HP": 60,
+      "requires": "Huyết Mạc Hộ Thể2 + Ma Lực Hộ Thuẫn2 + fusion trial",
+      "nonstacking": true,
+      "prior_cost_proposal": "10BLOOD10MANA10STA; not finalized"
+    },
+    "MaMachHopNhat": {
+      "rarity": "Epic",
+      "requires": "four existing mana passives, fusion trial, stabilizing materials",
+      "replaces_four": true,
+      "exact_values_unset": true
+    },
+    "MaVuongThanMach": {
+      "rarity": "Legendary",
+      "proposed_MANA_max": 100,
+      "safe_hour_regen": 30,
+      "combat_end_turn_regen": 6,
+      "combat_cap": 60,
+      "MANA_cost_multiplier": 0.65,
+      "rounding": "CEIL_ORIGINAL_COST",
+      "replaces_four_foundations_not_stack": true,
+      "HapNap_independent": true,
+      "requires": "Ma Mạch Hợp Nhất + compatible materials + knowledge at trận tâm + trial",
+      "recipe_unset": true
+    },
+    "MaMachPhanLuu": {
+      "rarity": "Epic",
+      "proposal": "permit concurrent Huyết Mạc and Ma Lực Hộ Thuẫn; second shield floor(0.6*original capacity); no extra action or cost exemption",
+      "requires": "Dẫn Truyền2 + Ma Lực Hộ Thuẫn2 + Epic material + trial",
+      "optional": true
+    },
+    "MaVuongMaGiap": "Epic armor potential, no stats or recipe",
+    "HuyetMaLuanChuyen": "prior proposal retained; Nghịch2+Dẫn2+trial, 10BLOOD→6MANA or 10MANA→5BLOOD; HP conversion retained; CD/cost not finalized"
+  },
+  "gm_pacing_T526": {
+    "owner_directive": "Slow progression; living independent world; explore geography, creatures, ecology, NPC lives and varied quests; fewer new branches and upgrades; preserve all learned skills and proposed designs; no retroactive nerf",
+    "effective_from_turn": 526,
+    "not_a_turn": true,
+    "priority_guidance_not_probability": {
+      "world_ecology": 35,
+      "story_npc_quests": 30,
+      "combat_survival": 25,
+      "power_research": 10
+    },
+    "rules": [
+      "Do not scale every encounter to player; weak and overwhelming creatures coexist.",
+      "Do not attach new skill or treasure to every exploration or boss.",
+      "Retain research backlog; no auto-unlock or pressure to pursue power.",
+      "NPC goals and world events independent; no artificial delay for its own sake.",
+      "Offer grounded choices without optimization nudging unless asked."
+    ]
+  },
+  "npc_current_T535": {
+    "Edran": {
+      "location": "Điện Tế Huyết",
+      "status": "well, continues Hắc Tỏa research",
+      "T535": "shown Aldrek journal, Phiến Lệnh and Ấn; discussed similarity, not proof of direct link; no transfer, no new treatment trial"
+    },
+    "Lyria": {
+      "location": "Điện Tế Huyết",
+      "status": "stable, both Hắc Tỏa intact, ambulatory within base, not ready for long travel",
+      "last_seen": 534
+    },
+    "Kharzug": {
+      "location": "temple courtyard",
+      "status": "alive, blind, stable old injuries, no new external injury detected; groomed/water/bedding T535",
+      "last_seen": 535
+    },
+    "HuyetLangPup": {
+      "location": "temple courtyard",
+      "status": "healthy, unnamed, not ready for dangerous hunt; cared for T535",
+      "last_seen": 535
+    },
+    "Durgan": {
+      "status": "not seen T534–535; current forge state unknown"
+    },
+    "Maela": {
+      "autonomous": true,
+      "health": "healthy",
+      "bow": "Hắc Thiết Cường Cung Rare",
+      "ordinary_ATK": [
+        40,
+        49
+      ],
+      "DEF": 14,
+      "armor": "reinforced leather Uncommon",
+      "ordinary_arrows": 17,
+      "AP_arrows": 9,
+      "AP_ignore_DEF": 0.15,
+      "AP_nonstacking": "maximum penetration, not sum",
+      "skills": {
+        "XuyenGiapTien": {
+          "rarity": "Rare",
+          "level": 1,
+          "mastery": 15,
+          "next_threshold": 60,
+          "multiplier": 1.15,
+          "ignore_DEF": 0.3,
+          "CD": 3,
+          "current_CD": 0,
+          "uses": [
+            501,
+            506,
+            510
+          ]
+        },
+        "DoanMachTien": {
+          "rarity": "Rare",
+          "level": 1,
+          "mastery": 5,
+          "next_threshold": 60,
+          "multiplier": 0.9,
+          "CD": 4,
+          "current_CD": 0,
+          "situational_interrupt": true,
+          "uses": [
+            508
+          ]
+        }
+      },
+      "prior_funds_unknown": true,
+      "completed_turn": 496,
+      "location": "Điện Tế Huyết",
+      "last_seen": 535
+    },
+    "MaTinhKhoiLoi": {
+      "id": "npc:ma-tinh-khoi-loi-T517",
+      "name": "Ma Tinh Khôi Lỗi",
+      "rank": "Mini-Boss",
+      "level": 10,
+      "HP": {
+        "current": 420,
+        "max": 420
+      },
+      "MANA": {
+        "current": 52,
+        "max": 60
+      },
+      "ATK": [
+        52,
+        65
+      ],
+      "DEF": 38,
+      "MR": 28,
+      "bloodless": true,
+      "controller": "Vô Danh",
+      "control_verified_T532": true,
+      "party_joined_T533": true,
+      "current_order": "escort Vô Danh; standing still in temple courtyard T534-T535",
+      "location": "Điện Tế Huyết",
+      "skills": {
+        "MaTinhTrongTram": {
+          "rarity": "Rare",
+          "physical_multiplier": 1.5,
+          "melee": true,
+          "MANA": 5,
+          "CD": 2,
+          "current_CD": 0
+        },
+        "MaLucPhao": {
+          "rarity": "Rare",
+          "magic_multiplier": 1.8,
+          "range_m": 15,
+          "MANA": 12,
+          "CD": 3,
+          "current_CD": 0
+        },
+        "MaTinhHoThuan": {
+          "rarity": "Rare",
+          "shield_HP": 50,
+          "duration": 3,
+          "after_DEF": true,
+          "MANA": 10,
+          "CD": 4,
+          "current_CD": 0
+        },
+        "ThuVeHoChu": {
+          "rarity": "Rare",
+          "range_m": 3,
+          "requires_feasible_position_and_reaction": true,
+          "MANA": 5,
+          "CD": 2,
+          "current_CD": 0
+        }
+      },
+      "operating_cost": {
+        "ordinary_attack_MANA": 1,
+        "combat_upkeep_MANA_per_turn": 1,
+        "outside_travel_MANA_per_hour": 2,
+        "hibernation": 0
+      },
+      "repair_required_for_HP": true,
+      "outside_auto_regen": false,
+      "charging": {
+        "tested_dock_T533": 12,
+        "unit": "MANA/hour",
+        "before": 36,
+        "after": 60,
+        "hours": 2,
+        "player_transfer": "UNTESTED",
+        "raw_crystal": "UNTESTED",
+        "core_capacity": "UNKNOWN"
+      },
+      "travel_T534": {
+        "hours": 4,
+        "cost": 8
+      },
+      "independent_action_economy": true,
+      "live_combat_test": "NOT_YET"
+    },
+    "Vaelthar": {
+      "name": "Ma Vương Vaelthar",
+      "same_identity": true,
+      "potential_powers_locked": true
+    }
+  },
+  "scene_state_T535": {
+    "last_completed_turn": 535,
+    "next_turn": 536,
+    "location": "Điện Tế Huyết — căn cứ",
+    "map_id": "dien-te-huyet",
+    "resources": {
+      "HP": {
+        "current": 170,
+        "max": 170
+      },
+      "STA": {
+        "current": 110,
+        "max": 110
+      },
+      "BLOOD": {
+        "current": 50,
+        "max": 50
+      },
+      "souls": 283,
+      "MANA": {
+        "current": 65,
+        "max": 65
+      }
+    },
+    "EXP": 465,
+    "EXP_next": 500,
+    "level": 7,
+    "STR_effective": 23,
+    "VIT": 15,
+    "DEF": 32,
+    "MR": 10,
+    "ATK": "52–64",
+    "active_hostiles": [],
+    "maela": {
+      "autonomous": true,
+      "health": "healthy",
+      "bow": "Hắc Thiết Cường Cung Rare",
+      "ordinary_ATK": [
+        40,
+        49
+      ],
+      "DEF": 14,
+      "armor": "reinforced leather Uncommon",
+      "ordinary_arrows": 17,
+      "AP_arrows": 9,
+      "AP_ignore_DEF": 0.15,
+      "AP_nonstacking": "maximum penetration, not sum",
+      "skills": {
+        "XuyenGiapTien": {
+          "rarity": "Rare",
+          "level": 1,
+          "mastery": 15,
+          "next_threshold": 60,
+          "multiplier": 1.15,
+          "ignore_DEF": 0.3,
+          "CD": 3,
+          "current_CD": 0,
+          "uses": [
+            501,
+            506,
+            510
+          ]
+        },
+        "DoanMachTien": {
+          "rarity": "Rare",
+          "level": 1,
+          "mastery": 5,
+          "next_threshold": 60,
+          "multiplier": 0.9,
+          "CD": 4,
+          "current_CD": 0,
+          "situational_interrupt": true,
+          "uses": [
+            508
+          ]
+        }
+      },
+      "prior_funds_unknown": true,
+      "completed_turn": 496,
+      "location": "Điện Tế Huyết",
+      "last_seen": 535
+    },
+    "golem": {
+      "id": "npc:ma-tinh-khoi-loi-T517",
+      "name": "Ma Tinh Khôi Lỗi",
+      "rank": "Mini-Boss",
+      "level": 10,
+      "HP": {
+        "current": 420,
+        "max": 420
+      },
+      "MANA": {
+        "current": 52,
+        "max": 60
+      },
+      "ATK": [
+        52,
+        65
+      ],
+      "DEF": 38,
+      "MR": 28,
+      "bloodless": true,
+      "controller": "Vô Danh",
+      "control_verified_T532": true,
+      "party_joined_T533": true,
+      "current_order": "escort Vô Danh; standing still in temple courtyard T534-T535",
+      "location": "Điện Tế Huyết",
+      "skills": {
+        "MaTinhTrongTram": {
+          "rarity": "Rare",
+          "physical_multiplier": 1.5,
+          "melee": true,
+          "MANA": 5,
+          "CD": 2,
+          "current_CD": 0
+        },
+        "MaLucPhao": {
+          "rarity": "Rare",
+          "magic_multiplier": 1.8,
+          "range_m": 15,
+          "MANA": 12,
+          "CD": 3,
+          "current_CD": 0
+        },
+        "MaTinhHoThuan": {
+          "rarity": "Rare",
+          "shield_HP": 50,
+          "duration": 3,
+          "after_DEF": true,
+          "MANA": 10,
+          "CD": 4,
+          "current_CD": 0
+        },
+        "ThuVeHoChu": {
+          "rarity": "Rare",
+          "range_m": 3,
+          "requires_feasible_position_and_reaction": true,
+          "MANA": 5,
+          "CD": 2,
+          "current_CD": 0
+        }
+      },
+      "operating_cost": {
+        "ordinary_attack_MANA": 1,
+        "combat_upkeep_MANA_per_turn": 1,
+        "outside_travel_MANA_per_hour": 2,
+        "hibernation": 0
+      },
+      "repair_required_for_HP": true,
+      "outside_auto_regen": false,
+      "charging": {
+        "tested_dock_T533": 12,
+        "unit": "MANA/hour",
+        "before": 36,
+        "after": 60,
+        "hours": 2,
+        "player_transfer": "UNTESTED",
+        "raw_crystal": "UNTESTED",
+        "core_capacity": "UNKNOWN"
+      },
+      "travel_T534": {
+        "hours": 4,
+        "cost": 8
+      },
+      "independent_action_economy": true,
+      "live_combat_test": "NOT_YET"
+    },
+    "carried_rations": 1,
+    "base_rations": {
+      "good": 6,
+      "damp_quarantine": 6
+    },
+    "title": "Chủ Ấn Ma Mạch Điện",
+    "T536_NOT_PLAYED": true
   }
 }
