@@ -1,9 +1,9 @@
 # HẮC NHẬT — KỶ NGUYÊN TÀN THẦN
 
-**CURRENT CANON: SAVED T415; next T416 NOT PLAYED.** Prior T204/T153 passages below are HISTORICAL and must not be used as current-state facts. This PUBLIC repo contains only fictional RPG lore/context, released with the owner's explicit approval 2026-10-19.
+**CURRENT CANON: SAVED T435; next T436 NOT PLAYED.** Prior T204/T153 passages below are HISTORICAL and must not be used as current-state facts. This PUBLIC repo contains only fictional RPG lore/context, released with the owner's explicit approval 2026-10-19.
 
 ## Read first (<60 seconds)
-1. [FAST START — T415](state/quick-start.md)
+1. [FAST START — T435](state/quick-start.md)
 2. [Exact current state](state/current.json)
 3. [NPC canon](canon/npc/) and [world places](canon/world/places.md)
 4. [Relevant historical event ledger](events/)
@@ -68,3 +68,5 @@ T363 owner amendment: 20 completed turns per periodic verified save; explicit sa
 Latest checkpoint T395, next periodic T415, see state/quick-start.md. Prior sections historical.
 
 Latest checkpoint T415, next periodic T435. Older checkpoint markers historical.
+
+Latest checkpoint T435, next periodic T455. Older checkpoint markers historical.

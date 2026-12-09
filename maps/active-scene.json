@@ -1,33 +1,43 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 415,
-  "next_turn": 416,
-  "map_id": "lo-ren-hac-nha",
-  "status_source": "events/0396-0415.md",
+  "last_completed_turn": 435,
+  "next_turn": 436,
+  "map_id": "dien-te-huyet",
+  "status_source": "events/0416-0435.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
         "category": "player",
         "label": "V",
-        "status": "HP18_STA23_DEF24_AT_DURGAN"
+        "status": "HP170_STA100_DEF_UNKNOWN_TEMPORARY_ARMOR"
       },
       {
         "id": "maela",
         "category": "ally",
         "label": "M",
-        "status": "bandaged, arrows7, resting courtyard"
+        "status": "healed, arrows7, voluntary"
       },
       {
         "id": "lyria",
         "category": "protected_npc",
         "label": "L",
-        "status": "weak stable HacToa2 courtyard"
+        "status": "stable HacToa2, Edran care"
       },
       {
-        "id": "durgan",
+        "id": "edran",
         "category": "npc",
-        "status": "forge, holds Ba Vach heavy armor for prep"
+        "status": "research HacToa, holds wand"
+      },
+      {
+        "id": "kharzug",
+        "category": "npc",
+        "status": "alive"
+      },
+      {
+        "id": "huyet-lang-pup",
+        "category": "npc",
+        "status": "alive"
       }
     ],
     "visible_hostiles": [],
@@ -35,29 +45,38 @@
     "corpses": [],
     "movement": [
       {
-        "turn": 412,
+        "turn": 421,
         "actor": "party",
-        "description": "Arrived city and forge"
+        "description": "Returned temple"
+      },
+      {
+        "turn": 428,
+        "actor": "party",
+        "description": "Unloaded cart into base"
+      },
+      {
+        "turn": 435,
+        "actor": "player",
+        "description": "Returned from forge, practiced courtyard"
       }
     ],
     "observed_static_objects": [
       {
         "id": "cart",
-        "status": "courtyard, remaining cargo"
+        "status": "base, unloaded"
       },
       {
         "id": "horses-two",
-        "status": "courtyard"
+        "status": "base"
       }
     ],
     "notes": [
-      "No precise positions established; use existing city/forge atlas, no invented metric layout.",
-      "Former D/F corpses at Lò Than Cũ first-looted, E departed alive. No active combat."
+      "No metric positions established. Safe scene, no combat. Durgan holds both armors, at forge."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": true,
-  "current_player_location": "Hắc Nha Thành — Lò Rèn Hắc Nha, Durgan courtyard. Vô Danh still wearing armor; Maela bandaged, Lyria resting nearby, two horses and cart with remaining cargo.",
+  "current_player_location": "Điện Tế Huyết — sanctuary courtyard after T435 training; no active combat.",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,
@@ -558,6 +577,57 @@
     "notes": [
       "Positions approximate schematic, not metric; E inside, last adjudicated position not necessarily directly visible to V. Lyria not discovered. D/E/F public stats disclosed T393, no secret precommit claim.",
       "No second half seal confirmed; no new quest accepted."
+    ]
+  },
+  "archived_current_T415": {
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "category": "player",
+        "label": "V",
+        "status": "HP18_STA23_DEF24_AT_DURGAN"
+      },
+      {
+        "id": "maela",
+        "category": "ally",
+        "label": "M",
+        "status": "bandaged, arrows7, resting courtyard"
+      },
+      {
+        "id": "lyria",
+        "category": "protected_npc",
+        "label": "L",
+        "status": "weak stable HacToa2 courtyard"
+      },
+      {
+        "id": "durgan",
+        "category": "npc",
+        "status": "forge, holds Ba Vach heavy armor for prep"
+      }
+    ],
+    "visible_hostiles": [],
+    "last_seen_hostiles": [],
+    "corpses": [],
+    "movement": [
+      {
+        "turn": 412,
+        "actor": "party",
+        "description": "Arrived city and forge"
+      }
+    ],
+    "observed_static_objects": [
+      {
+        "id": "cart",
+        "status": "courtyard, remaining cargo"
+      },
+      {
+        "id": "horses-two",
+        "status": "courtyard"
+      }
+    ],
+    "notes": [
+      "No precise positions established; use existing city/forge atlas, no invented metric layout.",
+      "Former D/F corpses at Lò Than Cũ first-looted, E departed alive. No active combat."
     ]
   }
 }

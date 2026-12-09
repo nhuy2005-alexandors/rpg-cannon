@@ -388,8 +388,8 @@
       "id": "dien-te-huyet",
       "name": "Điện Tế Huyết — căn cứ",
       "extent": "schematic; relative only, no metric distance",
-      "revision": 1,
-      "grounded_through_turn": 204,
+      "revision": 2,
+      "grounded_through_turn": 435,
       "evidence_level": "SCHEMATIC",
       "evidence_sources": [
         "canon/world/places.md",
@@ -416,14 +416,15 @@
           "y": 69,
           "status": "known_context"
         }
-      ]
+      ],
+      "last_visit_notes": "T421–435 party returned; Lyria sheltered, Edran holds wand, base supplies and two horses/cart, Kharzug/pup alive, V and Maela practice courtyard."
     },
     {
       "id": "lo-ren-hac-nha",
       "name": "Lò Rèn Hắc Nha — Durgan",
       "extent": "schematic; relative only, no metric distance",
-      "revision": 2,
-      "grounded_through_turn": 415,
+      "revision": 3,
+      "grounded_through_turn": 435,
       "evidence_level": "SCHEMATIC",
       "evidence_sources": [
         "canon/world/places.md",
@@ -443,7 +444,7 @@
           "status": "known_context"
         }
       ],
-      "last_visit_notes": "T412–415 V/M/L arrived with two horses and cart. Ordinary equipment sold T413. Trọng Giáp Ba Vạch in Durgan custody T415 for preliminary preparation; base armor still worn; no coordinates established."
+      "last_visit_notes": "T419 sold both refined ingots, T420 returned greatsword, T429 both armors and150 Souls received, T433 sword upgrade90+materials, T435 completed sword+4 returned, armor still in progress at least1/3 workdays."
     },
     {
       "id": "garrick-bang-nhiem-vu",
