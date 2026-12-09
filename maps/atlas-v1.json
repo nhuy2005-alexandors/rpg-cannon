@@ -629,14 +629,15 @@
       "id": "nghia-dia-tu-thiet",
       "name": "Nghĩa Địa Tử Thiết — vùng săn tử thi",
       "extent": "schematic historical scene; not scale-accurate",
-      "revision": 2,
-      "grounded_through_turn": 455,
+      "revision": 3,
+      "grounded_through_turn": 475,
       "evidence_level": "SCHEMATIC",
       "evidence_sources": [
         "canon/world/places.md",
         "events/0050-0095.md",
         "events/0096-0153.md",
-        "events/0436-0455.md"
+        "events/0436-0455.md",
+        "events/0456-0475.md"
       ],
       "known_limitations": [
         "Only publicly discovered historical features; no undiscovered rooms",
@@ -684,9 +685,15 @@
           "id": "south-retreat-path",
           "type": "landmark",
           "status": "OBSERVED_T442_T455"
+        },
+        {
+          "id": "ruined-stone-house",
+          "type": "landmark",
+          "status": "OBSERVED_T463",
+          "label": "Ruined stone house at cemetery edge; safe for past two-hour rest only"
         }
       ],
-      "last_visit_notes": "T455 combat; old boss identity/stats not recovered, new encounter stats provisional; relative layout schematic. Bell unknown."
+      "last_visit_notes": "Bell boss dead T460 first looted T461; ruined stone house used 2h safe rest T463; ancient tomb opened T464."
     },
     {
       "id": "rung-xuong",
@@ -1457,6 +1464,59 @@
         "Hắc Tỏa removal safety"
       ],
       "last_visit_notes": "D/F dead first-looted T403, E left north T402; remaining two horses, cart and all staged loot removed T406–407; current occupants unknown after departure."
+    },
+    {
+      "id": "nghia-dia-tu-thiet-tomb",
+      "name": "Nghĩa Địa Tử Thiết — đại sảnh ngầm",
+      "revision": 1,
+      "grounded_through_turn": 475,
+      "extent": "schematic local scene, nonmetric",
+      "evidence_level": "SCHEMATIC",
+      "evidence_sources": [
+        "events/0456-0475.md"
+      ],
+      "objects": [
+        {
+          "id": "chained-coffin",
+          "x": 50,
+          "y": 21.6,
+          "status": "SEALED, independent energy"
+        },
+        {
+          "id": "pillar-NW",
+          "x": 20.6,
+          "y": 27
+        },
+        {
+          "id": "pillar-NE",
+          "x": 79.4,
+          "y": 27
+        },
+        {
+          "id": "pillar-SW",
+          "x": 20.6,
+          "y": 60
+        },
+        {
+          "id": "pillar-SE",
+          "x": 79.4,
+          "y": 60
+        },
+        {
+          "id": "stair-tripwire",
+          "x": 50,
+          "y": 89.7,
+          "status": "ARMED_BYPASSED_NOT_DISARMED"
+        },
+        {
+          "id": "stair-south-exit",
+          "status": "open route"
+        }
+      ],
+      "known_limitations": [
+        "No surveyed metric distances; unknown coffin contents, modified rune purpose and trap mechanism; no other paths confirmed"
+      ],
+      "last_visit_notes": "Guardians dead looted T475; no safety guarantee"
     }
   ],
   "update_contract": {

@@ -1,14 +1,14 @@
 {
   "snapshot_version": "HN-T435-IN-CHAT-CHECKPOINT",
-  "last_completed_turn": 455,
-  "next_turn": 456,
+  "last_completed_turn": 475,
+  "next_turn": 476,
   "as_of": "2026-12-09",
-  "location": "Nghĩa Địa Tử Thiết — open combat, Boss preparing bell, ~4m from V",
+  "location": "Nghĩa Địa Tử Thiết — đại sảnh ngầm, two guardians dead and first looted, coffin sealed",
   "player": {
     "name": "Vô Danh",
     "class": "Huyết Kiếm Sĩ",
     "level": 7,
-    "exp": 100,
+    "exp": 280,
     "exp_next": 500,
     "unallocated_points": 0,
     "attributes": {
@@ -23,22 +23,22 @@
     },
     "resources": {
       "HP": {
-        "current": 170,
+        "current": 66,
         "max": 170
       },
       "STA": {
-        "current": 100,
+        "current": 49,
         "max": 110
       },
       "BLOOD": {
-        "current": 35,
+        "current": 5,
         "max": 50
       },
       "TuHuyet": {
-        "current": 0,
+        "current": 14,
         "max": 20
       },
-      "souls": 96
+      "souls": 248
     },
     "passives": {
       "HapHuyet": {
@@ -536,7 +536,7 @@
           "rarity": "Rare",
           "level": 1,
           "trigger": "ACTIVE",
-          "skill_exp_current": 27,
+          "skill_exp_current": 37,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -655,6 +655,28 @@
               "source": "events/0436-0455.md",
               "practice_context_id": "T455-bell-boss-approach",
               "note": "Actual sword projectile damage36, no HP or BLOOD proc"
+            },
+            {
+              "turn": 457,
+              "action_id": "T457/V13/HuyetNguyetTram",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T457-cemetery-HuyetNguyetTram",
+              "note": "41 actual"
+            },
+            {
+              "turn": 458,
+              "action_id": "T458/V13/HuyetNguyetTram",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T458-cemetery-HuyetNguyetTram",
+              "note": "38 actual"
             }
           ],
           "next_level_effect_approved": false,
@@ -789,6 +811,28 @@
               "practice_context_id": "T455-bell-boss-approach",
               "effective": true,
               "note": "Actual sword projectile damage36, no HP or BLOOD proc"
+            },
+            "T457/V13/HuyetNguyetTram": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T457-cemetery-HuyetNguyetTram",
+              "effective": true,
+              "note": "41 actual"
+            },
+            "T458/V13/HuyetNguyetTram": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T458-cemetery-HuyetNguyetTram",
+              "effective": true,
+              "note": "38 actual"
             }
           }
         },
@@ -797,7 +841,7 @@
           "rarity": "Rare",
           "level": 1,
           "trigger": "ACTIVE",
-          "skill_exp_current": 12,
+          "skill_exp_current": 22,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -855,6 +899,28 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0376-0395.md",
               "practice_context_id": "lo-than-cu-HuyetAnhBo-T395"
+            },
+            {
+              "turn": 456,
+              "action_id": "T456/V13/HuyetAnhBo",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T456-cemetery-HuyetAnhBo",
+              "note": "legal dash ~4m"
+            },
+            {
+              "turn": 473,
+              "action_id": "T473/V13/HuyetAnhBo",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T473-cemetery-HuyetAnhBo",
+              "note": "legal <=4m, reached ~3m from B, no melee attack"
             }
           ],
           "next_level_effect_approved": false,
@@ -922,6 +988,28 @@
               "practice_context_id": "lo-than-cu-HuyetAnhBo-T395",
               "effective": true,
               "note": "Legal clear path ≤4m toward D, cost15STA, ordinary attack separately resolved"
+            },
+            "T456/V13/HuyetAnhBo": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T456-cemetery-HuyetAnhBo",
+              "effective": true,
+              "note": "legal dash ~4m"
+            },
+            "T473/V13/HuyetAnhBo": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T473-cemetery-HuyetAnhBo",
+              "effective": true,
+              "note": "legal <=4m, reached ~3m from B, no melee attack"
             }
           }
         },
@@ -954,7 +1042,7 @@
           "rarity": "Rare",
           "level": 2,
           "trigger": "ACTIVE",
-          "skill_exp_current": 17,
+          "skill_exp_current": 27,
           "next_threshold": 135,
           "mastery_receipts": [
             {
@@ -1019,6 +1107,28 @@
               "source": "events/0436-0455.md",
               "practice_context_id": "T438-controlled-two-slash",
               "note": "One controlled genuine cast, no lifesteal"
+            },
+            {
+              "turn": 456,
+              "action_id": "T456/V13/HuyetTramNhiLien",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T456-cemetery-HuyetTramNhiLien",
+              "note": "52 damage, bell interrupted"
+            },
+            {
+              "turn": 470,
+              "action_id": "T470/V13/HuyetTramNhiLien",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T470-cemetery-HuyetTramNhiLien",
+              "note": "58 actual on A"
             }
           ],
           "next_level_effect_approved": true,
@@ -1095,6 +1205,28 @@
               "practice_context_id": "T438-controlled-two-slash",
               "effective": true,
               "note": "One controlled genuine cast, no lifesteal"
+            },
+            "T456/V13/HuyetTramNhiLien": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T456-cemetery-HuyetTramNhiLien",
+              "effective": true,
+              "note": "52 damage, bell interrupted"
+            },
+            "T470/V13/HuyetTramNhiLien": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T470-cemetery-HuyetTramNhiLien",
+              "effective": true,
+              "note": "58 actual on A"
             }
           },
           "next_level_contract": "V1.3-TWO-SLASH-L3"
@@ -1117,7 +1249,7 @@
           "rarity": "UNVERIFIED",
           "level": null,
           "trigger": "ACTIVE",
-          "skill_exp_current": 2,
+          "skill_exp_current": 7,
           "next_threshold": null,
           "mastery_receipts": [
             {
@@ -1129,6 +1261,17 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0376-0395.md",
               "practice_context_id": "lo-than-cu-TuHuyetCamTri-T388"
+            },
+            {
+              "turn": 465,
+              "action_id": "T465/V13/TuHuyetCamTri",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T465-cemetery-TuHuyetCamTri",
+              "note": "5STA, three partial signals, unknown rank retained"
             }
           ],
           "next_level_effect_approved": false,
@@ -1146,6 +1289,17 @@
               "practice_context_id": "lo-than-cu-TuHuyetCamTri-T388",
               "effective": true,
               "note": "Active inquiry Lyria and Hắc Tỏa, +2 mastery, cost5STA specific GM adjudication not verified universal cost; no TH yield"
+            },
+            "T465/V13/TuHuyetCamTri": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0456-0475.md",
+              "practice_context_id": "T465-cemetery-TuHuyetCamTri",
+              "effective": true,
+              "note": "5STA, three partial signals, unknown rank retained"
             }
           }
         },
@@ -1893,11 +2047,11 @@
     "armor": "Huyết Cốt Hắc Thiết Giáp Rare; total DEF32; no added STA penalty; T441",
     "armguards": "+1 STR",
     "old_armor": "Giáp Da Hắc Nha+2 stored at base T441",
-    "ranged_loaded_state": "UNLOADED; STOWED T454",
-    "primary_in_hand": "Huyết Nha+4 drawn T454, used Nguyet Tram T455",
+    "ranged_loaded_state": "UNLOADED; STOWED",
+    "primary_in_hand": "Huyết Nha +4 drawn",
     "primary_sword_carried_state": "Carried, upgrade completed and paid once T433",
     "secondary_carried_state": "Base storage; no tested numerical STA/speed benefit",
-    "ranged_carried_state": "Liên Nỏ Hắc Nha unloaded, steel2 special0",
+    "ranged_carried_state": "Liên Nỏ Hắc Nha unloaded, steel2 special1 recovered T475",
     "reforge_armor": "COMPLETED_T441, both original armors incorporated, paid150 T429, no additional payment"
   },
   "inventory": {
@@ -1905,7 +2059,7 @@
     "heal_HP_each": 30,
     "TinhLucDuoc": 1,
     "steel_bolts": 2,
-    "NanhCotTien": 0,
+    "NanhCotTien": 1,
     "black_claw_hyena_fang_pairs": 0,
     "LoiXuongXam": 0,
     "DaoNganThuong": 2,
@@ -2030,7 +2184,51 @@
     "ordinary_wolf_fangs_T451": 6,
     "ordinary_wolf_pelts_intact_T451": 2,
     "ordinary_wolf_pelts_damaged_T451": 1,
-    "Maela_ArrowStatus_T455": "7 at T435; shot1 T444 recovered T451; shots T454/T455, 5 usable; 2 arrows lodged boss, recovery unknown"
+    "Maela_ArrowStatus_T455": "7 at T435; shot1 T444 recovered T451; shots T454/T455, 5 usable; 2 arrows lodged boss, recovery unknown",
+    "Maela_ArrowStatus_T475": "5 at T455, no shot T456, shots T457–460 four, T461 recovered4 of6 boss arrows ->5; T469/470/471/472/474 five shots ->0; T475 recover3 usable,1 damaged,1 missing. Current3.",
+    "BellBoss_T461": {
+      "TuTangHacChung": {
+        "quantity": 1,
+        "rarity": "Rare",
+        "status": "intact, residual energy, not safe to activate; T462 appraised potential TuAmChan/VongLinhHieuLenh/TuVucCongMinh; all unlearned, costs unknown; prerequisite TuLucDanTruyen"
+      },
+      "TuThietTramDao": {
+        "quantity": 1,
+        "rarity": "Rare",
+        "status": "intact unappraised ATK"
+      },
+      "TrongGiapTuThiet": {
+        "quantity": 1,
+        "rarity": "Rare",
+        "status": "heavily damaged not equipable"
+      },
+      "TuTinhHach": {
+        "quantity": 1,
+        "rarity": "Rare",
+        "status": "stable, not HuyetTinhTinhAnh, no conversion recipe"
+      },
+      "ManhGiapTuThiet": 4,
+      "TuThietVun": 6,
+      "HacCotTinhLuyen": 2,
+      "ancient_tomb_key": 1,
+      "key_status": "used T464 opened entrance; not consumed"
+    },
+    "TombGuardLoot_T475": {
+      "A": {
+        "TuThietSpear": 1,
+        "ironShield": 1,
+        "damagedArmor": 1,
+        "ManhGiapTuThiet": 3,
+        "TuThietVun": 2
+      },
+      "B": {
+        "TuLinhStaff": 1,
+        "cloak": 1,
+        "TuTinhTho": 1,
+        "inscribed_stone_rune": 1
+      },
+      "status": "first looted; gear unappraised; party custody, bulk load not quantified"
+    }
   },
   "base_storage": {
     "NanhLangVuong": 2,
@@ -2175,7 +2373,7 @@
       "name": "Kẻ Gióng Chuông",
       "level": 7,
       "rank": "BOSS",
-      "HP_current": 221,
+      "HP_current": 0,
       "HP_max": 290,
       "ATK": "40–50",
       "DEF": 22,
@@ -2184,14 +2382,57 @@
       "y": 65,
       "facing": "SW",
       "currently_visible": true,
-      "status": "ALERT, BELL_RAISED_TELEGRAPH_NOT_RESOLVED; wrist and left knee hit T454, no numeric debuff",
+      "status": "DEAD_T460_FIRST_LOOT_T461",
       "stat_provenance": "T442 GM encounter adjudication provisional historical identity not verified; T454-455 used for current combat; original stats not recovered",
       "undead": true,
       "no_BLOOD_or_lifesteal": true,
-      "death_energy_harvest": "UNKNOWN",
-      "bell_effect": "UNKNOWN",
+      "death_energy_harvest": "8 TH source confirmed T461",
+      "bell_effect": "potential T462, not learned",
       "original_identity": "UNRESOLVED",
-      "no_resurrection_assumption": true
+      "no_resurrection_assumption": true,
+      "loot_turn": 461,
+      "kill_turn": 460
+    },
+    "ancient_tomb_T475": {
+      "entrance": "opened T464 using boss key",
+      "trap": "stair tripwire spotted and bypassed T468, armed, not disarmed",
+      "tracks": "at least two distinct boot patterns, down only seen; dragged mark and black cloth embroidered three parallel strokes T466; identity unknown",
+      "runes": "Tụ Linh, Phong Linh, Cộng Minh identified T467; some modified recently, purpose unknown",
+      "sense": "T465 weak wall residue, stable deeper source, interference",
+      "pillars": 4,
+      "coffin": "stone, chained sealed, independent energy still present after guards killed; no contents observed",
+      "guardians": [
+        {
+          "id": "enemy:tomb-guard-A-T468",
+          "label": "A",
+          "name": "Tử Thiết Hộ Vệ",
+          "level": 6,
+          "rank": "ENHANCED",
+          "HP_current": 0,
+          "HP_max": 130,
+          "ATK": "31–39",
+          "DEF": 20,
+          "x": 45.6,
+          "y": 57,
+          "status": "DEAD_T472_FIRST_LOOT_T475"
+        },
+        {
+          "id": "enemy:tomb-mage-B-T468",
+          "label": "B",
+          "name": "Tử Linh Thuật Sĩ",
+          "level": 6,
+          "rank": "ELITE",
+          "HP_current": 0,
+          "HP_max": 115,
+          "ATK_physical": "12–18",
+          "DEF": 13,
+          "x": 80.9,
+          "y": 20,
+          "status": "DEAD_T474_FIRST_LOOT_T475",
+          "spell_observed": "Tử Lực Xung Kích; actual16 T470,6 T473 partial cover; formula unknown"
+        }
+      ],
+      "safe_rest": "not verified"
     }
   },
   "npc_last_verified_T93": {
@@ -2516,6 +2757,173 @@
       "mastery_HuyetNguyetTram": 5,
       "boss_response": "bell telegraph, no damage",
       "rng_bonus": "PENDING_UNROLLED"
+    },
+    "T456": {
+      "damage_to_boss": [
+        33,
+        19
+      ],
+      "boss_HP": 169,
+      "HP_delta": -20,
+      "STA_delta": -33,
+      "mastery": {
+        "HuyetAnhBo": 5,
+        "HuyetTramNhiLien": 5
+      },
+      "bell": "interrupted"
+    },
+    "T457": {
+      "boss_HP": 116,
+      "damage": [
+        41,
+        12
+      ],
+      "HP_delta": -11,
+      "STA_delta": -10,
+      "BLOOD_delta": -15,
+      "Maela_arrows_delta": -1
+    },
+    "T458": {
+      "boss_HP": 65,
+      "damage": [
+        38,
+        13
+      ],
+      "HP_delta": -18,
+      "STA_delta": -10,
+      "BLOOD_delta": -15,
+      "Maela_arrows_delta": -1
+    },
+    "T459": {
+      "boss_HP": 29,
+      "damage": [
+        24,
+        12
+      ],
+      "HP_delta": -12,
+      "Maela_arrows_delta": -1,
+      "bell": "disarmed, on ground"
+    },
+    "T460": {
+      "boss_HP": 0,
+      "damage": [
+        13,
+        16
+      ],
+      "EXP_delta": 140,
+      "Maela_arrows_delta": -1
+    },
+    "T461": {
+      "first_loot": [
+        "enemy:cemetery-bell-boss-T442"
+      ],
+      "souls_delta": 96,
+      "TH_delta": 8,
+      "Maela_arrows_recovered": 4,
+      "special_recovered": 1
+    },
+    "T462": {
+      "appraisal": "bell three potentials, not learned; core stable, not blood crystal"
+    },
+    "T463": {
+      "STA_delta": 40,
+      "safe_rest_hours": 2
+    },
+    "T464": {
+      "entrance_opened": true,
+      "key_retained": true
+    },
+    "T465": {
+      "STA_delta": -5,
+      "mastery_TuHuyetCamTri": 5
+    },
+    "T466": {
+      "tracks": "two patterns, drag mark, black three-stroke cloth observed"
+    },
+    "T467": {
+      "runes": "Tụ Linh, Phong Linh, Cộng Minh, modifications unknown"
+    },
+    "T468": {
+      "trap": "bypassed not disarmed",
+      "enemies": [
+        "enemy:tomb-guard-A-T468",
+        "enemy:tomb-mage-B-T468"
+      ]
+    },
+    "T469": {
+      "failed_request": "NguyetTram blocked, no resources or turn advanced",
+      "B_damage": [
+        21,
+        20
+      ],
+      "A_damage": 23,
+      "A_HP": 107,
+      "B_HP": 74,
+      "HP_delta": -5,
+      "Maela_arrows_delta": -1,
+      "special_delta": -1
+    },
+    "T470": {
+      "A_damage": [
+        36,
+        22
+      ],
+      "B_damage": 21,
+      "A_HP": 49,
+      "B_HP": 53,
+      "HP_delta": -26,
+      "STA_delta": -18,
+      "Maela_arrows_delta": -1,
+      "spell_actual": 16,
+      "mastery_NhiLien": 5
+    },
+    "T471": {
+      "A_HP": 25,
+      "B_HP": 31,
+      "A_damage": 24,
+      "B_damage": 22,
+      "HP_delta": -6,
+      "Maela_arrows_delta": -1
+    },
+    "T472": {
+      "A_HP": 0,
+      "A_damage": [
+        14,
+        11
+      ],
+      "B_HP": 31,
+      "EXP_delta": 15,
+      "Maela_arrows_delta": -1
+    },
+    "T473": {
+      "HP_delta": -6,
+      "STA_delta": -15,
+      "spell_actual": 6,
+      "mastery_AnhBo": 5,
+      "range_to_B_m": 3
+    },
+    "T474": {
+      "B_HP": 0,
+      "B_damage": [
+        21,
+        10
+      ],
+      "EXP_delta": 25,
+      "Maela_arrows_delta": -1
+    },
+    "T475": {
+      "first_loot": [
+        "enemy:tomb-guard-A-T468",
+        "enemy:tomb-mage-B-T468"
+      ],
+      "souls_delta": 56,
+      "TH_delta": 6,
+      "TH_by_source": [
+        2,
+        4
+      ],
+      "Maela_arrows_recovered": 3,
+      "special_recovered": 1
     }
   },
   "provenance": {
@@ -3531,6 +3939,102 @@
         "claimed": true,
         "TH": 0,
         "encounter_bonus": 0
+      },
+      "enemy:cemetery-bell-boss-T442": {
+        "claim_id": "claim:T461:enemy:cemetery-bell-boss-T442:v1.3",
+        "source": "events/0456-0475.md",
+        "loot_turn": 461,
+        "kill_turn": 460,
+        "player_level_at_kill": 7,
+        "L_reward": 7,
+        "rank": "boss",
+        "rank_multiplier": 6,
+        "D": 1,
+        "souls": 96,
+        "TH": 8,
+        "claimed": true,
+        "encounter_bonus": 0,
+        "precommit_note": "Narrated stat and source adjudication; no hidden template commitment claimed"
+      },
+      "enemy:tomb-guard-A-T468": {
+        "claim_id": "claim:T475:enemy:tomb-guard-A-T468:v1.3",
+        "source": "events/0456-0475.md",
+        "loot_turn": 475,
+        "kill_turn": 472,
+        "player_level_at_kill": 7,
+        "L_reward": 6,
+        "rank": "enhanced",
+        "rank_multiplier": 1.5,
+        "D": 1,
+        "souls": 21,
+        "TH": 2,
+        "claimed": true,
+        "encounter_bonus": 0,
+        "precommit_note": "Narrated stat and source adjudication; no hidden template commitment claimed"
+      },
+      "enemy:tomb-mage-B-T468": {
+        "claim_id": "claim:T475:enemy:tomb-mage-B-T468:v1.3",
+        "source": "events/0456-0475.md",
+        "loot_turn": 475,
+        "kill_turn": 474,
+        "player_level_at_kill": 7,
+        "L_reward": 6,
+        "rank": "elite",
+        "rank_multiplier": 2.5,
+        "D": 1,
+        "souls": 35,
+        "TH": 4,
+        "claimed": true,
+        "encounter_bonus": 0,
+        "precommit_note": "Narrated stat and source adjudication; no hidden template commitment claimed"
+      },
+      "wolf-A-T443": {
+        "claim_id": "claim:T451:wolf-A-T443:v1.3",
+        "source": "events/0436-0455.md",
+        "loot_turn": 451,
+        "kill_turn": 446,
+        "player_level_at_kill": 7,
+        "L_reward": 4,
+        "rank": "normal",
+        "rank_multiplier": 1,
+        "D": 0.75,
+        "souls": 8,
+        "TH": 0,
+        "claimed": true,
+        "encounter_bonus": 0,
+        "precommit_note": "Narrated stat and source adjudication; no hidden template commitment claimed"
+      },
+      "wolf-B-T443": {
+        "claim_id": "claim:T451:wolf-B-T443:v1.3",
+        "source": "events/0436-0455.md",
+        "loot_turn": 451,
+        "kill_turn": 448,
+        "player_level_at_kill": 7,
+        "L_reward": 4,
+        "rank": "normal",
+        "rank_multiplier": 1,
+        "D": 0.75,
+        "souls": 8,
+        "TH": 0,
+        "claimed": true,
+        "encounter_bonus": 0,
+        "precommit_note": "Narrated stat and source adjudication; no hidden template commitment claimed"
+      },
+      "wolf-C-T443": {
+        "claim_id": "claim:T451:wolf-C-T443:v1.3",
+        "source": "events/0436-0455.md",
+        "loot_turn": 451,
+        "kill_turn": 450,
+        "player_level_at_kill": 7,
+        "L_reward": 3,
+        "rank": "normal",
+        "rank_multiplier": 1,
+        "D": 0.75,
+        "souls": 6,
+        "TH": 0,
+        "claimed": true,
+        "encounter_bonus": 0,
+        "precommit_note": "Narrated stat and source adjudication; no hidden template commitment claimed"
       }
     },
     "C_status": "DEAD_T199_FIRST_SOUL_CLAIM_COMPLETE_T200_NO_DUPLICATE",
@@ -3657,16 +4161,16 @@
     }
   },
   "checkpoint": {
-    "id": "HN-T455-IN-CHAT-CHECKPOINT",
-    "last_completed_turn": 455,
-    "previous_verified_commit": "3660f357861064198b0996fddc33e5de93856652",
-    "previous_verified_turn": 435,
+    "id": "HN-T475-IN-CHAT-CHECKPOINT",
+    "last_completed_turn": 475,
+    "previous_verified_commit": "7ab90fdb57fee92eb42e134af876c51b70a01acc",
+    "previous_verified_turn": 455,
     "source_events": [
-      "events/0436-0455.md"
+      "events/0456-0475.md"
     ],
     "status": "CHECKPOINT_CREATED_FROM_NARRATED_TURNS",
     "gameplay_retcon": false,
-    "method": "20-turn cadence, owner mastery amendment, no fabricated RNG, provisional historic boss identity explicitly retained"
+    "method": "20-turn cadence; save before remaining owner-queued T476–479; no fabricated RNG"
   },
   "scene_state_T345": {
     "last_completed_turn": 345,
@@ -3827,8 +4331,8 @@
     "checkpoint_every_completed_turns": 20,
     "effective_from_owner_instruction_turn": 363,
     "early_flush": "Explicit save or session handoff/imminent context loss; no automatic early flush for routine combat or ordinary stat changes",
-    "last_saved_turn": 455,
-    "next_periodic_save_turn": 475
+    "last_saved_turn": 475,
+    "next_periodic_save_turn": 495
   },
   "scene_state_T395": {
     "last_completed_turn": 395,
@@ -4268,5 +4772,77 @@
     "HuyetMacHoThe_CD": 0,
     "active_shield": 0,
     "T456_NOT_PLAYED": true
+  },
+  "scene_state_T475": {
+    "last_completed_turn": 475,
+    "next_turn": 476,
+    "location": "Nghĩa Địa Tử Thiết — đại sảnh ngầm, two guardians dead and first looted, coffin sealed",
+    "map_id": "nghia-dia-tu-thiet-tomb",
+    "resources": {
+      "HP": 66,
+      "STA": 49,
+      "BLOOD": 5,
+      "TuHuyet": 14,
+      "Souls": 248,
+      "EXP": 280,
+      "EXP_next": 500,
+      "level": 7,
+      "unallocated_points": 0,
+      "STR_effective": 23,
+      "DEF": 32,
+      "copper": 77
+    },
+    "active_hostiles": [],
+    "corpses": [
+      {
+        "id": "enemy:tomb-guard-A-T468",
+        "label": "A",
+        "name": "Tử Thiết Hộ Vệ",
+        "level": 6,
+        "rank": "ENHANCED",
+        "HP_current": 0,
+        "HP_max": 130,
+        "ATK": "31–39",
+        "DEF": 20,
+        "x": 45.6,
+        "y": 57,
+        "status": "DEAD_T472_FIRST_LOOT_T475"
+      },
+      {
+        "id": "enemy:tomb-mage-B-T468",
+        "label": "B",
+        "name": "Tử Linh Thuật Sĩ",
+        "level": 6,
+        "rank": "ELITE",
+        "HP_current": 0,
+        "HP_max": 115,
+        "ATK_physical": "12–18",
+        "DEF": 13,
+        "x": 80.9,
+        "y": 20,
+        "status": "DEAD_T474_FIRST_LOOT_T475",
+        "spell_observed": "Tử Lực Xung Kích; actual16 T470,6 T473 partial cover; formula unknown"
+      }
+    ],
+    "maela": {
+      "arrows": 3,
+      "relation": "VOLUNTARY",
+      "injury": "none newly reported"
+    },
+    "lyria": {
+      "HacToa": 2,
+      "status": "stable at Edran",
+      "HP": "UNKNOWN"
+    },
+    "HuyetTramNhiLien_CD": 0,
+    "HuyetMacHoThe_CD": 0,
+    "active_shield": 0,
+    "queued_player_actions": [
+      "T476 inspect safety and rest/recover",
+      "T477 sense coffin",
+      "T478 inspect pillars/seal",
+      "T479 attempt open coffin"
+    ],
+    "T476_NOT_PLAYED": true
   }
 }

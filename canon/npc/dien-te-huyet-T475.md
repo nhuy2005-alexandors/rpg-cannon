@@ -1,0 +1,2 @@
+# NPC continuity T475
+Maela voluntary ally, no new wounds reported, arrows3 after T475 recovery. Edran/Lyria/Kharzug/pup remain sanctuary; Hắc Tỏa2 and wand research unresolved. Durgan reforge and +4 completed earlier. Vaelthar confirmed death energy sources T461/T475 and appraised bell potentials T462, all three unlearned. Garrick bounty unpaid, Ba Vạch cloth clue T466 not identity proof. See events/0456-0475.md.
