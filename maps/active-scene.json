@@ -1,63 +1,121 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 375,
-  "next_turn": 376,
+  "last_completed_turn": 395,
+  "next_turn": 396,
   "map_id": "lo-than-cu-approach",
-  "status_source": "events/0356-0375.md",
+  "status_source": "events/0376-0395.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
         "category": "player",
         "label": "V",
-        "x": 64.1,
-        "y": 71.9,
-        "facing": "N",
-        "status": "HP43_STA20_LEDGER_READ_NEAR_LOOTED_CORPSE"
+        "x": 71.8,
+        "y": 55.2,
+        "facing": "W",
+        "status": "HP52_STA30_MELEE_D"
       },
       {
         "id": "maela",
         "category": "ally",
         "label": "M",
-        "x": 59.1,
-        "y": 80.6,
-        "facing": "NE",
-        "status": "GUARDING_CAPTIVES"
+        "x": 43.2,
+        "y": 31.3,
+        "facing": "SE",
+        "status": "7_ARROWS"
       },
       {
-        "id": "enemy:lo-than-cu-guard-B-T355",
-        "label": "B",
-        "name": "Rovan",
-        "level": 6,
-        "rank": "NORMAL",
-        "HP_current": 34,
-        "HP_max": 92,
-        "ATK": "24–30",
-        "DEF": 12,
-        "status": "SURRENDERED_T371_BOUND_DISARMED_SEARCHED_T373",
-        "x": 53.2,
-        "y": 61.9,
-        "category": "captive",
-        "facing": "S"
+        "id": "lyria",
+        "category": "protected_npc",
+        "label": "L",
+        "x": 72.6,
+        "y": 32.9,
+        "status": "CONCEALED_BEHIND_SACKS"
       },
       {
-        "id": "enemy:lo-than-cu-greatsword-C-T360",
-        "label": "C",
-        "name": "Varek",
-        "level": 8,
+        "id": "enemy:lo-than-cu-messenger-D-T391",
+        "label": "D",
+        "level": 9,
         "rank": "ELITE",
-        "HP_current": 2,
-        "HP_max": 140,
-        "ATK": "30–38",
-        "DEF": 18,
-        "status": "SURRENDERED_T369_BOUND_DISARMED_SEARCHED_T370",
-        "x": 74.7,
-        "y": 75.8,
-        "category": "captive",
-        "facing": "S"
+        "HP_current": 83,
+        "HP_max": 160,
+        "ATK": "28–36",
+        "DEF": 15,
+        "x": 65.6,
+        "y": 55.2,
+        "status": "MELEE_WITH_PLAYER; T394 spell preparation interrupted; unknown exact magic",
+        "category": "hostile"
+      },
+      {
+        "id": "enemy:lo-than-cu-shield-E-T391",
+        "label": "E",
+        "level": 8,
+        "rank": "NORMAL",
+        "HP_current": 111,
+        "HP_max": 130,
+        "ATK": "28–36",
+        "DEF": 19,
+        "x": 78.5,
+        "y": 38.4,
+        "status": "INSIDE_WAREHOUSE_APPROACHING_OPEN_HOM_III; LYRIA_UNDETECTED",
+        "category": "hostile"
+      },
+      {
+        "id": "enemy:lo-than-cu-spear-F-T391",
+        "label": "F",
+        "level": 7,
+        "rank": "NORMAL",
+        "HP_current": 94,
+        "HP_max": 110,
+        "ATK": "27–35",
+        "DEF": 16,
+        "x": 55,
+        "y": 47.7,
+        "status": "RETURNING_TOWARD_D; wounded by Maela",
+        "category": "hostile"
       }
     ],
-    "visible_hostiles": [],
+    "visible_hostiles": [
+      {
+        "id": "enemy:lo-than-cu-messenger-D-T391",
+        "label": "D",
+        "level": 9,
+        "rank": "ELITE",
+        "HP_current": 83,
+        "HP_max": 160,
+        "ATK": "28–36",
+        "DEF": 15,
+        "x": 65.6,
+        "y": 55.2,
+        "status": "MELEE_WITH_PLAYER; T394 spell preparation interrupted; unknown exact magic"
+      },
+      {
+        "id": "enemy:lo-than-cu-shield-E-T391",
+        "label": "E",
+        "level": 8,
+        "rank": "NORMAL",
+        "HP_current": 111,
+        "HP_max": 130,
+        "ATK": "28–36",
+        "DEF": 19,
+        "x": 78.5,
+        "y": 38.4,
+        "status": "INSIDE_WAREHOUSE_APPROACHING_OPEN_HOM_III; LYRIA_UNDETECTED"
+      },
+      {
+        "id": "enemy:lo-than-cu-spear-F-T391",
+        "label": "F",
+        "level": 7,
+        "rank": "NORMAL",
+        "HP_current": 94,
+        "HP_max": 110,
+        "ATK": "27–35",
+        "DEF": 16,
+        "x": 55,
+        "y": 47.7,
+        "status": "RETURNING_TOWARD_D; wounded by Maela"
+      }
+    ],
     "last_seen_hostiles": [],
     "corpses": [
       {
@@ -72,59 +130,100 @@
         "status": "DEAD_T364_LOOTED_T374",
         "x": 58.2,
         "y": 68.4
+      },
+      {
+        "id": "enemy:lo-than-cu-guard-B-T355",
+        "label": "B",
+        "name": "Rovan",
+        "level": 6,
+        "rank": "NORMAL",
+        "HP_current": 0,
+        "HP_max": 92,
+        "ATK": "24–30",
+        "DEF": 12,
+        "status": "EXECUTED_T379_FIRST_LOOT_T380",
+        "x": 53.2,
+        "y": 61.9,
+        "category": "corpse",
+        "facing": "S"
+      },
+      {
+        "id": "enemy:lo-than-cu-greatsword-C-T360",
+        "label": "C",
+        "name": "Varek",
+        "level": 8,
+        "rank": "ELITE",
+        "HP_current": 0,
+        "HP_max": 140,
+        "ATK": "30–38",
+        "DEF": 18,
+        "status": "EXECUTED_T379_FIRST_LOOT_T380",
+        "x": 74.7,
+        "y": 75.8,
+        "category": "corpse",
+        "facing": "S"
       }
     ],
     "movement": [
       {
         "actor": "vo-danh",
-        "turn": 374,
-        "description": "Moved to A corpse to loot; read ledger nearby T375"
+        "turn": 395,
+        "description": "Dash from threshold to D along unobstructed ground ≤4m, one normal slash"
       },
       {
-        "actor": "rovan",
-        "turn": 371,
-        "description": "Came from behind kiln to open ground, surrendered; bound T373"
+        "actor": "E",
+        "turn": 395,
+        "description": "Enters warehouse, approaches open Hòm III; has not spotted Lyria"
+      },
+      {
+        "actor": "F",
+        "turn": 395,
+        "description": "Returns toward D following order, shot by Maela"
       }
     ],
     "observed_static_objects": [
       {
-        "id": "old-kiln",
-        "name": "Old stone kiln"
+        "id": "old-kiln"
       },
       {
         "id": "wooden-warehouse",
-        "name": "Wooden warehouse, door ajar, interior uninspected"
+        "status": "open, interior surveyed T384"
       },
       {
-        "id": "cart",
-        "name": "Cart beside warehouse"
+        "id": "cart"
       },
       {
-        "id": "south-brush",
-        "name": "Brush concealment"
+        "id": "south-brush"
       },
       {
-        "id": "guard-A-bundle",
-        "name": "A material loot bundled by corpse T374"
+        "id": "yard-loot-cache",
+        "status": "A/B/C bulky loot staged T380, not carried"
       },
       {
-        "id": "varek-greatsword",
-        "name": "Disarmed greatsword on ground, not collected"
+        "id": "hom-III",
+        "status": "open, hinge pin removed T385"
       },
       {
-        "id": "rovan-short-sword",
-        "name": "Disarmed short sword on ground, not collected"
+        "id": "warehouse-sacks",
+        "status": "Lyria concealed"
+      },
+      {
+        "id": "warehouse-iron-document-chest",
+        "status": "unlocked T389, papers seized"
+      },
+      {
+        "id": "horses-three",
+        "status": "three horses near north approach since T391, no later change narrated"
       }
     ],
     "notes": [
-      "Hòm III only reported, not plotted as physically observed. No unseen occupants confirmed.",
-      "Captured Rovan and Varek alive, no Souls/EXP capture award. Corpse A looted once.",
-      "Relative coordinates schematic, not metric."
+      "Positions approximate schematic, not metric; E inside, last adjudicated position not necessarily directly visible to V. Lyria not discovered. D/E/F public stats disclosed T393, no secret precommit claim.",
+      "No second half seal confirmed; no new quest accepted."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": true,
-  "current_player_location": "Lò Than Cũ, courtyard south of wooden warehouse. Vô Danh near looted shield guard corpse, reading ledger; Maela guarding bound Varek and Rovan. No active visible hostile. Warehouse interior not inspected; Hòm III reported but not seen.",
+  "current_player_location": "Lò Than Cũ courtyard at warehouse entrance: Vô Danh in melee with D outside, E inside warehouse advancing toward opened Hòm III, Lyria concealed behind sacks, F returning toward D, Maela west of cart.",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,
@@ -290,6 +389,124 @@
       "No established measured ranges; map tokens relative only.",
       "Hòm III and commander not observed; do not assume warehouse occupancy or faction identity.",
       "Rear escort corpse off-map, loot claimed once T350/351."
+    ]
+  },
+  "archived_current_T375": {
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "category": "player",
+        "label": "V",
+        "x": 64.1,
+        "y": 71.9,
+        "facing": "N",
+        "status": "HP43_STA20_LEDGER_READ_NEAR_LOOTED_CORPSE"
+      },
+      {
+        "id": "maela",
+        "category": "ally",
+        "label": "M",
+        "x": 59.1,
+        "y": 80.6,
+        "facing": "NE",
+        "status": "GUARDING_CAPTIVES"
+      },
+      {
+        "id": "enemy:lo-than-cu-guard-B-T355",
+        "label": "B",
+        "name": "Rovan",
+        "level": 6,
+        "rank": "NORMAL",
+        "HP_current": 34,
+        "HP_max": 92,
+        "ATK": "24–30",
+        "DEF": 12,
+        "status": "SURRENDERED_T371_BOUND_DISARMED_SEARCHED_T373",
+        "x": 53.2,
+        "y": 61.9,
+        "category": "captive",
+        "facing": "S"
+      },
+      {
+        "id": "enemy:lo-than-cu-greatsword-C-T360",
+        "label": "C",
+        "name": "Varek",
+        "level": 8,
+        "rank": "ELITE",
+        "HP_current": 2,
+        "HP_max": 140,
+        "ATK": "30–38",
+        "DEF": 18,
+        "status": "SURRENDERED_T369_BOUND_DISARMED_SEARCHED_T370",
+        "x": 74.7,
+        "y": 75.8,
+        "category": "captive",
+        "facing": "S"
+      }
+    ],
+    "visible_hostiles": [],
+    "last_seen_hostiles": [],
+    "corpses": [
+      {
+        "id": "enemy:lo-than-cu-guard-A-T355",
+        "label": "A",
+        "level": 7,
+        "rank": "NORMAL",
+        "HP_current": 0,
+        "HP_max": 110,
+        "ATK": "26–34",
+        "DEF": 17,
+        "status": "DEAD_T364_LOOTED_T374",
+        "x": 58.2,
+        "y": 68.4
+      }
+    ],
+    "movement": [
+      {
+        "actor": "vo-danh",
+        "turn": 374,
+        "description": "Moved to A corpse to loot; read ledger nearby T375"
+      },
+      {
+        "actor": "rovan",
+        "turn": 371,
+        "description": "Came from behind kiln to open ground, surrendered; bound T373"
+      }
+    ],
+    "observed_static_objects": [
+      {
+        "id": "old-kiln",
+        "name": "Old stone kiln"
+      },
+      {
+        "id": "wooden-warehouse",
+        "name": "Wooden warehouse, door ajar, interior uninspected"
+      },
+      {
+        "id": "cart",
+        "name": "Cart beside warehouse"
+      },
+      {
+        "id": "south-brush",
+        "name": "Brush concealment"
+      },
+      {
+        "id": "guard-A-bundle",
+        "name": "A material loot bundled by corpse T374"
+      },
+      {
+        "id": "varek-greatsword",
+        "name": "Disarmed greatsword on ground, not collected"
+      },
+      {
+        "id": "rovan-short-sword",
+        "name": "Disarmed short sword on ground, not collected"
+      }
+    ],
+    "notes": [
+      "Hòm III only reported, not plotted as physically observed. No unseen occupants confirmed.",
+      "Captured Rovan and Varek alive, no Souls/EXP capture award. Corpse A looted once.",
+      "Relative coordinates schematic, not metric."
     ]
   }
 }

@@ -190,3 +190,7 @@ Periodic GitHub checkpoint is **20 completed unsaved turns since the most recent
 
 ## Character level ruling at T372 (GM-disclosed)
 At Lv6 EXP400/400, user requested level-up at T372: consume400 EXP, Lv7, 3 unallocated attribute points, EXP0/500. Historical T63/T95 allocation precedent supports a three-point grant but does not establish a universal formula. 500 is an explicit new GM threshold for Lv7→8, not a recovered historical rule; subject to owner correction. No automatic stat allocation, max-resource changes or refill. This is distinct from skill mastery.
+
+
+## Owner attribute contract T376
+Owner explicitly approved: each NEW STR point adds +1 physical base damage before skill multipliers and DEF, printed weapon stats unchanged, no retroactive recalculation. Each new VIT point adds +10 maxHP and +5 maxSTA, no automatic refill. DEX coefficients not agreed, DEF from gear not direct points. T376 spends 3 STR: base19→22, effective20→23, Huyết Nha printed28–36 effective31–39. No points remain. See events/0376-0395.md. T388 Cảm Tri cost5STA was a single GM ruling, not a newly verified general cost contract.

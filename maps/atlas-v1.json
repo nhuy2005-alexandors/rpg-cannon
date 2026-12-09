@@ -1279,8 +1279,8 @@
       "id": "lo-than-cu-approach",
       "name": "Lò Than Cũ — khu tiếp cận phía nam",
       "extent": "LOCAL_TACTICAL_RELATIVE_NOT_MEASURED",
-      "revision": 2,
-      "grounded_through_turn": 375,
+      "revision": 3,
+      "grounded_through_turn": 395,
       "objects": [
         {
           "id": "approach",
@@ -1331,10 +1331,10 @@
         {
           "id": "warehouse-door",
           "type": "door",
-          "label": "Cửa kho đóng",
+          "label": "Cửa kho mở",
           "x": 78.1,
           "y": 47,
-          "status": "ajar_since_T359_360"
+          "status": "open_T384_392"
         },
         {
           "id": "cart",
@@ -1358,7 +1358,7 @@
           "label": "Bó loot A tại sân",
           "x": 58.2,
           "y": 68.4,
-          "status": "bundled_T374_not_carried"
+          "status": "consolidated_into_yard-loot-cache_T380"
         },
         {
           "id": "varek-greatsword",
@@ -1366,7 +1366,7 @@
           "label": "Trọng kiếm Varek",
           "x": 88,
           "y": 80,
-          "status": "dropped_T369_not_collected"
+          "status": "consolidated_into_yard-loot-cache_T380"
         },
         {
           "id": "rovan-short-sword",
@@ -1374,7 +1374,35 @@
           "label": "Kiếm Rovan",
           "x": 39,
           "y": 47,
-          "status": "dropped_T371_not_collected"
+          "status": "consolidated_into_yard-loot-cache_T380"
+        },
+        {
+          "id": "yard-loot-cache",
+          "type": "point",
+          "label": "Kho loot tạm ngoài sân",
+          "status": "observed_T380, exact coordinate unspecified, NOT carried"
+        },
+        {
+          "id": "hom-III",
+          "type": "structure",
+          "label": "Hòm III",
+          "x": 87.4,
+          "y": 28.7,
+          "status": "opened_T385"
+        },
+        {
+          "id": "warehouse-sacks",
+          "type": "cover",
+          "label": "Bao hàng",
+          "x": 74.5,
+          "y": 31,
+          "status": "observed_T384"
+        },
+        {
+          "id": "warehouse-iron-document-chest",
+          "type": "point",
+          "label": "Hòm tài liệu",
+          "status": "opened_T389, exact exterior-map position not established"
         }
       ],
       "links": [
@@ -1384,10 +1412,11 @@
         }
       ],
       "unknowns": [
-        "Warehouse occupants and cargo actual presence/content",
-        "Giếng Cạn precise location",
-        "Messenger identity/timing",
-        "Chief identity"
+        "Giếng Cạn precise location and route",
+        "Chủ Ấn identity",
+        "Elian present status",
+        "D magic and second seal",
+        "Hắc Tỏa removal safety"
       ]
     }
   ],
