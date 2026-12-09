@@ -1523,6 +1523,36 @@
         "No surveyed metric distances; unknown coffin contents, modified rune purpose and trap mechanism; no other paths confirmed"
       ],
       "last_visit_notes": "T479 opened, Aldrek Vorn; T485 Epic core removed, Rare replacement, T487 closed and locked. Lower hatch closed, seal compatibility untested. Current stability UNKNOWN."
+    },
+    {
+      "id": "ma-tinh-lang-cave",
+      "name": "Hang Ma Tinh Lang — exterior",
+      "revision": 1,
+      "grounded_through_turn": 515,
+      "extent": "local schematic, cave interior unknown",
+      "evidence_level": "SCHEMATIC",
+      "evidence_sources": [
+        "events/0496-0515.md"
+      ],
+      "objects": [
+        {
+          "id": "cave-mouth"
+        },
+        {
+          "id": "outer-rocks"
+        },
+        {
+          "id": "crystal-cluster",
+          "status": "2 raw collected T505"
+        },
+        {
+          "id": "camp",
+          "status": "outside cave, not surveyed"
+        }
+      ],
+      "known_limitations": [
+        "No current exact camp coordinates; no interior survey; no inferred remaining occupants"
+      ]
     }
   ],
   "update_contract": {

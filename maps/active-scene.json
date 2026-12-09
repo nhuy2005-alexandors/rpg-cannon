@@ -1,40 +1,60 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 495,
-  "next_turn": 496,
-  "map_id": "dien-te-huyet",
-  "status_source": "events/0476-0495.md",
+  "last_completed_turn": 515,
+  "next_turn": 516,
+  "map_id": "ma-tinh-lang-cave",
+  "status_source": "events/0496-0515.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
         "label": "V",
         "category": "player",
-        "status": "HP110 STA50 BLOOD10 TH0 Epic sword equipped, at Edran"
+        "status": "HP170 STA100 BLOOD9 MANA45/65, camp"
       },
       {
         "id": "maela",
         "label": "M",
         "category": "ally",
-        "status": "19 ordinary10AP; bow order and training pending"
-      },
-      {
-        "id": "lyria",
-        "label": "L",
-        "category": "ally",
-        "status": "stable HacToa2"
+        "status": "healthy, 17 ordinary9AP, camp"
       }
     ],
     "visible_hostiles": [],
     "last_seen_hostiles": [],
-    "corpses": [],
+    "corpses": [
+      {
+        "id": "enemy:ma-tinh-guard-A-T505",
+        "status": "DEAD_FIRST_LOOT_T514",
+        "HP_current": 0
+      },
+      {
+        "id": "enemy:ma-tinh-guard-B-T505",
+        "status": "DEAD_FIRST_LOOT_T514",
+        "HP_current": 0
+      },
+      {
+        "id": "enemy:ma-tinh-lang-vuong-T505",
+        "status": "DEAD_FIRST_LOOT_T514",
+        "HP_current": 0
+      }
+    ],
+    "observed_static_objects": [
+      {
+        "id": "cave-mouth",
+        "status": "exterior observed, interior unexplored"
+      },
+      {
+        "id": "camp",
+        "status": "covered rest site outside cave, exact coordinates unknown"
+      }
+    ],
     "notes": [
-      "No new spatial coordinates invented; base layout not resurveyed. Tomb last observed T487 stable replacement core; present status unknown."
+      "No new coordinates invented after retreat to camp. Forest corpses off-map first looted T504."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": true,
-  "current_player_location": "Điện Tế Huyết — căn cứ",
+  "current_player_location": "Điểm nghỉ có che chắn ngoài hang Ma Tinh Lang",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,
@@ -892,6 +912,34 @@
     ],
     "notes": [
       "Schematic not metric. No visible hostiles. Safety not confirmed. Coffin contents and precise seal mechanism unknown. No hidden template commitment claimed."
+    ]
+  },
+  "archived_current_T495": {
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "label": "V",
+        "category": "player",
+        "status": "HP110 STA50 BLOOD10 TH0 Epic sword equipped, at Edran"
+      },
+      {
+        "id": "maela",
+        "label": "M",
+        "category": "ally",
+        "status": "19 ordinary10AP; bow order and training pending"
+      },
+      {
+        "id": "lyria",
+        "label": "L",
+        "category": "ally",
+        "status": "stable HacToa2"
+      }
+    ],
+    "visible_hostiles": [],
+    "last_seen_hostiles": [],
+    "corpses": [],
+    "notes": [
+      "No new spatial coordinates invented; base layout not resurveyed. Tomb last observed T487 stable replacement core; present status unknown."
     ]
   }
 }
