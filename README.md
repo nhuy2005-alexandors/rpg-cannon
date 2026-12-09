@@ -1,9 +1,9 @@
 # HẮC NHẬT — KỶ NGUYÊN TÀN THẦN
 
-**CURRENT CANON: SAVED T475; next T476 NOT PLAYED.** Prior T204/T153 passages below are HISTORICAL and must not be used as current-state facts. This PUBLIC repo contains only fictional RPG lore/context, released with the owner's explicit approval 2026-10-19.
+**CURRENT CANON: SAVED T495; next T496 NOT PLAYED.** Prior T204/T153 passages below are HISTORICAL and must not be used as current-state facts. This PUBLIC repo contains only fictional RPG lore/context, released with the owner's explicit approval 2026-10-19.
 
 ## Read first (<60 seconds)
-1. [FAST START — T475](state/quick-start.md)
+1. [FAST START — T495](state/quick-start.md)
 2. [Exact current state](state/current.json)
 3. [NPC canon](canon/npc/) and [world places](canon/world/places.md)
 4. [Relevant historical event ledger](events/)
@@ -76,3 +76,6 @@ Owner mastery +5 effective from T438; Huyết Lưu Nhị Liên cost6HP18STA, shi
 
 ## T456–475 checkpoint
 Bell boss defeated/looted, tomb guardians defeated/looted; HP66 STA49 BLOOD5 TH14 Souls248 EXP280. Sealed coffin not opened; T476 queued. See events/0456-0475.md.
+
+## T476–495 checkpoint
+Epic sword completed T491, Phệ Linh learned T495; see events/0476-0495.md.

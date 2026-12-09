@@ -1,145 +1,40 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 475,
-  "next_turn": 476,
-  "map_id": "nghia-dia-tu-thiet-tomb",
-  "status_source": "events/0456-0475.md",
+  "last_completed_turn": 495,
+  "next_turn": 496,
+  "map_id": "dien-te-huyet",
+  "status_source": "events/0476-0495.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
-        "category": "player",
         "label": "V",
-        "x": 71.8,
-        "y": 20.8,
-        "facing": "NE",
-        "status": "HP66_STA49_BLOOD5_TH14, sword drawn"
+        "category": "player",
+        "status": "HP110 STA50 BLOOD10 TH0 Epic sword equipped, at Edran"
       },
       {
         "id": "maela",
-        "category": "ally",
         "label": "M",
-        "x": 69.4,
-        "y": 54.1,
-        "facing": "N",
-        "status": "arrows3 after recovery; exact post-loot position not measured"
+        "category": "ally",
+        "status": "19 ordinary10AP; bow order and training pending"
+      },
+      {
+        "id": "lyria",
+        "label": "L",
+        "category": "ally",
+        "status": "stable HacToa2"
       }
     ],
     "visible_hostiles": [],
     "last_seen_hostiles": [],
-    "corpses": [
-      {
-        "id": "enemy:tomb-guard-A-T468",
-        "label": "A",
-        "name": "Tử Thiết Hộ Vệ",
-        "level": 6,
-        "rank": "ENHANCED",
-        "HP_current": 0,
-        "HP_max": 130,
-        "ATK": "31–39",
-        "DEF": 20,
-        "x": 45.6,
-        "y": 57,
-        "status": "DEAD_T472_FIRST_LOOT_T475"
-      },
-      {
-        "id": "enemy:tomb-mage-B-T468",
-        "label": "B",
-        "name": "Tử Linh Thuật Sĩ",
-        "level": 6,
-        "rank": "ELITE",
-        "HP_current": 0,
-        "HP_max": 115,
-        "ATK_physical": "12–18",
-        "DEF": 13,
-        "x": 80.9,
-        "y": 20,
-        "status": "DEAD_T474_FIRST_LOOT_T475",
-        "spell_observed": "Tử Lực Xung Kích; actual16 T470,6 T473 partial cover; formula unknown"
-      }
-    ],
-    "movement": [
-      {
-        "turn": 464,
-        "actor": "party",
-        "description": "Opened entrance"
-      },
-      {
-        "turn": 468,
-        "actor": "party",
-        "description": "Bypassed armed stair tripwire, reached hall"
-      },
-      {
-        "turn": 469,
-        "actor": "V",
-        "description": "Ambush then melee A"
-      },
-      {
-        "turn": 471,
-        "actor": "B",
-        "description": "Moved behind NE pillar"
-      },
-      {
-        "turn": 473,
-        "actor": "V",
-        "description": "Dash <=4m to ~3m from B"
-      },
-      {
-        "turn": 474,
-        "actor": "V",
-        "description": "Closed to B, killed with Maela shot"
-      },
-      {
-        "turn": 475,
-        "actor": "party",
-        "description": "First loot both, recover arrows and bolt"
-      }
-    ],
-    "observed_static_objects": [
-      {
-        "id": "chained-coffin",
-        "x": 50,
-        "y": 21.6,
-        "status": "SEALED, independent energy"
-      },
-      {
-        "id": "pillar-NW",
-        "x": 20.6,
-        "y": 27
-      },
-      {
-        "id": "pillar-NE",
-        "x": 79.4,
-        "y": 27
-      },
-      {
-        "id": "pillar-SW",
-        "x": 20.6,
-        "y": 60
-      },
-      {
-        "id": "pillar-SE",
-        "x": 79.4,
-        "y": 60
-      },
-      {
-        "id": "stair-tripwire",
-        "x": 50,
-        "y": 89.7,
-        "status": "ARMED_BYPASSED_NOT_DISARMED"
-      },
-      {
-        "id": "stair-south-exit",
-        "status": "open route"
-      }
-    ],
+    "corpses": [],
     "notes": [
-      "Schematic not metric. No visible hostiles. Safety not confirmed. Coffin contents and precise seal mechanism unknown. No hidden template commitment claimed."
+      "No new spatial coordinates invented; base layout not resurveyed. Tomb last observed T487 stable replacement core; present status unknown."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": true,
-  "current_player_location": "Nghĩa Địa Tử Thiết — đại sảnh ngầm, two guardians dead and first looted, coffin sealed",
+  "current_player_location": "Điện Tế Huyết — căn cứ",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,
@@ -864,6 +759,139 @@
     ],
     "notes": [
       "Schematic not metric; range adjudicated verbally 4m. Bell effect/radius unknown, no additional enemies seen. Boss stats provisional historical identity; current fight arithmetic uses T442 values. Wolf corpses off-map, first looted T451. Maela has two arrows lodged boss, no recovery yet."
+    ]
+  },
+  "archived_current_T475": {
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "category": "player",
+        "label": "V",
+        "x": 71.8,
+        "y": 20.8,
+        "facing": "NE",
+        "status": "HP66_STA49_BLOOD5_TH14, sword drawn"
+      },
+      {
+        "id": "maela",
+        "category": "ally",
+        "label": "M",
+        "x": 69.4,
+        "y": 54.1,
+        "facing": "N",
+        "status": "arrows3 after recovery; exact post-loot position not measured"
+      }
+    ],
+    "visible_hostiles": [],
+    "last_seen_hostiles": [],
+    "corpses": [
+      {
+        "id": "enemy:tomb-guard-A-T468",
+        "label": "A",
+        "name": "Tử Thiết Hộ Vệ",
+        "level": 6,
+        "rank": "ENHANCED",
+        "HP_current": 0,
+        "HP_max": 130,
+        "ATK": "31–39",
+        "DEF": 20,
+        "x": 45.6,
+        "y": 57,
+        "status": "DEAD_T472_FIRST_LOOT_T475"
+      },
+      {
+        "id": "enemy:tomb-mage-B-T468",
+        "label": "B",
+        "name": "Tử Linh Thuật Sĩ",
+        "level": 6,
+        "rank": "ELITE",
+        "HP_current": 0,
+        "HP_max": 115,
+        "ATK_physical": "12–18",
+        "DEF": 13,
+        "x": 80.9,
+        "y": 20,
+        "status": "DEAD_T474_FIRST_LOOT_T475",
+        "spell_observed": "Tử Lực Xung Kích; actual16 T470,6 T473 partial cover; formula unknown"
+      }
+    ],
+    "movement": [
+      {
+        "turn": 464,
+        "actor": "party",
+        "description": "Opened entrance"
+      },
+      {
+        "turn": 468,
+        "actor": "party",
+        "description": "Bypassed armed stair tripwire, reached hall"
+      },
+      {
+        "turn": 469,
+        "actor": "V",
+        "description": "Ambush then melee A"
+      },
+      {
+        "turn": 471,
+        "actor": "B",
+        "description": "Moved behind NE pillar"
+      },
+      {
+        "turn": 473,
+        "actor": "V",
+        "description": "Dash <=4m to ~3m from B"
+      },
+      {
+        "turn": 474,
+        "actor": "V",
+        "description": "Closed to B, killed with Maela shot"
+      },
+      {
+        "turn": 475,
+        "actor": "party",
+        "description": "First loot both, recover arrows and bolt"
+      }
+    ],
+    "observed_static_objects": [
+      {
+        "id": "chained-coffin",
+        "x": 50,
+        "y": 21.6,
+        "status": "SEALED, independent energy"
+      },
+      {
+        "id": "pillar-NW",
+        "x": 20.6,
+        "y": 27
+      },
+      {
+        "id": "pillar-NE",
+        "x": 79.4,
+        "y": 27
+      },
+      {
+        "id": "pillar-SW",
+        "x": 20.6,
+        "y": 60
+      },
+      {
+        "id": "pillar-SE",
+        "x": 79.4,
+        "y": 60
+      },
+      {
+        "id": "stair-tripwire",
+        "x": 50,
+        "y": 89.7,
+        "status": "ARMED_BYPASSED_NOT_DISARMED"
+      },
+      {
+        "id": "stair-south-exit",
+        "status": "open route"
+      }
+    ],
+    "notes": [
+      "Schematic not metric. No visible hostiles. Safety not confirmed. Coffin contents and precise seal mechanism unknown. No hidden template commitment claimed."
     ]
   }
 }

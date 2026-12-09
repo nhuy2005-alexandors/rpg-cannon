@@ -389,7 +389,7 @@
       "name": "Điện Tế Huyết — căn cứ",
       "extent": "schematic; relative only, no metric distance",
       "revision": 2,
-      "grounded_through_turn": 435,
+      "grounded_through_turn": 495,
       "evidence_level": "SCHEMATIC",
       "evidence_sources": [
         "canon/world/places.md",
@@ -417,7 +417,7 @@
           "status": "known_context"
         }
       ],
-      "last_visit_notes": "T421–435 party returned; Lyria sheltered, Edran holds wand, base supplies and two horses/cart, Kharzug/pup alive, V and Maela practice courtyard."
+      "last_visit_notes": "Party returned T487; present T495, no new spatial survey"
     },
     {
       "id": "lo-ren-hac-nha",
@@ -1468,12 +1468,13 @@
     {
       "id": "nghia-dia-tu-thiet-tomb",
       "name": "Nghĩa Địa Tử Thiết — đại sảnh ngầm",
-      "revision": 1,
-      "grounded_through_turn": 475,
+      "revision": 2,
+      "grounded_through_turn": 487,
       "extent": "schematic local scene, nonmetric",
       "evidence_level": "SCHEMATIC",
       "evidence_sources": [
-        "events/0456-0475.md"
+        "events/0456-0475.md",
+        "events/0476-0495.md"
       ],
       "objects": [
         {
@@ -1511,12 +1512,17 @@
         {
           "id": "stair-south-exit",
           "status": "open route"
+        },
+        {
+          "id": "lower-hatch",
+          "label": "horizontal round three-circle lock behind coffin",
+          "status": "CLOSED_T487"
         }
       ],
       "known_limitations": [
         "No surveyed metric distances; unknown coffin contents, modified rune purpose and trap mechanism; no other paths confirmed"
       ],
-      "last_visit_notes": "Guardians dead looted T475; no safety guarantee"
+      "last_visit_notes": "T479 opened, Aldrek Vorn; T485 Epic core removed, Rare replacement, T487 closed and locked. Lower hatch closed, seal compatibility untested. Current stability UNKNOWN."
     }
   ],
   "update_contract": {
