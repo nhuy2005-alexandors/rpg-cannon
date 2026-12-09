@@ -422,8 +422,8 @@
       "id": "lo-ren-hac-nha",
       "name": "Lò Rèn Hắc Nha — Durgan",
       "extent": "schematic; relative only, no metric distance",
-      "revision": 1,
-      "grounded_through_turn": 204,
+      "revision": 2,
+      "grounded_through_turn": 415,
       "evidence_level": "SCHEMATIC",
       "evidence_sources": [
         "canon/world/places.md",
@@ -442,7 +442,8 @@
           "y": 50,
           "status": "known_context"
         }
-      ]
+      ],
+      "last_visit_notes": "T412–415 V/M/L arrived with two horses and cart. Ordinary equipment sold T413. Trọng Giáp Ba Vạch in Durgan custody T415 for preliminary preparation; base armor still worn; no coordinates established."
     },
     {
       "id": "garrick-bang-nhiem-vu",
@@ -1279,8 +1280,8 @@
       "id": "lo-than-cu-approach",
       "name": "Lò Than Cũ — khu tiếp cận phía nam",
       "extent": "LOCAL_TACTICAL_RELATIVE_NOT_MEASURED",
-      "revision": 3,
-      "grounded_through_turn": 395,
+      "revision": 4,
+      "grounded_through_turn": 407,
       "objects": [
         {
           "id": "approach",
@@ -1358,7 +1359,7 @@
           "label": "Bó loot A tại sân",
           "x": 58.2,
           "y": 68.4,
-          "status": "consolidated_into_yard-loot-cache_T380"
+          "status": "Removed T406 with player convoy"
         },
         {
           "id": "varek-greatsword",
@@ -1366,7 +1367,7 @@
           "label": "Trọng kiếm Varek",
           "x": 88,
           "y": 80,
-          "status": "consolidated_into_yard-loot-cache_T380"
+          "status": "Removed T406 with player convoy"
         },
         {
           "id": "rovan-short-sword",
@@ -1374,13 +1375,13 @@
           "label": "Kiếm Rovan",
           "x": 39,
           "y": 47,
-          "status": "consolidated_into_yard-loot-cache_T380"
+          "status": "Removed T406 with player convoy"
         },
         {
           "id": "yard-loot-cache",
           "type": "point",
           "label": "Kho loot tạm ngoài sân",
-          "status": "observed_T380, exact coordinate unspecified, NOT carried"
+          "status": "Removed T406 with player convoy"
         },
         {
           "id": "hom-III",
@@ -1388,7 +1389,7 @@
           "label": "Hòm III",
           "x": 87.4,
           "y": 28.7,
-          "status": "opened_T385"
+          "status": "Removed T406 with player convoy"
         },
         {
           "id": "warehouse-sacks",
@@ -1396,7 +1397,7 @@
           "label": "Bao hàng",
           "x": 74.5,
           "y": 31,
-          "status": "observed_T384"
+          "status": "observed; Lyria departed"
         },
         {
           "id": "warehouse-iron-document-chest",
@@ -1417,7 +1418,8 @@
         "Elian present status",
         "D magic and second seal",
         "Hắc Tỏa removal safety"
-      ]
+      ],
+      "last_visit_notes": "D/F dead first-looted T403, E left north T402; remaining two horses, cart and all staged loot removed T406–407; current occupants unknown after departure."
     }
   ],
   "update_contract": {

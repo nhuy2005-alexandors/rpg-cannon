@@ -1,14 +1,14 @@
 {
-  "snapshot_version": "HN-T395-IN-CHAT-CHECKPOINT",
-  "last_completed_turn": 395,
-  "next_turn": 396,
+  "snapshot_version": "HN-T415-IN-CHAT-CHECKPOINT",
+  "last_completed_turn": 415,
+  "next_turn": 416,
   "as_of": "2026-12-09",
-  "location": "Lò Than Cũ courtyard at warehouse entrance: Vô Danh in melee with D outside, E inside warehouse advancing toward opened Hòm III, Lyria concealed behind sacks, F returning toward D, Maela west of cart.",
+  "location": "Hắc Nha Thành — Lò Rèn Hắc Nha, Durgan courtyard. Vô Danh still wearing armor; Maela bandaged, Lyria resting nearby, two horses and cart with remaining cargo.",
   "player": {
     "name": "Vô Danh",
     "class": "Huyết Kiếm Sĩ",
     "level": 7,
-    "exp": 35,
+    "exp": 70,
     "exp_next": 500,
     "unallocated_points": 0,
     "attributes": {
@@ -22,22 +22,22 @@
     },
     "resources": {
       "HP": {
-        "current": 52,
+        "current": 18,
         "max": 170
       },
       "STA": {
-        "current": 30,
+        "current": 23,
         "max": 110
       },
       "BLOOD": {
-        "current": 20,
+        "current": 11,
         "max": 50
       },
       "TuHuyet": {
         "current": 0,
         "max": 20
       },
-      "souls": 202
+      "souls": 404
     },
     "passives": {
       "HapHuyet": {
@@ -218,7 +218,7 @@
           "rarity": "Common",
           "level": 2,
           "trigger": "DEFENSIVE_REACTION",
-          "skill_exp_current": 16,
+          "skill_exp_current": 18,
           "next_threshold": 90,
           "mastery_receipts": [
             {
@@ -294,6 +294,16 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0356-0375.md",
               "practice_context_id": "lo-than-cu-GatKiemCanChien-T365"
+            },
+            {
+              "turn": 398,
+              "action_id": "T398/V13/GatKiemCanChien",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0396-0415.md",
+              "practice_context_id": "lo-than-cu-GatKiemCanChien-T398"
             }
           ],
           "next_level_effect_approved": true,
@@ -381,6 +391,17 @@
               "practice_context_id": "lo-than-cu-GatKiemCanChien-T365",
               "effective": true,
               "note": "Legal heavy sword parry, prevents13; no free counter"
+            },
+            "T398/V13/GatKiemCanChien": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0396-0415.md",
+              "practice_context_id": "lo-than-cu-GatKiemCanChien-T398",
+              "effective": true,
+              "note": "Deflect F raw35−24=11, cost7STA"
             }
           },
           "next_level_contract": "V1.3-PARRY-L3"
@@ -416,7 +437,7 @@
           "rarity": "Rare",
           "level": 1,
           "trigger": "ACTIVE",
-          "skill_exp_current": 18,
+          "skill_exp_current": 22,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -504,6 +525,26 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0376-0395.md",
               "practice_context_id": "lo-than-cu-HuyetNguyetTram-T394"
+            },
+            {
+              "turn": 397,
+              "action_id": "T397/V13/HuyetNguyetTram",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0396-0415.md",
+              "practice_context_id": "lo-than-cu-HuyetNguyetTram-T397"
+            },
+            {
+              "turn": 401,
+              "action_id": "T401/V13/HuyetNguyetTram",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0396-0415.md",
+              "practice_context_id": "lo-than-cu-HuyetNguyetTram-T401"
             }
           ],
           "next_level_effect_approved": false,
@@ -605,6 +646,28 @@
               "practice_context_id": "lo-than-cu-HuyetNguyetTram-T394",
               "effective": true,
               "note": "D raw51−15 actual36; interrupted cast"
+            },
+            "T397/V13/HuyetNguyetTram": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0396-0415.md",
+              "practice_context_id": "lo-than-cu-HuyetNguyetTram-T397",
+              "effective": true,
+              "note": "D raw53−15=38, Maela last4"
+            },
+            "T401/V13/HuyetNguyetTram": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0396-0415.md",
+              "practice_context_id": "lo-than-cu-HuyetNguyetTram-T401",
+              "effective": true,
+              "note": "F raw54−16=38, Maela last13"
             }
           }
         },
@@ -948,7 +1011,7 @@
           "rarity": "Rare",
           "level": 1,
           "trigger": "PASSIVE_QUALIFYING_TRIGGER",
-          "skill_exp_current": 48,
+          "skill_exp_current": 54,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -1172,6 +1235,36 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0376-0395.md",
               "practice_context_id": "lo-than-cu-HapHuyet-T395"
+            },
+            {
+              "turn": 396,
+              "action_id": "T396/V13/HapHuyet",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0396-0415.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T396"
+            },
+            {
+              "turn": 399,
+              "action_id": "T399/V13/HapHuyet",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0396-0415.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T399"
+            },
+            {
+              "turn": 400,
+              "action_id": "T400/V13/HapHuyet",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0396-0415.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T400"
             }
           ],
           "next_level_effect_approved": false,
@@ -1429,6 +1522,39 @@
               "practice_context_id": "lo-than-cu-HapHuyet-T395",
               "effective": true,
               "note": "D actual23 heal2"
+            },
+            "T396/V13/HapHuyet": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0396-0415.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T396",
+              "effective": true,
+              "note": "D actual22 heal2"
+            },
+            "T399/V13/HapHuyet": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0396-0415.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T399",
+              "effective": true,
+              "note": "F actual23 heal2"
+            },
+            "T400/V13/HapHuyet": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0396-0415.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T400",
+              "effective": true,
+              "note": "F actual20 heal2"
             }
           }
         },
@@ -1588,19 +1714,19 @@
     "primary": "Huyết Nha +3 Rare, printed ATK28–36, effective physical31–39 from T376 owner-approved +3 STR delta; +7 BLOOD eligible ordinary landed hit",
     "secondary": "Hắc Nha Trọng Kiếm VII (ATK 29–38, left with Durgan T286 for balancing, 18 Souls paid; NOT currently carried)",
     "ranged": "Liên Nỏ Hắc Nha",
-    "armor": "Lang Vương Huyết Cốt Giáp Rare; DEF total 24 (reinforced at T285 from Lang Vương Huyết Bì Giáp; 1 Huyết Cốt Lang Vương consumed,45 Souls paid)",
+    "armor": "Lang Vương Huyết Cốt Giáp Rare; total DEF24; still worn, reforge order pending",
     "armguards": "+1 STR",
     "old_armor": "Giáp Da Hắc Nha +2; stored",
     "ranged_loaded_state": "UNLOADED; STOWED",
-    "primary_in_hand": "Huyết Nha +3 wielded in melee with D",
-    "primary_sword_carried_state": "Carried; one additional bulky T351 salvage bundle carried; T344/T298 stashes remain separate",
-    "secondary_carried_state": "NOT CARRIED: at Durgan forge under 2-workday balance-adjustment agreement from T286; improvement not yet tested/received",
-    "ranged_carried_state": "Liên Nỏ Hắc Nha unloaded, two steel and one Nanh Cốt Tiễn reserve"
+    "primary_in_hand": "Huyết Nha+3 remains equipped; combat ended",
+    "primary_sword_carried_state": "Carried; T351 salvage SOLD T413, old caches recovered and ordinary gear sold",
+    "secondary_carried_state": "NOT CARRIED: Hắc Nha Trọng Kiếm VII balance and hilt work finished at Durgan T412, prior18 Souls paid T286, available for pickup but not collected; printed ATK29–38 effective32–41, no new combat modifier tested",
+    "ranged_carried_state": "Liên Nỏ Hắc Nha unloaded, steel2 special1"
   },
   "inventory": {
-    "HuyetDuocQuanDung": 0,
+    "HuyetDuocQuanDung": 2,
     "heal_HP_each": 30,
-    "TinhLucDuoc": 0,
+    "TinhLucDuoc": 1,
     "steel_bolts": 2,
     "NanhCotTien": 1,
     "black_claw_hyena_fang_pairs": 0,
@@ -1613,7 +1739,7 @@
     "TenNoTho": 2,
     "TuiDaBanVeDuongNui": 1,
     "TenThuong_TuKerran": 2,
-    "XuDong_VatLy_T276": 72,
+    "XuDong_VatLy_T276": 97,
     "VanDon_BaVach_T276": 1,
     "BaVach_CurvedSignalTool_T298": 1,
     "BaVach_ThreeStrokeBadge_FromCloak_T298": 1,
@@ -1638,32 +1764,85 @@
       "rest_of_bundle": "V_WITH_OTHER_CARRIED_PAPERS"
     },
     "BaVach_Badges_FromSpearmanShieldman_T343": 2,
-    "BaVach_T343_BulkyEquipmentStash": "Two bundled material loot sets (one iron spear, one short sword, cracked shield, two damaged armors, garments/belts/boots) hidden physically at Khe Đá Khúc Ngoặt T344, not currently carried; not in city base storage.",
+    "BaVach_T343_BulkyEquipmentStash": "RECOVERED T410; all ordinary equipment sold T413; two badges already carried",
     "Maela_ArrowStatus_T345": "One recoverable T341 arrow returned T343; one Maela ordinary arrow consumed T345 and remains in escort; original total personal stock UNKNOWN; earlier T321 arrow not recovered.",
-    "BaVach_EscortShortSword_T351": 1,
-    "BaVach_EscortDamagedLeatherArmor_T351": 1,
+    "BaVach_EscortShortSword_T351": 0,
+    "BaVach_EscortDamagedLeatherArmor_T351": 0,
     "BaVach_EscortBadge_T351": 1,
     "BaVach_HomIII_TransportSlip_T351": 1,
     "MocDaDen_ConfirmationSlip_T355": 1,
     "MocDaDen_BlackCloth_T355": 1,
     "MocDaDen_SilverCoin_T355": 1,
     "Maela_ArrowStatus_T355": "T345 arrow found broken T350, no recovery; no further arrow fired T346–355; total stock unknown",
-    "Varek_HalfBlackIronSeal_T370": 1,
+    "Varek_HalfBlackIronSeal_T370": 0,
     "Varek_IronKey_T370": 1,
     "Varek_OuterHallLedger_T370": 1,
     "Varek_SilverCoins_T370": 2,
     "Rovan_IronDagger_T373": 1,
     "Rovan_BaVachBadge_T373": 1,
     "LoThanCu_GuardA_BaVachBadge_T374": 1,
-    "LoThanCu_GuardA_BulkyLoot_T374": "Iron short spear, reinforced wooden shield, damaged leather armor; staged in common temporary yard loot cache T380, NOT carried",
+    "LoThanCu_GuardA_BulkyLoot_T374": "RECOVERED T406; SOLD T413",
     "Maela_ArrowStatus_T375": "Eight ordinary arrows fired at Lò Than Cũ T357,T358,T361,T362,T363,T365,T367,T368; no recoveries; total remaining unknown; T345 arrow broken T350; no infinite ammo assumption",
     "Maela_ArrowStatus_T395": "T377 recovered 5 of 8 site arrows, 2 damaged, 1 missing; confirmed 9 usable stock after recovery, T393 and T395 fired 1 each; 7 left. T345 arrow remains broken. T377 recovered one steel crossbow bolt to V.",
-    "Varek_BulkyLoot_T380": "Trọng Kiếm Ba Vạch and damaged Trọng Giáp Ba Vạch, stats/rarity unappraised, staged in yard loot cache, NOT carried",
-    "Rovan_BulkyLoot_T380": "Common short iron sword and damaged leather guard armor, staged in yard loot cache, NOT carried",
+    "Varek_BulkyLoot_T380": "RECOVERED T406; Rare greatsword retained on cart, damaged heavy armor held by Durgan T415",
+    "Rovan_BulkyLoot_T380": "RECOVERED T406; SOLD T413",
     "DungLinh_ProjectDossier_T389": 1,
     "DungLinh_Sample07_09_Records_T389": 2,
     "NoiDuong_TransportDirective_T389": 1,
-    "LoThanCu_WarehouseSupplies_T390": "Some water, dried food and clean cloth consumed from local supply for Lyria; remainder uncounted and not collected"
+    "LoThanCu_WarehouseSupplies_T390": "Some water, dried food and clean cloth consumed from local supply for Lyria; remainder uncounted and not collected",
+    "Maela_ArrowStatus_T415": "T393/395/396/397/401 fired five from stock9; recovered3 T405, one broken one missing; 7 usable now",
+    "NoiDuong_CompleteBlackIronSeal_T403": 1,
+    "NoiDuong_CompleteBlackIronSeal_note": "Both physical halves fit; kept as single assembled set; no extra loose halves counted",
+    "NoiDuong_MessengerSilver_T403": 4,
+    "NoiDuong_MessengerLetters_T403": 2,
+    "NoiDuong_MessengerLetters_read_T408": true,
+    "NoiDuong_HacVanWand_T403": {
+      "quantity": 1,
+      "rarity": "Rare preliminary",
+      "ability": "UNKNOWN",
+      "offer_souls": 42,
+      "location": "retained for Edran"
+    },
+    "NoiDuong_Sword_T403": 0,
+    "NoiDuong_GreyCloak_T403": 0,
+    "NoiDuong_F_Spear_T403": 0,
+    "NoiDuong_F_Armor_T403": 0,
+    "NoiDuong_F_BaVachBadge_T403": 1,
+    "T298_BulkyEquipmentStash": "RECOVERED T411; ordinary gear sold T413; supplies retained; no duplicate money, documents or Souls",
+    "BaVach_HeavySword_T412": {
+      "quantity": 1,
+      "rarity": "Rare",
+      "ATK": "32–41",
+      "effective_ATK": "35–44",
+      "offer_souls": 48,
+      "location": "cart",
+      "BLOOD_bonus": 0
+    },
+    "BaVach_HeavyArmor_T412": {
+      "quantity": 1,
+      "rarity": "Rare",
+      "DEF_armor_only": 20,
+      "repaired_DEF_estimate": 26,
+      "offer_souls": 35,
+      "location": "Durgan custody T415; not consumed",
+      "available_to_equip": false
+    },
+    "Transport_T415": {
+      "horses": 2,
+      "cart": 1,
+      "Hòm_III": 1,
+      "location": "Durgan courtyard",
+      "rations": 18,
+      "rations_note": "6 old ration condition not tested after damp wrappings",
+      "lamp_oil_bottles": 3,
+      "rope_coils": 2,
+      "extra_rope_m_approx": 4,
+      "cloth_rolls": 6,
+      "iron_hooks": 6,
+      "belt_repair_kit": 1,
+      "small_tarp": 1,
+      "load_notes": "Rope and tarp used to secure goods T411, not destroyed; ordinary equipment sold T413, remaining high-value sword and supplies retained; exact weight unmeasured"
+    }
   },
   "base_storage": {
     "NanhLangVuong": 2,
@@ -1752,6 +1931,17 @@
       "source": "events/0376-0395.md",
       "objective": "Find Elian, investigate Giếng Cạn and detainees",
       "reward": "UNKNOWN"
+    },
+    "ba_vach_northern_checkpoint_T415": {
+      "D": "dead T397, first loot T403",
+      "F": "dead T401, first loot T403",
+      "E": "negotiated departure T402 on one of three horses, alive111/130, armed, potential report to Inner Hall, not captured",
+      "Maela": "voluntary ally; arm graze T401 bandaged T404, exact HP unknown, trust improved when V honored agreement T402, 7 arrows",
+      "Lyria": "rescued from E T400/T402, Hắc Tỏa2 remain, weak but stable, no combat stats, at Durgan courtyard",
+      "documents": "T408 letters: Morvath named chấp sự under Chủ Ấn; intended transfer sample07 Thánh Đường Không Mặt; sample09 Giếng Cạn; Hạ Tầng for incompatible samples; phaseII seeks pure death blood. Document claims not current verified conditions; Vaelthar hypothesis Tử Huyết Chi Tâm related remains unverified",
+      "route": "T407 left kiln, T409 Mốc Đá Đen, T410 recovered T344 stash, T411 T298 stash, T412 city and Durgan",
+      "bounty": "Garrick ACTIVE UNPAID; no leader proof",
+      "quest": "Những Vật Chứa Còn Sống offered not accepted"
     }
   },
   "npc_last_verified_T93": {
@@ -1843,6 +2033,74 @@
       "HuyetDuocQuanDung_before": 1,
       "after": 0,
       "HP_healed": 30
+    },
+    "T397:enemy:lo-than-cu-messenger-D-T391:kill": {
+      "source": "events/0396-0415.md",
+      "character_EXP": 25,
+      "final_hit": "Maela arrow in coordinated combat"
+    },
+    "T401:enemy:lo-than-cu-spear-F-T391:kill": {
+      "source": "events/0396-0415.md",
+      "character_EXP": 10,
+      "final_hit": "Maela arrow in coordinated combat"
+    },
+    "T403:corpse-loot": {
+      "source": "events/0396-0415.md",
+      "claimed_once": [
+        "enemy:lo-than-cu-messenger-D-T391",
+        "enemy:lo-than-cu-spear-F-T391"
+      ],
+      "souls_delta": 66,
+      "previous": 202,
+      "after": 268,
+      "copper_delta": 25,
+      "silver_delta": 4
+    },
+    "T405:arrow-recovery": {
+      "source": "events/0396-0415.md",
+      "arrows_fired": 5,
+      "recovered": 3,
+      "broken": 1,
+      "missing": 1,
+      "stock_before": 4,
+      "stock_after": 7
+    },
+    "T413:Durgan-sale": {
+      "source": "events/0396-0415.md",
+      "groups": [
+        [
+          "T298 ordinary gear",
+          24
+        ],
+        [
+          "T344 ordinary gear",
+          28
+        ],
+        [
+          "T351 ordinary gear",
+          12
+        ],
+        [
+          "A and Rovan ordinary gear",
+          29
+        ],
+        [
+          "F spear and armor",
+          16
+        ],
+        [
+          "D grey cloak",
+          5
+        ],
+        [
+          "Noi Duong sword",
+          22
+        ]
+      ],
+      "souls_delta": 136,
+      "before": 268,
+      "after": 404,
+      "paid_once": true
     }
   },
   "provenance": {
@@ -2020,10 +2278,10 @@
       },
       "reward_received": false,
       "source": "events/0162.md",
-      "progress": "T245–T264: tarp-and-crates site located on northern rocks at Dốc Đá Xám. Three Lv6 NORMAL humans killed (cloaked lookout T250, axe guard T254, grey-cloak knife fighter T261) and all three unique corpses first looted by T262 (14 Souls each). Old wooden hunting crossbow and route sketch with three marks recovered, but none yet verified as bounty leader/robber identity proof. T257 found low metal-noise warning cord; grey-coat triggered T260, alert recipients UNKNOWN. T263 V loaded one steel bolt into Liên Nỏ. T264 V/M withdrew carefully to west boulder; unknown northern figure may have heard pebble; no active target confirmed. T265: a NEW Lv7 Normal human longbow wielder revealed briefly on northern upper path; Maela shot him for16 actual HP (85→69), he fired one return arrow that hit rock, then withdrew behind cover. Identity/faction/bandit-chief status still UNKNOWN. Player's preloaded Liên Nỏ steel1 unspent, no boss proof. T266: upper Lv7 longbowman sidestepped to lower step of same northern upper path and briefly showed torso; Maela fired one ordinary arrow but it hit adjacent rock, enemy HP remains69. He fired a counter-arrow into western boulder, no injuries, and ducked behind stone. V kept his crossbow loaded one steel bolt because his projectile line remained obstructed. No leader/faction proof. T267: archer shifted along existing north ledge to northwest tarp opening; V got one clear crossbow bolt shot before foe re-concealed. Ordinary bolt preDEF29−DEF10=19, Lv7 archer HP69→50; V's crossbow now unloaded, steel reserve2. Maela did not fire due obstructed individual lane. Enemy leader affiliation unverified. T268: V stowed unloaded Liên Nỏ, drew Huyết Nha+3 and took legal west-rock sword guard; northern Lv7 bowman HP50 visibly moved under cover uphill along existing rock path, exact current location unknown. Maela held nocked arrow without shot, all resources unchanged. No chief proof. T269: V and Maela advanced with cover along north tip of western boulder without crossing open gravel. Upper Lv7 longbowman HP50 retreated up the existing northern path, still unverified identity/faction/chief. No injuries or shots. T270 V exposed himself crossing first patch of loose gravel toward NW outside corner of first crate, archer from existing elevated north bend shot raw30-DEF22=8 actual, V145→137. Maela one valid oblique shot raw27-DEF10=17 actual, enemy archer HP50→33 and retreated into rock cover. No Huyết Ảnh Bộ, no full reaching ascending path, no leader identity. T271 V moved under partial cover from first crate toward north edge of gap before second crate; Maela nocked an arrow without firing. Lv7 archer HP33 moved farther up northern rocks, no clean shot; no leader/faction proof. T272: V reaches existing northern ascent FOOT from gap between first two crates. Lv7 archer HP33 released one bow arrow from higher bend; player ducked behind existing rock, arrow hit stone, no HP loss. Maela held already-nocked bow due blocked lane. No melee, dash, parry, loot, or verified leader proof. T273: V chased north along existing switchback, closed to visible ~3m solid landing after real uphill approach, spent15 STA on Huyết Ảnh Bộ (24→9), landed ONE normal Huyết Nha slash raw34-DEF10=24 on Lv7 archer HP33→9. Hấp Huyết heals2 player137→139; archer dropped longbow, kneeled pleading for mercy at swordpoint, alive and no boss identity proof. T274–T283: Lv7 archer Kerran kept alive (9/85), bound and first-aided; claims Ba Vạch connection unverified. Two documents with similar three-stroke marks, old wagoner and Kerran statements about curved metal left shoulder/two metal clanks, higher north stone route are leads ONLY. Garrick reviewed but NOT verified chief or paid bounty. Kerran at guard station in temporary watch, formal custody unresolved; Maela resting; player at Durgan forge. T284–T292: Durgan reinforced Wolf King armor (DEF24; paid45 Souls) and took spare greatsword balance work paid18. V and Maela redeployed, followed man with curved pale metal near LEFT SHOULDER to newly observed upper north cargo stop bearing three strokes. Heard two metal clanks and one response, saw man meet gray shirt spearman. Gray guard killed T292 while physically grappled, corpse unlooted, no Souls. Cloaked target alerted, armed, HP/leader identity UNKNOWN. Western leader bounty ACTIVE UNPAID. T293–T302: maela+V killed cloaked signalman at north transfer post (T297) and looted two corpses plus station once (T298), first Souls +24 accepted; T299 correction +20 char EXP for prior T292/T297 Normal kills and staged bulky loot at north transfer. Following upper road discovered marked north timber/stone gate with at least 2 voices. T301 outer Lv6 normal guard wounded by V sword+Maela arrow; T302 Maela arrow then legal 5m Huyết Nguyệt Trảm killed outer guard outside gate, +10 charEXP to360. Inside guard closed and barred gate, sounded alarm; no proven chief/quest bounty. T303 first loot outer T302 Lv6 Normal guard +14 Souls to85, four copper to38, physical short sword (later broken), 3-stroke badge and usable leather belt. T304–T306 instrument/real lower-station paperwork produced suspicious partial communication and gave exactly ONE unsigned slip into defenders' custody, not admission. T307–T309 gate closed/reinforced after short-sword chock broke, V main sword recovered. T310 structural inspection discovered weaker right post foot, T311 physical pry split wood, T312 ONE controlled ordinary Huyết Nha+3 blow deepened splintering/shifted lower frame, but inner bracing kept the gate BARRED and NOT passable; counter pole jab missed. Enemy alert and chief unknown. T313–345: see events/0313-0345.md. T346–355: escort killed T349, loot T350–351, signs and notes lead from Mốc Đá Đen toward Lò Than Cũ; two guards sighted, Hòm III not seen, chief not verified, no bounty payout. T356–375: Lo Than Cu A killed and first looted, Varek and Rovan surrendered and bound. Varek testimony plus ledger and half seal are leads to Nội Đường/Chủ Ấn/Giếng Cạn. No verified chief identity, cargo contents or bounty completion. T376–395: Varek/Rovan separately questioned, executed T379, first Souls T380. Hòm III opened and Lyria rescued. Dung Linh files recovered. Giếng Cạn reported NW village, Nội Đường/Chủ Ấn evidence still not verified bounty identity. New messenger D and two guards active fight T395.",
-      "next_step": "Resolve current fight, protect Lyria. No automatic bounty completion; find proof and return Garrick.",
+      "progress": "T245–T264: tarp-and-crates site located on northern rocks at Dốc Đá Xám. Three Lv6 NORMAL humans killed (cloaked lookout T250, axe guard T254, grey-cloak knife fighter T261) and all three unique corpses first looted by T262 (14 Souls each). Old wooden hunting crossbow and route sketch with three marks recovered, but none yet verified as bounty leader/robber identity proof. T257 found low metal-noise warning cord; grey-coat triggered T260, alert recipients UNKNOWN. T263 V loaded one steel bolt into Liên Nỏ. T264 V/M withdrew carefully to west boulder; unknown northern figure may have heard pebble; no active target confirmed. T265: a NEW Lv7 Normal human longbow wielder revealed briefly on northern upper path; Maela shot him for16 actual HP (85→69), he fired one return arrow that hit rock, then withdrew behind cover. Identity/faction/bandit-chief status still UNKNOWN. Player's preloaded Liên Nỏ steel1 unspent, no boss proof. T266: upper Lv7 longbowman sidestepped to lower step of same northern upper path and briefly showed torso; Maela fired one ordinary arrow but it hit adjacent rock, enemy HP remains69. He fired a counter-arrow into western boulder, no injuries, and ducked behind stone. V kept his crossbow loaded one steel bolt because his projectile line remained obstructed. No leader/faction proof. T267: archer shifted along existing north ledge to northwest tarp opening; V got one clear crossbow bolt shot before foe re-concealed. Ordinary bolt preDEF29−DEF10=19, Lv7 archer HP69→50; V's crossbow now unloaded, steel reserve2. Maela did not fire due obstructed individual lane. Enemy leader affiliation unverified. T268: V stowed unloaded Liên Nỏ, drew Huyết Nha+3 and took legal west-rock sword guard; northern Lv7 bowman HP50 visibly moved under cover uphill along existing rock path, exact current location unknown. Maela held nocked arrow without shot, all resources unchanged. No chief proof. T269: V and Maela advanced with cover along north tip of western boulder without crossing open gravel. Upper Lv7 longbowman HP50 retreated up the existing northern path, still unverified identity/faction/chief. No injuries or shots. T270 V exposed himself crossing first patch of loose gravel toward NW outside corner of first crate, archer from existing elevated north bend shot raw30-DEF22=8 actual, V145→137. Maela one valid oblique shot raw27-DEF10=17 actual, enemy archer HP50→33 and retreated into rock cover. No Huyết Ảnh Bộ, no full reaching ascending path, no leader identity. T271 V moved under partial cover from first crate toward north edge of gap before second crate; Maela nocked an arrow without firing. Lv7 archer HP33 moved farther up northern rocks, no clean shot; no leader/faction proof. T272: V reaches existing northern ascent FOOT from gap between first two crates. Lv7 archer HP33 released one bow arrow from higher bend; player ducked behind existing rock, arrow hit stone, no HP loss. Maela held already-nocked bow due blocked lane. No melee, dash, parry, loot, or verified leader proof. T273: V chased north along existing switchback, closed to visible ~3m solid landing after real uphill approach, spent15 STA on Huyết Ảnh Bộ (24→9), landed ONE normal Huyết Nha slash raw34-DEF10=24 on Lv7 archer HP33→9. Hấp Huyết heals2 player137→139; archer dropped longbow, kneeled pleading for mercy at swordpoint, alive and no boss identity proof. T274–T283: Lv7 archer Kerran kept alive (9/85), bound and first-aided; claims Ba Vạch connection unverified. Two documents with similar three-stroke marks, old wagoner and Kerran statements about curved metal left shoulder/two metal clanks, higher north stone route are leads ONLY. Garrick reviewed but NOT verified chief or paid bounty. Kerran at guard station in temporary watch, formal custody unresolved; Maela resting; player at Durgan forge. T284–T292: Durgan reinforced Wolf King armor (DEF24; paid45 Souls) and took spare greatsword balance work paid18. V and Maela redeployed, followed man with curved pale metal near LEFT SHOULDER to newly observed upper north cargo stop bearing three strokes. Heard two metal clanks and one response, saw man meet gray shirt spearman. Gray guard killed T292 while physically grappled, corpse unlooted, no Souls. Cloaked target alerted, armed, HP/leader identity UNKNOWN. Western leader bounty ACTIVE UNPAID. T293–T302: maela+V killed cloaked signalman at north transfer post (T297) and looted two corpses plus station once (T298), first Souls +24 accepted; T299 correction +20 char EXP for prior T292/T297 Normal kills and staged bulky loot at north transfer. Following upper road discovered marked north timber/stone gate with at least 2 voices. T301 outer Lv6 normal guard wounded by V sword+Maela arrow; T302 Maela arrow then legal 5m Huyết Nguyệt Trảm killed outer guard outside gate, +10 charEXP to360. Inside guard closed and barred gate, sounded alarm; no proven chief/quest bounty. T303 first loot outer T302 Lv6 Normal guard +14 Souls to85, four copper to38, physical short sword (later broken), 3-stroke badge and usable leather belt. T304–T306 instrument/real lower-station paperwork produced suspicious partial communication and gave exactly ONE unsigned slip into defenders' custody, not admission. T307–T309 gate closed/reinforced after short-sword chock broke, V main sword recovered. T310 structural inspection discovered weaker right post foot, T311 physical pry split wood, T312 ONE controlled ordinary Huyết Nha+3 blow deepened splintering/shifted lower frame, but inner bracing kept the gate BARRED and NOT passable; counter pole jab missed. Enemy alert and chief unknown. T313–345: see events/0313-0345.md. T346–355: escort killed T349, loot T350–351, signs and notes lead from Mốc Đá Đen toward Lò Than Cũ; two guards sighted, Hòm III not seen, chief not verified, no bounty payout. T356–375: Lo Than Cu A killed and first looted, Varek and Rovan surrendered and bound. Varek testimony plus ledger and half seal are leads to Nội Đường/Chủ Ấn/Giếng Cạn. No verified chief identity, cargo contents or bounty completion. T376–395: Varek/Rovan separately questioned, executed T379, first Souls T380. Hòm III opened and Lyria rescued. Dung Linh files recovered. Giếng Cạn reported NW village, Nội Đường/Chủ Ấn evidence still not verified bounty identity. New messenger D and two guards active fight T395. T396–415: D and F killed, first loot T403; E departed alive under agreement T402. Full seal and letters recovered, Morvath/Thánh Đường Không Mặt/Hạ Tầng leads. Returned city T412, no chief proof, reward unpaid.",
+      "next_step": "Edran treatment and Lyria Hắc Tỏa inquiry, return Garrick with evidence only if appropriate; bounty identity unconfirmed.",
       "notional_target_reputation": "Crossbowman rumored among bandits, unverified",
-      "last_evidence_turn": 395,
+      "last_evidence_turn": 415,
       "intelligence_T163": {
         "source": "events/0163.md",
         "verified_patrol": [
@@ -2828,6 +3086,36 @@
         "TH": 0,
         "encounter_bonus": 0,
         "precommit_note": "Stats disclosed T357/T361; GM adjudication, no hidden precommit"
+      },
+      "enemy:lo-than-cu-messenger-D-T391": {
+        "claim_id": "claim:T403:enemy:lo-than-cu-messenger-D-T391:v1.3",
+        "source": "events/0396-0415.md",
+        "loot_turn": 403,
+        "kill_turn": 397,
+        "player_level_at_kill": 7,
+        "souls": 50,
+        "L_reward": 9,
+        "rank": "elite",
+        "rank_multiplier": 2.5,
+        "D": 1,
+        "claimed": true,
+        "TH": 0,
+        "encounter_bonus": 0
+      },
+      "enemy:lo-than-cu-spear-F-T391": {
+        "claim_id": "claim:T403:enemy:lo-than-cu-spear-F-T391:v1.3",
+        "source": "events/0396-0415.md",
+        "loot_turn": 403,
+        "kill_turn": 401,
+        "player_level_at_kill": 7,
+        "souls": 16,
+        "L_reward": 7,
+        "rank": "normal",
+        "rank_multiplier": 1,
+        "D": 1,
+        "claimed": true,
+        "TH": 0,
+        "encounter_bonus": 0
       }
     },
     "C_status": "DEAD_T199_FIRST_SOUL_CLAIM_COMPLETE_T200_NO_DUPLICATE",
@@ -2954,17 +3242,16 @@
     }
   },
   "checkpoint": {
-    "id": "HN-T395-IN-CHAT-CHECKPOINT",
-    "last_completed_turn": 395,
-    "previous_verified_commit": "7939e64e292e1fedfa2bbe88bf2ad44998154431",
-    "previous_verified_turn": 375,
+    "id": "HN-T415-IN-CHAT-CHECKPOINT",
+    "last_completed_turn": 415,
+    "previous_verified_commit": "3b87e9e98556dad3717225d02118b9679b536e04",
+    "previous_verified_turn": 395,
     "source_events": [
-      "events/0356-0375.md",
-      "events/0376-0395.md"
+      "events/0396-0415.md"
     ],
     "status": "CHECKPOINT_CREATED_FROM_NARRATED_TURNS",
     "gameplay_retcon": false,
-    "method": "20-turn owner cadence; no invented RNG"
+    "method": "20-turn cadence, no invented RNG"
   },
   "scene_state_T345": {
     "last_completed_turn": 345,
@@ -3125,8 +3412,8 @@
     "checkpoint_every_completed_turns": 20,
     "effective_from_owner_instruction_turn": 363,
     "early_flush": "Explicit save or session handoff/imminent context loss; no automatic early flush for routine combat or ordinary stat changes",
-    "last_saved_turn": 395,
-    "next_periodic_save_turn": 415
+    "last_saved_turn": 415,
+    "next_periodic_save_turn": 435
   },
   "scene_state_T395": {
     "last_completed_turn": 395,
@@ -3250,5 +3537,103 @@
     "HuyetAnhBo_cooldown": "not established, no invented cooldown",
     "quest": "GARRICK_ACTIVE_UNPAID; LIVING_VESSELS_OFFERED_ONLY",
     "T396_NOT_PLAYED": true
+  },
+  "pending_forge_T415": {
+    "status": "ORDER_ACCEPTED_PREPARATION_ONLY",
+    "target_total_DEF": 32,
+    "prior_quote_range": "30–32",
+    "base_armor": "Lang Vương Huyết Cốt Giáp still worn DEF24 total",
+    "material": "Trọng Giáp Ba Vạch held by Durgan, not dismantled or consumed",
+    "cost_souls_estimate": 150,
+    "paid_souls": 0,
+    "workdays_estimate": 3,
+    "clock_start": "After delivery of both armors, not started",
+    "risks": "Experimental, may consume Ba Vach armor, target32 not guaranteed. No actual stat changes.",
+    "next": "Edran treatment; hand over base armor and settle final work terms before irreversible work",
+    "alternatives": {
+      "repair_BaVach": {
+        "cost": 45,
+        "workdays": 1,
+        "armor_DEF_estimate": 26
+      },
+      "ordinary_wolf_upgrade": {
+        "cost": 85,
+        "workdays": 2,
+        "target_total_DEF": 28,
+        "materials": {
+          "NanhLangVuong": 2,
+          "TraoLangVuong": 2
+        },
+        "storage": "base, unchanged"
+      }
+    }
+  },
+  "scene_state_T415": {
+    "last_completed_turn": 415,
+    "next_turn": 416,
+    "location": "Hắc Nha Thành — Lò Rèn Hắc Nha, Durgan courtyard. Vô Danh still wearing armor; Maela bandaged, Lyria resting nearby, two horses and cart with remaining cargo.",
+    "map_id": "lo-ren-hac-nha",
+    "resources": {
+      "HP": 18,
+      "STA": 23,
+      "BLOOD": 11,
+      "TuHuyet": 0,
+      "Souls": 404,
+      "EXP": 70,
+      "EXP_next": 500,
+      "level": 7,
+      "unallocated_points": 0,
+      "STR_effective": 23,
+      "DEF": 24,
+      "copper": 97
+    },
+    "active_hostiles": [],
+    "former_encounter": {
+      "D": "dead looted",
+      "F": "dead looted",
+      "E": "departed alive111/130"
+    },
+    "maela": {
+      "arrows": 7,
+      "injury": "bandaged arm graze, HP unknown",
+      "relation": "VOLUNTARY, trust improved T402"
+    },
+    "lyria": {
+      "HacToa": 2,
+      "status": "weak stable, at courtyard",
+      "HP": "UNKNOWN"
+    },
+    "HuyetTramNhiLien_CD": 0,
+    "forge_order": {
+      "status": "ORDER_ACCEPTED_PREPARATION_ONLY",
+      "target_total_DEF": 32,
+      "prior_quote_range": "30–32",
+      "base_armor": "Lang Vương Huyết Cốt Giáp still worn DEF24 total",
+      "material": "Trọng Giáp Ba Vạch held by Durgan, not dismantled or consumed",
+      "cost_souls_estimate": 150,
+      "paid_souls": 0,
+      "workdays_estimate": 3,
+      "clock_start": "After delivery of both armors, not started",
+      "risks": "Experimental, may consume Ba Vach armor, target32 not guaranteed. No actual stat changes.",
+      "next": "Edran treatment; hand over base armor and settle final work terms before irreversible work",
+      "alternatives": {
+        "repair_BaVach": {
+          "cost": 45,
+          "workdays": 1,
+          "armor_DEF_estimate": 26
+        },
+        "ordinary_wolf_upgrade": {
+          "cost": 85,
+          "workdays": 2,
+          "target_total_DEF": 28,
+          "materials": {
+            "NanhLangVuong": 2,
+            "TraoLangVuong": 2
+          },
+          "storage": "base, unchanged"
+        }
+      }
+    },
+    "T416_NOT_PLAYED": true
   }
 }

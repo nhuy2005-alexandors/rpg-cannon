@@ -1,9 +1,9 @@
 # HẮC NHẬT — KỶ NGUYÊN TÀN THẦN
 
-**CURRENT CANON: SAVED T395; next T396 NOT PLAYED.** Prior T204/T153 passages below are HISTORICAL and must not be used as current-state facts. This PUBLIC repo contains only fictional RPG lore/context, released with the owner's explicit approval 2026-10-19.
+**CURRENT CANON: SAVED T415; next T416 NOT PLAYED.** Prior T204/T153 passages below are HISTORICAL and must not be used as current-state facts. This PUBLIC repo contains only fictional RPG lore/context, released with the owner's explicit approval 2026-10-19.
 
 ## Read first (<60 seconds)
-1. [FAST START — T395](state/quick-start.md)
+1. [FAST START — T415](state/quick-start.md)
 2. [Exact current state](state/current.json)
 3. [NPC canon](canon/npc/) and [world places](canon/world/places.md)
 4. [Relevant historical event ledger](events/)
@@ -66,3 +66,5 @@ T195 prepares Liên Nỏ, T196 fires ONE steel bolt for18HP into C (3 steel bolt
 T363 owner amendment: 20 completed turns per periodic verified save; explicit save/session handoff/context-loss exception. T375 current; T395 next periodic. See state/quick-start.md. Earlier README snapshots are historical.
 
 Latest checkpoint T395, next periodic T415, see state/quick-start.md. Prior sections historical.
+
+Latest checkpoint T415, next periodic T435. Older checkpoint markers historical.
