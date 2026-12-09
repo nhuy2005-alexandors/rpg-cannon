@@ -1,82 +1,115 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 435,
-  "next_turn": 436,
-  "map_id": "dien-te-huyet",
-  "status_source": "events/0416-0435.md",
+  "last_completed_turn": 455,
+  "next_turn": 456,
+  "map_id": "nghia-dia-tu-thiet",
+  "status_source": "events/0436-0455.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
         "category": "player",
         "label": "V",
-        "status": "HP170_STA100_DEF_UNKNOWN_TEMPORARY_ARMOR"
+        "x": 37.4,
+        "y": 80,
+        "facing": "NE",
+        "status": "HP170_STA100_BLOOD35_SWORD_DRAWN"
       },
       {
         "id": "maela",
         "category": "ally",
         "label": "M",
-        "status": "healed, arrows7, voluntary"
-      },
-      {
-        "id": "lyria",
-        "category": "protected_npc",
-        "label": "L",
-        "status": "stable HacToa2, Edran care"
-      },
-      {
-        "id": "edran",
-        "category": "npc",
-        "status": "research HacToa, holds wand"
-      },
-      {
-        "id": "kharzug",
-        "category": "npc",
-        "status": "alive"
-      },
-      {
-        "id": "huyet-lang-pup",
-        "category": "npc",
-        "status": "alive"
+        "x": 24.1,
+        "y": 48.3,
+        "facing": "E",
+        "status": "west flank, bow, arrows5"
       }
     ],
-    "visible_hostiles": [],
+    "visible_hostiles": [
+      {
+        "id": "enemy:cemetery-bell-boss-T442",
+        "label": "B",
+        "name": "Kẻ Gióng Chuông",
+        "level": 7,
+        "rank": "BOSS",
+        "HP_current": 221,
+        "HP_max": 290,
+        "ATK": "40–50",
+        "DEF": 22,
+        "position": "~4m from V, on central path",
+        "x": 52.4,
+        "y": 65,
+        "facing": "SW",
+        "currently_visible": true,
+        "status": "ALERT, BELL_RAISED_TELEGRAPH_NOT_RESOLVED; wrist and left knee hit T454, no numeric debuff",
+        "stat_provenance": "T442 GM encounter adjudication provisional historical identity not verified; T454-455 used for current combat; original stats not recovered"
+      }
+    ],
     "last_seen_hostiles": [],
     "corpses": [],
     "movement": [
       {
-        "turn": 421,
+        "turn": 442,
         "actor": "party",
-        "description": "Returned temple"
+        "description": "Entered cemetery, hid behind ruined wall"
       },
       {
-        "turn": 428,
+        "turn": 443,
         "actor": "party",
-        "description": "Unloaded cart into base"
+        "description": "Withdrew to forest edge for wolf hunt"
       },
       {
-        "turn": 435,
-        "actor": "player",
-        "description": "Returned from forge, practiced courtyard"
+        "turn": 452,
+        "actor": "party",
+        "description": "Returned to wall"
+      },
+      {
+        "turn": 453,
+        "actor": "maela",
+        "description": "Moved west flank behind tomb; V loaded last special bolt"
+      },
+      {
+        "turn": 454,
+        "actor": "boss",
+        "description": "Advanced south toward V; wrist and knee hit; V switched to sword"
+      },
+      {
+        "turn": 455,
+        "actor": "boss",
+        "description": "Approached within5m, hit by sword projectile and arrow, now ~4m raises bell"
       }
     ],
     "observed_static_objects": [
       {
-        "id": "cart",
-        "status": "base, unloaded"
+        "id": "ancient-tomb",
+        "x": 49.7,
+        "y": 15.8
       },
       {
-        "id": "horses-two",
-        "status": "base"
+        "id": "central-path"
+      },
+      {
+        "id": "ruined-wall",
+        "x": 22,
+        "y": 78
+      },
+      {
+        "id": "west-tombs"
+      },
+      {
+        "id": "east-tombs"
+      },
+      {
+        "id": "south-retreat-path"
       }
     ],
     "notes": [
-      "No metric positions established. Safe scene, no combat. Durgan holds both armors, at forge."
+      "Schematic not metric; range adjudicated verbally 4m. Bell effect/radius unknown, no additional enemies seen. Boss stats provisional historical identity; current fight arithmetic uses T442 values. Wolf corpses off-map, first looted T451. Maela has two arrows lodged boss, no recovery yet."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": true,
-  "current_player_location": "Điện Tế Huyết — sanctuary courtyard after T435 training; no active combat.",
+  "current_player_location": "Nghĩa Địa Tử Thiết — open combat, Boss preparing bell, ~4m from V",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,
@@ -628,6 +661,76 @@
     "notes": [
       "No precise positions established; use existing city/forge atlas, no invented metric layout.",
       "Former D/F corpses at Lò Than Cũ first-looted, E departed alive. No active combat."
+    ]
+  },
+  "archived_current_T435": {
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "category": "player",
+        "label": "V",
+        "status": "HP170_STA100_DEF_UNKNOWN_TEMPORARY_ARMOR"
+      },
+      {
+        "id": "maela",
+        "category": "ally",
+        "label": "M",
+        "status": "healed, arrows7, voluntary"
+      },
+      {
+        "id": "lyria",
+        "category": "protected_npc",
+        "label": "L",
+        "status": "stable HacToa2, Edran care"
+      },
+      {
+        "id": "edran",
+        "category": "npc",
+        "status": "research HacToa, holds wand"
+      },
+      {
+        "id": "kharzug",
+        "category": "npc",
+        "status": "alive"
+      },
+      {
+        "id": "huyet-lang-pup",
+        "category": "npc",
+        "status": "alive"
+      }
+    ],
+    "visible_hostiles": [],
+    "last_seen_hostiles": [],
+    "corpses": [],
+    "movement": [
+      {
+        "turn": 421,
+        "actor": "party",
+        "description": "Returned temple"
+      },
+      {
+        "turn": 428,
+        "actor": "party",
+        "description": "Unloaded cart into base"
+      },
+      {
+        "turn": 435,
+        "actor": "player",
+        "description": "Returned from forge, practiced courtyard"
+      }
+    ],
+    "observed_static_objects": [
+      {
+        "id": "cart",
+        "status": "base, unloaded"
+      },
+      {
+        "id": "horses-two",
+        "status": "base"
+      }
+    ],
+    "notes": [
+      "No metric positions established. Safe scene, no combat. Durgan holds both armors, at forge."
     ]
   }
 }

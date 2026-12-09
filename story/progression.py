@@ -70,7 +70,7 @@ def skill_use(entry: dict, use_id: str, outcome: str, *, seed: str | None, skill
     receipts = out.setdefault('use_receipts', {})
     if use_id in receipts:
         return out
-    base = (2 if outcome == 'effective' else 1) if eligible else 0
+    base = (5 if outcome == 'effective' else 1) if eligible else 0
     bonus = 0
     status = 'NOT_ELIGIBLE'
     draw = None

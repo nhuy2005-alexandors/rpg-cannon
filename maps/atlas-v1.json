@@ -629,13 +629,14 @@
       "id": "nghia-dia-tu-thiet",
       "name": "Nghĩa Địa Tử Thiết — vùng săn tử thi",
       "extent": "schematic historical scene; not scale-accurate",
-      "revision": 1,
-      "grounded_through_turn": 204,
+      "revision": 2,
+      "grounded_through_turn": 455,
       "evidence_level": "SCHEMATIC",
       "evidence_sources": [
         "canon/world/places.md",
         "events/0050-0095.md",
-        "events/0096-0153.md"
+        "events/0096-0153.md",
+        "events/0436-0455.md"
       ],
       "known_limitations": [
         "Only publicly discovered historical features; no undiscovered rooms",
@@ -649,8 +650,43 @@
           "x": 50,
           "y": 49,
           "status": "OBSERVED_HISTORICAL"
+        },
+        {
+          "id": "ancient-tomb",
+          "x": 49.7,
+          "y": 15.8,
+          "type": "landmark",
+          "status": "OBSERVED_T442_T455"
+        },
+        {
+          "id": "central-path",
+          "type": "landmark",
+          "status": "OBSERVED_T442_T455"
+        },
+        {
+          "id": "ruined-wall",
+          "x": 22,
+          "y": 78,
+          "type": "landmark",
+          "status": "OBSERVED_T442_T455"
+        },
+        {
+          "id": "west-tombs",
+          "type": "landmark",
+          "status": "OBSERVED_T442_T455"
+        },
+        {
+          "id": "east-tombs",
+          "type": "landmark",
+          "status": "OBSERVED_T442_T455"
+        },
+        {
+          "id": "south-retreat-path",
+          "type": "landmark",
+          "status": "OBSERVED_T442_T455"
         }
-      ]
+      ],
+      "last_visit_notes": "T455 combat; old boss identity/stats not recovered, new encounter stats provisional; relative layout schematic. Bell unknown."
     },
     {
       "id": "rung-xuong",

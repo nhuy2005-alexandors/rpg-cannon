@@ -1,0 +1,2 @@
+# NPC continuity T455
+Maela voluntary ally, arm healed T422, gifted30 Souls20 copper T432 separately. Current west flank, 5 arrows, no new wound. Two arrows lodged Boss T454/455, recoverability unknown. Edran treated V T441, Lyria stable Hắc Tỏa2 intact at sanctuary, wand research unresolved; Kharzug/pup alive base, horses/cart retained. Durgan completed reforge T441 Rare totalDEF32 and +4 T435, no outstanding paid forge. Vaelthar teaches theory, no automatic TH. Garrick west bounty active unpaid; no new Morvath/Chủ Ấn/E sightings. See events/0436-0455.md.

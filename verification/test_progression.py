@@ -43,7 +43,7 @@ class TestMastery(unittest.TestCase):
         entry = {'level': 2, 'rarity': 'Rare', 'skill_exp_current': 0, 'use_receipts': {}}
         a = skill_use(entry, 'use-1', 'effective', seed='public-seed', skill_id='double', eligible=True)
         self.assertIn(a['use_receipts']['use-1']['bonus_exp'], (0, 5))
-        self.assertIn(a['skill_exp_current'], (2, 7))
+        self.assertIn(a['skill_exp_current'], (5, 10))
         self.assertEqual(skill_use(a, 'use-1', 'effective', seed='public-seed', skill_id='double', eligible=True), a)
         b = skill_use(a, 'use-2', 'failure', seed='public-seed', skill_id='double', eligible=True)
         self.assertEqual(b['skill_exp_current'] - a['skill_exp_current'], 1)
@@ -53,7 +53,7 @@ class TestMastery(unittest.TestCase):
     def test_missing_seed_no_fabricated_roll(self):
         e = {'level': 1, 'rarity': 'Rare', 'skill_exp_current': 0, 'use_receipts': {}}
         x = skill_use(e, 'u1', 'effective', seed=None, skill_id='shadow-step', eligible=True)
-        self.assertEqual(x['skill_exp_current'], 2)
+        self.assertEqual(x['skill_exp_current'], 5)
         self.assertEqual(x['use_receipts']['u1']['bonus_status'], 'PENDING_UNROLLED')
 
     def test_level_up_only_if_approved_contract_and_preserves_excess(self):

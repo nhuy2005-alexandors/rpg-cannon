@@ -1,25 +1,25 @@
 {
   "snapshot_version": "HN-T435-IN-CHAT-CHECKPOINT",
-  "last_completed_turn": 435,
-  "next_turn": 436,
+  "last_completed_turn": 455,
+  "next_turn": 456,
   "as_of": "2026-12-09",
-  "location": "Điện Tế Huyết — sanctuary courtyard after T435 training; no active combat.",
+  "location": "Nghĩa Địa Tử Thiết — open combat, Boss preparing bell, ~4m from V",
   "player": {
     "name": "Vô Danh",
     "class": "Huyết Kiếm Sĩ",
     "level": 7,
-    "exp": 70,
+    "exp": 100,
     "exp_next": 500,
     "unallocated_points": 0,
     "attributes": {
       "STR_base": 22,
       "STR_effective": 23,
       "VIT": 15,
-      "DEF_total": null,
+      "DEF_total": 32,
       "post_T375_physical_attack_bonus": 3,
       "HuyetNha_effective_ATK_min": 37,
       "HuyetNha_effective_ATK_max": 46,
-      "DEF_status": "UNKNOWN_TEMPORARY_ARMOR: Giáp Da Hắc Nha +2 equipped T429, former total24 not applicable; verify prior armor stats before combat"
+      "DEF_status": "Huyết Cốt Hắc Thiết Giáp Rare equipped T441; total DEF32"
     },
     "resources": {
       "HP": {
@@ -31,14 +31,14 @@
         "max": 110
       },
       "BLOOD": {
-        "current": 11,
+        "current": 35,
         "max": 50
       },
       "TuHuyet": {
         "current": 0,
         "max": 20
       },
-      "souls": 74
+      "souls": 96
     },
     "passives": {
       "HapHuyet": {
@@ -133,19 +133,31 @@
     },
     "active_skill_upgrades": {
       "HuyetTramNhiLien": {
-        "name": "Huyết Trảm Nhị Liên",
+        "name": "Huyết Lưu Nhị Liên",
         "rarity": "Rare",
         "level": 2,
         "upgraded_turn": 174,
         "first_hit_physical_multiplier": 1.25,
         "second_hit_physical_multiplier": 1,
-        "hp_cost_per_cast": 12,
-        "sta_cost_per_cast": 25,
+        "hp_cost_per_cast": 6,
+        "sta_cost_per_cast": 18,
         "cooldown_combat_turns": 3,
         "resolution": "Exactly two sequential melee-sword skill hits, independently evaluated for hit, defense and HP damage; no third hit/guaranteed hit/free action",
         "lv1_superseded": "Lv1 1.20 first+0.90 second physical coefficients replaced, not added",
         "earned_via": "Edran Nhị Liên Tiết Huyết three-stage qualifying trial, T174 4/5 shadow chains, 3/3 blood-flow-control drills, 3/3 rotating dummy true-cast criteria",
-        "weapon_interactions": "Huyết Nha +3 +7 BLOOD applies to valid landed ordinary sword hits only, NOT this sword skill; Hấp Huyết HP on valid living blood-bearing damaging melee sword hit, not dummies"
+        "weapon_interactions": "Huyết Nha +4 +7 BLOOD ordinary only; eligible living melee lifesteal, not undead/dummies",
+        "base_name": "Huyết Trảm Nhị Liên",
+        "specialization": {
+          "learned_turn": 440,
+          "name": "Huyết Lưu Nhị Liên",
+          "trial_cost": {
+            "HP": 12,
+            "STA": 40
+          },
+          "exclusive": true,
+          "other_branches_unlearned": true,
+          "mastery_unchanged": true
+        }
       }
     },
     "combat_skills": {
@@ -202,6 +214,26 @@
           "limits": "No guaranteed second parry, no extra reaction/action/attack, no auto parry heavy or blind-side attacks, no stun/riposte or invulnerability."
         },
         "lv1_cost_superseded_STA": 8
+      },
+      "HuyetMacHoThe": {
+        "name": "Huyết Mạc Hộ Thể",
+        "rarity": "Rare",
+        "level": 1,
+        "learned_turn": 437,
+        "shield_HP": 25,
+        "shield_order": "AFTER_DEF",
+        "BLOOD_cost": 15,
+        "STA_cost": 10,
+        "duration_combat_turns": 3,
+        "cooldown_combat_turns": 5,
+        "nonstacking": true,
+        "expires": "depleted or duration elapsed",
+        "trial_cost": {
+          "BLOOD": 10,
+          "STA": 10
+        },
+        "active_shield": 0,
+        "cooldown_remaining": 0
       }
     },
     "skill_mastery": {
@@ -210,7 +242,7 @@
       "retroactive_awards_before_T195": 0,
       "bonus_chance_effective_use": 0.25,
       "bonus_exp_if_verified_roll": 5,
-      "success_exp_base": 2,
+      "success_exp_base": 5,
       "failure_exp_base": 1,
       "skill_exp_separate_from_player_exp": true,
       "skills": {
@@ -219,7 +251,7 @@
           "rarity": "Common",
           "level": 2,
           "trigger": "DEFENSIVE_REACTION",
-          "skill_exp_current": 18,
+          "skill_exp_current": 33,
           "next_threshold": 90,
           "mastery_receipts": [
             {
@@ -305,6 +337,39 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0396-0415.md",
               "practice_context_id": "lo-than-cu-GatKiemCanChien-T398"
+            },
+            {
+              "turn": 438,
+              "action_id": "T438/drill1/GatKiemCanChien",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0436-0455.md",
+              "practice_context_id": "T438-parry-thrust",
+              "note": "Independent coached meaningful drill"
+            },
+            {
+              "turn": 438,
+              "action_id": "T438/drill2/GatKiemCanChien",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0436-0455.md",
+              "practice_context_id": "T438-parry-sweep",
+              "note": "Independent coached meaningful drill"
+            },
+            {
+              "turn": 438,
+              "action_id": "T438/drill3/GatKiemCanChien",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0436-0455.md",
+              "practice_context_id": "T438-parry-redirect",
+              "note": "Independent coached meaningful drill"
             }
           ],
           "next_level_effect_approved": true,
@@ -403,6 +468,39 @@
               "practice_context_id": "lo-than-cu-GatKiemCanChien-T398",
               "effective": true,
               "note": "Deflect F raw35−24=11, cost7STA"
+            },
+            "T438/drill1/GatKiemCanChien": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0436-0455.md",
+              "practice_context_id": "T438-parry-thrust",
+              "effective": true,
+              "note": "Independent coached meaningful drill"
+            },
+            "T438/drill2/GatKiemCanChien": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0436-0455.md",
+              "practice_context_id": "T438-parry-sweep",
+              "effective": true,
+              "note": "Independent coached meaningful drill"
+            },
+            "T438/drill3/GatKiemCanChien": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0436-0455.md",
+              "practice_context_id": "T438-parry-redirect",
+              "effective": true,
+              "note": "Independent coached meaningful drill"
             }
           },
           "next_level_contract": "V1.3-PARRY-L3"
@@ -438,7 +536,7 @@
           "rarity": "Rare",
           "level": 1,
           "trigger": "ACTIVE",
-          "skill_exp_current": 22,
+          "skill_exp_current": 27,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -546,6 +644,17 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0396-0415.md",
               "practice_context_id": "lo-than-cu-HuyetNguyetTram-T401"
+            },
+            {
+              "turn": 455,
+              "action_id": "T455/V13/HuyetNguyetTram",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0436-0455.md",
+              "practice_context_id": "T455-bell-boss-approach",
+              "note": "Actual sword projectile damage36, no HP or BLOOD proc"
             }
           ],
           "next_level_effect_approved": false,
@@ -669,6 +778,17 @@
               "practice_context_id": "lo-than-cu-HuyetNguyetTram-T401",
               "effective": true,
               "note": "F raw54−16=38, Maela last13"
+            },
+            "T455/V13/HuyetNguyetTram": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0436-0455.md",
+              "practice_context_id": "T455-bell-boss-approach",
+              "effective": true,
+              "note": "Actual sword projectile damage36, no HP or BLOOD proc"
             }
           }
         },
@@ -830,11 +950,11 @@
           "use_receipts": {}
         },
         "HuyetTramNhiLien": {
-          "name": "Huyết Trảm Nhị Liên",
+          "name": "Huyết Lưu Nhị Liên",
           "rarity": "Rare",
           "level": 2,
           "trigger": "ACTIVE",
-          "skill_exp_current": 12,
+          "skill_exp_current": 17,
           "next_threshold": 135,
           "mastery_receipts": [
             {
@@ -888,6 +1008,17 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0356-0375.md",
               "practice_context_id": "lo-than-cu-HuyetTramNhiLien-T360"
+            },
+            {
+              "turn": 438,
+              "action_id": "T438/drill4/HuyetTramNhiLien",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0436-0455.md",
+              "practice_context_id": "T438-controlled-two-slash",
+              "note": "One controlled genuine cast, no lifesteal"
             }
           ],
           "next_level_effect_approved": true,
@@ -953,6 +1084,17 @@
               "practice_context_id": "lo-than-cu-HuyetTramNhiLien-T360",
               "effective": true,
               "note": "One activation, first slash actual25; second shield blocked; -12HP -25STA, CD3"
+            },
+            "T438/drill4/HuyetTramNhiLien": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0436-0455.md",
+              "practice_context_id": "T438-controlled-two-slash",
+              "effective": true,
+              "note": "One controlled genuine cast, no lifesteal"
             }
           },
           "next_level_contract": "V1.3-TWO-SLASH-L3"
@@ -1012,7 +1154,7 @@
           "rarity": "Rare",
           "level": 1,
           "trigger": "PASSIVE_QUALIFYING_TRIGGER",
-          "skill_exp_current": 54,
+          "skill_exp_current": 74,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -1266,6 +1408,17 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0396-0415.md",
               "practice_context_id": "lo-than-cu-HapHuyet-T400"
+            },
+            {
+              "turn": 450,
+              "action_id": "T444-450/aggregate/HapHuyet",
+              "skill_exp_delta": 20,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0436-0455.md",
+              "practice_context_id": "T444-450-wolf-hunt",
+              "note": "4 actual healing turns at +5 each; exact per-turn identities not narrated, do not invent or reaward"
             }
           ],
           "next_level_effect_approved": false,
@@ -1557,7 +1710,16 @@
               "effective": true,
               "note": "F actual20 heal2"
             }
-          }
+          },
+          "aggregated_pending_rolls_T450": {
+            "qualifying_uses": 4,
+            "base_exp_total": 20,
+            "individual_turns": "UNKNOWN",
+            "bonus_status": "PENDING_UNROLLED",
+            "no_duplicate_award": true
+          },
+          "level_up_status": "BLOCKED_PENDING_CONTRACT",
+          "pending_Lv2": "Proposed 15% actual max8; no approved contract or completed trial, remains Lv1 10% max5"
         },
         "NgamBanOnDinh": {
           "name": "Ngắm Bắn Ổn Định",
@@ -1678,10 +1840,23 @@
           },
           "bonus_randomness_status": "MUST_PROVIDE_VERIFIABLE_ROLL_BEFORE_AWARD",
           "unlock_examination_not_skillEXP": true
+        },
+        "HuyetMacHoThe": {
+          "name": "Huyết Mạc Hộ Thể",
+          "rarity": "Rare",
+          "level": 1,
+          "trigger": "ACTIVE",
+          "skill_exp_current": 0,
+          "next_threshold": 60,
+          "mastery_receipts": [],
+          "use_receipts": {},
+          "next_level_effect_approved": false,
+          "bonus_randomness_status": "MUST_PROVIDE_VERIFIABLE_ROLL_BEFORE_AWARD"
         }
       },
       "rng_reference": "campaign_public_rng",
-      "anti_farming": "max3 equivalent meaningful uses per practice_context; new valid context requires real changed threat/pattern or certified test"
+      "anti_farming": "max3 equivalent meaningful uses per practice_context; new valid context requires real changed threat/pattern or certified test",
+      "owner_amendment_T438": "Effective +5 from T438; failure+1 and verified 25% bonus+5 unchanged; no retroactivity; independent qualifying drills allowed (max3 equivalent per context)"
     },
     "character_levelup_T372": {
       "from": 6,
@@ -1715,22 +1890,22 @@
     "primary": "Huyết Nha +4 Rare, printed34–43 effective37–46, +7 BLOOD eligible ordinary hit; completed T435",
     "secondary": "Hắc Nha Trọng Kiếm VII printed29–38 effective32–41, balancing work complete, collected T420, stored at base T428, used in drill T435, returned to base rack",
     "ranged": "Liên Nỏ Hắc Nha",
-    "armor": "Giáp Da Hắc Nha +2 equipped temporarily T429; total DEF UNKNOWN pending historical stat confirmation",
+    "armor": "Huyết Cốt Hắc Thiết Giáp Rare; total DEF32; no added STA penalty; T441",
     "armguards": "+1 STR",
-    "old_armor": "Giáp Da Hắc Nha +2 currently equipped; removed from base storage",
-    "ranged_loaded_state": "UNLOADED; STOWED",
-    "primary_in_hand": "Huyết Nha+4 equipped after training T435",
+    "old_armor": "Giáp Da Hắc Nha+2 stored at base T441",
+    "ranged_loaded_state": "UNLOADED; STOWED T454",
+    "primary_in_hand": "Huyết Nha+4 drawn T454, used Nguyet Tram T455",
     "primary_sword_carried_state": "Carried, upgrade completed and paid once T433",
     "secondary_carried_state": "Base storage; no tested numerical STA/speed benefit",
-    "ranged_carried_state": "Liên Nỏ Hắc Nha unloaded, steel2 special1",
-    "reforge_armor": "Lang Vương Huyết Cốt Giáp and Trọng Giáp Ba Vạch at Durgan, paid150 T429, work underway"
+    "ranged_carried_state": "Liên Nỏ Hắc Nha unloaded, steel2 special0",
+    "reforge_armor": "COMPLETED_T441, both original armors incorporated, paid150 T429, no additional payment"
   },
   "inventory": {
     "HuyetDuocQuanDung": 2,
     "heal_HP_each": 30,
     "TinhLucDuoc": 1,
     "steel_bolts": 2,
-    "NanhCotTien": 1,
+    "NanhCotTien": 0,
     "black_claw_hyena_fang_pairs": 0,
     "LoiXuongXam": 0,
     "DaoNganThuong": 2,
@@ -1824,12 +1999,12 @@
       "BLOOD_bonus": 0
     },
     "BaVach_HeavyArmor_T412": {
-      "quantity": 1,
+      "quantity": 0,
       "rarity": "Rare",
       "DEF_armor_only": 20,
       "repaired_DEF_estimate": 26,
       "offer_souls": 35,
-      "location": "Durgan reforge work T429, committed material, consumption not yet confirmed",
+      "location": "Consumed T441 reforge",
       "available_to_equip": false
     },
     "Transport_T415": {
@@ -1848,9 +2023,14 @@
       "small_tarp": 0
     },
     "HacThietTinhLuyen": 1,
-    "HuyetCotManh": 0,
+    "HuyetCotManh": 2,
     "Maela_ArrowStatus_T435": "7 usable, no shots T416–435, T432 received30 Souls and20 copper separately; no purchases yet",
-    "documents_custody_T428": "All evidence, map, keys, seals stored separately at temple, retained; shown to Garrick T431 and returned, no permanent handover"
+    "documents_custody_T428": "All evidence, map, keys, seals stored separately at temple, retained; shown to Garrick T431 and returned, no permanent handover",
+    "HuyetTinhTho_T451": 1,
+    "ordinary_wolf_fangs_T451": 6,
+    "ordinary_wolf_pelts_intact_T451": 2,
+    "ordinary_wolf_pelts_damaged_T451": 1,
+    "Maela_ArrowStatus_T455": "7 at T435; shot1 T444 recovered T451; shots T454/T455, 5 usable; 2 arrows lodged boss, recovery unknown"
   },
   "base_storage": {
     "NanhLangVuong": 2,
@@ -1860,7 +2040,7 @@
     "DaLangVuong": 0,
     "HacThietTinhLuyen": 0,
     "HuyetTinhTinhAnh": 0,
-    "old_armor": 0,
+    "old_armor": 1,
     "TamTrao_map": 1,
     "TamTrao_key": 1,
     "WestRoad_T276": {
@@ -1887,9 +2067,9 @@
       "Hòm_III": 1
     },
     "Supplies_T435": {
-      "dry_rations_total": 18,
+      "dry_rations_total": 12,
       "dry_rations_pending_quality_check": 6,
-      "dry_rations_usable": 12,
+      "dry_rations_usable": 6,
       "sealed_lamp_oil": 5,
       "transport_cloth_rolls": 8,
       "clean_burlap_roll": 1,
@@ -1900,7 +2080,7 @@
       "nails_and_hooks_set": 1,
       "belt_repair_kit": 1,
       "small_tarp": 1,
-      "source": "T281 base supply + T406/T411 cargo, T428 inventory combined; 3 good rations spent T430, 3 T434"
+      "source": "T281 base supply + T406/T411 cargo, T428 inventory combined; 3 good rations spent T430, 3 T434; T441 six good rations used"
     }
   },
   "uncertain_other_loot": {
@@ -1988,6 +2168,30 @@
       "D_F_E": "D/F dead first-looted T403; E alive departed T402, no new sighting",
       "Garrick": "T431 report acknowledged, monitoring intention, bounty still active unpaid 65 Souls+100 EXP, leader unproven",
       "living_vessels_quest": "OFFERED_NOT_ACCEPTED; rescue Lyria done, isolate foreign death energy and find Elian unresolved"
+    },
+    "cemetery_bell_boss_T455": {
+      "id": "enemy:cemetery-bell-boss-T442",
+      "label": "B",
+      "name": "Kẻ Gióng Chuông",
+      "level": 7,
+      "rank": "BOSS",
+      "HP_current": 221,
+      "HP_max": 290,
+      "ATK": "40–50",
+      "DEF": 22,
+      "position": "~4m from V, on central path",
+      "x": 52.4,
+      "y": 65,
+      "facing": "SW",
+      "currently_visible": true,
+      "status": "ALERT, BELL_RAISED_TELEGRAPH_NOT_RESOLVED; wrist and left knee hit T454, no numeric debuff",
+      "stat_provenance": "T442 GM encounter adjudication provisional historical identity not verified; T454-455 used for current combat; original stats not recovered",
+      "undead": true,
+      "no_BLOOD_or_lifesteal": true,
+      "death_energy_harvest": "UNKNOWN",
+      "bell_effect": "UNKNOWN",
+      "original_identity": "UNRESOLVED",
+      "no_resurrection_assumption": true
     }
   },
   "npc_last_verified_T93": {
@@ -2222,6 +2426,96 @@
       "mastery_delta": 0,
       "arrows_spent": 0,
       "HP_loss": 0
+    },
+    "T437": {
+      "HP_delta": 0,
+      "STA_delta": -10,
+      "BLOOD_delta": -10,
+      "learned": "HuyetMacHoThe",
+      "PhaGiap": "not started"
+    },
+    "T438": {
+      "HP_delta": -12,
+      "STA_delta": -46,
+      "mastery": {
+        "GatKiemCanChien": 15,
+        "HuyetTramNhiLien": 5
+      },
+      "owner_rule": "+5 effective"
+    },
+    "T440": {
+      "HP_delta": -12,
+      "STA_delta": -40,
+      "specialization": "HuyetLuuNhiLien"
+    },
+    "T441": {
+      "HP_delta": 24,
+      "STA_delta": 106,
+      "rations_delta": -6,
+      "DEF": 32,
+      "souls_delta": 0,
+      "reforge": "completed paid earlier"
+    },
+    "T450": {
+      "turns": "T444–450",
+      "HP_damage": 8,
+      "HP_heal": 8,
+      "BLOOD_delta": 49,
+      "EXP_delta": 30,
+      "mastery_HapHuyet": 20,
+      "arrows_used": 1,
+      "kills": [
+        "wolf-A-T443",
+        "wolf-B-T443",
+        "wolf-C-T443"
+      ],
+      "loot": false
+    },
+    "T451": {
+      "first_loot": [
+        "wolf-A-T443",
+        "wolf-B-T443",
+        "wolf-C-T443"
+      ],
+      "souls_delta": 22,
+      "per_corpse": [
+        8,
+        8,
+        6
+      ],
+      "materials": {
+        "fangs": 6,
+        "intact_pelts": 2,
+        "damaged_pelts": 1,
+        "HuyetCotManh": 2,
+        "HuyetTinhTho": 1
+      },
+      "Maela_arrows_recovered": 1
+    },
+    "T454": {
+      "boss_HP_before": 290,
+      "boss_HP_after": 267,
+      "special_bolt_delta": -1,
+      "Maela_arrows_delta": -1,
+      "damage": [
+        12,
+        11
+      ],
+      "sword_drawn": true
+    },
+    "T455": {
+      "boss_HP_before": 267,
+      "boss_HP_after": 221,
+      "damage": [
+        36,
+        10
+      ],
+      "STA_delta": -10,
+      "BLOOD_delta": -15,
+      "Maela_arrows_delta": -1,
+      "mastery_HuyetNguyetTram": 5,
+      "boss_response": "bell telegraph, no damage",
+      "rng_bonus": "PENDING_UNROLLED"
     }
   },
   "provenance": {
@@ -3354,8 +3648,8 @@
         }
       },
       "unchanged": [
-        "hp_cost=12",
-        "sta_cost=25",
+        "hp_cost=6",
+        "sta_cost=18",
         "cooldown_turns=3",
         "exactly_2_separately_resolved_hits",
         "NO_PLUS7_BLOOD_ON_SKILL"
@@ -3363,16 +3657,16 @@
     }
   },
   "checkpoint": {
-    "id": "HN-T435-IN-CHAT-CHECKPOINT",
-    "last_completed_turn": 435,
-    "previous_verified_commit": "03eac9e769d2a981b7dca8684b09386c5c4d8f71",
-    "previous_verified_turn": 415,
+    "id": "HN-T455-IN-CHAT-CHECKPOINT",
+    "last_completed_turn": 455,
+    "previous_verified_commit": "3660f357861064198b0996fddc33e5de93856652",
+    "previous_verified_turn": 435,
     "source_events": [
-      "events/0416-0435.md"
+      "events/0436-0455.md"
     ],
     "status": "CHECKPOINT_CREATED_FROM_NARRATED_TURNS",
     "gameplay_retcon": false,
-    "method": "20-turn cadence, no invented RNG, no mastery on ordinary drill"
+    "method": "20-turn cadence, owner mastery amendment, no fabricated RNG, provisional historic boss identity explicitly retained"
   },
   "scene_state_T345": {
     "last_completed_turn": 345,
@@ -3533,8 +3827,8 @@
     "checkpoint_every_completed_turns": 20,
     "effective_from_owner_instruction_turn": 363,
     "early_flush": "Explicit save or session handoff/imminent context loss; no automatic early flush for routine combat or ordinary stat changes",
-    "last_saved_turn": 435,
-    "next_periodic_save_turn": 455
+    "last_saved_turn": 455,
+    "next_periodic_save_turn": 475
   },
   "scene_state_T395": {
     "last_completed_turn": 395,
@@ -3660,17 +3954,17 @@
     "T396_NOT_PLAYED": true
   },
   "pending_forge_T415": {
-    "status": "IN_PROGRESS_PAID",
+    "status": "COMPLETED_T441",
     "target_total_DEF": 32,
     "prior_quote_range": "30–32",
-    "base_armor": "Lang Vương Huyết Cốt Giáp at Durgan",
-    "material": "Trọng Giáp Ba Vạch at Durgan committed; no consumption confirmation yet",
+    "base_armor": "Consumed into finished armor",
+    "material": "Trọng Giáp Ba Vạch consumed",
     "cost_souls_estimate": 150,
     "paid_souls": 150,
     "workdays_estimate": 3,
     "clock_start": "T429 both armors handed over",
     "risks": "Experimental, may consume Ba Vach armor, target32 not guaranteed. No actual stat changes.",
-    "next": "Wait remaining workdays, collect and verify final total DEF; target32 not guaranteed",
+    "next": "NONE",
     "alternatives": {
       "repair_BaVach": {
         "cost": 45,
@@ -3688,9 +3982,11 @@
         "storage": "base, unchanged"
       }
     },
-    "workdays_completed_confirmed": 1,
-    "workdays_remaining_estimate": 2,
-    "progress_note": "Overnight T430 less than one day; full workday elapsed T434; only one complete day confirmed, exact partial day unknown"
+    "workdays_completed_confirmed": 3,
+    "workdays_remaining_estimate": 0,
+    "progress_note": "Overnight T430 less than one day; full workday elapsed T434; only one complete day confirmed, exact partial day unknown",
+    "actual_total_DEF": 32,
+    "result": "Huyết Cốt Hắc Thiết Giáp Rare, no extra STA penalty or new magical effect"
   },
   "scene_state_T415": {
     "last_completed_turn": 415,
@@ -3900,5 +4196,77 @@
       "progress_note": "Overnight T430 less than one day; full workday elapsed T434; only one complete day confirmed, exact partial day unknown"
     },
     "T436_NOT_PLAYED": true
+  },
+  "blood_training_T436_T437": {
+    "HuyetNhaPhaGiap": {
+      "status": "THEORY_ONLY_TRIAL_NOT_STARTED",
+      "trial_cost": {
+        "BLOOD": 10,
+        "STA": 20
+      },
+      "requirements": "STR>=22, blood weapon +4",
+      "if_learned": "floor(base*1.25)-ceil(DEF*0.7); cost10BLOOD20STA CD3; eligible lifesteal no ordinary BLOOD",
+      "blocker_T437": "BLOOD1; now35 but no trial attempted"
+    },
+    "HuyetMachNghichChuyen": {
+      "status": "LOCKED",
+      "requirements": "HapHuyet Lv2,VIT>=15",
+      "if_learned": "-20HP -5STA +15BLOOD, CD4 combat; HP>20; outside combat >=30min interval; no meaningless mastery"
+    }
+  },
+  "scene_state_T455": {
+    "last_completed_turn": 455,
+    "next_turn": 456,
+    "location": "Nghĩa Địa Tử Thiết — open combat, Boss preparing bell, ~4m from V",
+    "map_id": "nghia-dia-tu-thiet",
+    "resources": {
+      "HP": 170,
+      "STA": 100,
+      "BLOOD": 35,
+      "TuHuyet": 0,
+      "Souls": 96,
+      "EXP": 100,
+      "EXP_next": 500,
+      "level": 7,
+      "unallocated_points": 0,
+      "STR_effective": 23,
+      "DEF": 32,
+      "copper": 77
+    },
+    "active_hostiles": [
+      {
+        "id": "enemy:cemetery-bell-boss-T442",
+        "label": "B",
+        "name": "Kẻ Gióng Chuông",
+        "level": 7,
+        "rank": "BOSS",
+        "HP_current": 221,
+        "HP_max": 290,
+        "ATK": "40–50",
+        "DEF": 22,
+        "position": "~4m from V, on central path",
+        "x": 52.4,
+        "y": 65,
+        "facing": "SW",
+        "currently_visible": true,
+        "status": "ALERT, BELL_RAISED_TELEGRAPH_NOT_RESOLVED; wrist and left knee hit T454, no numeric debuff",
+        "stat_provenance": "T442 GM encounter adjudication provisional historical identity not verified; T454-455 used for current combat; original stats not recovered"
+      }
+    ],
+    "maela": {
+      "arrows": 5,
+      "injury": "none newly reported",
+      "relation": "VOLUNTARY",
+      "position": "western flank behind tomb"
+    },
+    "lyria": {
+      "HacToa": 2,
+      "status": "stable at Edran",
+      "HP": "UNKNOWN"
+    },
+    "HuyetTramNhiLien_CD": 0,
+    "HuyetMacHoThe_CD": 0,
+    "active_shield": 0,
+    "T456_NOT_PLAYED": true
   }
 }

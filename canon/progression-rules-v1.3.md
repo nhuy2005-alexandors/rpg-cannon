@@ -52,3 +52,6 @@ Periodic GitHub checkpoint is **20 completed unsaved turns since the most recent
 
 ## Character level ruling at T372 (GM-disclosed)
 At Lv6 EXP400/400, user requested level-up at T372: consume400 EXP, Lv7, 3 unallocated attribute points, EXP0/500. Historical T63/T95 allocation precedent supports a three-point grant but does not establish a universal formula. 500 is an explicit new GM threshold for Lv7→8, not a recovered historical rule; subject to owner correction. No automatic stat allocation, max-resource changes or refill. This is distinct from skill mastery.
+
+## Owner amendment T438 / specialization T440
+Effective qualifying skill use +5 EXP from T438, superseding +2; failure+1 and verified25% bonus+5 unchanged, no retroactivity. Independent qualifying drill beats allowed; anti-farm remains. T440 Huyết Lưu Nhị Liên exclusive specialization replaces Nhị Liên cost12HP25STA with6HP18STA; damage coefficients and CD3 unchanged, including cost retention at Lv3. T437 Huyết Mạc learned, see state and event ledger. Hấp Huyết Lv2 not approved merely by threshold.
