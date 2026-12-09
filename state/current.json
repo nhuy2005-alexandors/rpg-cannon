@@ -1,16 +1,16 @@
 {
-  "snapshot_version": "HN-T355-IN-CHAT-CHECKPOINT",
-  "last_completed_turn": 355,
-  "next_turn": 356,
+  "snapshot_version": "HN-T375-IN-CHAT-CHECKPOINT",
+  "last_completed_turn": 375,
+  "next_turn": 376,
   "as_of": "2026-12-09",
-  "location": "Lò Than Cũ — approach northeast of Mốc Đá Đen. Vô Danh and Maela concealed behind brush south of the yard; two armed guards observed, one at closed warehouse door, one patrolling by cart. Hòm III not seen; exact guard stats, distances, cargo and other occupants unknown.",
+  "location": "Lò Than Cũ, courtyard south of wooden warehouse. Vô Danh near looted shield guard corpse, reading ledger; Maela guarding bound Varek and Rovan. No active visible hostile. Warehouse interior not inspected; Hòm III reported but not seen.",
   "player": {
     "name": "Vô Danh",
     "class": "Huyết Kiếm Sĩ",
-    "level": 6,
-    "exp": 390,
-    "exp_next": 400,
-    "unallocated_points": 0,
+    "level": 7,
+    "exp": 0,
+    "exp_next": 500,
+    "unallocated_points": 3,
     "attributes": {
       "STR_base": 19,
       "STR_effective": 20,
@@ -19,22 +19,22 @@
     },
     "resources": {
       "HP": {
-        "current": 117,
+        "current": 43,
         "max": 170
       },
       "STA": {
-        "current": 96,
+        "current": 20,
         "max": 110
       },
       "BLOOD": {
-        "current": 45,
+        "current": 21,
         "max": 50
       },
       "TuHuyet": {
         "current": 0,
         "max": 20
       },
-      "souls": 127
+      "souls": 143
     },
     "passives": {
       "HapHuyet": {
@@ -215,7 +215,7 @@
           "rarity": "Common",
           "level": 2,
           "trigger": "DEFENSIVE_REACTION",
-          "skill_exp_current": 10,
+          "skill_exp_current": 16,
           "next_threshold": 90,
           "mastery_receipts": [
             {
@@ -261,6 +261,36 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0313-0345.md",
               "practice_context_id": "meaningful-GatKiemCanChien-T332"
+            },
+            {
+              "turn": 359,
+              "action_id": "T359/V13/GatKiemCanChien",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-GatKiemCanChien-T359"
+            },
+            {
+              "turn": 362,
+              "action_id": "T362/V13/GatKiemCanChien",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-GatKiemCanChien-T362"
+            },
+            {
+              "turn": 365,
+              "action_id": "T365/V13/GatKiemCanChien",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-GatKiemCanChien-T365"
             }
           ],
           "next_level_effect_approved": true,
@@ -315,6 +345,39 @@
               "practice_context_id": "meaningful-GatKiemCanChien-T332",
               "effective": true,
               "note": "Legal defensive parry against live spear, -7 STA"
+            },
+            "T359/V13/GatKiemCanChien": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-GatKiemCanChien-T359",
+              "effective": true,
+              "note": "Legal parry of spear; -7STA; prevented8HP"
+            },
+            "T362/V13/GatKiemCanChien": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-GatKiemCanChien-T362",
+              "effective": true,
+              "note": "Legal spear parry; C separately hits12"
+            },
+            "T365/V13/GatKiemCanChien": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-GatKiemCanChien-T365",
+              "effective": true,
+              "note": "Legal heavy sword parry, prevents13; no free counter"
             }
           },
           "next_level_contract": "V1.3-PARRY-L3"
@@ -350,7 +413,7 @@
           "rarity": "Rare",
           "level": 1,
           "trigger": "ACTIVE",
-          "skill_exp_current": 10,
+          "skill_exp_current": 16,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -398,6 +461,36 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0346-0355.md",
               "practice_context_id": "escort-HuyetNguyetTram-T347"
+            },
+            {
+              "turn": 361,
+              "action_id": "T361/V13/HuyetNguyetTram",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HuyetNguyetTram-T361"
+            },
+            {
+              "turn": 364,
+              "action_id": "T364/V13/HuyetNguyetTram",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HuyetNguyetTram-T364"
+            },
+            {
+              "turn": 368,
+              "action_id": "T368/V13/HuyetNguyetTram",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HuyetNguyetTram-T368"
             }
           ],
           "next_level_effect_approved": false,
@@ -455,6 +548,39 @@
               "practice_context_id": "escort-HuyetNguyetTram-T347",
               "effective": true,
               "note": "Legal 4m projectile, raw44 DEF13 actual31"
+            },
+            "T361/V13/HuyetNguyetTram": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HuyetNguyetTram-T361",
+              "effective": true,
+              "note": "C raw46 DEF18 actual28"
+            },
+            "T364/V13/HuyetNguyetTram": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HuyetNguyetTram-T364",
+              "effective": true,
+              "note": "A raw47 DEF17 post30 actual22; overkill8"
+            },
+            "T368/V13/HuyetNguyetTram": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HuyetNguyetTram-T368",
+              "effective": true,
+              "note": "C raw50 DEF18 actual32"
             }
           }
         },
@@ -599,7 +725,7 @@
           "rarity": "Rare",
           "level": 2,
           "trigger": "ACTIVE",
-          "skill_exp_current": 10,
+          "skill_exp_current": 12,
           "next_threshold": 135,
           "mastery_receipts": [
             {
@@ -643,6 +769,16 @@
               "bonus": 0,
               "source": "events/0295.md",
               "action_id": "T295/A02"
+            },
+            {
+              "turn": 360,
+              "action_id": "T360/V13/HuyetTramNhiLien",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HuyetTramNhiLien-T360"
             }
           ],
           "next_level_effect_approved": true,
@@ -697,6 +833,17 @@
               "source": "events/0295.md",
               "practice_context_id": "north-transfer:cloaked-melee-new-phase",
               "effective": true
+            },
+            "T360/V13/HuyetTramNhiLien": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HuyetTramNhiLien-T360",
+              "effective": true,
+              "note": "One activation, first slash actual25; second shield blocked; -12HP -25STA, CD3"
             }
           },
           "next_level_contract": "V1.3-TWO-SLASH-L3"
@@ -733,7 +880,7 @@
           "rarity": "Rare",
           "level": 1,
           "trigger": "PASSIVE_QUALIFYING_TRIGGER",
-          "skill_exp_current": 36,
+          "skill_exp_current": 44,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -897,6 +1044,46 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0346-0355.md",
               "practice_context_id": "escort-HapHuyet-T349"
+            },
+            {
+              "turn": 360,
+              "action_id": "T360/V13/HapHuyet",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T360"
+            },
+            {
+              "turn": 363,
+              "action_id": "T363/V13/HapHuyet",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T363"
+            },
+            {
+              "turn": 366,
+              "action_id": "T366/V13/HapHuyet",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T366"
+            },
+            {
+              "turn": 367,
+              "action_id": "T367/V13/HapHuyet",
+              "skill_exp_delta": 2,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T367"
             }
           ],
           "next_level_effect_approved": false,
@@ -1088,6 +1275,50 @@
               "practice_context_id": "escort-HapHuyet-T349",
               "effective": true,
               "note": "Actual melee HP lost22, heal2, lethal; overkill1 excluded"
+            },
+            "T360/V13/HapHuyet": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T360",
+              "effective": true,
+              "note": "Actual25 melee HP lost, heal2"
+            },
+            "T363/V13/HapHuyet": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T363",
+              "effective": true,
+              "note": "A actual18 heal1"
+            },
+            "T366/V13/HapHuyet": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T366",
+              "effective": true,
+              "note": "C actual17 heal1"
+            },
+            "T367/V13/HapHuyet": {
+              "base_exp": 2,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0356-0375.md",
+              "practice_context_id": "lo-than-cu-HapHuyet-T367",
+              "effective": true,
+              "note": "C actual16 heal1"
             }
           }
         },
@@ -1214,6 +1445,20 @@
       },
       "rng_reference": "campaign_public_rng",
       "anti_farming": "max3 equivalent meaningful uses per practice_context; new valid context requires real changed threat/pattern or certified test"
+    },
+    "character_levelup_T372": {
+      "from": 6,
+      "to": 7,
+      "exp_before": 400,
+      "exp_consumed": 400,
+      "exp_after": 0,
+      "exp_next": 500,
+      "unallocated_points_delta": 3,
+      "attributes_auto_changed": false,
+      "resource_auto_recovery": false,
+      "source": "events/0356-0375.md",
+      "precedent": "sources/drive/02-event-ledger.md: T63 three points allocated and T95 three STR allocated; historical precedent, not full progression formula",
+      "new_GM_rule": "500 EXP for Lv7->8, explicitly disclosed T372, not an historical verified formula; three points awarded by GM using historical precedent"
     }
   },
   "equipment": {
@@ -1223,29 +1468,29 @@
     "armor": "Lang Vương Huyết Cốt Giáp Rare; DEF total 24 (reinforced at T285 from Lang Vương Huyết Bì Giáp; 1 Huyết Cốt Lang Vương consumed,45 Souls paid)",
     "armguards": "+1 STR",
     "old_armor": "Giáp Da Hắc Nha +2; stored",
-    "ranged_loaded_state": "UNLOADED_AFTER_T267_SHOT; STOWED_T268; NEEDS_RELOAD",
-    "primary_in_hand": "Huyết Nha +3 carried ready; no weapon switch T346–355",
+    "ranged_loaded_state": "UNLOADED_AFTER_T357_SHOT; STOWED_T358",
+    "primary_in_hand": "Huyết Nha +3 drawn T358; no subsequent switch",
     "primary_sword_carried_state": "Carried; one additional bulky T351 salvage bundle carried; T344/T298 stashes remain separate",
     "secondary_carried_state": "NOT CARRIED: at Durgan forge under 2-workday balance-adjustment agreement from T286; improvement not yet tested/received",
-    "ranged_carried_state": "Liên Nỏ Hắc Nha secured on sling, UNLOADED; steel reserve2 special reserve1"
+    "ranged_carried_state": "Liên Nỏ Hắc Nha secured, unloaded; one steel and one special reserve"
   },
   "inventory": {
     "HuyetDuocQuanDung": 1,
     "heal_HP_each": 30,
     "TinhLucDuoc": 0,
-    "steel_bolts": 2,
+    "steel_bolts": 1,
     "NanhCotTien": 1,
     "black_claw_hyena_fang_pairs": 0,
     "LoiXuongXam": 0,
     "DaoNganThuong": 2,
     "TheSatBaVetKhia": 1,
     "steel_bolts_loaded": 0,
-    "steel_bolts_total_owned": 2,
+    "steel_bolts_total_owned": 1,
     "NoSanGoCu": 1,
     "TenNoTho": 2,
     "TuiDaBanVeDuongNui": 1,
     "TenThuong_TuKerran": 2,
-    "XuDong_VatLy_T276": 52,
+    "XuDong_VatLy_T276": 72,
     "VanDon_BaVach_T276": 1,
     "BaVach_CurvedSignalTool_T298": 1,
     "BaVach_ThreeStrokeBadge_FromCloak_T298": 1,
@@ -1279,7 +1524,16 @@
     "MocDaDen_ConfirmationSlip_T355": 1,
     "MocDaDen_BlackCloth_T355": 1,
     "MocDaDen_SilverCoin_T355": 1,
-    "Maela_ArrowStatus_T355": "T345 arrow found broken T350, no recovery; no further arrow fired T346–355; total stock unknown"
+    "Maela_ArrowStatus_T355": "T345 arrow found broken T350, no recovery; no further arrow fired T346–355; total stock unknown",
+    "Varek_HalfBlackIronSeal_T370": 1,
+    "Varek_IronKey_T370": 1,
+    "Varek_OuterHallLedger_T370": 1,
+    "Varek_SilverCoins_T370": 2,
+    "Rovan_IronDagger_T373": 1,
+    "Rovan_BaVachBadge_T373": 1,
+    "LoThanCu_GuardA_BaVachBadge_T374": 1,
+    "LoThanCu_GuardA_BulkyLoot_T374": "Iron short spear, reinforced wooden shield, damaged leather armor, bundled at courtyard; NOT in carried inventory",
+    "Maela_ArrowStatus_T375": "Eight ordinary arrows fired at Lò Than Cũ T357,T358,T361,T362,T363,T365,T367,T368; no recoveries; total remaining unknown; T345 arrow broken T350; no infinite ammo assumption"
   },
   "base_storage": {
     "NanhLangVuong": 2,
@@ -1337,6 +1591,16 @@
       "maela": "Voluntary ally on watch; four hours guarding T351–352, no auto-rest or shots T346–355",
       "guards": "Two observed armed guards A and B, level/HP/DEF/ATK unknown",
       "stash": "T344 two bulky bundles last known concealed; T298 stash separate; T351 bundle currently carried"
+    },
+    "ba_vach_northern_checkpoint_T375": {
+      "A": "DEAD_T364_FIRST_LOOT_T374",
+      "Rovan": "B, Lv6 Normal 34/92, surrendered T371, bound/searched T373, alive",
+      "Varek": "C, Lv8 Elite 2/140, surrendered T369, bound/searched T370, alive",
+      "cargo": "Hòm III reported by Varek as in warehouse, ledger indicates awaiting matching seal; physical presence and contents unverified",
+      "ledger": "Hòm I/II entries Giếng Cạn marked delivered; Hòm III Lò Than Cũ awaiting matching seal; entries not proof of actual shipment delivery; Giếng Cạn exact location unknown, not equated with Suối Cạn",
+      "noi_duong": "Varek testimony: Chủ Ấn, Outer/Inner Hall, black seal messenger before dawn; no independently verified identity or arrival",
+      "stash": "T344 and T298 separate last-known concealed caches; T351 loot carried; T374 A equipment bundled at courtyard; Varek greatsword and Rovan short sword separately on ground",
+      "maela": "Voluntary ally, guarding prisoners, remaining arrows unknown, no automatic rest"
     }
   },
   "npc_last_verified_T93": {
@@ -1359,6 +1623,27 @@
       "enemy_id": "enemy:ba-vach-escort-rearguard-T345",
       "souls": 14,
       "source": "events/0346-0355.md",
+      "claimed_once": true
+    },
+    "T364:lo-than-cu-A-kill": {
+      "enemy_id": "enemy:lo-than-cu-guard-A-T355",
+      "actual_HP_lost": 22,
+      "post_DEF_damage": 30,
+      "overkill": 8,
+      "character_EXP": 10,
+      "source": "events/0356-0375.md"
+    },
+    "T372:character-levelup": {
+      "source": "events/0356-0375.md",
+      "EXP_consumed": 400,
+      "level": 7,
+      "points": 3,
+      "exp_next": 500
+    },
+    "T374:lo-than-cu-A-souls": {
+      "enemy_id": "enemy:lo-than-cu-guard-A-T355",
+      "souls": 16,
+      "source": "events/0356-0375.md",
       "claimed_once": true
     }
   },
@@ -1537,10 +1822,10 @@
       },
       "reward_received": false,
       "source": "events/0162.md",
-      "progress": "T245–T264: tarp-and-crates site located on northern rocks at Dốc Đá Xám. Three Lv6 NORMAL humans killed (cloaked lookout T250, axe guard T254, grey-cloak knife fighter T261) and all three unique corpses first looted by T262 (14 Souls each). Old wooden hunting crossbow and route sketch with three marks recovered, but none yet verified as bounty leader/robber identity proof. T257 found low metal-noise warning cord; grey-coat triggered T260, alert recipients UNKNOWN. T263 V loaded one steel bolt into Liên Nỏ. T264 V/M withdrew carefully to west boulder; unknown northern figure may have heard pebble; no active target confirmed. T265: a NEW Lv7 Normal human longbow wielder revealed briefly on northern upper path; Maela shot him for16 actual HP (85→69), he fired one return arrow that hit rock, then withdrew behind cover. Identity/faction/bandit-chief status still UNKNOWN. Player's preloaded Liên Nỏ steel1 unspent, no boss proof. T266: upper Lv7 longbowman sidestepped to lower step of same northern upper path and briefly showed torso; Maela fired one ordinary arrow but it hit adjacent rock, enemy HP remains69. He fired a counter-arrow into western boulder, no injuries, and ducked behind stone. V kept his crossbow loaded one steel bolt because his projectile line remained obstructed. No leader/faction proof. T267: archer shifted along existing north ledge to northwest tarp opening; V got one clear crossbow bolt shot before foe re-concealed. Ordinary bolt preDEF29−DEF10=19, Lv7 archer HP69→50; V's crossbow now unloaded, steel reserve2. Maela did not fire due obstructed individual lane. Enemy leader affiliation unverified. T268: V stowed unloaded Liên Nỏ, drew Huyết Nha+3 and took legal west-rock sword guard; northern Lv7 bowman HP50 visibly moved under cover uphill along existing rock path, exact current location unknown. Maela held nocked arrow without shot, all resources unchanged. No chief proof. T269: V and Maela advanced with cover along north tip of western boulder without crossing open gravel. Upper Lv7 longbowman HP50 retreated up the existing northern path, still unverified identity/faction/chief. No injuries or shots. T270 V exposed himself crossing first patch of loose gravel toward NW outside corner of first crate, archer from existing elevated north bend shot raw30-DEF22=8 actual, V145→137. Maela one valid oblique shot raw27-DEF10=17 actual, enemy archer HP50→33 and retreated into rock cover. No Huyết Ảnh Bộ, no full reaching ascending path, no leader identity. T271 V moved under partial cover from first crate toward north edge of gap before second crate; Maela nocked an arrow without firing. Lv7 archer HP33 moved farther up northern rocks, no clean shot; no leader/faction proof. T272: V reaches existing northern ascent FOOT from gap between first two crates. Lv7 archer HP33 released one bow arrow from higher bend; player ducked behind existing rock, arrow hit stone, no HP loss. Maela held already-nocked bow due blocked lane. No melee, dash, parry, loot, or verified leader proof. T273: V chased north along existing switchback, closed to visible ~3m solid landing after real uphill approach, spent15 STA on Huyết Ảnh Bộ (24→9), landed ONE normal Huyết Nha slash raw34-DEF10=24 on Lv7 archer HP33→9. Hấp Huyết heals2 player137→139; archer dropped longbow, kneeled pleading for mercy at swordpoint, alive and no boss identity proof. T274–T283: Lv7 archer Kerran kept alive (9/85), bound and first-aided; claims Ba Vạch connection unverified. Two documents with similar three-stroke marks, old wagoner and Kerran statements about curved metal left shoulder/two metal clanks, higher north stone route are leads ONLY. Garrick reviewed but NOT verified chief or paid bounty. Kerran at guard station in temporary watch, formal custody unresolved; Maela resting; player at Durgan forge. T284–T292: Durgan reinforced Wolf King armor (DEF24; paid45 Souls) and took spare greatsword balance work paid18. V and Maela redeployed, followed man with curved pale metal near LEFT SHOULDER to newly observed upper north cargo stop bearing three strokes. Heard two metal clanks and one response, saw man meet gray shirt spearman. Gray guard killed T292 while physically grappled, corpse unlooted, no Souls. Cloaked target alerted, armed, HP/leader identity UNKNOWN. Western leader bounty ACTIVE UNPAID. T293–T302: maela+V killed cloaked signalman at north transfer post (T297) and looted two corpses plus station once (T298), first Souls +24 accepted; T299 correction +20 char EXP for prior T292/T297 Normal kills and staged bulky loot at north transfer. Following upper road discovered marked north timber/stone gate with at least 2 voices. T301 outer Lv6 normal guard wounded by V sword+Maela arrow; T302 Maela arrow then legal 5m Huyết Nguyệt Trảm killed outer guard outside gate, +10 charEXP to360. Inside guard closed and barred gate, sounded alarm; no proven chief/quest bounty. T303 first loot outer T302 Lv6 Normal guard +14 Souls to85, four copper to38, physical short sword (later broken), 3-stroke badge and usable leather belt. T304–T306 instrument/real lower-station paperwork produced suspicious partial communication and gave exactly ONE unsigned slip into defenders' custody, not admission. T307–T309 gate closed/reinforced after short-sword chock broke, V main sword recovered. T310 structural inspection discovered weaker right post foot, T311 physical pry split wood, T312 ONE controlled ordinary Huyết Nha+3 blow deepened splintering/shifted lower frame, but inner bracing kept the gate BARRED and NOT passable; counter pole jab missed. Enemy alert and chief unknown. T313–345: see events/0313-0345.md. T346–355: escort killed T349, loot T350–351, signs and notes lead from Mốc Đá Đen toward Lò Than Cũ; two guards sighted, Hòm III not seen, chief not verified, no bounty payout.",
-      "next_step": "T356: V and Maela concealed south of Lò Than Cũ yard; scout or user-directed action; no automatic combat or loot.",
+      "progress": "T245–T264: tarp-and-crates site located on northern rocks at Dốc Đá Xám. Three Lv6 NORMAL humans killed (cloaked lookout T250, axe guard T254, grey-cloak knife fighter T261) and all three unique corpses first looted by T262 (14 Souls each). Old wooden hunting crossbow and route sketch with three marks recovered, but none yet verified as bounty leader/robber identity proof. T257 found low metal-noise warning cord; grey-coat triggered T260, alert recipients UNKNOWN. T263 V loaded one steel bolt into Liên Nỏ. T264 V/M withdrew carefully to west boulder; unknown northern figure may have heard pebble; no active target confirmed. T265: a NEW Lv7 Normal human longbow wielder revealed briefly on northern upper path; Maela shot him for16 actual HP (85→69), he fired one return arrow that hit rock, then withdrew behind cover. Identity/faction/bandit-chief status still UNKNOWN. Player's preloaded Liên Nỏ steel1 unspent, no boss proof. T266: upper Lv7 longbowman sidestepped to lower step of same northern upper path and briefly showed torso; Maela fired one ordinary arrow but it hit adjacent rock, enemy HP remains69. He fired a counter-arrow into western boulder, no injuries, and ducked behind stone. V kept his crossbow loaded one steel bolt because his projectile line remained obstructed. No leader/faction proof. T267: archer shifted along existing north ledge to northwest tarp opening; V got one clear crossbow bolt shot before foe re-concealed. Ordinary bolt preDEF29−DEF10=19, Lv7 archer HP69→50; V's crossbow now unloaded, steel reserve2. Maela did not fire due obstructed individual lane. Enemy leader affiliation unverified. T268: V stowed unloaded Liên Nỏ, drew Huyết Nha+3 and took legal west-rock sword guard; northern Lv7 bowman HP50 visibly moved under cover uphill along existing rock path, exact current location unknown. Maela held nocked arrow without shot, all resources unchanged. No chief proof. T269: V and Maela advanced with cover along north tip of western boulder without crossing open gravel. Upper Lv7 longbowman HP50 retreated up the existing northern path, still unverified identity/faction/chief. No injuries or shots. T270 V exposed himself crossing first patch of loose gravel toward NW outside corner of first crate, archer from existing elevated north bend shot raw30-DEF22=8 actual, V145→137. Maela one valid oblique shot raw27-DEF10=17 actual, enemy archer HP50→33 and retreated into rock cover. No Huyết Ảnh Bộ, no full reaching ascending path, no leader identity. T271 V moved under partial cover from first crate toward north edge of gap before second crate; Maela nocked an arrow without firing. Lv7 archer HP33 moved farther up northern rocks, no clean shot; no leader/faction proof. T272: V reaches existing northern ascent FOOT from gap between first two crates. Lv7 archer HP33 released one bow arrow from higher bend; player ducked behind existing rock, arrow hit stone, no HP loss. Maela held already-nocked bow due blocked lane. No melee, dash, parry, loot, or verified leader proof. T273: V chased north along existing switchback, closed to visible ~3m solid landing after real uphill approach, spent15 STA on Huyết Ảnh Bộ (24→9), landed ONE normal Huyết Nha slash raw34-DEF10=24 on Lv7 archer HP33→9. Hấp Huyết heals2 player137→139; archer dropped longbow, kneeled pleading for mercy at swordpoint, alive and no boss identity proof. T274–T283: Lv7 archer Kerran kept alive (9/85), bound and first-aided; claims Ba Vạch connection unverified. Two documents with similar three-stroke marks, old wagoner and Kerran statements about curved metal left shoulder/two metal clanks, higher north stone route are leads ONLY. Garrick reviewed but NOT verified chief or paid bounty. Kerran at guard station in temporary watch, formal custody unresolved; Maela resting; player at Durgan forge. T284–T292: Durgan reinforced Wolf King armor (DEF24; paid45 Souls) and took spare greatsword balance work paid18. V and Maela redeployed, followed man with curved pale metal near LEFT SHOULDER to newly observed upper north cargo stop bearing three strokes. Heard two metal clanks and one response, saw man meet gray shirt spearman. Gray guard killed T292 while physically grappled, corpse unlooted, no Souls. Cloaked target alerted, armed, HP/leader identity UNKNOWN. Western leader bounty ACTIVE UNPAID. T293–T302: maela+V killed cloaked signalman at north transfer post (T297) and looted two corpses plus station once (T298), first Souls +24 accepted; T299 correction +20 char EXP for prior T292/T297 Normal kills and staged bulky loot at north transfer. Following upper road discovered marked north timber/stone gate with at least 2 voices. T301 outer Lv6 normal guard wounded by V sword+Maela arrow; T302 Maela arrow then legal 5m Huyết Nguyệt Trảm killed outer guard outside gate, +10 charEXP to360. Inside guard closed and barred gate, sounded alarm; no proven chief/quest bounty. T303 first loot outer T302 Lv6 Normal guard +14 Souls to85, four copper to38, physical short sword (later broken), 3-stroke badge and usable leather belt. T304–T306 instrument/real lower-station paperwork produced suspicious partial communication and gave exactly ONE unsigned slip into defenders' custody, not admission. T307–T309 gate closed/reinforced after short-sword chock broke, V main sword recovered. T310 structural inspection discovered weaker right post foot, T311 physical pry split wood, T312 ONE controlled ordinary Huyết Nha+3 blow deepened splintering/shifted lower frame, but inner bracing kept the gate BARRED and NOT passable; counter pole jab missed. Enemy alert and chief unknown. T313–345: see events/0313-0345.md. T346–355: escort killed T349, loot T350–351, signs and notes lead from Mốc Đá Đen toward Lò Than Cũ; two guards sighted, Hòm III not seen, chief not verified, no bounty payout. T356–375: Lo Than Cu A killed and first looted, Varek and Rovan surrendered and bound. Varek testimony plus ledger and half seal are leads to Nội Đường/Chủ Ấn/Giếng Cạn. No verified chief identity, cargo contents or bounty completion.",
+      "next_step": "T376: inspect warehouse, recover, question captives, or other player-directed action. No automatic opening of Hòm III or reward.",
       "notional_target_reputation": "Crossbowman rumored among bandits, unverified",
-      "last_evidence_turn": 355,
+      "last_evidence_turn": 375,
       "intelligence_T163": {
         "source": "events/0163.md",
         "verified_patrol": [
@@ -2297,6 +2582,22 @@
         "TH": 0,
         "encounter_bonus": 0,
         "precommit_note": "Combat stats disclosed T345, not precommitted"
+      },
+      "enemy:lo-than-cu-guard-A-T355": {
+        "claim_id": "claim:T374:lo-than-cu-guard-A:v1.3",
+        "source": "events/0356-0375.md",
+        "loot_turn": 374,
+        "kill_turn": 364,
+        "player_level_at_kill": 6,
+        "souls": 16,
+        "L_reward": 7,
+        "rank": "normal",
+        "rank_multiplier": 1,
+        "D": 1,
+        "claimed": true,
+        "TH": 0,
+        "encounter_bonus": 0,
+        "precommit_note": "Stats established T357; no hidden template or bonus precommit claimed"
       }
     },
     "C_status": "DEAD_T199_FIRST_SOUL_CLAIM_COMPLETE_T200_NO_DUPLICATE",
@@ -2423,17 +2724,17 @@
     }
   },
   "checkpoint": {
-    "id": "HN-T355-IN-CHAT-CHECKPOINT",
-    "last_completed_turn": 355,
-    "previous_verified_commit": "c74f77fe83fd490b85d8739be39056e0419331bb",
-    "previous_verified_turn": 345,
+    "id": "HN-T375-IN-CHAT-CHECKPOINT",
+    "last_completed_turn": 375,
+    "previous_verified_commit": "5b1e255bfd2ca0b95c3dc4c7199bc33efcebba24",
+    "previous_verified_turn": 355,
     "source_events": [
-      "events/0313-0345.md",
-      "events/0346-0355.md"
+      "events/0346-0355.md",
+      "events/0356-0375.md"
     ],
     "status": "CHECKPOINT_CREATED_FROM_NARRATED_TURNS",
     "gameplay_retcon": false,
-    "method": "Fast Mode scheduled 10-turn save; accepted in-chat adjudication, no invented RNG"
+    "method": "20-turn Fast Mode per owner instruction T363; accepted in-chat adjudications, no invented RNG"
   },
   "scene_state_T345": {
     "last_completed_turn": 345,
@@ -2522,5 +2823,79 @@
     "maela": "Concealed with V, bow support; no confirmed clean shot yet",
     "quest": "GARRICK_CHIEF_ACTIVE_UNPAID",
     "T356_NOT_PLAYED": true
+  },
+  "scene_state_T375": {
+    "last_completed_turn": 375,
+    "next_turn": 376,
+    "location": "Lò Than Cũ, courtyard south of wooden warehouse. Vô Danh near looted shield guard corpse, reading ledger; Maela guarding bound Varek and Rovan. No active visible hostile. Warehouse interior not inspected; Hòm III reported but not seen.",
+    "map_id": "lo-than-cu-approach",
+    "resources": {
+      "HP": 43,
+      "STA": 20,
+      "BLOOD": 21,
+      "TuHuyet": 0,
+      "Souls": 143,
+      "EXP": 0,
+      "EXP_next": 500,
+      "level": 7,
+      "unallocated_points": 3,
+      "DEF": 24,
+      "copper_coins": 72
+    },
+    "silver_coin_delta_since_T345": 3,
+    "corpse": {
+      "id": "enemy:lo-than-cu-guard-A-T355",
+      "label": "A",
+      "level": 7,
+      "rank": "NORMAL",
+      "HP_current": 0,
+      "HP_max": 110,
+      "ATK": "26–34",
+      "DEF": 17,
+      "status": "DEAD_T364_LOOTED_T374",
+      "x": 58.2,
+      "y": 68.4
+    },
+    "captives": [
+      {
+        "id": "enemy:lo-than-cu-guard-B-T355",
+        "label": "B",
+        "name": "Rovan",
+        "level": 6,
+        "rank": "NORMAL",
+        "HP_current": 34,
+        "HP_max": 92,
+        "ATK": "24–30",
+        "DEF": 12,
+        "status": "SURRENDERED_T371_BOUND_DISARMED_SEARCHED_T373",
+        "x": 53.2,
+        "y": 61.9
+      },
+      {
+        "id": "enemy:lo-than-cu-greatsword-C-T360",
+        "label": "C",
+        "name": "Varek",
+        "level": 8,
+        "rank": "ELITE",
+        "HP_current": 2,
+        "HP_max": 140,
+        "ATK": "30–38",
+        "DEF": 18,
+        "status": "SURRENDERED_T369_BOUND_DISARMED_SEARCHED_T370",
+        "x": 74.7,
+        "y": 75.8
+      }
+    ],
+    "maela": "Guarding captives; eight arrows fired in current encounter, remaining stock UNKNOWN",
+    "HuyetTramNhiLien_CD": 0,
+    "quest": "GARRICK_CHIEF_ACTIVE_UNPAID",
+    "T376_NOT_PLAYED": true
+  },
+  "fast_mode": {
+    "checkpoint_every_completed_turns": 20,
+    "effective_from_owner_instruction_turn": 363,
+    "early_flush": "Explicit save or session handoff/imminent context loss; no automatic early flush for routine combat or ordinary stat changes",
+    "last_saved_turn": 375,
+    "next_periodic_save_turn": 395
   }
 }

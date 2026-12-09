@@ -182,3 +182,11 @@ User-approved objective: realistic self-arising incidents and good/bad fortune w
 ## Tactical Orders & Autonomous Resolution V1.0 — owner-approved, T346+
 
 Binding source: canon/tactical-orders-v1.md. For compound/freeform player instructions, interpret PLAYER INTENT not completed storyline. Check known target vs last seen, real passable route and time, line-of-fire, player STA/cooldowns and Maela readiness; let allies and enemies take plausible independent actions within perception and physical limits. Legal pursuit or clean LOS never guarantees catching, shooting or hitting. Interleave conditional substeps with enemy movement/reactions; do not freeze enemies or invent punitive counterplay. Narrate partial or failed results faithfully and account for actual resources. This behavior refinement does not change numeric mechanics, apply an automatic event roll, advance T346 or trigger external tool calls per normal turn.
+
+
+## Owner amendment T363 — Fast Mode (effective immediately)
+Periodic GitHub checkpoint is **20 completed unsaved turns since the most recent verified GitHub save**, replacing prior operational 10-turn cadence, including sliding-window delta retention. Ordinary combat, skill use and stat changes do not trigger individual commits. Save earlier only on explicit user request or session handoff/imminent context loss to avoid losing progress. For this interactive game, this owner amendment overrides conflicting older cadence statements and the legacy optional story/engine.py helper; no automatic runtime hook is installed. First checkpoint under this rule T375; next periodic T395. Reset counter only after successful commit and readback. Preserve historical references to actual past checkpoints. No gameplay turn is advanced by this amendment.
+
+
+## Character level ruling at T372 (GM-disclosed)
+At Lv6 EXP400/400, user requested level-up at T372: consume400 EXP, Lv7, 3 unallocated attribute points, EXP0/500. Historical T63/T95 allocation precedent supports a three-point grant but does not establish a universal formula. 500 is an explicit new GM threshold for Lv7→8, not a recovered historical rule; subject to owner correction. No automatic stat allocation, max-resource changes or refill. This is distinct from skill mastery.

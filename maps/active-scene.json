@@ -1,67 +1,91 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 355,
-  "next_turn": 356,
+  "last_completed_turn": 375,
+  "next_turn": 376,
   "map_id": "lo-than-cu-approach",
-  "status_source": "events/0346-0355.md",
+  "status_source": "events/0356-0375.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
         "category": "player",
         "label": "V",
-        "x": 44.4,
-        "y": 82.9,
+        "x": 64.1,
+        "y": 71.9,
         "facing": "N",
-        "status": "CONCEALED_HP117_STA96"
+        "status": "HP43_STA20_LEDGER_READ_NEAR_LOOTED_CORPSE"
       },
       {
         "id": "maela",
         "category": "ally",
         "label": "M",
-        "x": 35.9,
-        "y": 89,
-        "facing": "N",
-        "status": "CONCEALED_BOW_SUPPORT"
+        "x": 59.1,
+        "y": 80.6,
+        "facing": "NE",
+        "status": "GUARDING_CAPTIVES"
+      },
+      {
+        "id": "enemy:lo-than-cu-guard-B-T355",
+        "label": "B",
+        "name": "Rovan",
+        "level": 6,
+        "rank": "NORMAL",
+        "HP_current": 34,
+        "HP_max": 92,
+        "ATK": "24–30",
+        "DEF": 12,
+        "status": "SURRENDERED_T371_BOUND_DISARMED_SEARCHED_T373",
+        "x": 53.2,
+        "y": 61.9,
+        "category": "captive",
+        "facing": "S"
+      },
+      {
+        "id": "enemy:lo-than-cu-greatsword-C-T360",
+        "label": "C",
+        "name": "Varek",
+        "level": 8,
+        "rank": "ELITE",
+        "HP_current": 2,
+        "HP_max": 140,
+        "ATK": "30–38",
+        "DEF": 18,
+        "status": "SURRENDERED_T369_BOUND_DISARMED_SEARCHED_T370",
+        "x": 74.7,
+        "y": 75.8,
+        "category": "captive",
+        "facing": "S"
+      }
+    ],
+    "visible_hostiles": [],
+    "last_seen_hostiles": [],
+    "corpses": [
+      {
+        "id": "enemy:lo-than-cu-guard-A-T355",
+        "label": "A",
+        "level": 7,
+        "rank": "NORMAL",
+        "HP_current": 0,
+        "HP_max": 110,
+        "ATK": "26–34",
+        "DEF": 17,
+        "status": "DEAD_T364_LOOTED_T374",
+        "x": 58.2,
+        "y": 68.4
       }
     ],
     "movement": [
       {
         "actor": "vo-danh",
-        "turn": 355,
-        "description": "Took three objects from stone recess; followed NE wheel tracks with Maela for about 30 minutes to concealed approach"
-      }
-    ],
-    "visible_hostiles": [
-      {
-        "id": "enemy:lo-than-cu-guard-A-T355",
-        "label": "A",
-        "x": 77.9,
-        "y": 54.5,
-        "position": "warehouse door",
-        "HP_current": null,
-        "HP_max": null,
-        "level": null,
-        "DEF": null,
-        "ATK": null,
-        "currently_visible": true
+        "turn": 374,
+        "description": "Moved to A corpse to loot; read ledger nearby T375"
       },
       {
-        "id": "enemy:lo-than-cu-guard-B-T355",
-        "label": "B",
-        "x": 56.2,
-        "y": 49.4,
-        "position": "near cart patrolling",
-        "HP_current": null,
-        "HP_max": null,
-        "level": null,
-        "DEF": null,
-        "ATK": null,
-        "currently_visible": true
+        "actor": "rovan",
+        "turn": 371,
+        "description": "Came from behind kiln to open ground, surrendered; bound T373"
       }
     ],
-    "last_seen_hostiles": [],
-    "corpses": [],
     "observed_static_objects": [
       {
         "id": "old-kiln",
@@ -69,7 +93,7 @@
       },
       {
         "id": "wooden-warehouse",
-        "name": "Wooden warehouse, door closed"
+        "name": "Wooden warehouse, door ajar, interior uninspected"
       },
       {
         "id": "cart",
@@ -77,18 +101,30 @@
       },
       {
         "id": "south-brush",
-        "name": "Brush concealment at south approach"
+        "name": "Brush concealment"
+      },
+      {
+        "id": "guard-A-bundle",
+        "name": "A material loot bundled by corpse T374"
+      },
+      {
+        "id": "varek-greatsword",
+        "name": "Disarmed greatsword on ground, not collected"
+      },
+      {
+        "id": "rovan-short-sword",
+        "name": "Disarmed short sword on ground, not collected"
       }
     ],
     "notes": [
-      "No established measured ranges; map tokens relative only.",
-      "Hòm III and commander not observed; do not assume warehouse occupancy or faction identity.",
-      "Rear escort corpse off-map, loot claimed once T350/351."
+      "Hòm III only reported, not plotted as physically observed. No unseen occupants confirmed.",
+      "Captured Rovan and Varek alive, no Souls/EXP capture award. Corpse A looted once.",
+      "Relative coordinates schematic, not metric."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": true,
-  "current_player_location": "Lò Than Cũ — approach northeast of Mốc Đá Đen. Vô Danh and Maela concealed behind brush south of the yard; two armed guards observed, one at closed warehouse door, one patrolling by cart. Hòm III not seen; exact guard stats, distances, cargo and other occupants unknown.",
+  "current_player_location": "Lò Than Cũ, courtyard south of wooden warehouse. Vô Danh near looted shield guard corpse, reading ledger; Maela guarding bound Varek and Rovan. No active visible hostile. Warehouse interior not inspected; Hòm III reported but not seen.",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,
@@ -172,6 +208,88 @@
       "Maela's T345 arrow penetrated exposed upper left escort body, then escort retreated behind solid rock; bow lane NOW BLOCKED.",
       "T344 stash remains off present viewport and not inventory/teleport. Older T298 north-transfer stash is separate.",
       "S342+ shieldman and spearman corpses looted first/once T343; no additional souls."
+    ]
+  },
+  "archived_current_T355": {
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "category": "player",
+        "label": "V",
+        "x": 44.4,
+        "y": 82.9,
+        "facing": "N",
+        "status": "CONCEALED_HP117_STA96"
+      },
+      {
+        "id": "maela",
+        "category": "ally",
+        "label": "M",
+        "x": 35.9,
+        "y": 89,
+        "facing": "N",
+        "status": "CONCEALED_BOW_SUPPORT"
+      }
+    ],
+    "movement": [
+      {
+        "actor": "vo-danh",
+        "turn": 355,
+        "description": "Took three objects from stone recess; followed NE wheel tracks with Maela for about 30 minutes to concealed approach"
+      }
+    ],
+    "visible_hostiles": [
+      {
+        "id": "enemy:lo-than-cu-guard-A-T355",
+        "label": "A",
+        "x": 77.9,
+        "y": 54.5,
+        "position": "warehouse door",
+        "HP_current": null,
+        "HP_max": null,
+        "level": null,
+        "DEF": null,
+        "ATK": null,
+        "currently_visible": true
+      },
+      {
+        "id": "enemy:lo-than-cu-guard-B-T355",
+        "label": "B",
+        "x": 56.2,
+        "y": 49.4,
+        "position": "near cart patrolling",
+        "HP_current": null,
+        "HP_max": null,
+        "level": null,
+        "DEF": null,
+        "ATK": null,
+        "currently_visible": true
+      }
+    ],
+    "last_seen_hostiles": [],
+    "corpses": [],
+    "observed_static_objects": [
+      {
+        "id": "old-kiln",
+        "name": "Old stone kiln"
+      },
+      {
+        "id": "wooden-warehouse",
+        "name": "Wooden warehouse, door closed"
+      },
+      {
+        "id": "cart",
+        "name": "Cart beside warehouse"
+      },
+      {
+        "id": "south-brush",
+        "name": "Brush concealment at south approach"
+      }
+    ],
+    "notes": [
+      "No established measured ranges; map tokens relative only.",
+      "Hòm III and commander not observed; do not assume warehouse occupancy or faction identity.",
+      "Rear escort corpse off-map, loot claimed once T350/351."
     ]
   }
 }

@@ -1,9 +1,9 @@
 # HẮC NHẬT — KỶ NGUYÊN TÀN THẦN
 
-**CURRENT CANON: SAVED T345; next T346 NOT PLAYED.** Prior T204/T153 passages below are HISTORICAL and must not be used as current-state facts. This PUBLIC repo contains only fictional RPG lore/context, released with the owner's explicit approval 2026-10-19.
+**CURRENT CANON: SAVED T375; next T376 NOT PLAYED.** Prior T204/T153 passages below are HISTORICAL and must not be used as current-state facts. This PUBLIC repo contains only fictional RPG lore/context, released with the owner's explicit approval 2026-10-19.
 
 ## Read first (<60 seconds)
-1. [FAST START — T345](state/quick-start.md)
+1. [FAST START — T375](state/quick-start.md)
 2. [Exact current state](state/current.json)
 3. [NPC canon](canon/npc/) and [world places](canon/world/places.md)
 4. [Relevant historical event ledger](events/)
@@ -61,3 +61,6 @@ Owner requested to **apply without overengineering**. [V1.3 game rules](canon/pr
 ## T195–204 Bãi Sắt Rỉ, post-combat and ruined shed checkpoint (CURRENT)
 
 T195 prepares Liên Nỏ, T196 fires ONE steel bolt for18HP into C (3 steel bolts remaining), T197 switches back to Huyết Nha and takes10HP damage, T198 Nhị Liên costs12HP+25STA, deals37+24HP to C, restores5HP by Hấp Huyết and takes7HP counter, T199 ordinary sword slash kills C with 21 actual HP damage, restores2HP, gains7BLOOD and10 character EXP. T200 legally extracts C's third intact matching fang pair AND receives first-loot12 souls (one unique claim; no bonus/TH). Quest **3/3 trophy proof physically held, STILL ACTIVE AND UNPAID** (+20souls/+30EXP only after clerk validation). T201 inspects NE shed from outside, T202 enters, T203 examines worn floor ring and distorted chain, T204 slides obstructing board, revealing low shallow wall recess with snapped dry leather tether, older horizontal scratches and low vent with weak airflow. No enemy, loot, chamber or trap confirmed in the observed recess. **CURRENT** Vô Danh Lv6 HP68/170 STA28/110 BLOOD28/50 TH0/20 souls41 EXP215/400, three steel bolts, 1 Nanh Cốt Tiễn and two heal potions; aim mastery2/90, Nhị Liên mastery2/135, no level up. Position inside NE ruined shed next to moved plank, **facing east-northeast** toward recess; **movement NW→NE** inside shed. Tactical maps must label character facing and travel directions. [T204 quick-start](state/quick-start.md), [numeric checkpoint](state/current.json), [per-turn event logs](events/0204.md). Next **T205**, user action required. The sections above concerning earlier checkpoints are preserved history, not current turn.
+
+## Latest owner cadence
+T363 owner amendment: 20 completed turns per periodic verified save; explicit save/session handoff/context-loss exception. T375 current; T395 next periodic. See state/quick-start.md. Earlier README snapshots are historical.

@@ -1279,8 +1279,8 @@
       "id": "lo-than-cu-approach",
       "name": "Lò Than Cũ — khu tiếp cận phía nam",
       "extent": "LOCAL_TACTICAL_RELATIVE_NOT_MEASURED",
-      "revision": 1,
-      "grounded_through_turn": 355,
+      "revision": 2,
+      "grounded_through_turn": 375,
       "objects": [
         {
           "id": "approach",
@@ -1334,7 +1334,7 @@
           "label": "Cửa kho đóng",
           "x": 78.1,
           "y": 47,
-          "status": "closed"
+          "status": "ajar_since_T359_360"
         },
         {
           "id": "cart",
@@ -1351,6 +1351,30 @@
           "x": 45.6,
           "y": 77.4,
           "status": "concealment"
+        },
+        {
+          "id": "guard-A-bundle",
+          "type": "point",
+          "label": "Bó loot A tại sân",
+          "x": 58.2,
+          "y": 68.4,
+          "status": "bundled_T374_not_carried"
+        },
+        {
+          "id": "varek-greatsword",
+          "type": "point",
+          "label": "Trọng kiếm Varek",
+          "x": 88,
+          "y": 80,
+          "status": "dropped_T369_not_collected"
+        },
+        {
+          "id": "rovan-short-sword",
+          "type": "point",
+          "label": "Kiếm Rovan",
+          "x": 39,
+          "y": 47,
+          "status": "dropped_T371_not_collected"
         }
       ],
       "links": [
@@ -1360,10 +1384,10 @@
         }
       ],
       "unknowns": [
-        "Cargo",
-        "Guard stats",
-        "Other occupants",
-        "Exact ranges"
+        "Warehouse occupants and cargo actual presence/content",
+        "Giếng Cạn precise location",
+        "Messenger identity/timing",
+        "Chief identity"
       ]
     }
   ],

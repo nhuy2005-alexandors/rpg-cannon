@@ -44,3 +44,11 @@ Public seed and version in `state/current.json` must exist BEFORE first RNG-enab
 At a game turn, adjudicate real action, call the pure helper when relevant, show concise `HP/STA/BLOOD/TH/Souls/EXP; enemy HP; skill EXP Δ; source claim/roll if relevant`. Keep compact top-down battle SVG and practical prose. Continue GitHub checkpoint at10 turns since verified last base or earlier on major/irreversible durable event. No Notion sync for ordinary combat. Use `python -m unittest discover -s verification -p 'test_*.py'` when modifying code; do not claim tests passed without actually running them. Treat legacy `verification/check_state.py` as a historical T153 fixture, not a current-state validator.
 
 **Non-retcon T194 facts:** current Vô Danh Lv6 EXP205/400 HP90/170 STA53/110 BLOOD21/50 TH0/20 souls29, 2/3 fang pairs; hyenas A/B killed and claimed; C alive100/100, alert~12m; next T195 not played. Nothing is automatically looted, no extra EXP/quest payout, and V1.3 does not retroactively re-roll past actions.
+
+
+## Owner amendment T363 — Fast Mode (effective immediately)
+Periodic GitHub checkpoint is **20 completed unsaved turns since the most recent verified GitHub save**, replacing prior operational 10-turn cadence, including sliding-window delta retention. Ordinary combat, skill use and stat changes do not trigger individual commits. Save earlier only on explicit user request or session handoff/imminent context loss to avoid losing progress. For this interactive game, this owner amendment overrides conflicting older cadence statements and the legacy optional story/engine.py helper; no automatic runtime hook is installed. First checkpoint under this rule T375; next periodic T395. Reset counter only after successful commit and readback. Preserve historical references to actual past checkpoints. No gameplay turn is advanced by this amendment.
+
+
+## Character level ruling at T372 (GM-disclosed)
+At Lv6 EXP400/400, user requested level-up at T372: consume400 EXP, Lv7, 3 unallocated attribute points, EXP0/500. Historical T63/T95 allocation precedent supports a three-point grant but does not establish a universal formula. 500 is an explicit new GM threshold for Lv7→8, not a recovered historical rule; subject to owner correction. No automatic stat allocation, max-resource changes or refill. This is distinct from skill mastery.
