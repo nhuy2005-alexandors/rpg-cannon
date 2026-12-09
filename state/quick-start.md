@@ -1,19 +1,16 @@
-# HẮC NHẬT — FAST START (SAVED T345, NEXT T346)
+# HẮC NHẬT — FAST START (SAVED T355, NEXT T356)
 
-**Live canonical:** `state/current.json` (hot active authority); historical cold data at `state/archive/T345-state-cold.json`. Last player action T345. Technical maintenance does NOT play T346, heal, award, move enemies, auto-loot or reset cooldowns. Read this file first; do NOT fetch older history unless current scene needs it.
+Live authority: state/current.json; prior cold archives remain pinned at T345 (compaction restore accepts older pinned archive). Event delta: events/0346-0355.md. No technical turn advance.
 
 ## Player / party
-- **Vô Danh**, Huyết Kiếm Sĩ **Lv6**, EXP **380/400**, HP **117/170**, STA **41/110**, BLOOD **46/50**, Tử Huyết **0/20**, DEF **24**, Souls **113**, physical copper **48**. Huyết Nha +3 wielded, not damaged; Liên Nỏ Hắc Nha still unloaded, 2 steel bolts and 1 special bolt per current inventory. Lv7 has NOT been attained.
-- **Maela** follows roughly 5m behind holding bow and covering flanks. One clean arrow T345 hit escort; total personal ammo reserve UNKNOWN. T341 arrow recovered and returned T343; T321 shoulder arrow not confirmed retrieved. She stood on watch through V's 2h T336/T337 rest (do not auto-rest Maela).
-- Skill mastery after audited T345: Huyết Nguyệt Trảm **8/60**, Gạt Kiếm **10/90**, Huyết Ảnh Bộ **8/60**, Hấp Huyết **32/60**. Only deterministic base Skill EXP credited; extra RNG +5 still PENDING_UNROLLED, never invent draw/bonus or skill upgrades.
+- Vô Danh Huyết Kiếm Sĩ Lv6, EXP390/400, HP117/170, STA96/110, BLOOD45/50, TH0/20, DEF24 STR20 effective, Souls127, copper52, +1 silver T355 (prior total unspecified).
+- Huyết Nha +3 ATK28–36, ordinary eligible hit +7 BLOOD; Hấp Huyết floor(10% actual HP lost), minimum1 cap5 per turn, no projectile proc. Liên Nỏ unloaded steel2 special1; Huyết Dược Quân Dụng1 (+30 HP). Trọng Kiếm VII still at Durgan, not carried. T351 short sword/damaged armor bundle carried.
+- Mastery: Hấp Huyết36/60, Nguyệt Trảm10/60, Ảnh Bộ10/60, Gạt Kiếm10/90; no verified +5 rolls. Maela voluntary ally, bow; total arrows unknown, T345 arrow broken T350, no further shots. Guarded 4h during rest; no auto-rest.
 
-## Active scene / threats
-- Dốc Đá Xám — north Ba Vạch transport route, second real stone S-bend. V crouched near right stone wall; Maela behind around 5m. **Rear escort Lv6 Normal HP 73/92**, DEF13 ATK24–30 LAST SEEN retreating behind boulder, not in present clear sight or shooting lane. Enemy stats disclosed at T345, no valid earlier precommit. Two carriers with Ba Vạch marked chest moved north beyond LOS. Commander Lv8 Elite last verified HP140/140 DEF17 ATK30–38, current location/HP unknown; identity as true bandit leader NOT proven.
-- **Garrick's 65 Souls +100 EXP leader bounty ACTIVE and UNPAID.** Cargo contents/destination unknown. No attacker teleports through rocks, no free Maela shots through player or cover. Enemies continue autonomous motion on time-consuming actions.
-- T343 first-looted two distinct slain Lv6 guards (+14 Souls each), T344 hid the **two bulky equipment bundles** in discreet marked dry crevice at first northern bend south of present scene. Stash at T298 northern transfer station is a SEPARATE older stash, still physically staged. Do not duplicate souls or auto-carry stored items.
-- Map: `maps/atlas-v1.json` ID `doc-da-xam-ba-vach-escort-second-bend`; active tokens `maps/active-scene.json`; SVG `maps/tactical/ba-vach-upper-escort-T345.svg`. Coordinates are schematic, no invented actual distances. Static terrain remains unchanged.
+## Active scene
+- Lò Than Cũ northeast of Mốc Đá Đen; V/M concealed south of yard. Old stone kiln, closed wooden warehouse, cart. Two visible armed guards A door, B cart patrol; level/HP/ATK/DEF unknown, not precommitted. Cargo Hòm III not seen, other occupants unknown. Schematic map atlas id lo-than-cu-approach, maps/active-scene.json, maps/tactical/lo-than-cu-T355.svg; not measured range.
+- Escort Lv6 killed T349, first Souls +14 T350, equipment/coins/badge/note taken T351. Marker note “Hòm III — Đã qua. Trạm tiếp nhận: Lò Than Cũ.” collected T355 with black cloth and one silver coin; cover replaced. Garrick 65 Souls+100 EXP bounty active unpaid, chief unknown; commander Lv8 Elite last known140/140 T332, actual position/HP unknown. T344 and T298 stashes separate and not carried.
 
-## GM contracts / recovery
-- Harsh but Fair; one user-directed turn only; real terrain, LOS, enemies react, HP/STA/BLOOD/TH/EXP/Souls and raw/DEF/actual damage recorded. Huyết Nha ordinary living-blood-bearing melee hit +7 BLOOD, qualifying Hấp Huyết floor(10% actual enemy HP lost), min1, cap5 per turn; neither on undead/wood/nonlanding. Skill hits do not get ordinary +7 BLOOD. Check `canon/rules.md` and `canon/progression-rules-v1.3.md` for exact costs, cooldowns and rank effects.
-- **FAST MODE:** normal T346 uses current in-chat state, ZERO routine GitHub/Notion/Canva calls. Save after 10 further completed unsaved turns OR consequential irreversible event/explicit save/session switch, read back commit. Notion only when changed NPC/relationship/quest evidence. Never claim an unattended autosync.
-- For historical NPC, proof or disputed inventory/cooldown: targeted lookup via archive + relevant event rather than loading whole story. To rehydrate full T345 state/scene use `state/compaction.py` restore functions with linked cold archives; missing/mismatched archive means restoration BLOCKED, not permission to guess. Legacy quick-start snapshots live ONLY at `state/archive/T345-quick-start-legacy.md` and are NOT live authority.
+## GM contracts
+- Harsh but Fair, one player-directed turn, independent NPCs, terrain/LOS/action economy. Track raw/DEF/actual damage and exact resource deltas. No fabricated RNG. See canon/rules.md and canon/progression-rules-v1.3.md.
+- Fast Mode: no routine external calls during normal gameplay; save every 10 unsaved completed turns or consequential irreversible event/explicit save/session switch; read back commit. Notion only on consequential entity/relationship/quest evidence; do not claim unattended autosync.

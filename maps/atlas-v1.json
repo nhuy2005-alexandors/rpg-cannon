@@ -1191,6 +1191,180 @@
         "Total number of skeletons in area UNKNOWN; two confirmed dead/looted, third alive at T237",
         "Whether third undead's remains contain a quest-acceptable core UNKNOWN"
       ]
+    },
+    {
+      "id": "moc-da-den",
+      "name": "Mốc Đá Đen — ngã rẽ",
+      "extent": "local relative schematic",
+      "revision": 1,
+      "grounded_through_turn": 355,
+      "objects": [
+        {
+          "id": "black-stone",
+          "type": "landmark",
+          "label": "Mốc Đá Đen",
+          "x": 50,
+          "y": 37,
+          "status": "observed; recess emptied T355, cover replaced"
+        },
+        {
+          "id": "south-route",
+          "type": "path",
+          "label": "Về chốt Ba Vạch",
+          "points": [
+            [
+              50,
+              100
+            ],
+            [
+              49,
+              70
+            ],
+            [
+              50,
+              49
+            ]
+          ],
+          "status": "traversed"
+        },
+        {
+          "id": "northwest-road",
+          "type": "path",
+          "label": "Nhánh tây bắc chưa khám phá",
+          "points": [
+            [
+              50,
+              49
+            ],
+            [
+              29,
+              29
+            ],
+            [
+              10,
+              13
+            ]
+          ],
+          "status": "destination unknown"
+        },
+        {
+          "id": "northeast-road",
+          "type": "path",
+          "label": "Dấu xe về Lò Than Cũ",
+          "points": [
+            [
+              50,
+              49
+            ],
+            [
+              70,
+              28
+            ],
+            [
+              90,
+              11
+            ]
+          ],
+          "status": "traversed T355"
+        }
+      ],
+      "links": [
+        {
+          "map_id": "lo-than-cu-approach",
+          "point_id": "northeast-road"
+        }
+      ]
+    },
+    {
+      "id": "lo-than-cu-approach",
+      "name": "Lò Than Cũ — khu tiếp cận phía nam",
+      "extent": "LOCAL_TACTICAL_RELATIVE_NOT_MEASURED",
+      "revision": 1,
+      "grounded_through_turn": 355,
+      "objects": [
+        {
+          "id": "approach",
+          "type": "path",
+          "label": "Đường từ Mốc Đá Đen",
+          "points": [
+            [
+              43,
+              100
+            ],
+            [
+              49,
+              72
+            ],
+            [
+              60,
+              58
+            ],
+            [
+              62,
+              37
+            ],
+            [
+              62,
+              0
+            ]
+          ],
+          "status": "observed"
+        },
+        {
+          "id": "old-kiln",
+          "type": "structure",
+          "label": "Lò nung đá cũ",
+          "x": 25.6,
+          "y": 24.2,
+          "status": "observed"
+        },
+        {
+          "id": "wooden-warehouse",
+          "type": "structure",
+          "label": "Nhà kho gỗ",
+          "x": 81.5,
+          "y": 33.1,
+          "w": 25.9,
+          "h": 30.6,
+          "status": "observed"
+        },
+        {
+          "id": "warehouse-door",
+          "type": "door",
+          "label": "Cửa kho đóng",
+          "x": 78.1,
+          "y": 47,
+          "status": "closed"
+        },
+        {
+          "id": "cart",
+          "type": "cover",
+          "label": "Xe kéo",
+          "x": 54.7,
+          "y": 35.8,
+          "status": "observed"
+        },
+        {
+          "id": "south-brush",
+          "type": "cover",
+          "label": "Bụi cây",
+          "x": 45.6,
+          "y": 77.4,
+          "status": "concealment"
+        }
+      ],
+      "links": [
+        {
+          "map_id": "moc-da-den",
+          "point_id": "approach"
+        }
+      ],
+      "unknowns": [
+        "Cargo",
+        "Guard stats",
+        "Other occupants",
+        "Exact ranges"
+      ]
     }
   ],
   "update_contract": {

@@ -1,10 +1,100 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 345,
-  "next_turn": 346,
-  "map_id": "doc-da-xam-ba-vach-escort-second-bend",
-  "status_source": "events/0313-0345.md",
+  "last_completed_turn": 355,
+  "next_turn": 356,
+  "map_id": "lo-than-cu-approach",
+  "status_source": "events/0346-0355.md",
   "current": {
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "category": "player",
+        "label": "V",
+        "x": 44.4,
+        "y": 82.9,
+        "facing": "N",
+        "status": "CONCEALED_HP117_STA96"
+      },
+      {
+        "id": "maela",
+        "category": "ally",
+        "label": "M",
+        "x": 35.9,
+        "y": 89,
+        "facing": "N",
+        "status": "CONCEALED_BOW_SUPPORT"
+      }
+    ],
+    "movement": [
+      {
+        "actor": "vo-danh",
+        "turn": 355,
+        "description": "Took three objects from stone recess; followed NE wheel tracks with Maela for about 30 minutes to concealed approach"
+      }
+    ],
+    "visible_hostiles": [
+      {
+        "id": "enemy:lo-than-cu-guard-A-T355",
+        "label": "A",
+        "x": 77.9,
+        "y": 54.5,
+        "position": "warehouse door",
+        "HP_current": null,
+        "HP_max": null,
+        "level": null,
+        "DEF": null,
+        "ATK": null,
+        "currently_visible": true
+      },
+      {
+        "id": "enemy:lo-than-cu-guard-B-T355",
+        "label": "B",
+        "x": 56.2,
+        "y": 49.4,
+        "position": "near cart patrolling",
+        "HP_current": null,
+        "HP_max": null,
+        "level": null,
+        "DEF": null,
+        "ATK": null,
+        "currently_visible": true
+      }
+    ],
+    "last_seen_hostiles": [],
+    "corpses": [],
+    "observed_static_objects": [
+      {
+        "id": "old-kiln",
+        "name": "Old stone kiln"
+      },
+      {
+        "id": "wooden-warehouse",
+        "name": "Wooden warehouse, door closed"
+      },
+      {
+        "id": "cart",
+        "name": "Cart beside warehouse"
+      },
+      {
+        "id": "south-brush",
+        "name": "Brush concealment at south approach"
+      }
+    ],
+    "notes": [
+      "No established measured ranges; map tokens relative only.",
+      "Hòm III and commander not observed; do not assume warehouse occupancy or faction identity.",
+      "Rear escort corpse off-map, loot claimed once T350/351."
+    ]
+  },
+  "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
+  "scene_active": true,
+  "current_player_location": "Lò Than Cũ — approach northeast of Mốc Đá Đen. Vô Danh and Maela concealed behind brush south of the yard; two armed guards observed, one at closed warehouse door, one patrolling by cart. Hòm III not seen; exact guard stats, distances, cargo and other occupants unknown.",
+  "_cold_archive": {
+    "schema": "HN-COLD-ARCHIVE-V1",
+    "turn": 345,
+    "path": "maps/archive/T345-scene-cold.json"
+  },
+  "archived_current_T345": {
     "tokens": [
       {
         "id": "vo-danh",
@@ -83,13 +173,5 @@
       "T344 stash remains off present viewport and not inventory/teleport. Older T298 north-transfer stash is separate.",
       "S342+ shieldman and spearman corpses looted first/once T343; no additional souls."
     ]
-  },
-  "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
-  "scene_active": true,
-  "current_player_location": "Dốc Đá Xám · tuyến vận chuyển phía bắc chốt Ba Vạch, tại khúc ngoặt đá thứ hai. Vô Danh nép phía vách phải, Huyết Nha+3 trong tay; Maela theo sau khoảng 5m cầm cung. Hậu vệ Lv6 Normal HP73/92 sau mũi tên T345 rút khuất sau mỏm đá. Hai người khiêng hòm Ba Vạch phía bắc đã khuất tầm; thủ lĩnh thật chưa được xác nhận. Hai bó loot T343 giấu tại Khe Đá Khúc Ngoặt phía nam.",
-  "_cold_archive": {
-    "schema": "HN-COLD-ARCHIVE-V1",
-    "turn": 345,
-    "path": "maps/archive/T345-scene-cold.json"
   }
 }
