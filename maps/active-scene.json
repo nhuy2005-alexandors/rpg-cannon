@@ -1,87 +1,38 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 775,
-  "next_turn": 776,
-  "map_id": "long-dien-II",
-  "status_source": "events/0756-0775.md",
+  "last_completed_turn": 795,
+  "next_turn": 796,
+  "map_id": "u-minh-vuong-lang",
+  "status_source": "events/0776-0795.md",
   "current": {
-    "map_id": "long-dien-II",
-    "location": "Long Điện II — Điện Kế Thừa, southern approach",
-    "status": "NEUTRAL_GUARDIAN_AWAKE_NO_COMBAT",
+    "map_id": "u-minh-vuong-lang",
+    "location": "U Minh — sân luyện",
+    "status": "SAFE_OWNED_TERRITORY",
     "tokens": [
       {
         "id": "vo-danh",
         "label": "V",
         "category": "player",
-        "position": "south approach",
-        "facing": "N"
+        "position": "training yard"
       },
       {
         "id": "tan-vuong",
         "label": "TV",
         "category": "ally",
-        "position": "front of party",
-        "facing": "N"
-      },
-      {
-        "id": "brann",
-        "label": "BR",
-        "category": "ally",
-        "position": "south approach",
-        "facing": "N"
-      },
-      {
-        "id": "maela",
-        "label": "M",
-        "category": "ally",
-        "position": "rear",
-        "facing": "N"
-      },
-      {
-        "id": "npc:long-than-ve-T775",
-        "label": "LTV",
-        "category": "neutral",
-        "position": "central hall",
-        "facing": "S",
-        "HP_current": 2800
+        "position": "training partner"
       }
     ],
     "visible_hostiles": [],
-    "visible_neutrals": [
-      {
-        "id": "npc:long-than-ve-T775",
-        "name": "Long Thần Vệ",
-        "rarity": "Legendary",
-        "level": 18,
-        "rank": "BOSS",
-        "HP": 2800,
-        "maxHP": 2800,
-        "MANA": 500,
-        "maxMANA": 500,
-        "ATK": [
-          180,
-          210
-        ],
-        "DEF": 125,
-        "MR": 115,
-        "attitude": "NEUTRAL",
-        "awakened": true,
-        "skills": "UNKNOWN",
-        "combat_active": false,
-        "trial_accepted": false,
-        "location": "Long Điện II central hall"
-      }
-    ],
     "last_seen_hostiles": [],
     "corpses": [],
     "combat_active": false,
     "notes": [
-      "schematic only; metric distances not established; no trial accepted; retreat stair open; no unobserved rooms revealed"
+      "No metric coordinates established; T794 city interrupted and superseded; Brann/Maela last at temple"
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": false,
-  "current_player_location": "Long Điện II — Điện Kế Thừa, southern approach",
+  "current_player_location": "U Minh — sân luyện",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,

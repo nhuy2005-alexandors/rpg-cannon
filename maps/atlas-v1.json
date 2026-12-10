@@ -2084,8 +2084,8 @@
     {
       "id": "long-dien-II",
       "name": "Điện Kế Thừa",
-      "revision": 1,
-      "grounded_through_turn": 775,
+      "revision": 2,
+      "grounded_through_turn": 795,
       "extent": "schematic only; no metric distances",
       "objects": [
         {
@@ -2121,7 +2121,15 @@
       ],
       "connections": [
         "long-dien-I"
-      ]
+      ],
+      "status": "neutral guardian; seal62% observed T777; supervised survey allowed; project delegated"
+    },
+    {
+      "id": "long-nguyen-historic",
+      "name": "Long Nguyên — địa đồ cổ",
+      "status": "historical only, not metric or current; east of mountain range; three historic routes, no current confirmations",
+      "source": "events/0776-0795.md",
+      "grounded_through_turn": 795
     }
   ],
   "update_contract": {
