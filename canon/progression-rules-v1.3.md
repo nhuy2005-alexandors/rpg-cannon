@@ -74,3 +74,7 @@ T561 Sareth Lv10 mini-boss EXP90 instance-specific. T564 Tinh Lực Dược +40 
 
 ## T578–595 adjudications
 Bạo Hỏa Lôi Epic1 learned T578; source Lôi/Hắc retired; actual 15B15M12STA, CD4, 220% primary/110% secondary magic range15 R3, conditional 35% magic burn next3 nonstack, MR each tick, friendly fire, no lifesteal/absorption. Only this fusion burns. No bonus RNG granted. Autonomous settlement T585–586 separate funds, observed in-game changes only. Ally Brann independent, one action per actor; unverified ally healing not cast T595. Public encounter contracts retained in event ledger.
+
+
+## T600 / T604 / T615 amendments
+T600 streamline related noncombat actions, no repetitive verification; preserve cost/action economy. T604 Ma Mạch Hợp Nhất replaces four source passives: max80, rest20/h, combat4 cap40, ceil(.75*base M) excluding fixed fusion costs. T615 Bạo Hỏa Lôi burn only: max(0,floor(.35*ATK)-ceil(.2*MR)), next three turns, nonstack and resistance unchanged; no retroactive application. Huyết Ma Liên Trảm remains no burn.

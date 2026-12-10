@@ -1,87 +1,76 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 595,
-  "next_turn": 596,
-  "map_id": "gieng-can-b2-stabilization",
-  "status_source": "events/0576-0595.md",
+  "last_completed_turn": 615,
+  "next_turn": 616,
+  "map_id": "hac-nham-cu-hung-west-ravine",
+  "status_source": "events/0596-0615.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
         "label": "V",
         "category": "player",
-        "status": "HP194 STA77 B35 M59"
-      },
-      {
-        "id": "maela",
-        "label": "M",
-        "category": "ally",
-        "status": "healthy 7/9/7 arrows"
+        "status": "HP200 STA107 B35 M79",
+        "distance_to_enemy_m": 9
       },
       {
         "id": "brann",
         "label": "BR",
         "category": "ally",
-        "status": "HP310 M55 lucid"
+        "status": "HP330 M85",
+        "distance_to_enemy_m": 2.5
       },
       {
-        "id": "vessel06",
-        "label": "06",
-        "category": "protected_npc",
-        "status": "alive unconscious, connected"
+        "id": "maela",
+        "label": "M",
+        "category": "ally",
+        "status": "healthy arrows7/9/6",
+        "distance_to_enemy_m": 15
       }
     ],
-    "visible_hostiles": [],
+    "visible_hostiles": [
+      {
+        "id": "enemy:hac-nham-cu-hung-T614",
+        "level": 11,
+        "rank": "MINIBOSS",
+        "HP": 276,
+        "maxHP": 420,
+        "MANA": 60,
+        "maxMANA": 60,
+        "ATK": "64–78",
+        "DEF": 55,
+        "MR": 22,
+        "burn": {
+          "damage": 19,
+          "ticks_remaining": 3,
+          "next_turn": 616,
+          "source_ATK": 70
+        },
+        "cooldowns": {
+          "LietTrao": 2,
+          "ChanDia": 0,
+          "XungPhong": 0,
+          "HoThe": 0
+        },
+        "skills": "Bear encounter established Lv11 miniboss HP420 M60 ATK64–78 DEF55 MR22; Liệt Trảo170% phys3m CD2, Chấn Địa150% phys R4 CD3, Xung Phong140% phys8m CD3, Hộ Thể shield60 3turn15M CD5. No extra armor reduction. Party V9m BR7.5m M15m undetected, travel -6STA.",
+        "shield": 0
+      }
+    ],
     "last_seen_hostiles": [],
-    "corpses": [
-      {
-        "id": "enemy:gieng-can-construct-A-T591",
-        "kill_turn": 592,
-        "loot_turn": 595,
-        "level": 9,
-        "rank": "ELITE",
-        "souls": 50,
-        "status": "DEAD_FIRST_LOOT_T595"
-      },
-      {
-        "id": "enemy:gieng-can-construct-B-T591",
-        "kill_turn": 594,
-        "loot_turn": 595,
-        "level": 9,
-        "rank": "ELITE",
-        "souls": 50,
-        "status": "DEAD_FIRST_LOOT_T595"
-      }
-    ],
+    "corpses": [],
     "observed_static_objects": [
       {
-        "id": "life-support",
-        "status": "intact active, three levers untouched, seal recognition no authorization"
-      },
-      {
-        "id": "cart",
-        "status": "surface warehouse, unattended, 9 gear"
-      },
-      {
-        "id": "construct-loot",
-        "status": "staged B2"
-      },
-      {
-        "id": "north-arch",
-        "status": "unexplored"
-      },
-      {
-        "id": "B2-door",
-        "status": "open"
+        "id": "rock-cover",
+        "status": "several boulders; retreat path south"
       }
     ],
     "notes": [
-      "No metric coordinates invented. East waterway surveyed, Brann isolation vacated, 06 not evacuated. Further hostiles unknown."
+      "Combat active; T616 burn tick19 before subsequent actions; no kill or loot."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": true,
-  "current_player_location": "Giếng Cạn B2 — buồng ổn định vật chứa 06",
+  "current_player_location": "Vách núi phía tây — Hắc Nham Cự Hùng encounter",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,
@@ -1178,6 +1167,81 @@
     "visible_hostiles": [],
     "notes": [
       "Temple training ground behind temple; current room locations schematic only. Golem guards entrance. Three paid forge orders awaiting collection. Giếng Cạn B2 locked T566, no clearance claim."
+    ]
+  },
+  "archived_current_T595": {
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "label": "V",
+        "category": "player",
+        "status": "HP194 STA77 B35 M59"
+      },
+      {
+        "id": "maela",
+        "label": "M",
+        "category": "ally",
+        "status": "healthy 7/9/7 arrows"
+      },
+      {
+        "id": "brann",
+        "label": "BR",
+        "category": "ally",
+        "status": "HP310 M55 lucid"
+      },
+      {
+        "id": "vessel06",
+        "label": "06",
+        "category": "protected_npc",
+        "status": "alive unconscious, connected"
+      }
+    ],
+    "visible_hostiles": [],
+    "last_seen_hostiles": [],
+    "corpses": [
+      {
+        "id": "enemy:gieng-can-construct-A-T591",
+        "kill_turn": 592,
+        "loot_turn": 595,
+        "level": 9,
+        "rank": "ELITE",
+        "souls": 50,
+        "status": "DEAD_FIRST_LOOT_T595"
+      },
+      {
+        "id": "enemy:gieng-can-construct-B-T591",
+        "kill_turn": 594,
+        "loot_turn": 595,
+        "level": 9,
+        "rank": "ELITE",
+        "souls": 50,
+        "status": "DEAD_FIRST_LOOT_T595"
+      }
+    ],
+    "observed_static_objects": [
+      {
+        "id": "life-support",
+        "status": "intact active, three levers untouched, seal recognition no authorization"
+      },
+      {
+        "id": "cart",
+        "status": "surface warehouse, unattended, 9 gear"
+      },
+      {
+        "id": "construct-loot",
+        "status": "staged B2"
+      },
+      {
+        "id": "north-arch",
+        "status": "unexplored"
+      },
+      {
+        "id": "B2-door",
+        "status": "open"
+      }
+    ],
+    "notes": [
+      "No metric coordinates invented. East waterway surveyed, Brann isolation vacated, 06 not evacuated. Further hostiles unknown."
     ]
   }
 }

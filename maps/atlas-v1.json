@@ -1753,6 +1753,72 @@
         "surface warehouse cart"
       ],
       "source": "events/0576-0595.md"
+    },
+    {
+      "id": "hac-nham-cu-hung-west-ravine",
+      "name": "Vách núi phía tây — Hắc Nham Cự Hùng",
+      "extent": "schematic combat",
+      "revision": 1,
+      "grounded_through_turn": 615,
+      "objects": [
+        {
+          "id": "bear",
+          "type": "enemy",
+          "label": "Hắc Nham Cự Hùng",
+          "x": 50,
+          "y": 27,
+          "status": "active"
+        },
+        {
+          "id": "brann",
+          "type": "ally",
+          "label": "BR",
+          "x": 56,
+          "y": 36,
+          "status": "active"
+        },
+        {
+          "id": "vo-danh",
+          "type": "player",
+          "label": "V",
+          "x": 45,
+          "y": 65,
+          "status": "active"
+        },
+        {
+          "id": "maela",
+          "type": "ally",
+          "label": "M",
+          "x": 25,
+          "y": 82,
+          "status": "active"
+        }
+      ]
+    },
+    {
+      "id": "gieng-can-b3",
+      "name": "Giếng Cạn B3",
+      "extent": "schematic",
+      "revision": 1,
+      "grounded_through_turn": 609,
+      "objects": [
+        {
+          "id": "maintenance",
+          "type": "room",
+          "label": "Phòng bảo trì",
+          "x": 25,
+          "y": 65,
+          "status": "explored"
+        },
+        {
+          "id": "bell-hall",
+          "type": "room",
+          "label": "Cổ Chung / Chấp Vệ",
+          "x": 70,
+          "y": 35,
+          "status": "guarded outpost"
+        }
+      ]
     }
   ],
   "update_contract": {
