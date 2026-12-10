@@ -1632,8 +1632,8 @@
     {
       "id": "gieng-can-b1",
       "name": "Giếng Cạn — B1",
-      "revision": 1,
-      "grounded_through_turn": 555,
+      "revision": 2,
+      "grounded_through_turn": 567,
       "extent": "LOCAL SCHEMATIC",
       "evidence_sources": [
         "events/0536-0555.md"
@@ -1675,10 +1675,56 @@
       "connections": [
         "well-bottom→12m east passage→room09→20m corridor→cell junction→cells I–III",
         "junction east→ritual room? (reported)",
-        "storage→surface warehouse? (reported)"
+        "storage→surface warehouse? (reported)",
+        "cell junction→inner bronze-key door→ritual hall→north B2 locked door",
+        "storage→stairs→surface east warehouse verified T567"
       ],
       "known_limitations": [
-        "No direct lower-level access known; Giám Nghi unseen; diagrams relative only"
+        "site not cleared; party evacuated, current occupants unknown; B2 door re-locked T566"
+      ]
+    },
+    {
+      "id": "gieng-can-b2",
+      "name": "Hạ Tầng B2",
+      "revision": 1,
+      "grounded_through_turn": 566,
+      "extent": "schematic",
+      "evidence_sources": [
+        "events/0556-0575.md"
+      ],
+      "objects": [
+        {
+          "id": "stairs",
+          "label": "~18m length to B1"
+        },
+        {
+          "id": "junction",
+          "label": "N arch/E water/W cells"
+        },
+        {
+          "id": "cells",
+          "label": "02/04/06 empty,08 Orven freed"
+        },
+        {
+          "id": "isolation",
+          "label": "closed door, metal sound; Brann reported inside"
+        },
+        {
+          "id": "arch",
+          "label": "north unexplored"
+        },
+        {
+          "id": "water",
+          "label": "east unexplored"
+        }
+      ],
+      "connections": [
+        "B1→stairs→junction→west cells (~25m)→isolation",
+        "junction→N arch",
+        "junction→E water"
+      ],
+      "known_limitations": [
+        "Brann current condition unknown, 02 death unverified,06 missing; no clear claim"
       ]
     }
   ],
