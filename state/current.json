@@ -1,8 +1,8 @@
 {
-  "snapshot_version": "HN-T575-IN-CHAT-CHECKPOINT",
-  "last_completed_turn": 635,
-  "next_turn": 636,
-  "as_of": "T635",
+  "snapshot_version": "HN-T636-IN-CHAT-CHECKPOINT",
+  "last_completed_turn": 636,
+  "next_turn": 637,
+  "as_of": "T636",
   "location": "Cổ Lô Long Nham — hang Hắc Tinh Thạch Long, dãy núi Hắc Nham",
   "player": {
     "name": "Vô Danh",
@@ -13,32 +13,32 @@
     "unallocated_points": 0,
     "attributes": {
       "STR_base": 22,
-      "STR_effective": 23,
+      "STR_effective": 26,
       "VIT": 18,
-      "DEF_total": 40,
+      "DEF_total": 57,
       "post_T375_physical_attack_bonus": 3,
-      "HuyetNha_effective_ATK_min": 85,
-      "HuyetNha_effective_ATK_max": 101,
-      "DEF_status": "Epic T610",
-      "MR_total": 30,
-      "MR_source": "intrinsic10 + armor12 + ring8"
+      "HuyetNha_effective_ATK_min": 88,
+      "HuyetNha_effective_ATK_max": 104,
+      "DEF_status": "T636: armor 40 + helm 8 + boots 5 + armguards 4",
+      "MR_total": 36,
+      "MR_source": "intrinsic10 + armor12 + ring8 + helm6"
     },
     "resources": {
       "HP": {
-        "current": 200,
-        "max": 200
+        "current": null,
+        "max": 230
       },
       "STA": {
-        "current": 85,
-        "max": 125
+        "current": null,
+        "max": 145
       },
       "BLOOD": {
-        "current": 50,
-        "max": 50
+        "current": null,
+        "max": 60
       },
-      "souls": 175,
+      "souls": 40,
       "MANA": {
-        "current": 55,
+        "current": null,
         "max": 90
       }
     },
@@ -8263,14 +8263,50 @@
     },
     "title_T609": "Chủ Ấn Tam Mạch",
     "recovery_T615": "rest full T610, travel STA-6 T614; T615 combat",
-    "recovery_T635": "All CD0 after T633 rest; T634–635 forge costs; no mastery awards for unspecified recovery/forge actions."
+    "recovery_T635": "All CD0 after T633 rest; T634–635 forge costs; no mastery awards for unspecified recovery/forge actions.",
+    "resource_evidence_T636": {
+      "status": "Current amounts not visible at T636; changing maxima did not refill resources.",
+      "last_known_turn": 635,
+      "last_known": {
+        "HP": {
+          "current": 200,
+          "max": 200
+        },
+        "STA": {
+          "current": 85,
+          "max": 125
+        },
+        "BLOOD": {
+          "current": 50,
+          "max": 50
+        },
+        "souls": 175,
+        "MANA": {
+          "current": 55,
+          "max": 90
+        }
+      }
+    },
+    "equipment_effects_T636": {
+      "HuyetAnhBo_range_m": 5,
+      "previous_range_m": 4,
+      "source": "Epic boots; no skill level-up"
+    }
   },
   "equipment": {
-    "primary": "Huyết Nha — Ma Long Thần Kiếm Legendary printed82–98 effective85–101; ordinary eligible living melee +12B, physical sword AP20% max-only, Huyết Ma Chi Tâm retained",
+    "primary": "Huyết Nha — Ma Long Thần Kiếm Legendary printed82–98 effective88–104; ordinary eligible living melee +12B, physical sword AP20% max-only, Huyết Ma Chi Tâm retained",
     "secondary": "Hắc Nha Trọng Kiếm VII printed29–38 effective32–41, balancing work complete, collected T420, stored at base T428, used in drill T435, returned to base rack",
     "ranged": "Liên Nỏ Hắc Nha",
     "armor": "Cổ Ma Huyết Cốt Giáp Epic DEF40 MR12",
-    "armguards": "+1 STR",
+    "armguards": {
+      "name": "Long Huyết Ma Thủ",
+      "STR_bonus": 4,
+      "DEF_bonus": 4,
+      "replaces": "+1 STR armguards",
+      "souls": 40,
+      "rarity": "Epic",
+      "equipped_turn": 636
+    },
     "old_armor": "Giáp Da Hắc Nha+2 stored at base T441",
     "ranged_loaded_state": "UNLOADED; STOWED",
     "primary_in_hand": "Legendary equipped",
@@ -8344,6 +8380,36 @@
       "AP_stack": "max only",
       "core": "Huyết Ma Chi Tâm retained + integrated Long Tâm",
       "equipped": true
+    },
+    "belt": {
+      "name": "Huyết Ma Trấn Mạch Đai",
+      "max_HP_bonus": 30,
+      "max_STA_bonus": 20,
+      "max_BLOOD_bonus": 10,
+      "souls": 30,
+      "rarity": "Epic",
+      "equipped_turn": 636
+    },
+    "helmet": {
+      "name": "Hắc Long Chiến Khôi",
+      "DEF_bonus": 8,
+      "MR_bonus": 6,
+      "souls": 35,
+      "rarity": "Epic",
+      "equipped_turn": 636
+    },
+    "boots": {
+      "name": "Hắc Nham Ma Hành Ngoa",
+      "DEF_bonus": 5,
+      "HuyetAnhBo_range_m": 5,
+      "souls": 30,
+      "rarity": "Epic",
+      "equipped_turn": 636
+    },
+    "equipped_set_T636": {
+      "main_slots_filled": 8,
+      "Legendary": 1,
+      "Epic": 7
     }
   },
   "inventory": {
@@ -8565,12 +8631,12 @@
       "DaMaLang": 2,
       "NanhMaLangHoVe": 4,
       "DaMaLangHoVe": 2,
-      "NanhMaTinhLangVuong": 1,
+      "NanhMaTinhLangVuong": 0,
       "VuotMaTinhLangVuong": 4,
       "DaMaTinhLangVuong": 0,
-      "MaTinhGiapPhien": 8,
-      "MaTinhTinhLuyen": 8,
-      "latest_update_turn": 635,
+      "MaTinhGiapPhien": 4,
+      "MaTinhTinhLuyen": 4,
+      "latest_update_turn": 636,
       "raw_mana_note": "102 ledger before unquantified Silas recharge; actual available may be lower"
     },
     "carried_rations_T515": 3,
@@ -8820,7 +8886,36 @@
         "refined_mana": 4,
         "souls": 120
       }
-    }
+    },
+    "HacNham_T636": {
+      "core_Epic": 0,
+      "bones_Epic": 0,
+      "hide_Rare": 0,
+      "claws_Rare": 2,
+      "HacNhamMaTinh_Rare": 0,
+      "raw_black_iron": 4,
+      "accessory": "Hắc Nham Hộ Tâm Rare +6DEF +20maxHP unequipped",
+      "map": "Thạch Long route used"
+    },
+    "ThachLong_T636": {
+      "LongTam_Legendary": 0,
+      "LongLan_Epic": 4,
+      "LongCot_Epic": 2,
+      "LongGiac_Epic": 0,
+      "LongHuyetTinhThach_Epic": 1,
+      "MaTrao_Rare": 0,
+      "CoPhapLongNham_Epic": 1,
+      "CoMaVanLuyenKhi_Epic": 0,
+      "refined_iron_total": 2,
+      "refined_mana_total": 4
+    },
+    "Maela_ArrowStatus_T636": {
+      "ordinary": 2,
+      "AP15": 9,
+      "AP40": 0,
+      "source": "T635 carried forward; no T636 shot narrated"
+    },
+    "carried_rations_T636": 0
   },
   "base_storage": {
     "NanhLangVuong": 2,
@@ -10805,6 +10900,64 @@
     "T635": {
       "source": "events/0616-0635.md",
       "summary": "Forge sword six hours, consumes Long Tâm1 scales2 bone1 blood crystals2 Cổ Ma Văn Luyện Khí1 iron2 refined mana4 Souls120; old sword incorporated. V STA85 M55 (active assistance15 each) HP200 B50 EXP550, Souls175. Legendary sword equipped. Armor research Cổ Ma Long Huyết Giáp target total DEF58 MR40 HPmax240, 20% reduction on received burn/bleed, no extra direct dmg reduction or STA penalty. Needs compatible Legendary blood dragon heart1, scales4 bones2 blood crystal1 refined iron2 refined mana4 Souls100. Missing heart only; Xích Huyết Địa Long lead unverified; reserved Tam Mạch core untouched. Armor not crafted. Food0, prioritize resupply. No more gameplay past T635."
+    },
+    "T636": {
+      "source": "events/0636.md",
+      "days": 2,
+      "items": [
+        "Huyết Ma Trấn Mạch Đai",
+        "Hắc Long Chiến Khôi",
+        "Hắc Nham Ma Hành Ngoa",
+        "Long Huyết Ma Thủ"
+      ],
+      "ledger": {
+        "Hắc Tinh Long Lân Epic": {
+          "before": 6,
+          "used": 2,
+          "after": 4
+        },
+        "Thạch Long Cốt Epic": {
+          "before": 3,
+          "used": 1,
+          "after": 2
+        },
+        "Thạch Long Giác Epic": {
+          "before": 2,
+          "used": 2,
+          "after": 0
+        },
+        "Nanh Ma Tinh Lang Vương Epic": {
+          "before": 1,
+          "used": 1,
+          "after": 0
+        },
+        "Thạch Long Ma Trảo Rare": {
+          "before": 4,
+          "used": 4,
+          "after": 0
+        },
+        "Ma Tinh Tinh Luyện": {
+          "before": 8,
+          "used": 4,
+          "after": 4
+        },
+        "Ma Tinh Giáp Phiến": {
+          "before": 8,
+          "used": 4,
+          "after": 4
+        },
+        "Quặng Hắc Thiết": {
+          "before": 12,
+          "used": 8,
+          "after": 4
+        },
+        "Souls": {
+          "before": 175,
+          "used": 135,
+          "after": 40
+        }
+      },
+      "gameplay_retcon": false
     }
   },
   "provenance": {
@@ -12361,12 +12514,13 @@
     }
   },
   "checkpoint": {
-    "id": "HN-T635-IN-CHAT-CHECKPOINT",
-    "last_completed_turn": 635,
-    "previous_verified_commit": "389d8a8174e9bd3d6761d970639e507529b2cd9e",
-    "previous_verified_turn": 615,
+    "id": "HN-T636-IN-CHAT-CHECKPOINT",
+    "last_completed_turn": 636,
+    "previous_verified_commit": "f96aaf660ebb0ecc16ef9c14ffa30ef29914f6d9",
+    "previous_verified_turn": 635,
     "source_events": [
-      "events/0616-0635.md"
+      "events/0616-0635.md",
+      "events/0636.md"
     ],
     "status": "CHECKPOINT_CREATED_FROM_NARRATED_TURNS",
     "gameplay_retcon": false
@@ -12530,9 +12684,10 @@
     "checkpoint_every_completed_turns": 20,
     "effective_from_owner_instruction_turn": 363,
     "early_flush": "Explicit save or session handoff/imminent context loss; no automatic early flush for routine combat or ordinary stat changes",
-    "last_saved_turn": 635,
+    "last_saved_turn": 636,
     "next_periodic_save_turn": 655,
-    "batch_action_turn_effective": 484
+    "batch_action_turn_effective": 484,
+    "last_save_reason": "early recovery on user request; retain T655 periodic milestone"
   },
   "scene_state_T395": {
     "last_completed_turn": 395,
@@ -15529,5 +15684,121 @@
       "base_cost_discount": 0.35,
       "reserved": "Tam Mạch Tinh Hạch Epic1"
     }
+  },
+  "npc_current_T636": {
+    "Maela": {
+      "level": 8,
+      "HP": 180,
+      "maxHP": 180,
+      "EXP": 280,
+      "EXP_next": 600,
+      "ATK": "68–82",
+      "DEF": 22,
+      "MR": 12,
+      "arrows": [
+        2,
+        9,
+        0
+      ],
+      "skills": "Xuyên Giáp Rare1 45/60, Đoạn Mạch Rare1 10/60, all CD0",
+      "gear": [
+        "Hắc Nham Phá Ma Cung Epic AP20% max-only",
+        "Ma Lang Khinh Giáp Rare",
+        "Hắc Tinh Kháng Ma Phù Rare"
+      ],
+      "progression": "participating combat same EXP; +10maxHP +3ATK per level; no enemy scaling, no retroactive XP"
+    },
+    "Brann": {
+      "level": 11,
+      "rank": "MINIBOSS",
+      "HP": 400,
+      "maxHP": 400,
+      "MANA": 85,
+      "maxMANA": 85,
+      "ATK": "80–94",
+      "DEF": 64,
+      "MR": 38,
+      "skills": "160% physical2.5m CD3;135% charge6m CD3;130% magic R4 15M CD4",
+      "all_CD": 0,
+      "gear": [
+        "Hắc Nham Bá Quyền Epic physical fist skill AP15%",
+        "Hắc Nham Ma Thể Giáp Epic",
+        "Ma Mạch Trấn Thể Đai Rare"
+      ],
+      "status": "lucid; Giếng Cạn signal disabled; other instability not cured",
+      "EXP_received_since_T623": 280,
+      "EXP_threshold": "undefined"
+    },
+    "Silas": {
+      "status": "unconscious last known, stable rechargeable support Edran custody"
+    },
+    "ChấpVệ": {
+      "level": 13,
+      "rank": "BOSS",
+      "HP": 560,
+      "MANA": 100,
+      "ATK": "72–88",
+      "DEF": 48,
+      "MR": 36,
+      "status": "stationary Giếng Cạn guard; cannot leave without replacement",
+      "skills": "B3 copper door opened by seal; Chấp Vệ Lv13 Boss HP560 M100 ATK72–88 DEF48 MR36, physical160%3m CD2, magic180%15m15M CD3, magic140%R6 20M CD4, shield80 3turn15M CD5. Cổ Chung Epic fixed installation found; quest5/5, no reward narrated."
+    },
+    "notes": "Party remains at Cổ Lô Long Nham; Brann completed crafting. No confirmed NPC stat or other settlement changes."
+  },
+  "current_authority_T636": "T636 overrides current gear, attributes and material balances. Previous numbered blocks remain historical unless carried forward. T635 Legendary armor projections are not current stats.",
+  "pending_action_T637": {
+    "status": "NOT_PLAYED",
+    "choices": [
+      "Trở về căn cứ, hồi phục và bổ sung toàn bộ vật tư.",
+      "Nghiên cứu nâng cấp Tam Mạch Linh Giới lên Legendary.",
+      "Nghiên cứu nâng cấp Huyết Ma Tam Mạch Chung lên Legendary.",
+      "Thiết lập tiền đồn Cổ Lô Long Nham.",
+      "Tu luyện dung hợp kỹ năng Huyết Ma.",
+      "Săn Phệ Ma Tri Chu, hướng tới Lv.9.",
+      "Chuẩn bị săn Xích Huyết Địa Long."
+    ]
+  },
+  "scene_state_T636": {
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "label": "V",
+        "category": "player",
+        "status": "Legendary sword + seven Epic items; HPmax230 STAmax145 BLOODmax60 MANAmax90; current resources unverified"
+      },
+      {
+        "id": "brann",
+        "label": "BR",
+        "category": "ally",
+        "status": "HP400 M85 Epic gear"
+      },
+      {
+        "id": "maela",
+        "label": "M",
+        "category": "ally",
+        "status": "HP180 EXP280/600 arrows2/9/0"
+      }
+    ],
+    "visible_hostiles": [],
+    "last_seen_hostiles": [],
+    "corpses": [
+      {
+        "id": "enemy:hac-tinh-thach-long-T623",
+        "status": "dead T632, first loot completed T633"
+      }
+    ],
+    "observed_static_objects": [
+      {
+        "id": "co-lo-long-nham",
+        "status": "restored operational fixed forge; no formal guard/outpost"
+      },
+      {
+        "id": "dragon-lair",
+        "status": "cleared, forge 80m deeper"
+      }
+    ],
+    "notes": [
+      "No active combat or new terrain; no carried food. Forge operational, not a formal outpost. T637 awaits player action."
+    ]
   }
 }

@@ -1,12 +1,12 @@
 # HẮC NHẬT — KỶ NGUYÊN TÀN THẦN
 
-**CURRENT CANON: SAVED T635; next T636 NOT PLAYED.** Prior T204/T153 passages below are HISTORICAL and must not be used as current-state facts. This PUBLIC repo contains only fictional RPG lore/context, released with the owner's explicit approval 2026-10-19.
+**CURRENT CANON: SAVED T636; next T637 NOT PLAYED.** Prior T204/T153 passages below are HISTORICAL and must not be used as current-state facts. This PUBLIC repo contains only fictional RPG lore/context, released with the owner's explicit approval 2026-10-19.
 
 ## Read first (<60 seconds)
-1. [FAST START — T635](state/quick-start.md)
+1. [FAST START — T636](state/quick-start.md)
 2. [Exact current state](state/current.json)
 3. [NPC canon](canon/npc/) and [world places](canon/world/places.md)
-4. [Relevant historical event ledger](events/)
+4. [Latest event — T636](events/0636.md) · [historical ledger](events/)
 
 [GM rules](canon/rules.md) · [Storage/flush protocol](docs/storage-protocol.md) · [Source provenance](provenance/sources.md)
 
@@ -21,7 +21,7 @@
 - [Relationships database](https://app.notion.com/p/4ea8c07ae96d4312b585acab207bc370) — seven directed evidence-backed edges
 - [Registry and saved Notion views](graph/notion-registry.json); [initial verification receipts](verification/graph-receipts/initial-import.md)
 
-Notion is only a read-optimized graph, **not a second source of truth**. GitHub remains canon for RPG numerical state and accepted world events. The projected source commit was `c47ba6254b042f016f8f53aafb2af346173674e4` (later docs/test commits do not imply changed gameplay). Historical T153 Notion graph is not current gameplay state; **latest GitHub gameplay checkpoint is T204, next T205**. T171 Edran trained sword arts (Huyết Trảm and Thiết Cốt Trảm actually cast, Huyết Trảm Nhị Liên/Huyết Nguyệt shadow only), HP115→105, STA expenditure65 fully recovered by safe rest, no skill upgraded. T172/T173 discussed two Huyết Trảm Nhị Liên Lv2 trials ONLY, no costs: original2 real casts 24HP+60STA, alternate 'Nhị Liên Tiết Huyết' one cast12HP+60STA after rigorous foundation checks. At T174 Vô Danh accepted the alternate: 4/5 dry chains, 3/3 controlled flow drills (no HP/BLOOD), 3/3 rotating bone target criteria on ONE real Nhị Liên cast (12HP+25STA). Edran confirmed earned **Huyết Trảm Nhị Liên Rare Lv2**: first125% and second100% physical, replacing Lv1 120%+90%, cost per cast12HP+25STA CD3 unchanged, no bonus attack or auto-hit. End Lv6 EXP185/400 HP93/170 STA110/110 BLOOD15/50 TH0 souls5; all ammo and potions untouched, Huyết Bộc Tốc Mạch still unlearned, western bandit leader bounty ACTIVE and unpaid, Vô Danh at Điện Tế Huyết. GM Fast Mode T174 checkpoint early because of permanent upgrade; ordinary turns use in-context state. Notion graph remains a T153 historical projection until updated. No background chat ingestion or timed auto-sync is installed.
+Notion is only a read-optimized graph, **not a second source of truth**. GitHub remains canon for RPG numerical state and accepted world events. The projected source commit was `c47ba6254b042f016f8f53aafb2af346173674e4` (later docs/test commits do not imply changed gameplay). Historical T153 Notion graph is not current gameplay state; the T204/205 material below is a historical snapshot. T171 Edran trained sword arts (Huyết Trảm and Thiết Cốt Trảm actually cast, Huyết Trảm Nhị Liên/Huyết Nguyệt shadow only), HP115→105, STA expenditure65 fully recovered by safe rest, no skill upgraded. T172/T173 discussed two Huyết Trảm Nhị Liên Lv2 trials ONLY, no costs: original2 real casts 24HP+60STA, alternate 'Nhị Liên Tiết Huyết' one cast12HP+60STA after rigorous foundation checks. At T174 Vô Danh accepted the alternate: 4/5 dry chains, 3/3 controlled flow drills (no HP/BLOOD), 3/3 rotating bone target criteria on ONE real Nhị Liên cast (12HP+25STA). Edran confirmed earned **Huyết Trảm Nhị Liên Rare Lv2**: first125% and second100% physical, replacing Lv1 120%+90%, cost per cast12HP+25STA CD3 unchanged, no bonus attack or auto-hit. End Lv6 EXP185/400 HP93/170 STA110/110 BLOOD15/50 TH0 souls5; all ammo and potions untouched, Huyết Bộc Tốc Mạch still unlearned, western bandit leader bounty ACTIVE and unpaid, Vô Danh at Điện Tế Huyết. GM Fast Mode T174 checkpoint early because of permanent upgrade; ordinary turns use in-context state. Notion graph remains a T153 historical projection until updated. No background chat ingestion or timed auto-sync is installed.
 
 ## GM storyline mechanics V1
 

@@ -1,16 +1,16 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 635,
-  "next_turn": 636,
+  "last_completed_turn": 636,
+  "next_turn": 637,
   "map_id": "co-lo-long-nham",
-  "status_source": "events/0616-0635.md",
+  "status_source": "events/0636.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
         "label": "V",
         "category": "player",
-        "status": "HP200 STA85 B50 M55 Legendary sword"
+        "status": "Legendary sword + seven Epic items; HPmax230 STAmax145 BLOODmax60 MANAmax90; current resources unverified"
       },
       {
         "id": "brann",
@@ -44,12 +44,12 @@
       }
     ],
     "notes": [
-      "No active combat; all CD0; food0. Next T636 not played."
+      "No active combat or new terrain; no carried food. Forge operational, not a formal outpost. T637 awaits player action."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": true,
-  "current_player_location": "Vách núi phía tây — Hắc Nham Cự Hùng encounter",
+  "current_player_location": "Cổ Lô Long Nham — hang Hắc Tinh Thạch Long, dãy núi Hắc Nham",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,
@@ -1221,6 +1221,49 @@
     ],
     "notes": [
       "No metric coordinates invented. East waterway surveyed, Brann isolation vacated, 06 not evacuated. Further hostiles unknown."
+    ]
+  },
+  "archived_current_T635": {
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "label": "V",
+        "category": "player",
+        "status": "HP200 STA85 B50 M55 Legendary sword"
+      },
+      {
+        "id": "brann",
+        "label": "BR",
+        "category": "ally",
+        "status": "HP400 M85 Epic gear"
+      },
+      {
+        "id": "maela",
+        "label": "M",
+        "category": "ally",
+        "status": "HP180 EXP280/600 arrows2/9/0"
+      }
+    ],
+    "visible_hostiles": [],
+    "last_seen_hostiles": [],
+    "corpses": [
+      {
+        "id": "enemy:hac-tinh-thach-long-T623",
+        "status": "dead T632, first loot completed T633"
+      }
+    ],
+    "observed_static_objects": [
+      {
+        "id": "co-lo-long-nham",
+        "status": "restored operational fixed forge; no formal guard/outpost"
+      },
+      {
+        "id": "dragon-lair",
+        "status": "cleared, forge 80m deeper"
+      }
+    ],
+    "notes": [
+      "No active combat; all CD0; food0. Next T636 not played."
     ]
   }
 }

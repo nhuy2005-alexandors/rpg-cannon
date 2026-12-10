@@ -1825,7 +1825,7 @@
       "name": "Hắc Nham — Thạch Long & Cổ Lô Long Nham",
       "extent": "schematic region",
       "revision": 1,
-      "grounded_through_turn": 635,
+      "grounded_through_turn": 636,
       "objects": [
         {
           "id": "hac-nham-mine",
