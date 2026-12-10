@@ -1,159 +1,211 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 695,
-  "next_turn": 696,
-  "map_id": "vong-linh-ma-ky-si-tomb",
-  "status_source": "events/0676-0695.md",
+  "last_completed_turn": 715,
+  "next_turn": 716,
+  "map_id": "u-minh-vuong-lang",
+  "status_source": "events/0696-0715.md",
   "current": {
-    "tokens": [
-      {
-        "id": "vo-danh",
-        "label": "V",
-        "category": "player",
-        "x": 170,
-        "y": 255,
-        "facing_deg": 0,
-        "status": "Lv9 HP260 STA151 B90 M115 Souls208"
-      },
-      {
-        "id": "enemy:vong-linh-ma-ky-si-T695",
-        "label": "K",
-        "category": "hostile",
-        "x": 170,
-        "y": 85,
-        "facing_deg": 180,
-        "status": "Lv13 HP580 M120 all CD0 shield0 sword150 chest180"
-      }
-    ],
-    "visible_hostiles": [
-      {
-        "id": "enemy:vong-linh-ma-ky-si-T695",
-        "name": "Vong Linh Ma Kỵ Sĩ",
-        "level": 13,
-        "rank": "MINIBOSS",
-        "HP": {
-          "current": 580,
-          "max": 580
-        },
-        "MANA": {
-          "current": 120,
-          "max": 120
-        },
-        "ATK": [
-          90,
-          104
-        ],
-        "DEF": 66,
-        "MR": 60,
-        "bloodless": true,
-        "move_m": 4,
-        "skills": {
-          "TrongTram": {
-            "multiplier": 1.7,
-            "type": "physical",
-            "range_m": 3,
-            "CD": 2,
-            "current_CD": 0
-          },
-          "HacMaKiemKhi": {
-            "multiplier": 1.5,
-            "type": "magic",
-            "range_m": 15,
-            "cost_MANA": 15,
-            "CD": 3,
-            "current_CD": 0
-          },
-          "UMinhXungKich": {
-            "multiplier": 1.6,
-            "type": "physical",
-            "range_m": 8,
-            "charge": true,
-            "CD": 3,
-            "current_CD": 0
-          },
-          "HoThuan": {
-            "shield": 80,
-            "duration": 3,
-            "cost_MANA": 20,
-            "CD": 4,
-            "current_CD": 0
-          }
-        },
-        "parts": {
-          "MaVanTrongKiem": {
-            "HP": 150,
-            "max": 150,
-            "break_disables": "HacMaKiemKhi"
-          },
-          "HoTamMaGiap": {
-            "HP": 180,
-            "max": 180,
-            "break_disables": "HoThuan",
-            "DEF_after": 46
-          }
-        },
-        "part_damage_counts_shared_HP_once": true,
-        "mana_absorption_compatibility": "UNKNOWN until sensed",
-        "rewards": {
-          "EXP": 120,
-          "Souls_first_loot": 140,
-          "bounty": 100,
-          "claimed": false
-        }
-      }
-    ],
+    "map_id": "u-minh-vuong-lang",
+    "status": "PREPARATION_STAGE_III_NOT_ACTIVATED",
+    "location": "Vương Lăng U Minh — trước trận thủ thành",
+    "tokens": [],
+    "visible_hostiles": [],
     "last_seen_hostiles": [],
     "corpses": [],
-    "observed_static_objects": [
-      {
-        "id": "aisle",
-        "status": "clear center aisle x90–250 retreat south"
+    "trial_contract": {
+      "stage1": "COMPLETE_T714",
+      "stage2": "COMPLETE_T715",
+      "stage3": "NOT_STARTED",
+      "core": {
+        "HP": 300,
+        "maxHP": 300
       },
-      {
-        "id": "pillars",
-        "positions": [
-          [
+      "golems": [
+        {
+          "id": "trong-ve",
+          "name": "U Minh Trọng Vệ",
+          "rarity": "Rare",
+          "level": 10,
+          "HP": {
+            "current": 360,
+            "max": 360
+          },
+          "MANA": {
+            "current": 60,
+            "max": 60
+          },
+          "ATK": [
+            48,
+            60
+          ],
+          "DEF": 65,
+          "MR": 40,
+          "move_m": 3,
+          "skills": {
+            "TrongThuan": {
+              "shield": 80,
+              "duration": 3,
+              "cost_MANA": 10,
+              "CD": 4,
+              "current_CD": 0
+            },
+            "TrongKich": {
+              "multiplier": 1.5,
+              "type": "physical",
+              "range_m": 2,
+              "CD": 3,
+              "current_CD": 0
+            }
+          },
+          "owner": "U Minh Tàn Vương",
+          "temporary_command_authorized": true,
+          "permanent_transfer_pending": true
+        },
+        {
+          "id": "kiem-ve",
+          "name": "U Minh Kiếm Vệ",
+          "rarity": "Rare",
+          "level": 10,
+          "HP": {
+            "current": 240,
+            "max": 240
+          },
+          "MANA": {
+            "current": 50,
+            "max": 50
+          },
+          "ATK": [
             65,
-            65
+            79
           ],
-          [
-            275,
-            65
+          "DEF": 42,
+          "MR": 30,
+          "move_m": 5,
+          "skills": {
+            "LienTram": {
+              "multipliers": [
+                1,
+                1
+              ],
+              "type": "physical",
+              "range_m": 2,
+              "CD": 3,
+              "current_CD": 0
+            },
+            "XungKich": {
+              "multiplier": 1.4,
+              "type": "physical",
+              "range_m": 6,
+              "charge": true,
+              "CD": 3,
+              "current_CD": 0
+            }
+          },
+          "owner": "U Minh Tàn Vương",
+          "temporary_command_authorized": true,
+          "permanent_transfer_pending": true
+        },
+        {
+          "id": "phap-ve",
+          "name": "U Minh Pháp Vệ",
+          "rarity": "Rare",
+          "level": 10,
+          "HP": {
+            "current": 180,
+            "max": 180
+          },
+          "MANA": {
+            "current": 100,
+            "max": 100
+          },
+          "ATK": [
+            58,
+            72
           ],
-          [
-            65,
-            165
-          ],
-          [
-            275,
-            165
-          ],
-          [
-            65,
-            265
-          ],
-          [
-            275,
-            265
+          "DEF": 25,
+          "MR": 55,
+          "move_m": 4,
+          "skills": {
+            "MaDan": {
+              "multiplier": 1.7,
+              "type": "magic",
+              "range_m": 15,
+              "cost_MANA": 10,
+              "CD": 2,
+              "current_CD": 0
+            },
+            "TiepTe": {
+              "transfer_MANA": 20,
+              "range_m": 8,
+              "CD": 3,
+              "current_CD": 0
+            }
+          },
+          "owner": "U Minh Tàn Vương",
+          "temporary_command_authorized": true,
+          "permanent_transfer_pending": true
+        }
+      ],
+      "waves": [
+        {
+          "wave": 1,
+          "enemies": [
+            {
+              "name": "Khô Cốt Kiếm Binh",
+              "level": 8,
+              "count": 3,
+              "HP_each": 120
+            }
           ]
-        ],
-        "status": "stone pillars"
+        },
+        {
+          "wave": 2,
+          "enemies": [
+            {
+              "name": "Vong Linh Trọng Binh",
+              "level": 10,
+              "count": 2,
+              "HP_each": 220
+            },
+            {
+              "name": "U Minh Pháp Binh",
+              "level": 10,
+              "count": 1,
+              "HP_each": 160
+            }
+          ]
+        },
+        {
+          "wave": 3,
+          "enemies": [
+            {
+              "name": "U Minh Chiến Tướng",
+              "level": 12,
+              "rank": "MINIBOSS",
+              "count": 1,
+              "HP_each": 480
+            }
+          ]
+        }
+      ],
+      "rules": "One action each V/golem/enemy, ordinary authorized commands no extra cost, no automatic interwave recovery/CD reset, win all foes defeated/core HP>0, destroyed golems not awarded; simulation no individual loot/EXP; full enemy contracts and positions must be published before activation.",
+      "reward": {
+        "EXP": 200,
+        "sovereignty": "U Minh inherited tomb and authorized formations",
+        "book_Legendary": "U Minh Thống Linh Pháp",
+        "golems": "survivors only",
+        "facility": "Linh Khôi Chế Tạo Trận",
+        "claimed": false
       }
-    ],
-    "coordinate_system": {
-      "width": 340,
-      "height": 340,
-      "px_per_m": 10,
-      "north": "up"
     },
-    "distance_m": 17,
     "notes": [
-      "Encounter T695; no combat actions. V solo."
+      "No combat layout or enemy action yet; publish layout/complete enemy stats before first action.",
+      "V HP260 STA160 B90 M95, all CDs0; three golems full, core300."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
-  "scene_active": true,
-  "current_player_location": "Lăng mộ cổ — Vong Linh Ma Kỵ Sĩ",
+  "scene_active": false,
+  "current_player_location": "Vương Lăng U Minh — trước trận thủ thành",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,

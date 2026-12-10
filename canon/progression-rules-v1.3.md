@@ -96,3 +96,7 @@ T661 shared HP boss body, independent head durability; single HP deduction, head
 
 ## T676–695 addendum
 T682 approved Ma Mạch Hợp Nhất Epic2 threshold90: base maxM90 rest25/h combat5 cap50 pure magic cost ceil(.7*original), fixed fusion exempt, no refill. Lv3 contract absent. T677 narrated Maela Xuyên Giáp Rare2 130% AP35% max-only CD3 threshold135; no further auto promotions. T694 Brann Hắc Nham Ma Thể Epic1 replaces old intrinsic, incremental +50 maxHP +10 DEF +8 MR knockback20%, no stack/refill; consent/core consumed. Separate world/ally/player funds, no auto XP or unobserved output. T695 knight public contract in state/event. T696 unplayed; next checkpoint T715. No retroactive RNG.
+
+
+## T696–715 addendum
+T706 owner approved Huyết Mạch Epic2 maxB100 rest20 combat4 cap40 pureB ceil(.85*base), replaced T708. T708 owner-approved Huyết Ma Thần Mạch Legendary1 replaces both Epic2: maxB110/M125 with ring, rest25B30M/h, combat5B6M cap50/60, pure B/M cost ceil(.8/.65*base), fixed fusion exempt; ring remains independent; no automatic HP/refill. Trial30B30M30STA4h and Epic core consumed; mastery10 at T715, next threshold unknown. T712 Lv10 3 points next EXP800; T713 3 VIT→24 maxHP290 maxSTA175 no refill. T715 stageIII simulated siege not activated; wave/ally contracts and pending reward in state/events; ordinary orders no extra cost, one action per actor, no interwave refill, no individual simulation loot/XP. Publish full enemy stats/layout before first combat action. Next T735. No RNG replay.

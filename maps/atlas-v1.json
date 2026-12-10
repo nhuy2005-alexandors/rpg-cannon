@@ -1960,7 +1960,7 @@
       "name": "Lăng mộ cổ — Ma Kỵ Sĩ",
       "extent": "340px ×340px;10px/m",
       "revision": 1,
-      "grounded_through_turn": 695,
+      "grounded_through_turn": 703,
       "objects": [
         {
           "id": "aisle",
@@ -1995,6 +1995,36 @@
             ]
           ],
           "status": "stone pillars"
+        }
+      ],
+      "status": "Knight killed T702 looted T703; rear door opens into U Minh cổ điện"
+    },
+    {
+      "id": "u-minh-vuong-lang",
+      "name": "U Minh cổ điện — Vương Lăng",
+      "extent": "schematic connectivity",
+      "revision": 1,
+      "grounded_through_turn": 715,
+      "objects": [
+        {
+          "id": "central",
+          "label": "Đại sảnh",
+          "status": "central formation authorizes vault only; Ma đạo research rights"
+        },
+        {
+          "id": "west",
+          "label": "Tàng Thư Thất",
+          "status": "four books collected, cleared rest area"
+        },
+        {
+          "id": "east",
+          "label": "Bảo Khố",
+          "status": "open; loot unclaimed except Vương Ấn"
+        },
+        {
+          "id": "north",
+          "label": "Vương Lăng",
+          "status": "Tàn Vương neutral; Ma đạo complete; Vương đạo stage2 complete; simulated siege not activated"
         }
       ]
     }
