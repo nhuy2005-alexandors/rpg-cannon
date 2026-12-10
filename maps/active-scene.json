@@ -1,55 +1,54 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 655,
-  "next_turn": 656,
-  "map_id": "phe-ma-tri-chu-lair",
-  "status_source": "events/0637-0655.md",
+  "last_completed_turn": 675,
+  "next_turn": 676,
+  "map_id": "dien-te-huyet",
+  "status_source": "events/0656-0675.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
         "label": "V",
         "category": "player",
-        "status": "Lv9 HP230/260 STA115/160 B61/80 M73/90"
+        "status": "Lv9 HP260 STA148 B80/90 M90/105 Souls92"
       },
       {
         "id": "brann",
         "label": "BR",
         "category": "ally",
-        "status": "HP400 M85; fissure too narrow"
+        "status": "Lv11 HP440 EXP600/900 autonomous training gift75"
       },
       {
         "id": "maela",
         "label": "M",
         "category": "ally",
-        "status": "HP180 EXP360/600 arrows2/9/10"
+        "status": "Lv9 HP190 EXP0/700 arrows2/9/17 autonomous training gift75"
       }
     ],
     "visible_hostiles": [],
     "last_seen_hostiles": [],
-    "corpses": [
-      {
-        "id": "enemy:phe-ma-tri-chu-T650",
-        "status": "dead T652, first loot T653"
-      }
-    ],
+    "corpses": [],
     "observed_static_objects": [
       {
-        "id": "web-lair",
-        "status": "cleared spider, eggs removed"
+        "id": "dien-te-huyet",
+        "status": "base, 11 residents, Edran isolation3 eggs"
       },
       {
-        "id": "descending-fissure",
-        "status": "observed T655; narrow, unstable overhead rocks; not descended"
+        "id": "mine",
+        "status": "6 workers offsite, stock22, revenue24"
+      },
+      {
+        "id": "co-lo-long-nham",
+        "status": "forge operational, 2 guards renewal pending"
       }
     ],
     "notes": [
-      "No exact depth or coordinates measured. Eggs in party custody. T656 not played."
+      "No combat. T676 not played."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": true,
-  "current_player_location": "Sào huyệt Phệ Ma Tri Chu — trước khe đá tầng sâu, dãy Hắc Nham",
+  "current_player_location": "Điện Tế Huyết",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,

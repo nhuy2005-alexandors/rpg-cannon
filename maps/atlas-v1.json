@@ -1825,7 +1825,7 @@
       "name": "Hắc Nham — Thạch Long & Cổ Lô Long Nham",
       "extent": "schematic region",
       "revision": 1,
-      "grounded_through_turn": 649,
+      "grounded_through_turn": 674,
       "objects": [
         {
           "id": "hac-nham-mine",
@@ -1852,14 +1852,14 @@
           "status": "operational fixed forge 80m beyond lair, no guard"
         }
       ],
-      "outpost_status": "2 guards arrived, provisional defense, operational forge"
+      "outpost_status": "operational; two trial guards awaiting renewal"
     },
     {
       "id": "phe-ma-tri-chu-lair",
       "name": "Sào huyệt Phệ Ma Tri Chu",
       "extent": "schematic; exact dimensions unknown",
-      "revision": 1,
-      "grounded_through_turn": 655,
+      "revision": 2,
+      "grounded_through_turn": 657,
       "objects": [
         {
           "id": "web-lair",
@@ -1872,11 +1872,45 @@
           "type": "path",
           "label": "Khe đá dẫn xuống",
           "status": "observed_not_entered; unstable; exact coordinates unknown"
+        },
+        {
+          "id": "subterranean-hall",
+          "type": "area",
+          "label": "Đại sảnh cổ bên dưới",
+          "status": "observed T656; marked T657; east/west rooms and closed north gate not explored; triangular rune center; south exit stabilized fissure"
         }
       ],
       "unplaced_known_names": [
         "Tầng sâu chưa khảo sát"
       ]
+    },
+    {
+      "id": "vuc-uyen-swamp",
+      "name": "Đầm lầy Vực Uyên — phế tích",
+      "extent": "schematic connectivity",
+      "revision": 1,
+      "grounded_through_turn": 673,
+      "objects": [
+        {
+          "id": "swamp",
+          "type": "area",
+          "label": "Đầm lầy, dải đất cứng và gò phía Đông",
+          "status": "observed"
+        },
+        {
+          "id": "snake-boss",
+          "type": "point",
+          "label": "Tam Uyên Ma Xà",
+          "status": "dead T670 looted T671"
+        },
+        {
+          "id": "altar",
+          "type": "point",
+          "label": "Tế đàn tam mạch",
+          "status": "books collected and deciphered principle"
+        }
+      ],
+      "unplaced_known_names": []
     }
   ],
   "update_contract": {
