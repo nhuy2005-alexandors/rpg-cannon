@@ -1,55 +1,55 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 636,
-  "next_turn": 637,
-  "map_id": "co-lo-long-nham",
-  "status_source": "events/0636.md",
+  "last_completed_turn": 655,
+  "next_turn": 656,
+  "map_id": "phe-ma-tri-chu-lair",
+  "status_source": "events/0637-0655.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
         "label": "V",
         "category": "player",
-        "status": "Legendary sword + seven Epic items; HPmax230 STAmax145 BLOODmax60 MANAmax90; current resources unverified"
+        "status": "Lv9 HP230/260 STA115/160 B61/80 M73/90"
       },
       {
         "id": "brann",
         "label": "BR",
         "category": "ally",
-        "status": "HP400 M85 Epic gear"
+        "status": "HP400 M85; fissure too narrow"
       },
       {
         "id": "maela",
         "label": "M",
         "category": "ally",
-        "status": "HP180 EXP280/600 arrows2/9/0"
+        "status": "HP180 EXP360/600 arrows2/9/10"
       }
     ],
     "visible_hostiles": [],
     "last_seen_hostiles": [],
     "corpses": [
       {
-        "id": "enemy:hac-tinh-thach-long-T623",
-        "status": "dead T632, first loot completed T633"
+        "id": "enemy:phe-ma-tri-chu-T650",
+        "status": "dead T652, first loot T653"
       }
     ],
     "observed_static_objects": [
       {
-        "id": "co-lo-long-nham",
-        "status": "restored operational fixed forge; no formal guard/outpost"
+        "id": "web-lair",
+        "status": "cleared spider, eggs removed"
       },
       {
-        "id": "dragon-lair",
-        "status": "cleared, forge 80m deeper"
+        "id": "descending-fissure",
+        "status": "observed T655; narrow, unstable overhead rocks; not descended"
       }
     ],
     "notes": [
-      "No active combat or new terrain; no carried food. Forge operational, not a formal outpost. T637 awaits player action."
+      "No exact depth or coordinates measured. Eggs in party custody. T656 not played."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": true,
-  "current_player_location": "Cổ Lô Long Nham — hang Hắc Tinh Thạch Long, dãy núi Hắc Nham",
+  "current_player_location": "Sào huyệt Phệ Ma Tri Chu — trước khe đá tầng sâu, dãy Hắc Nham",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,

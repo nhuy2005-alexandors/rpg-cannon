@@ -194,3 +194,7 @@ At Lv6 EXP400/400, user requested level-up at T372: consume400 EXP, Lv7, 3 unall
 
 ## Owner attribute contract T376
 Owner explicitly approved: each NEW STR point adds +1 physical base damage before skill multipliers and DEF, printed weapon stats unchanged, no retroactive recalculation. Each new VIT point adds +10 maxHP and +5 maxSTA, no automatic refill. DEX coefficients not agreed, DEF from gear not direct points. T376 spends 3 STR: base19→22, effective20→23, Huyết Nha printed28–36 effective31–39. No points remain. See events/0376-0395.md. T388 Cảm Tri cost5STA was a single GM ruling, not a newly verified general cost contract.
+
+
+## T637–655 gameplay addendum
+New Huyết Mạch Hợp Nhất T645, Huyết Ma Thiên Trảm T647 (owner-approved cone design replaces earlier straight proposal), Huyết Ma Hộ Giới T648 active contracts in state/current.json and events/0637-0655.md. Source skills retired only upon successful fusion. T653 level9 threshold700, T654 3 VIT; no current resource refill from max increases. T655 periodic checkpoint, next T675. Legendary ring/armor and Phệ Linh still designs; no retroactive RNG. Preserve all accepted narrated outcomes. T656 not played.

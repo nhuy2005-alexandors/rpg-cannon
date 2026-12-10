@@ -1825,7 +1825,7 @@
       "name": "Hắc Nham — Thạch Long & Cổ Lô Long Nham",
       "extent": "schematic region",
       "revision": 1,
-      "grounded_through_turn": 636,
+      "grounded_through_turn": 649,
       "objects": [
         {
           "id": "hac-nham-mine",
@@ -1851,6 +1851,31 @@
           "y": 24,
           "status": "operational fixed forge 80m beyond lair, no guard"
         }
+      ],
+      "outpost_status": "2 guards arrived, provisional defense, operational forge"
+    },
+    {
+      "id": "phe-ma-tri-chu-lair",
+      "name": "Sào huyệt Phệ Ma Tri Chu",
+      "extent": "schematic; exact dimensions unknown",
+      "revision": 1,
+      "grounded_through_turn": 655,
+      "objects": [
+        {
+          "id": "web-lair",
+          "type": "area",
+          "label": "Sào huyệt đã dọn sạch",
+          "status": "observed"
+        },
+        {
+          "id": "descending-fissure",
+          "type": "path",
+          "label": "Khe đá dẫn xuống",
+          "status": "observed_not_entered; unstable; exact coordinates unknown"
+        }
+      ],
+      "unplaced_known_names": [
+        "Tầng sâu chưa khảo sát"
       ]
     }
   ],

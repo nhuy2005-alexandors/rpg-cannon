@@ -84,3 +84,7 @@ Owner-directed Maela one-time rebalance T621 Lv8 HP180 ATK53–64 EXP0/600, same
 
 ## T636 equipment addendum
 Hắc Nham Ma Hành Ngoa extends equipped Huyết Ảnh Bộ range from 4 m to 5 m; not a skill level-up. Increased resource maxima do not refill current pools. No other skill, mastery or progression change established in T636.
+
+
+## T637–655 gameplay addendum
+New Huyết Mạch Hợp Nhất T645, Huyết Ma Thiên Trảm T647 (owner-approved cone design replaces earlier straight proposal), Huyết Ma Hộ Giới T648 active contracts in state/current.json and events/0637-0655.md. Source skills retired only upon successful fusion. T653 level9 threshold700, T654 3 VIT; no current resource refill from max increases. T655 periodic checkpoint, next T675. Legendary ring/armor and Phệ Linh still designs; no retroactive RNG. Preserve all accepted narrated outcomes. T656 not played.

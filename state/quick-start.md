@@ -1,9 +1,9 @@
-# FAST START — T636
+# FAST START — T655
 
-Authority: [current state](current.json), [T636 event and T637 menu](../events/0636.md), [T616–635 history](../events/0616-0635.md). **T636 complete; T637 NOT PLAYED.** Next periodic milestone T655.
+Authority: [current state](current.json), [T637–655 events and T656 menu](../events/0637-0655.md). **T655 complete; T656 NOT PLAYED.** Next periodic milestone T675.
 
-Cổ Lô Long Nham: operational fixed forge, no hostiles or formal outpost. Vô Danh Lv8 EXP550/600 carried forward, Souls40, STR26 ATK88–104 DEF57 MR36, max HP230 STA145 BLOOD60 MANA90. Exact current resource values not visible; no automatic refill. Huyết Nha Ma Long Thần Kiếm Legendary printed82–98, effective88–104, +12 BLOOD on eligible living ordinary melee strikes, physical sword AP20% max-only. Eight filled slots, 1 Legendary and 7 Epic. New Epic items: Huyết Ma Trấn Mạch Đai, Hắc Long Chiến Khôi, Hắc Nham Ma Hành Ngoa (Huyết Ảnh Bộ 5m), Long Huyết Ma Thủ.
+Vô Danh at spider lair fissure, Lv9 EXP30/700, STR26 VIT21 ATK88–104 DEF57 MR36. HP230/260 STA115/160 BLOOD61/80 MANA73/90, Souls372. 1 Legendary + 7 Epic. Maela Lv8 HP180 EXP360/600 arrows2/9/10 ATK68–82 DEF22 MR12; Brann Lv11 HP400 M85 ATK80–94 DEF64 MR38. Rations3, HP potions4 STA potions5. All CDs0. Spider dead T652 first loot T653, 3 eggs collected T655, no tame. Fissure not descended.
 
-Maela Lv8 HP180/180 EXP280/600 ATK68–82 DEF22 MR12 arrows2/9/0 (carried). Brann Lv11 HP400/400 MANA85/85 ATK80–94 DEF64 MR38. Huyết Dược3, Tinh Lực Dược5, rations0, base fund57. Mira recruitment pending last known; no new output/payment observed.
+New learned: Huyết Mạch Hợp Nhất Epic1 mastery10/90, max B+20 rest15/h combat3 cap30 (no same-turn ordinary sword B gain); Thiên Trảm Epic1 mastery5/90 190% primary/130% secondary magic, 30% MR pen, 90° cone15m fixed10B10M12STA CD2, no burn; Hộ Giới Epic1 mastery0/90 shield70 after DEF/MR 3turn CD4 fixed12B12M10STA. Replaced source skills retired. Bạo Hỏa Lôi30/90, Ma Mạch Hợp Nhất40/90. No random bonus.
 
-Post-craft: scales4, bones2, horns0, king fang0, claws0, refined mana4, plates4, raw black iron4, refined iron2, dragon blood crystal1. Legendary armor remains a design: missing compatible blood dragon heart, 40/100 Souls. Reserved Tam Mạch Tinh Hạch Epic1 not used; Ma Vương Thần Mạch unlearned. Nothing from T637 applied.
+Base150 (mine105, agriculture12, general33), mine4 workers8 unclassified ore, no revenue; chickens10 eggs4 no crops harvested; 2 guards at forge. Personal surplus equipment and 19 old beast material lots liquidated (gan spoiled); no resale. Refined mana6, plates4, refined iron2, raw iron4, dragon scales4 bones2 blood crystal1, raw blood2, raw mana upper bound122 actual unknown. Epic Phệ Ma Linh Tâm1 unspent, spider shell6 fang2 silk5 venom1. Reserved Tam Mạch Tinh Hạch1; Legendary ring/armor design only, Phệ Linh design only. Refer to event delta for exact costs and menu. No auto refill/extra action.
