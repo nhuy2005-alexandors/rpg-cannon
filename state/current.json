@@ -1,14 +1,14 @@
 {
-  "snapshot_version": "HN-T715-IN-CHAT-CHECKPOINT",
-  "last_completed_turn": 715,
-  "next_turn": 716,
-  "as_of": "T715",
-  "location": "Vương Lăng U Minh — trước trận thủ thành",
+  "snapshot_version": "HN-T735-IN-CHAT-CHECKPOINT",
+  "last_completed_turn": 735,
+  "next_turn": 736,
+  "as_of": "T735",
+  "location": "Vương Lăng U Minh — công trình cổ trận đang nâng cấp",
   "player": {
     "name": "Vô Danh",
     "class": "Huyết Ma Kiếm Sư",
     "level": 10,
-    "exp": 0,
+    "exp": 200,
     "exp_next": 800,
     "unallocated_points": 0,
     "attributes": {
@@ -25,22 +25,22 @@
     },
     "resources": {
       "HP": {
-        "current": 260,
+        "current": 239,
         "max": 290
       },
       "STA": {
-        "current": 160,
+        "current": 41,
         "max": 175
       },
       "BLOOD": {
-        "current": 90,
+        "current": 103,
         "max": 110
       },
       "MANA": {
-        "current": 95,
+        "current": 116,
         "max": 125
       },
-      "souls": 348
+      "souls": 528
     },
     "passives": {
       "HapHuyet": {
@@ -911,7 +911,7 @@
         "level": 1,
         "trigger": "PASSIVE",
         "learned_turn": 708,
-        "skill_exp_current": 10,
+        "skill_exp_current": 35,
         "next_threshold": null,
         "next_level_effect_approved": false,
         "active": true,
@@ -963,8 +963,45 @@
             "skill_exp_delta": 5,
             "bonus": 0,
             "source": "events/0696-0715.md"
+          },
+          {
+            "turn": 718,
+            "action_id": "T718/HuyetMaThanMach/siege",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0716-0735.md"
+          },
+          {
+            "turn": 719,
+            "action_id": "T719/HuyetMaThanMach/siege",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0716-0735.md"
+          },
+          {
+            "turn": 720,
+            "action_id": "T720/HuyetMaThanMach/siege",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0716-0735.md"
+          },
+          {
+            "turn": 727,
+            "action_id": "T727/HuyetMaThanMach/siege",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0716-0735.md"
+          },
+          {
+            "turn": 728,
+            "action_id": "T728/HuyetMaThanMach/siege",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0716-0735.md"
           }
-        ]
+        ],
+        "cooldown_remaining": 0,
+        "last_encounter_note": "T717–729 siege ended; narrated accepted resource totals; cap accounting not retrospectively recomputed"
       }
     },
     "active_skill_upgrades": {
@@ -995,7 +1032,7 @@
           "mastery_unchanged": true
         },
         "cooldown_remaining": 0,
-        "skill_exp_current": 92
+        "skill_exp_current": 97
       }
     },
     "combat_skills": {
@@ -2379,7 +2416,7 @@
         "rarity": "UNVERIFIED",
         "level": 1,
         "trigger": "ACTIVE",
-        "skill_exp_current": 20,
+        "skill_exp_current": 30,
         "next_threshold": null,
         "mastery_receipts": [
           {
@@ -2775,7 +2812,7 @@
         "level": 1,
         "trigger": "ACTIVE",
         "learned_turn": 578,
-        "skill_exp_current": 60,
+        "skill_exp_current": 70,
         "next_threshold": 90,
         "mastery_receipts": [
           {
@@ -2930,7 +2967,7 @@
         "level": 1,
         "trigger": "ACTIVE",
         "learned_turn": 647,
-        "skill_exp_current": 40,
+        "skill_exp_current": 55,
         "next_threshold": 90,
         "cost_BLOOD": 10,
         "cost_MANA": 10,
@@ -3955,7 +3992,7 @@
           "rarity": "Rare",
           "level": 2,
           "trigger": "ACTIVE",
-          "skill_exp_current": 92,
+          "skill_exp_current": 97,
           "next_threshold": 135,
           "mastery_receipts": [
             {
@@ -5905,7 +5942,7 @@
           "rarity": "UNVERIFIED",
           "level": 1,
           "trigger": "ACTIVE",
-          "skill_exp_current": 20,
+          "skill_exp_current": 30,
           "next_threshold": null,
           "mastery_receipts": [
             {
@@ -6002,7 +6039,8 @@
           "cost_MANA": 4,
           "cost_STA": 5,
           "heal_HP": 12,
-          "base_cost_MANA": 5
+          "base_cost_MANA": 5,
+          "cooldown_remaining": 0
         },
         "MaLucCamTri": {
           "name": "Ma Lực Cảm Tri",
@@ -7479,7 +7517,7 @@
           "level": 1,
           "trigger": "ACTIVE",
           "learned_turn": 578,
-          "skill_exp_current": 60,
+          "skill_exp_current": 70,
           "next_threshold": 90,
           "mastery_receipts": [
             {
@@ -7816,7 +7854,7 @@
           "level": 1,
           "trigger": "ACTIVE",
           "learned_turn": 647,
-          "skill_exp_current": 40,
+          "skill_exp_current": 55,
           "next_threshold": 90,
           "cost_BLOOD": 10,
           "cost_MANA": 10,
@@ -7874,7 +7912,7 @@
           "level": 1,
           "trigger": "PASSIVE",
           "learned_turn": 708,
-          "skill_exp_current": 10,
+          "skill_exp_current": 35,
           "next_threshold": null,
           "next_level_effect_approved": false,
           "active": true,
@@ -7926,8 +7964,45 @@
               "skill_exp_delta": 5,
               "bonus": 0,
               "source": "events/0696-0715.md"
+            },
+            {
+              "turn": 718,
+              "action_id": "T718/HuyetMaThanMach/siege",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0716-0735.md"
+            },
+            {
+              "turn": 719,
+              "action_id": "T719/HuyetMaThanMach/siege",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0716-0735.md"
+            },
+            {
+              "turn": 720,
+              "action_id": "T720/HuyetMaThanMach/siege",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0716-0735.md"
+            },
+            {
+              "turn": 727,
+              "action_id": "T727/HuyetMaThanMach/siege",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0716-0735.md"
+            },
+            {
+              "turn": 728,
+              "action_id": "T728/HuyetMaThanMach/siege",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0716-0735.md"
             }
-          ]
+          ],
+          "cooldown_remaining": 0,
+          "last_encounter_note": "T717–729 siege ended; narrated accepted resource totals; cap accounting not retrospectively recomputed"
         }
       },
       "rng_reference": "campaign_public_rng",
@@ -8734,7 +8809,8 @@
         "requires_gross_cost": true,
         "no_training_refund": true,
         "independent_of_passives": true,
-        "current_encounter_refund_used": 0
+        "current_encounter_refund_used": 0,
+        "last_encounter_refund_used": 20
       }
     },
     "bell": "Huyết Ma Tam Mạch Chung Epic; shared CD0; Chấn Hồn 150% magic R6 self 10B10M8STA CD4 conditional interrupt; Hiệu Lệnh compatible authorized devices 30m 5B5M CD3; one action; no enemy capture; friendly fire as applicable",
@@ -8912,7 +8988,7 @@
       "belt_repair_kit": 0,
       "small_tarp": 0
     },
-    "HacThietTinhLuyen": 9,
+    "HacThietTinhLuyen": 17,
     "HuyetCotManh": 2,
     "Maela_ArrowStatus_T435": "7 usable, no shots T416–435, T432 received30 Souls and20 copper separately; no purchases yet",
     "documents_custody_T428": "All evidence, map, keys, seals stored separately at temple, retained; shown to Garrick T431 and returned, no permanent handover",
@@ -9000,7 +9076,7 @@
         "rarity": "Epic",
         "consumed_T516": 1
       },
-      "MaTinhTho": 190,
+      "MaTinhTho": 220,
       "HuyetTinhTho": 12,
       "NanhMaLangThuLinh": 0,
       "VuotMaLangThuLinh": 0,
@@ -9013,9 +9089,9 @@
       "VuotMaTinhLangVuong": 0,
       "DaMaTinhLangVuong": 0,
       "MaTinhGiapPhien": 0,
-      "MaTinhTinhLuyen": 13,
-      "latest_update_turn": 715,
-      "raw_mana_note": "Upper bound190; actual unknown due Silas"
+      "MaTinhTinhLuyen": 25,
+      "latest_update_turn": 735,
+      "raw_mana_note": "Upper bound220; actual unknown due Silas"
     },
     "carried_rations_T515": 3,
     "carried_rations_last_updated_T534": 1,
@@ -9497,6 +9573,47 @@
       "U_Minh_Linh_Khoi_Che_Tao_Phap_Epic": 1,
       "loot_claimed_T703": true,
       "Ma_dao_claimed_T712": true
+    },
+    "U_Minh_T735": {
+      "U_Minh_Ma_Tam_Epic": 1,
+      "Vong_Linh_Ma_Giap_Epic": 5,
+      "U_Minh_Ma_Cot_Epic": 4,
+      "Ma_Van_Kiem_Tan_Phien_Rare": 3,
+      "U_Minh_Hon_Tinh_Rare": 2,
+      "U_Minh_Ma_Dien_Epic": 1,
+      "Van_Linh_Tuan_Hoan_Phap_Epic": 1,
+      "U_Minh_Chan_Hon_Phap_Rare": 1,
+      "Vong_Linh_Khong_Linh_Luc_Rare": 1,
+      "U_Minh_Vuong_An_Epic": 1,
+      "U_Minh_Than_Dien_Legendary": 1,
+      "U_Minh_Linh_Khoi_Che_Tao_Phap_Epic": 1,
+      "loot_claimed_T703": true,
+      "Ma_dao_claimed_T712": true,
+      "U_Minh_Thong_Linh_Phap_Legendary": 1,
+      "U_Minh_Than_Tinh_Legendary": 0,
+      "U_Minh_Than_Tinh_consumed_T735": 1,
+      "U_Minh_Vuong_Hon_Tinh_Legendary": 1,
+      "U_Minh_Ma_Kim_Epic": 6,
+      "U_Minh_Hon_Thach_Epic": 3,
+      "Co_Dai_Ma_Van_Ban_Epic": 1,
+      "Co_Linh_Khoi_Tinh_Hach_Epic": 2,
+      "U_Minh_Vuong_Kiem_Epic": {
+        "quantity": 1,
+        "ATK": [
+          74,
+          90
+        ],
+        "physical_sword_AP": 0.15
+      },
+      "U_Minh_Tang_Hon_Chau_Epic": {
+        "quantity": 1,
+        "MANA": {
+          "current": 80,
+          "max": 200
+        },
+        "no_auto_generation": true
+      },
+      "vault_claimed_T733": true
     }
   },
   "base_storage": {
@@ -9940,6 +10057,104 @@
           "status": "potential high; dragon nearby; no funding/extraction"
         }
       }
+    },
+    "U_Minh_T735": {
+      "treasury": {
+        "refined_iron": 12,
+        "refined_mana": 10,
+        "raw_mana": 77,
+        "U_Minh_Ma_Kim_Epic": 4,
+        "U_Minh_Hon_Thach_Epic": 2,
+        "Souls": 140
+      },
+      "manager": "U Minh Tàn Vương",
+      "formation": {
+        "name": "U Minh Thần Khôi Đại Trận",
+        "status": "UNDER_CONSTRUCTION",
+        "current_rarity": "Epic",
+        "target_rarity": "Legendary",
+        "started_T735": true,
+        "elapsed_hours": 0,
+        "required_hours": 24,
+        "consumed": {
+          "personal": {
+            "U_Minh_Than_Tinh_Legendary": 1
+          },
+          "treasury": {
+            "U_Minh_Ma_Kim_Epic": 4,
+            "U_Minh_Hon_Thach_Epic": 2,
+            "refined_iron": 12,
+            "refined_mana": 10,
+            "raw_mana": 20,
+            "Souls": 100
+          }
+        },
+        "current": {
+          "repair_HP_per_hour_per_bay": 100,
+          "recharge_MANA_per_hour_per_bay": 50,
+          "repair_bays": 3,
+          "manufacturing_bays": 1,
+          "maximum_rarity": "Rare",
+          "repair_cost_iron_per_50HP": 1,
+          "recharge_cost_raw_mana_per_20M": 1
+        },
+        "target": {
+          "repair_HP_per_hour_per_bay": 250,
+          "recharge_MANA_per_hour_per_bay": 150,
+          "repair_bays": 6,
+          "manufacturing_bays": 3,
+          "maximum_rarity": "Legendary",
+          "ordinary_manufacture_discount": 0.2,
+          "rare_core_discount": 0,
+          "evolution": true,
+          "soul_transfer": true,
+          "reconstruction_intact_core": true
+        },
+        "availability_during_construction": "not yet established; do not assume concurrent production"
+      },
+      "vessel": {
+        "name": "U Minh Vương Khôi",
+        "status": "APPROVED_QUEUED",
+        "approved_T735": true,
+        "elapsed_hours": 0,
+        "required_hours": 48,
+        "compatibility_research_percent": 50,
+        "gate": [
+          "Legendary formation finished",
+          "safe compatibility trial succeeds"
+        ],
+        "gross_reserved": {
+          "U_Minh_Vuong_Hon_Tinh_Legendary": 1,
+          "Co_Linh_Khoi_Tinh_Hach_Epic": 2,
+          "U_Minh_Ma_Kim_Epic": 8,
+          "U_Minh_Hon_Thach_Epic": 4,
+          "refined_iron": 20,
+          "refined_mana": 15,
+          "Souls": 200
+        },
+        "reservation_custody": "combined personal and U Minh stocks; Souls200 personal; protect gross quantities; exact split at actual debit",
+        "consumed": false,
+        "target": {
+          "level": 16,
+          "rank": "BOSS",
+          "HP": 2000,
+          "MANA": 400,
+          "ATK": [
+            155,
+            175
+          ],
+          "DEF": 110,
+          "MR": 100,
+          "can_leave": true,
+          "retain_identity_skills_experience": true,
+          "biological_poison_immunity": true,
+          "bleed_immunity": true,
+          "repairable": true
+        },
+        "safety": "Do not transfer soul if compatibility fails; do not clone or destroy old anchor before successful transition; actual attributes not yet active"
+      },
+      "anchor_cost_raw_mana_per_day": 2,
+      "no_general_autonomy_yet": true
     }
   },
   "uncertain_other_loot": {
@@ -11103,6 +11318,360 @@
         }
       },
       "quest": "Kẻ Kế Thừa U Minh, Ma đạo done, Vương đạo 2/3"
+    },
+    "u_minh_T735": {
+      "vault": {
+        "open_T707": true,
+        "claimed": true,
+        "seal_access_granted_T706": true,
+        "remaining": {},
+        "Vuong_An_taken_T710": true,
+        "ownership_not_transferred": true,
+        "claimed_T733": true
+      },
+      "sovereignty_T729": true,
+      "king": {
+        "name": "U Minh Tàn Vương",
+        "level": 16,
+        "rank": "BOSS",
+        "HP": {
+          "current": 1680,
+          "max": 1680
+        },
+        "MANA": {
+          "current": 320,
+          "max": 320
+        },
+        "ATK": [
+          138,
+          158
+        ],
+        "DEF": 92,
+        "MR": 80,
+        "neutral": false,
+        "combat_not_started": true,
+        "skill_contract_incomplete": true,
+        "owner": "Vô Danh",
+        "contract_T731": true,
+        "role": "Tổng quản U Minh",
+        "can_leave": false,
+        "anchor_cost_raw_mana_per_day": 2,
+        "salary_Souls": 0,
+        "autonomy": "authorized research, defense, training and approved projects only; general budget autonomy not granted",
+        "anchor_debit_not_yet_booked": true
+      },
+      "Ma_dao": {
+        "completed_T712": true,
+        "access_granted": true,
+        "EXP_claimed": 160,
+        "books_claimed": true,
+        "sovereignty": false
+      },
+      "Vuong_dao": {
+        "stage1": "COMPLETE_T714",
+        "stage2": "COMPLETE_T715",
+        "stage3": "COMPLETE_T729",
+        "core": {
+          "HP": 300,
+          "maxHP": 300
+        },
+        "golems": [
+          {
+            "id": "trong-ve",
+            "name": "U Minh Trọng Vệ",
+            "rarity": "Rare",
+            "level": 10,
+            "HP": {
+              "current": 360,
+              "max": 360
+            },
+            "MANA": {
+              "current": 60,
+              "max": 60
+            },
+            "ATK": [
+              48,
+              60
+            ],
+            "DEF": 65,
+            "MR": 40,
+            "move_m": 3,
+            "skills": {
+              "TrongThuan": {
+                "shield": 80,
+                "duration": 3,
+                "cost_MANA": 10,
+                "CD": 4,
+                "current_CD": 0
+              },
+              "TrongKich": {
+                "multiplier": 1.5,
+                "type": "physical",
+                "range_m": 2,
+                "CD": 3,
+                "current_CD": 0
+              }
+            },
+            "owner": "Vô Danh",
+            "temporary_command_authorized": false,
+            "permanent_transfer_pending": false,
+            "permanent_command_authorized": true,
+            "repaired_T733": true,
+            "location": "Vương Lăng U Minh"
+          },
+          {
+            "id": "kiem-ve",
+            "name": "U Minh Kiếm Vệ",
+            "rarity": "Rare",
+            "level": 10,
+            "HP": {
+              "current": 240,
+              "max": 240
+            },
+            "MANA": {
+              "current": 50,
+              "max": 50
+            },
+            "ATK": [
+              65,
+              79
+            ],
+            "DEF": 42,
+            "MR": 30,
+            "move_m": 5,
+            "skills": {
+              "LienTram": {
+                "multipliers": [
+                  1,
+                  1
+                ],
+                "type": "physical",
+                "range_m": 2,
+                "CD": 3,
+                "current_CD": 0
+              },
+              "XungKich": {
+                "multiplier": 1.4,
+                "type": "physical",
+                "range_m": 6,
+                "charge": true,
+                "CD": 3,
+                "current_CD": 0
+              }
+            },
+            "owner": "Vô Danh",
+            "temporary_command_authorized": false,
+            "permanent_transfer_pending": false,
+            "permanent_command_authorized": true,
+            "repaired_T733": true,
+            "location": "Vương Lăng U Minh"
+          },
+          {
+            "id": "phap-ve",
+            "name": "U Minh Pháp Vệ",
+            "rarity": "Rare",
+            "level": 10,
+            "HP": {
+              "current": 180,
+              "max": 180
+            },
+            "MANA": {
+              "current": 100,
+              "max": 100
+            },
+            "ATK": [
+              58,
+              72
+            ],
+            "DEF": 25,
+            "MR": 55,
+            "move_m": 4,
+            "skills": {
+              "MaDan": {
+                "multiplier": 1.7,
+                "type": "magic",
+                "range_m": 15,
+                "cost_MANA": 10,
+                "CD": 2,
+                "current_CD": 0
+              },
+              "TiepTe": {
+                "transfer_MANA": 20,
+                "range_m": 8,
+                "CD": 3,
+                "current_CD": 0
+              }
+            },
+            "owner": "Vô Danh",
+            "temporary_command_authorized": false,
+            "permanent_transfer_pending": false,
+            "permanent_command_authorized": true,
+            "repaired_T733": true,
+            "location": "Vương Lăng U Minh"
+          }
+        ],
+        "waves": [
+          {
+            "wave": 1,
+            "enemies": [
+              {
+                "name": "Khô Cốt Kiếm Binh",
+                "level": 8,
+                "count": 3,
+                "HP_each": 120
+              }
+            ]
+          },
+          {
+            "wave": 2,
+            "enemies": [
+              {
+                "name": "Vong Linh Trọng Binh",
+                "level": 10,
+                "count": 2,
+                "HP_each": 220
+              },
+              {
+                "name": "U Minh Pháp Binh",
+                "level": 10,
+                "count": 1,
+                "HP_each": 160
+              }
+            ]
+          },
+          {
+            "wave": 3,
+            "enemies": [
+              {
+                "name": "U Minh Chiến Tướng",
+                "level": 12,
+                "rank": "MINIBOSS",
+                "count": 1,
+                "HP_each": 480
+              }
+            ]
+          }
+        ],
+        "rules": "One action each V/golem/enemy, ordinary authorized commands no extra cost, no automatic interwave recovery/CD reset, win all foes defeated/core HP>0, destroyed golems not awarded; simulation no individual loot/EXP; full enemy contracts and positions must be published before activation.",
+        "reward": {
+          "EXP": 200,
+          "sovereignty": "U Minh inherited tomb and authorized formations",
+          "book_Legendary": "U Minh Thống Linh Pháp",
+          "golems": "survivors only",
+          "facility": "Linh Khôi Chế Tạo Trận",
+          "claimed": true,
+          "claimed_T729": true
+        },
+        "completed_waves": 3,
+        "enemies_defeated": 7
+      },
+      "treasury": {
+        "refined_iron": 12,
+        "refined_mana": 10,
+        "raw_mana": 77,
+        "U_Minh_Ma_Kim_Epic": 4,
+        "U_Minh_Hon_Thach_Epic": 2,
+        "Souls": 140
+      },
+      "formation": {
+        "name": "U Minh Thần Khôi Đại Trận",
+        "status": "UNDER_CONSTRUCTION",
+        "current_rarity": "Epic",
+        "target_rarity": "Legendary",
+        "started_T735": true,
+        "elapsed_hours": 0,
+        "required_hours": 24,
+        "consumed": {
+          "personal": {
+            "U_Minh_Than_Tinh_Legendary": 1
+          },
+          "treasury": {
+            "U_Minh_Ma_Kim_Epic": 4,
+            "U_Minh_Hon_Thach_Epic": 2,
+            "refined_iron": 12,
+            "refined_mana": 10,
+            "raw_mana": 20,
+            "Souls": 100
+          }
+        },
+        "current": {
+          "repair_HP_per_hour_per_bay": 100,
+          "recharge_MANA_per_hour_per_bay": 50,
+          "repair_bays": 3,
+          "manufacturing_bays": 1,
+          "maximum_rarity": "Rare",
+          "repair_cost_iron_per_50HP": 1,
+          "recharge_cost_raw_mana_per_20M": 1
+        },
+        "target": {
+          "repair_HP_per_hour_per_bay": 250,
+          "recharge_MANA_per_hour_per_bay": 150,
+          "repair_bays": 6,
+          "manufacturing_bays": 3,
+          "maximum_rarity": "Legendary",
+          "ordinary_manufacture_discount": 0.2,
+          "rare_core_discount": 0,
+          "evolution": true,
+          "soul_transfer": true,
+          "reconstruction_intact_core": true
+        },
+        "availability_during_construction": "not yet established; do not assume concurrent production"
+      },
+      "vessel": {
+        "name": "U Minh Vương Khôi",
+        "status": "APPROVED_QUEUED",
+        "approved_T735": true,
+        "elapsed_hours": 0,
+        "required_hours": 48,
+        "compatibility_research_percent": 50,
+        "gate": [
+          "Legendary formation finished",
+          "safe compatibility trial succeeds"
+        ],
+        "gross_reserved": {
+          "U_Minh_Vuong_Hon_Tinh_Legendary": 1,
+          "Co_Linh_Khoi_Tinh_Hach_Epic": 2,
+          "U_Minh_Ma_Kim_Epic": 8,
+          "U_Minh_Hon_Thach_Epic": 4,
+          "refined_iron": 20,
+          "refined_mana": 15,
+          "Souls": 200
+        },
+        "reservation_custody": "combined personal and U Minh stocks; Souls200 personal; protect gross quantities; exact split at actual debit",
+        "consumed": false,
+        "target": {
+          "level": 16,
+          "rank": "BOSS",
+          "HP": 2000,
+          "MANA": 400,
+          "ATK": [
+            155,
+            175
+          ],
+          "DEF": 110,
+          "MR": 100,
+          "can_leave": true,
+          "retain_identity_skills_experience": true,
+          "biological_poison_immunity": true,
+          "bleed_immunity": true,
+          "repairable": true
+        },
+        "safety": "Do not transfer soul if compatibility fails; do not clone or destroy old anchor before successful transition; actual attributes not yet active"
+      },
+      "epic_research": {
+        "hours": 8,
+        "required": 8,
+        "status": "PRELIMINARY_RESEARCH_COMPLETE_T734",
+        "recipe_not_yet_declared": true,
+        "consumed_cores": 0
+      },
+      "sealed_depths": {
+        "name": "U Minh Thâm Uyên",
+        "discovered_T732": true,
+        "sealed": true,
+        "threat_unknown": true
+      },
+      "quest": "Kẻ Kế Thừa U Minh Ma đạo and Vương đạo complete; martial path unplayed"
     }
   },
   "npc_last_verified_T93": {
@@ -13964,12 +14533,12 @@
     }
   },
   "checkpoint": {
-    "id": "HN-T715-IN-CHAT-CHECKPOINT",
-    "last_completed_turn": 715,
-    "previous_verified_commit": "483f4471fa365eb797fb026f03fc3033d1b5b195",
-    "previous_verified_turn": 695,
+    "id": "HN-T735-IN-CHAT-CHECKPOINT",
+    "last_completed_turn": 735,
+    "previous_verified_commit": "14719e668b0b43b480f38df55112ca7d5b205580",
+    "previous_verified_turn": 715,
     "source_events": [
-      "events/0696-0715.md"
+      "events/0716-0735.md"
     ],
     "status": "CHECKPOINT_CREATED_FROM_NARRATED_TURNS",
     "gameplay_retcon": false
@@ -14133,10 +14702,10 @@
     "checkpoint_every_completed_turns": 20,
     "effective_from_owner_instruction_turn": 363,
     "early_flush": "Explicit save or session handoff/imminent context loss; no automatic early flush for routine combat or ordinary stat changes",
-    "last_saved_turn": 715,
-    "next_periodic_save_turn": 735,
+    "last_saved_turn": 735,
+    "next_periodic_save_turn": 755,
     "batch_action_turn_effective": 484,
-    "last_save_reason": "periodic T715"
+    "last_save_reason": "periodic T735"
   },
   "scene_state_T395": {
     "last_completed_turn": 395,
@@ -18572,13 +19141,630 @@
   },
   "current_authority_T715": "T715 current fields and T715 aliases supersede earlier overlaps; archived skill records are not active. T695 base and NPC state unchanged unless explicitly noted; vault still unclaimed except seal. No retroactive RNG.",
   "pending_action_T716": {
-    "status": "NOT_PLAYED",
+    "status": "COMPLETED",
     "choices": [
       "Chuẩn bị bố trí đội hình, xem bản đồ và thông số quân địch trước khi mở đợt I.",
       "Dùng Ma Lực Hồi Phục trước trận.",
       "Nghỉ an toàn2 giờ để hồi STA, BLOOD, MANA.",
       "Thu toàn bộ bảo khố trước trận.",
       "Hỏi Tàn Vương về cơ chế sửa chữa linh khôi."
+    ]
+  },
+  "npc_current_T735": {
+    "Maela": {
+      "level": 9,
+      "HP": 190,
+      "maxHP": 190,
+      "EXP": 0,
+      "EXP_next": 700,
+      "ATK": "77–91",
+      "DEF": 36,
+      "MR": 34,
+      "arrows": [
+        2,
+        9,
+        17
+      ],
+      "skills": "Xuyên Giáp Rare2 10/135 130% physical AP35% CD3; Đoạn Mạch Rare1 20/60 90% conditional interrupt CD4; all CD0",
+      "gear": [
+        "Hắc Nham Phá Ma Cung +1 Epic AP25% max-only",
+        "Phệ Ma Khinh Giáp Epic",
+        "Tam Uyên Kháng Ma Phù Epic"
+      ],
+      "progression": "participating combat same EXP; +10maxHP +3ATK per level; no enemy scaling, no retroactive XP",
+      "poison_resistance": 0.2,
+      "development_T675": {
+        "gift": 75,
+        "spent": 0,
+        "prior_funds_unknown": true,
+        "autonomous": true,
+        "focus": [
+          "Xuyên Giáp Lv2",
+          "interrupt",
+          "moving targets",
+          "Epic archery"
+        ],
+        "no_instant_gain": true
+      },
+      "development_T695": {
+        "gift": 75,
+        "spent": 10,
+        "remaining": 65,
+        "prior_funds_unknown": true,
+        "autonomous": true,
+        "location": "Điện Tế Huyết"
+      }
+    },
+    "Brann": {
+      "level": 11,
+      "rank": "MINIBOSS",
+      "HP": 470,
+      "maxHP": 520,
+      "MANA": 85,
+      "maxMANA": 85,
+      "ATK": "80–94",
+      "DEF": 88,
+      "MR": 60,
+      "skills": "160% physical2.5m CD3;135% charge6m CD3;130% magic R4 15M CD4",
+      "all_CD": 0,
+      "gear": [
+        "Hắc Nham Bá Quyền Epic",
+        "Hắc Nham Ma Thể Giáp +1 Epic",
+        "Ma Nham Trấn Thể Đai Epic"
+      ],
+      "status": "lucid; Giếng Cạn signal disabled; other instability not cured",
+      "EXP_received_since_T623": 600,
+      "EXP_threshold": 900,
+      "EXP": 600,
+      "EXP_next": 900,
+      "development_T675": {
+        "gift": 75,
+        "spent": 0,
+        "prior_funds_unknown": true,
+        "autonomous": true,
+        "focus": [
+          "physical durability",
+          "Địa Liệt Trọng Quyền",
+          "positioning/ally defense",
+          "Edran stability"
+        ],
+        "no_instant_gain": true
+      },
+      "passive": {
+        "name": "Hắc Nham Ma Thể",
+        "rarity": "Epic",
+        "level": 1,
+        "mastery": 0,
+        "next_threshold": 90,
+        "incremental_maxHP": 50,
+        "incremental_DEF": 10,
+        "incremental_MR": 8,
+        "knockback_resistance": 0.2,
+        "replaces": "Ma Bì Cường Thể",
+        "learned_T694": true,
+        "old_instability_cure_unverified": true
+      },
+      "development_T695": {
+        "gift": 75,
+        "spent": 15,
+        "remaining": 60,
+        "prior_funds_unknown": true,
+        "autonomous": true,
+        "training_mastery_record": 10,
+        "skill_rank_unverified": true,
+        "location": "Điện Tế Huyết"
+      }
+    },
+    "Silas": {
+      "status": "unconscious last known, stable rechargeable support Edran custody"
+    },
+    "ChấpVệ": {
+      "level": 13,
+      "rank": "BOSS",
+      "HP": 560,
+      "MANA": 100,
+      "ATK": "72–88",
+      "DEF": 48,
+      "MR": 36,
+      "status": "stationary Giếng Cạn guard; cannot leave without replacement",
+      "skills": "B3 copper door opened by seal; Chấp Vệ Lv13 Boss HP560 M100 ATK72–88 DEF48 MR36, physical160%3m CD2, magic180%15m15M CD3, magic140%R6 20M CD4, shield80 3turn15M CD5. Cổ Chung Epic fixed installation found; quest5/5, no reward narrated."
+    },
+    "notes": "V solo knight; allies at base. No new training results T695.",
+    "U_Minh_Tan_Vuong": {
+      "name": "U Minh Tàn Vương",
+      "level": 16,
+      "rank": "BOSS",
+      "HP": {
+        "current": 1680,
+        "max": 1680
+      },
+      "MANA": {
+        "current": 320,
+        "max": 320
+      },
+      "ATK": [
+        138,
+        158
+      ],
+      "DEF": 92,
+      "MR": 80,
+      "neutral": false,
+      "combat_not_started": true,
+      "skill_contract_incomplete": true,
+      "owner": "Vô Danh",
+      "contract_T731": true,
+      "role": "Tổng quản U Minh",
+      "can_leave": false,
+      "anchor_cost_raw_mana_per_day": 2,
+      "salary_Souls": 0,
+      "autonomy": "authorized research, defense, training and approved projects only; general budget autonomy not granted",
+      "anchor_debit_not_yet_booked": true
+    },
+    "U_Minh_golems": [
+      {
+        "id": "trong-ve",
+        "name": "U Minh Trọng Vệ",
+        "rarity": "Rare",
+        "level": 10,
+        "HP": {
+          "current": 360,
+          "max": 360
+        },
+        "MANA": {
+          "current": 60,
+          "max": 60
+        },
+        "ATK": [
+          48,
+          60
+        ],
+        "DEF": 65,
+        "MR": 40,
+        "move_m": 3,
+        "skills": {
+          "TrongThuan": {
+            "shield": 80,
+            "duration": 3,
+            "cost_MANA": 10,
+            "CD": 4,
+            "current_CD": 0
+          },
+          "TrongKich": {
+            "multiplier": 1.5,
+            "type": "physical",
+            "range_m": 2,
+            "CD": 3,
+            "current_CD": 0
+          }
+        },
+        "owner": "Vô Danh",
+        "temporary_command_authorized": false,
+        "permanent_transfer_pending": false,
+        "permanent_command_authorized": true,
+        "repaired_T733": true,
+        "location": "Vương Lăng U Minh"
+      },
+      {
+        "id": "kiem-ve",
+        "name": "U Minh Kiếm Vệ",
+        "rarity": "Rare",
+        "level": 10,
+        "HP": {
+          "current": 240,
+          "max": 240
+        },
+        "MANA": {
+          "current": 50,
+          "max": 50
+        },
+        "ATK": [
+          65,
+          79
+        ],
+        "DEF": 42,
+        "MR": 30,
+        "move_m": 5,
+        "skills": {
+          "LienTram": {
+            "multipliers": [
+              1,
+              1
+            ],
+            "type": "physical",
+            "range_m": 2,
+            "CD": 3,
+            "current_CD": 0
+          },
+          "XungKich": {
+            "multiplier": 1.4,
+            "type": "physical",
+            "range_m": 6,
+            "charge": true,
+            "CD": 3,
+            "current_CD": 0
+          }
+        },
+        "owner": "Vô Danh",
+        "temporary_command_authorized": false,
+        "permanent_transfer_pending": false,
+        "permanent_command_authorized": true,
+        "repaired_T733": true,
+        "location": "Vương Lăng U Minh"
+      },
+      {
+        "id": "phap-ve",
+        "name": "U Minh Pháp Vệ",
+        "rarity": "Rare",
+        "level": 10,
+        "HP": {
+          "current": 180,
+          "max": 180
+        },
+        "MANA": {
+          "current": 100,
+          "max": 100
+        },
+        "ATK": [
+          58,
+          72
+        ],
+        "DEF": 25,
+        "MR": 55,
+        "move_m": 4,
+        "skills": {
+          "MaDan": {
+            "multiplier": 1.7,
+            "type": "magic",
+            "range_m": 15,
+            "cost_MANA": 10,
+            "CD": 2,
+            "current_CD": 0
+          },
+          "TiepTe": {
+            "transfer_MANA": 20,
+            "range_m": 8,
+            "CD": 3,
+            "current_CD": 0
+          }
+        },
+        "owner": "Vô Danh",
+        "temporary_command_authorized": false,
+        "permanent_transfer_pending": false,
+        "permanent_command_authorized": true,
+        "repaired_T733": true,
+        "location": "Vương Lăng U Minh"
+      }
+    ]
+  },
+  "legendary_research_T735": {
+    "armor": {
+      "name": "Cổ Ma Long Huyết Giáp",
+      "status": "design only",
+      "total_DEF": 58,
+      "total_MR": 40,
+      "maxHP_bonus": 40,
+      "received_burn_bleed_reduction": 0.2,
+      "requirements": {
+        "compatible_Legendary_blood_dragon_heart": 1,
+        "LongLan": 4,
+        "LongCot": 2,
+        "LongHuyetTinhThach": 1,
+        "refined_iron": 2,
+        "refined_mana": 4,
+        "souls": 100
+      },
+      "blocker": "Dragon located; compatible Legendary heart not harvested",
+      "known_boss_contract": "events/0676-0695.md"
+    },
+    "ring": {
+      "status": "CRAFTED_EQUIPPED_T674",
+      "name": "Tam Mạch Thần Giới",
+      "MR_bonus": 16,
+      "max_MANA_bonus": 25,
+      "max_BLOOD_bonus": 10,
+      "resonance_interference_reduction": 0.6,
+      "dual_refund_each": 4,
+      "cap_each_per_encounter": 20,
+      "requirements": {
+        "Epic_ring": 1,
+        "compatible_Legendary_heart": 1,
+        "refined_mana": 2,
+        "refined_iron": 1,
+        "raw_blood_crystal": 3,
+        "souls": 100
+      },
+      "hours": 24,
+      "lead": "Tam Uyên Ma Xà, Đầm lầy Vực Uyên, theoretical only",
+      "core_consumed": true
+    },
+    "MaVuongThanMach": {
+      "status": "SUPERSEDED by Huyết Ma Thần Mạch T708"
+    },
+    "helmet": {
+      "status": "design",
+      "name": "Tam Uyên Ma Long Khôi",
+      "DEF": 18,
+      "MR": 20,
+      "poison_reduction": 0.3,
+      "burn_reduction": 0.2,
+      "requirements": {
+        "old_helmet": 1,
+        "scales": 6,
+        "bones": 2,
+        "poison_crystal": 1,
+        "refined_mana": 3,
+        "refined_iron": 2,
+        "compatible_Legendary_core": 1,
+        "souls": 80
+      },
+      "hours": 18
+    },
+    "belt": {
+      "status": "design",
+      "name": "Tam Uyên Ma Huyết Đai",
+      "max_HP_bonus": 60,
+      "max_STA_bonus": 35,
+      "max_BLOOD_bonus": 25,
+      "low_HP_direct_damage_reduction": 0.2,
+      "threshold_HP_fraction": 0.3,
+      "requirements": {
+        "old_belt": 1,
+        "scales": 4,
+        "bones": 2,
+        "blood_crystal": 1,
+        "raw_blood": 4,
+        "refined_mana": 2,
+        "compatible_Legendary_core": 1,
+        "souls": 80
+      },
+      "hours": 18
+    },
+    "Maela_bow": {
+      "status": "design; incomplete recipe",
+      "ATK": "91–107",
+      "AP": 0.35,
+      "part_durability_bonus": 0.25,
+      "HP_damage_not_multiplied": true,
+      "missing": "compatible Legendary core",
+      "current_base_bow": "Epic+1 T693 AP25%"
+    },
+    "Brann_armor": {
+      "status": "design; incomplete recipe",
+      "DEF_total": 92,
+      "MR_total": 64,
+      "maxHP": 520,
+      "physical_control_resistance": 0.3,
+      "missing": "compatible Legendary core",
+      "current_base_armor": "Epic+1 T693"
+    },
+    "Brann_fist": {
+      "status": "design; incomplete recipe",
+      "ATK": "104–122",
+      "skill_AP": 0.3,
+      "missing": "compatible Legendary core"
+    },
+    "HuyetMaThanMach": {
+      "status": "LEARNED_T708",
+      "contract": {
+        "name": "Huyết Ma Thần Mạch",
+        "rarity": "Legendary",
+        "level": 1,
+        "trigger": "PASSIVE",
+        "learned_turn": 708,
+        "skill_exp_current": 10,
+        "next_threshold": null,
+        "next_level_effect_approved": false,
+        "active": true,
+        "replaces": [
+          "HuyetMachHopNhat",
+          "MaMachHopNhat"
+        ],
+        "max_BLOOD_with_ring": 110,
+        "max_MANA_with_ring": 125,
+        "max_BLOOD_without_ring": 100,
+        "max_MANA_without_ring": 100,
+        "safe_rest_BLOOD_per_full_hour": 25,
+        "safe_rest_MANA_per_full_hour": 30,
+        "BLOOD_end_of_genuine_combat_turn": 5,
+        "MANA_end_of_genuine_combat_turn": 6,
+        "max_BLOOD_regenerated_per_encounter": 50,
+        "max_MANA_regenerated_per_encounter": 60,
+        "BLOOD_cost_multiplier": 0.8,
+        "MANA_cost_multiplier": 0.65,
+        "rounding": "CEIL_ON_ORIGINAL_COST",
+        "fixed_fusion_cost_excluded": true,
+        "requires_conscious": true,
+        "excludes_same_turn_ordinary_sword_BLOOD_gain": true,
+        "no_HP_heal": true,
+        "no_artificial_combat_farming": true,
+        "current_encounter_BLOOD_regen_used": 0,
+        "current_encounter_MANA_regen_used": 0,
+        "independent_of_ring": true,
+        "trial": {
+          "turn": 708,
+          "core_Epic": 1,
+          "BLOOD": 30,
+          "MANA": 30,
+          "STA": 30,
+          "hours": 4,
+          "passed": true
+        },
+        "mastery_receipts": [
+          {
+            "turn": 712,
+            "action_id": "T712/HuyetMaThanMach/TamLinh",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0696-0715.md"
+          },
+          {
+            "turn": 715,
+            "action_id": "T715/HuyetMaThanMach/ThongNgu",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0696-0715.md"
+          }
+        ]
+      }
+    },
+    "bell": {
+      "status": "proposal only; not approved",
+      "name": "Huyết Ma Thần Chung",
+      "magic_multiplier": 1.8,
+      "radius_m": 8,
+      "MR_pen": 0.2,
+      "cost_BLOOD": 10,
+      "cost_MANA": 10,
+      "cost_STA": 8,
+      "CD": 4,
+      "command_range": 50,
+      "requirements": {
+        "old_bell": 1,
+        "U_Minh_Than_Tinh_Legendary": 1,
+        "U_Minh_Ma_Kim": 4,
+        "U_Minh_Hon_Thach": 2,
+        "refined_mana": 5,
+        "refined_iron": 2,
+        "Souls": 100
+      },
+      "hours": 24,
+      "compatibility_unverified": true
+    },
+    "helm_candidate": "U Minh Thần Tinh unclaimed; Durgan compatibility not tested; mutually exclusive with bell",
+    "U_Minh_Than_Tinh": "CONSUMED_T735 formation; no longer available for helmet/bell",
+    "U_Minh_Vuong_Hon_Tinh": "RESERVED_T735 Vương Khôi; other competing options blocked",
+    "formation": {
+      "name": "U Minh Thần Khôi Đại Trận",
+      "status": "UNDER_CONSTRUCTION",
+      "current_rarity": "Epic",
+      "target_rarity": "Legendary",
+      "started_T735": true,
+      "elapsed_hours": 0,
+      "required_hours": 24,
+      "consumed": {
+        "personal": {
+          "U_Minh_Than_Tinh_Legendary": 1
+        },
+        "treasury": {
+          "U_Minh_Ma_Kim_Epic": 4,
+          "U_Minh_Hon_Thach_Epic": 2,
+          "refined_iron": 12,
+          "refined_mana": 10,
+          "raw_mana": 20,
+          "Souls": 100
+        }
+      },
+      "current": {
+        "repair_HP_per_hour_per_bay": 100,
+        "recharge_MANA_per_hour_per_bay": 50,
+        "repair_bays": 3,
+        "manufacturing_bays": 1,
+        "maximum_rarity": "Rare",
+        "repair_cost_iron_per_50HP": 1,
+        "recharge_cost_raw_mana_per_20M": 1
+      },
+      "target": {
+        "repair_HP_per_hour_per_bay": 250,
+        "recharge_MANA_per_hour_per_bay": 150,
+        "repair_bays": 6,
+        "manufacturing_bays": 3,
+        "maximum_rarity": "Legendary",
+        "ordinary_manufacture_discount": 0.2,
+        "rare_core_discount": 0,
+        "evolution": true,
+        "soul_transfer": true,
+        "reconstruction_intact_core": true
+      },
+      "availability_during_construction": "not yet established; do not assume concurrent production"
+    },
+    "vessel": {
+      "name": "U Minh Vương Khôi",
+      "status": "APPROVED_QUEUED",
+      "approved_T735": true,
+      "elapsed_hours": 0,
+      "required_hours": 48,
+      "compatibility_research_percent": 50,
+      "gate": [
+        "Legendary formation finished",
+        "safe compatibility trial succeeds"
+      ],
+      "gross_reserved": {
+        "U_Minh_Vuong_Hon_Tinh_Legendary": 1,
+        "Co_Linh_Khoi_Tinh_Hach_Epic": 2,
+        "U_Minh_Ma_Kim_Epic": 8,
+        "U_Minh_Hon_Thach_Epic": 4,
+        "refined_iron": 20,
+        "refined_mana": 15,
+        "Souls": 200
+      },
+      "reservation_custody": "combined personal and U Minh stocks; Souls200 personal; protect gross quantities; exact split at actual debit",
+      "consumed": false,
+      "target": {
+        "level": 16,
+        "rank": "BOSS",
+        "HP": 2000,
+        "MANA": 400,
+        "ATK": [
+          155,
+          175
+        ],
+        "DEF": 110,
+        "MR": 100,
+        "can_leave": true,
+        "retain_identity_skills_experience": true,
+        "biological_poison_immunity": true,
+        "bleed_immunity": true,
+        "repairable": true
+      },
+      "safety": "Do not transfer soul if compatibility fails; do not clone or destroy old anchor before successful transition; actual attributes not yet active"
+    }
+  },
+  "skill_fusion_research_T735": {
+    "ThienTram": "LEARNED T647 cone supersedes straight design",
+    "HoGioi": "LEARNED T648",
+    "PheLinh": {
+      "status": "design only",
+      "source": [
+        "HapHuyet",
+        "MaMachHapNap"
+      ],
+      "heal_fraction": 0.2,
+      "heal_cap": 12,
+      "mana_per_turn": 5,
+      "mana_cap_entity": 15,
+      "core_candidate": "Phệ Ma Linh Tâm Epic1, unspent",
+      "prerequisites": "Ma Mạch Hấp Nạp upgrade and trial contract pending",
+      "notes": "Ma Hạt detached core compatible but no sword-damage extraction; consumed by Maela bow T693; spider core intact"
+    },
+    "HuyetMaThanMach": "Legendary1 mastery35",
+    "HapNap": "U Minh Ma Tâm finite compatible detached source; current sword damage prerequisite unchanged; research only",
+    "Ma_dao_books": "U Minh Thần Điển Legendary and Linh Khôi Chế Tạo Pháp Epic claimed T712; research not done",
+    "absorption_Legendary": "Vương Hồn Tinh candidate reserved elsewhere; no evolution approved"
+  },
+  "scene_state_T735": {
+    "map_id": "u-minh-vuong-lang",
+    "status": "SAFE_OWNED_TERRITORY",
+    "location": "Vương Lăng U Minh — công trình cổ trận đang nâng cấp",
+    "tokens": [],
+    "visible_hostiles": [],
+    "last_seen_hostiles": [],
+    "corpses": [],
+    "combat_active": false,
+    "notes": [
+      "Siege completed T729, core300, all golems repaired T733.",
+      "T735 construction started0/24h, Vương Khôi queued0/48h; no time advanced."
+    ]
+  },
+  "current_authority_T735": "Current T735 supersedes overlapping T715/T695 historical aliases. Base Điện Tế Huyết and NPC Brann/Maela unchanged, actual elapsed outputs unknown. U Minh treasury separate, reserved quantities not spent. No retroactive combat/roll corrections.",
+  "pending_action_T736": {
+    "status": "NOT_PLAYED",
+    "choices": [
+      "Nghỉ ngơi8 giờ, cho công trình tiếp tục.",
+      "Nghiên cứu U Minh Thần Điển và Huyết Ma Phệ Linh.",
+      "Nghiên cứu U Minh Thống Linh Pháp.",
+      "Xem công thức nâng ba linh khôi Rare lên Epic.",
+      "Bố trí người tiếp quản U Minh khi Vương Khôi đi viễn chinh.",
+      "Hỏi về U Minh Thâm Uyên."
     ]
   }
 }

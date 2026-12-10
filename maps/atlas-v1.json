@@ -2003,28 +2003,38 @@
       "id": "u-minh-vuong-lang",
       "name": "U Minh cổ điện — Vương Lăng",
       "extent": "schematic connectivity",
-      "revision": 1,
-      "grounded_through_turn": 715,
+      "revision": 2,
+      "grounded_through_turn": 735,
       "objects": [
         {
           "id": "central",
           "label": "Đại sảnh",
-          "status": "central formation authorizes vault only; Ma đạo research rights"
+          "status": "owned authorized ancient formations"
         },
         {
           "id": "west",
           "label": "Tàng Thư Thất",
-          "status": "four books collected, cleared rest area"
+          "status": "safe rest/study"
         },
         {
           "id": "east",
           "label": "Bảo Khố",
-          "status": "open; loot unclaimed except Vương Ấn"
+          "status": "claimed T733"
         },
         {
           "id": "north",
           "label": "Vương Lăng",
-          "status": "Tàn Vương neutral; Ma đạo complete; Vương đạo stage2 complete; simulated siege not activated"
+          "status": "owned T729, Tàn Vương contracted T731"
+        },
+        {
+          "id": "workshop",
+          "label": "Linh Khôi Chế Tạo Trận",
+          "status": "Legendary upgrade0/24h T735"
+        },
+        {
+          "id": "depths",
+          "label": "U Minh Thâm Uyên",
+          "status": "sealed unknown threat, no entry"
         }
       ]
     }
