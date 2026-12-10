@@ -1590,6 +1590,96 @@
       "known_limitations": [
         "No direct Tử Mạch passage confirmed; lower seal/current status unknown; external geography schematic only"
       ]
+    },
+    {
+      "id": "gieng-can-surface",
+      "name": "Giếng Cạn — làng bỏ hoang",
+      "revision": 1,
+      "grounded_through_turn": 542,
+      "extent": "SCHEMATIC nonmetric",
+      "evidence_sources": [
+        "events/0536-0555.md"
+      ],
+      "objects": [
+        {
+          "id": "inscription",
+          "label": "Bia Giếng Cạn verified T540"
+        },
+        {
+          "id": "well",
+          "label": "Giếng đá khô ~2m diameter,9m depth, iron rungs"
+        },
+        {
+          "id": "warehouse",
+          "label": "Nhà kho đông, unknown occupants, door movement"
+        },
+        {
+          "id": "dead-tree",
+          "label": "Cây chết, weak underground anomaly"
+        },
+        {
+          "id": "ruined-homes",
+          "label": "Nhà đổ"
+        }
+      ],
+      "connections": [
+        "Mốc Đá Đen→NW branch→Thung lũng Tro Xám→Giếng Cạn→well→B1"
+      ],
+      "known_limitations": [
+        "Surface warehouse uninvestigated; no precise coordinates"
+      ]
+    },
+    {
+      "id": "gieng-can-b1",
+      "name": "Giếng Cạn — B1",
+      "revision": 1,
+      "grounded_through_turn": 555,
+      "extent": "LOCAL SCHEMATIC",
+      "evidence_sources": [
+        "events/0536-0555.md"
+      ],
+      "objects": [
+        {
+          "id": "well-bottom",
+          "label": "9m iron rungs to surface"
+        },
+        {
+          "id": "room09",
+          "label": "Phòng 09, current refuge, inner door chocked"
+        },
+        {
+          "id": "cell-junction",
+          "label": "20m from room09"
+        },
+        {
+          "id": "cell-I",
+          "label": "Mira freed"
+        },
+        {
+          "id": "cell-II",
+          "label": "Tarin freed"
+        },
+        {
+          "id": "cell-III",
+          "label": "open, no visible person, gear stash"
+        },
+        {
+          "id": "ritual-room",
+          "label": "reported only, unexplored"
+        },
+        {
+          "id": "store-stair",
+          "label": "reported only, unexplored"
+        }
+      ],
+      "connections": [
+        "well-bottom→12m east passage→room09→20m corridor→cell junction→cells I–III",
+        "junction east→ritual room? (reported)",
+        "storage→surface warehouse? (reported)"
+      ],
+      "known_limitations": [
+        "No direct lower-level access known; Giám Nghi unseen; diagrams relative only"
+      ]
     }
   ],
   "update_contract": {

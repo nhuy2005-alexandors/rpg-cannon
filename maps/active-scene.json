@@ -1,64 +1,67 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 535,
-  "next_turn": 536,
-  "map_id": "dien-te-huyet",
-  "status_source": "events/0516-0535.md",
+  "last_completed_turn": 555,
+  "next_turn": 556,
+  "map_id": "gieng-can-b1",
+  "status_source": "events/0536-0555.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
         "label": "V",
-        "category": "player",
-        "status": "HP170 STA110 BLOOD50 MANA65, temple"
+        "status": "HP111/200 STA54/125 B27 M65, room09"
       },
       {
         "id": "maela",
         "label": "M",
-        "category": "ally",
-        "status": "healthy,17 ordinary9AP"
+        "status": "healthy,11 ordinary9AP, watch"
       },
       {
-        "id": "npc:ma-tinh-khoi-loi-T517",
-        "label": "G",
-        "category": "ally",
-        "status": "HP420 MANA52/60, stationary courtyard"
+        "id": "elian",
+        "label": "El",
+        "status": "freed, three locks intact"
       },
       {
-        "id": "edran",
-        "label": "E",
-        "category": "npc",
-        "status": "well, temple"
+        "id": "mira",
+        "label": "Mi",
+        "status": "freed, one lock intact"
       },
       {
-        "id": "lyria",
-        "label": "L",
-        "category": "npc",
-        "status": "stable, Hắc Tỏa2"
+        "id": "tarin",
+        "label": "T",
+        "status": "freed, assisted movement"
       },
       {
-        "id": "kharzug",
-        "label": "K",
-        "category": "npc",
-        "status": "blind, stable"
-      },
-      {
-        "id": "huyet-lang-pup",
-        "label": "P",
-        "category": "npc",
-        "status": "healthy"
+        "id": "nerath",
+        "label": "N",
+        "status": "tied HP39 M41, disarmed"
       }
     ],
     "visible_hostiles": [],
-    "last_seen_hostiles": [],
-    "corpses": [],
+    "corpses": [
+      {
+        "id": "A",
+        "location": "room09",
+        "claimed": true
+      },
+      {
+        "id": "D",
+        "location": "cell corridor",
+        "claimed": true
+      },
+      {
+        "id": "E",
+        "location": "junction",
+        "claimed": true
+      }
+    ],
     "notes": [
-      "No newly measured coordinates. Ma Mạch Điện gate closed, no direct guard, unknown NE crack and lower seal condition."
+      "Room09 inner door chocked, well retreat open, 2h local watch safe. All 3 rescued persons still underground. Eastern ritual room/warehouse stair reported only; Giám Nghi unseen. Gear stash by cellIII and room09. No new measured coordinates."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": true,
-  "current_player_location": "Điện Tế Huyết — căn cứ",
+  "current_player_location": "Giếng Cạn — B1, phòng vật chứa 09",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,
@@ -992,6 +995,58 @@
     ],
     "notes": [
       "No new coordinates invented after retreat to camp. Forest corpses off-map first looted T504."
+    ]
+  },
+  "archived_current_T535": {
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "label": "V",
+        "category": "player",
+        "status": "HP170 STA110 BLOOD50 MANA65, temple"
+      },
+      {
+        "id": "maela",
+        "label": "M",
+        "category": "ally",
+        "status": "healthy,17 ordinary9AP"
+      },
+      {
+        "id": "npc:ma-tinh-khoi-loi-T517",
+        "label": "G",
+        "category": "ally",
+        "status": "HP420 MANA52/60, stationary courtyard"
+      },
+      {
+        "id": "edran",
+        "label": "E",
+        "category": "npc",
+        "status": "well, temple"
+      },
+      {
+        "id": "lyria",
+        "label": "L",
+        "category": "npc",
+        "status": "stable, Hắc Tỏa2"
+      },
+      {
+        "id": "kharzug",
+        "label": "K",
+        "category": "npc",
+        "status": "blind, stable"
+      },
+      {
+        "id": "huyet-lang-pup",
+        "label": "P",
+        "category": "npc",
+        "status": "healthy"
+      }
+    ],
+    "visible_hostiles": [],
+    "last_seen_hostiles": [],
+    "corpses": [],
+    "notes": [
+      "No newly measured coordinates. Ma Mạch Điện gate closed, no direct guard, unknown NE crack and lower seal condition."
     ]
   }
 }

@@ -1,20 +1,20 @@
 {
-  "snapshot_version": "HN-T535-IN-CHAT-CHECKPOINT",
-  "last_completed_turn": 535,
-  "next_turn": 536,
+  "snapshot_version": "HN-T555-IN-CHAT-CHECKPOINT",
+  "last_completed_turn": 555,
+  "next_turn": 556,
   "as_of": "2026-12-10",
-  "location": "Điện Tế Huyết — căn cứ",
+  "location": "Giếng Cạn — B1, phòng vật chứa 09",
   "player": {
     "name": "Vô Danh",
     "class": "Huyết Ma Kiếm Sư",
-    "level": 7,
-    "exp": 465,
-    "exp_next": 500,
+    "level": 8,
+    "exp": 15,
+    "exp_next": 600,
     "unallocated_points": 0,
     "attributes": {
       "STR_base": 22,
       "STR_effective": 23,
-      "VIT": 15,
+      "VIT": 18,
       "DEF_total": 32,
       "post_T375_physical_attack_bonus": 3,
       "HuyetNha_effective_ATK_min": 52,
@@ -25,18 +25,18 @@
     },
     "resources": {
       "HP": {
-        "current": 170,
-        "max": 170
+        "current": 111,
+        "max": 200
       },
       "STA": {
-        "current": 110,
-        "max": 110
+        "current": 54,
+        "max": 125
       },
       "BLOOD": {
-        "current": 50,
+        "current": 27,
         "max": 50
       },
-      "souls": 283,
+      "souls": 324,
       "MANA": {
         "current": 65,
         "max": 65
@@ -65,7 +65,706 @@
         "requires_further_attack_to_first_trigger": true,
         "weapon_independence": "Epic Huyết Nha +7 BLOOD only ordinary eligible living strikes; lifesteal separate; no undead",
         "last_upgraded_turn": 488,
-        "skill_exp_current": 34
+        "skill_exp_current": 44,
+        "trigger": "PASSIVE_QUALIFYING_TRIGGER",
+        "next_threshold": 135,
+        "mastery_receipts": [
+          {
+            "turn": 253,
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "source": "events/0253.md",
+            "action_id": "T253/A03"
+          },
+          {
+            "turn": 254,
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "source": "events/0254.md",
+            "action_id": "T254/A02"
+          },
+          {
+            "turn": 259,
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "source": "events/0259.md",
+            "action_id": "T259/A02"
+          },
+          {
+            "turn": 260,
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "source": "events/0260.md",
+            "action_id": "T260/A01"
+          },
+          {
+            "turn": 261,
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "source": "events/0261.md",
+            "action_id": "T261/A02"
+          },
+          {
+            "turn": 273,
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "source": "events/0273.md",
+            "action_id": "T273/A02"
+          },
+          {
+            "turn": 292,
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "source": "events/0292.md",
+            "action_id": "T292/A02"
+          },
+          {
+            "turn": 296,
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "source": "events/0296.md",
+            "action_id": "T296/A02"
+          },
+          {
+            "turn": 301,
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "source": "events/0301.md",
+            "action_id": "T301/A02"
+          },
+          {
+            "turn": 328,
+            "action_id": "T328/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0313-0345.md",
+            "practice_context_id": "spearman-changing-contact-phase-T328"
+          },
+          {
+            "turn": 331,
+            "action_id": "T331/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0313-0345.md",
+            "practice_context_id": "spearman-changing-contact-phase-T331"
+          },
+          {
+            "turn": 332,
+            "action_id": "T332/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0313-0345.md",
+            "practice_context_id": "spearman-changing-contact-phase-T332"
+          },
+          {
+            "turn": 333,
+            "action_id": "T333/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0313-0345.md",
+            "practice_context_id": "spearman-changing-contact-phase-T333"
+          },
+          {
+            "turn": 334,
+            "action_id": "T334/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0313-0345.md",
+            "practice_context_id": "spearman-changing-contact-phase-T334"
+          },
+          {
+            "turn": 341,
+            "action_id": "T341/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0313-0345.md",
+            "practice_context_id": "shieldman-changing-contact-phase-T341"
+          },
+          {
+            "turn": 342,
+            "action_id": "T342/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0313-0345.md",
+            "practice_context_id": "shieldman-changing-contact-phase-T342"
+          },
+          {
+            "turn": 348,
+            "action_id": "T348/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0346-0355.md",
+            "practice_context_id": "escort-HapHuyet-T348"
+          },
+          {
+            "turn": 349,
+            "action_id": "T349/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0346-0355.md",
+            "practice_context_id": "escort-HapHuyet-T349"
+          },
+          {
+            "turn": 360,
+            "action_id": "T360/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0356-0375.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T360"
+          },
+          {
+            "turn": 363,
+            "action_id": "T363/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0356-0375.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T363"
+          },
+          {
+            "turn": 366,
+            "action_id": "T366/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0356-0375.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T366"
+          },
+          {
+            "turn": 367,
+            "action_id": "T367/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0356-0375.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T367"
+          },
+          {
+            "turn": 393,
+            "action_id": "T393/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0376-0395.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T393"
+          },
+          {
+            "turn": 395,
+            "action_id": "T395/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0376-0395.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T395"
+          },
+          {
+            "turn": 396,
+            "action_id": "T396/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0396-0415.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T396"
+          },
+          {
+            "turn": 399,
+            "action_id": "T399/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0396-0415.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T399"
+          },
+          {
+            "turn": 400,
+            "action_id": "T400/V13/HapHuyet",
+            "skill_exp_delta": 2,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0396-0415.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T400"
+          },
+          {
+            "turn": 450,
+            "action_id": "T444-450/aggregate/HapHuyet",
+            "skill_exp_delta": 20,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0436-0455.md",
+            "practice_context_id": "T444-450-wolf-hunt",
+            "note": "4 actual healing turns at +5 each; exact per-turn identities not narrated, do not invent or reaward"
+          },
+          {
+            "turn": 502,
+            "action_id": "T502/V13/HapHuyet/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0496-0515.md",
+            "practice_context_id": "T502-HapHuyet"
+          },
+          {
+            "turn": 509,
+            "action_id": "T509/V13/HapHuyet/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0496-0515.md",
+            "practice_context_id": "T509-HapHuyet"
+          },
+          {
+            "turn": 511,
+            "action_id": "T511/V13/HapHuyet/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0496-0515.md",
+            "practice_context_id": "T511-HapHuyet"
+          },
+          {
+            "turn": 513,
+            "action_id": "T513/V13/HapHuyet/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0496-0515.md",
+            "practice_context_id": "T513-HapHuyet"
+          },
+          {
+            "turn": 545,
+            "action_id": "T545/V13/HapHuyet/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T545-HapHuyet"
+          },
+          {
+            "turn": 553,
+            "action_id": "T553/V13/HapHuyet/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T553-HapHuyet"
+          }
+        ],
+        "next_level_effect_approved": false,
+        "bonus_randomness_status": "MUST_PROVIDE_VERIFIABLE_ROLL_BEFORE_AWARD",
+        "use_receipts": {
+          "T253/A03": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "source": "events/0253.md",
+            "practice_context_id": "west-road:combo-heal",
+            "rng_version": null
+          },
+          "T254/A02": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "source": "events/0254.md",
+            "practice_context_id": "west-road:finisher-heal",
+            "rng_version": null
+          },
+          "T259/A02": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0259.md",
+            "practice_context_id": "west-road-greycoat-combo-actual-lifesteal:3HP",
+            "effective": true
+          },
+          "T260/A01": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0260.md",
+            "practice_context_id": "west-road-greycoat-ordinary-sword-heal:2HP",
+            "effective": true
+          },
+          "T261/A02": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0261.md",
+            "practice_context_id": "west-road-greycoat-finishing-sword-heal:1HP",
+            "effective": true
+          },
+          "T273/A02": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0273.md",
+            "practice_context_id": "west-road:upper-archer-sword-damage-24HP-heal2",
+            "effective": true
+          },
+          "T292/A02": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0292.md",
+            "practice_context_id": "west-road:north-transfer-gray-guard-execution-sword-heal3",
+            "effective": true
+          },
+          "T296/A02": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0296.md",
+            "practice_context_id": "north-road:sword-heal2",
+            "effective": true
+          },
+          "T301/A02": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0301.md",
+            "practice_context_id": "north-road:lookout-sword-heal2",
+            "effective": true
+          },
+          "T328/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0313-0345.md",
+            "practice_context_id": "spearman-changing-contact-phase-T328",
+            "effective": true,
+            "note": "Melee sword damage against actual living foe and +HP proc accepted in narrated ledger"
+          },
+          "T331/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0313-0345.md",
+            "practice_context_id": "spearman-changing-contact-phase-T331",
+            "effective": true,
+            "note": "Melee sword damage against actual living foe and +HP proc accepted in narrated ledger"
+          },
+          "T332/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0313-0345.md",
+            "practice_context_id": "spearman-changing-contact-phase-T332",
+            "effective": true,
+            "note": "Melee sword damage against actual living foe and +HP proc accepted in narrated ledger"
+          },
+          "T333/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0313-0345.md",
+            "practice_context_id": "spearman-changing-contact-phase-T333",
+            "effective": true,
+            "note": "Melee sword damage against actual living foe and +HP proc accepted in narrated ledger"
+          },
+          "T334/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0313-0345.md",
+            "practice_context_id": "spearman-changing-contact-phase-T334",
+            "effective": true,
+            "note": "Melee sword damage against actual living foe and +HP proc accepted in narrated ledger"
+          },
+          "T341/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0313-0345.md",
+            "practice_context_id": "shieldman-changing-contact-phase-T341",
+            "effective": true,
+            "note": "Melee sword damage against actual living foe and +HP proc accepted in narrated ledger"
+          },
+          "T342/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0313-0345.md",
+            "practice_context_id": "shieldman-changing-contact-phase-T342",
+            "effective": true,
+            "note": "Melee sword damage against actual living foe and +HP proc accepted in narrated ledger"
+          },
+          "T348/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0346-0355.md",
+            "practice_context_id": "escort-HapHuyet-T348",
+            "effective": true,
+            "note": "Actual melee HP lost20, heal2"
+          },
+          "T349/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0346-0355.md",
+            "practice_context_id": "escort-HapHuyet-T349",
+            "effective": true,
+            "note": "Actual melee HP lost22, heal2, lethal; overkill1 excluded"
+          },
+          "T360/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0356-0375.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T360",
+            "effective": true,
+            "note": "Actual25 melee HP lost, heal2"
+          },
+          "T363/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0356-0375.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T363",
+            "effective": true,
+            "note": "A actual18 heal1"
+          },
+          "T366/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0356-0375.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T366",
+            "effective": true,
+            "note": "C actual17 heal1"
+          },
+          "T367/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0356-0375.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T367",
+            "effective": true,
+            "note": "C actual16 heal1"
+          },
+          "T393/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0376-0395.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T393",
+            "effective": true,
+            "note": "E actual19 heal1"
+          },
+          "T395/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0376-0395.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T395",
+            "effective": true,
+            "note": "D actual23 heal2"
+          },
+          "T396/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0396-0415.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T396",
+            "effective": true,
+            "note": "D actual22 heal2"
+          },
+          "T399/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0396-0415.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T399",
+            "effective": true,
+            "note": "F actual23 heal2"
+          },
+          "T400/V13/HapHuyet": {
+            "base_exp": 2,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0396-0415.md",
+            "practice_context_id": "lo-than-cu-HapHuyet-T400",
+            "effective": true,
+            "note": "F actual20 heal2"
+          },
+          "T502/V13/HapHuyet/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0496-0515.md",
+            "practice_context_id": "T502-HapHuyet",
+            "effective": true,
+            "note": "Narrated effective use; no random bonus awarded"
+          },
+          "T509/V13/HapHuyet/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0496-0515.md",
+            "practice_context_id": "T509-HapHuyet",
+            "effective": true,
+            "note": "Narrated effective use; no random bonus awarded"
+          },
+          "T511/V13/HapHuyet/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0496-0515.md",
+            "practice_context_id": "T511-HapHuyet",
+            "effective": true,
+            "note": "Narrated effective use; no random bonus awarded"
+          },
+          "T513/V13/HapHuyet/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0496-0515.md",
+            "practice_context_id": "T513-HapHuyet",
+            "effective": true,
+            "note": "Narrated effective use; no random bonus awarded"
+          },
+          "T545/V13/HapHuyet/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T545-HapHuyet",
+            "effective": true,
+            "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
+          },
+          "T553/V13/HapHuyet/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T553-HapHuyet",
+            "effective": true,
+            "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
+          }
+        },
+        "aggregated_pending_rolls_T450": {
+          "qualifying_uses": 4,
+          "base_exp_total": 20,
+          "individual_turns": "UNKNOWN",
+          "bonus_status": "PENDING_UNROLLED",
+          "no_duplicate_award": true
+        },
+        "level_up_status": "UPGRADED_T488",
+        "levelup_receipt": {
+          "turn": 488,
+          "before": 74,
+          "threshold_consumed": 60,
+          "after": 14,
+          "trial_STA": 10,
+          "approved_contract": "T488 owner selected upgrade trial"
+        }
       },
       "NgamBanOnDinh": {
         "name": "Ngắm Bắn Ổn Định",
@@ -247,8 +946,38 @@
           "STA": 25
         },
         "trial_minutes": 120,
-        "first_live_combat_test": "NOT_YET",
-        "current_encounter_regen_used": 0
+        "first_live_combat_test": "VERIFIED_NARRATED_T544",
+        "current_encounter_regen_used": 21,
+        "actual_regen_receipts": [
+          {
+            "turn": 544,
+            "actual": 3
+          },
+          {
+            "turn": 545,
+            "actual": 3
+          },
+          {
+            "turn": 546,
+            "actual": 3
+          },
+          {
+            "turn": 550,
+            "actual": 3
+          },
+          {
+            "turn": 551,
+            "actual": 3
+          },
+          {
+            "turn": 552,
+            "actual": 3
+          },
+          {
+            "turn": 553,
+            "actual": 3
+          }
+        ]
       },
       "MaKhangCuongThe": {
         "name": "Ma Kháng Cường Thể",
@@ -471,7 +1200,7 @@
         "rarity": "Rare",
         "level": 1,
         "trigger": "ACTIVE",
-        "skill_exp_current": 5,
+        "skill_exp_current": 10,
         "next_threshold": 60,
         "mastery_receipts": [
           {
@@ -483,6 +1212,16 @@
             "bonus_status": "PENDING_UNROLLED",
             "source": "events/0496-0515.md",
             "practice_context_id": "T511-PhaGiap"
+          },
+          {
+            "turn": 545,
+            "action_id": "T545/V13/PhaGiap/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T545-PhaGiap"
           }
         ],
         "use_receipts": {
@@ -496,6 +1235,17 @@
             "practice_context_id": "T511-PhaGiap",
             "effective": true,
             "note": "Narrated effective use; no random bonus awarded"
+          },
+          "T545/V13/PhaGiap/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T545-PhaGiap",
+            "effective": true,
+            "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
           }
         },
         "next_level_effect_approved": false,
@@ -709,7 +1459,7 @@
         "rarity": "UNVERIFIED",
         "level": null,
         "trigger": "ACTIVE",
-        "skill_exp_current": 42,
+        "skill_exp_current": 57,
         "next_threshold": null,
         "mastery_receipts": [
           {
@@ -802,6 +1552,36 @@
             "bonus_status": "PENDING_UNROLLED",
             "source": "events/0516-0535.md",
             "practice_context_id": "T523-MaLucCamTri"
+          },
+          {
+            "turn": 540,
+            "action_id": "T540/V13/MaLucCamTri/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T540-MaLucCamTri"
+          },
+          {
+            "turn": 543,
+            "action_id": "T543/V13/MaLucCamTri/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T543-MaLucCamTri"
+          },
+          {
+            "turn": 549,
+            "action_id": "T549/V13/MaLucCamTri/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T549-MaLucCamTri"
           }
         ],
         "next_level_effect_approved": false,
@@ -907,6 +1687,39 @@
             "practice_context_id": "T523-MaLucCamTri",
             "effective": true,
             "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+          },
+          "T540/V13/MaLucCamTri/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T540-MaLucCamTri",
+            "effective": true,
+            "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
+          },
+          "T543/V13/MaLucCamTri/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T543-MaLucCamTri",
+            "effective": true,
+            "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
+          },
+          "T549/V13/MaLucCamTri/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T549-MaLucCamTri",
+            "effective": true,
+            "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
           }
         },
         "converted_turn": 497,
@@ -919,13 +1732,36 @@
         "rarity": "UNVERIFIED",
         "level": 1,
         "trigger": "ACTIVE",
-        "skill_exp_current": 0,
+        "skill_exp_current": 5,
         "next_threshold": null,
-        "mastery_receipts": [],
+        "mastery_receipts": [
+          {
+            "turn": 554,
+            "action_id": "T554/V13/MaLucHoiPhuc/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T554-MaLucHoiPhuc"
+          }
+        ],
         "next_level_effect_approved": false,
         "bonus_randomness_status": "MUST_PROVIDE_VERIFIABLE_ROLL_BEFORE_AWARD",
         "rarity_note": "Existing canon did not establish a Common or Rare classification for this ability. Track earned Skill EXP normally but do not apply class-specific promotion threshold until rarity is verified/approved.",
-        "use_receipts": {},
+        "use_receipts": {
+          "T554/V13/MaLucHoiPhuc/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T554-MaLucHoiPhuc",
+            "effective": true,
+            "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
+          }
+        },
         "converted_turn": 497,
         "cost_MANA": 4,
         "cost_STA": 5,
@@ -939,7 +1775,7 @@
         "level": 1,
         "trigger": "ACTIVE",
         "learned_turn": 498,
-        "skill_exp_current": 15,
+        "skill_exp_current": 25,
         "next_threshold": 60,
         "mastery_receipts": [
           {
@@ -971,6 +1807,26 @@
             "bonus_status": "PENDING_UNROLLED",
             "source": "events/0496-0515.md",
             "practice_context_id": "T510-HuyetLoi"
+          },
+          {
+            "turn": 544,
+            "action_id": "T544/V13/HuyetLoi/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T544-HuyetLoi"
+          },
+          {
+            "turn": 550,
+            "action_id": "T550/V13/HuyetLoi/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T550-HuyetLoi"
           }
         ],
         "use_receipts": {
@@ -1006,6 +1862,28 @@
             "practice_context_id": "T510-HuyetLoi",
             "effective": true,
             "note": "Narrated effective use; no random bonus awarded"
+          },
+          "T544/V13/HuyetLoi/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T544-HuyetLoi",
+            "effective": true,
+            "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
+          },
+          "T550/V13/HuyetLoi/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T550-HuyetLoi",
+            "effective": true,
+            "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
           }
         },
         "next_level_effect_approved": false,
@@ -1034,7 +1912,7 @@
         "level": 1,
         "trigger": "ACTIVE",
         "learned_turn": 498,
-        "skill_exp_current": 15,
+        "skill_exp_current": 25,
         "next_threshold": 60,
         "mastery_receipts": [
           {
@@ -1066,6 +1944,26 @@
             "bonus_status": "PENDING_UNROLLED",
             "source": "events/0496-0515.md",
             "practice_context_id": "T508-MaKiemKhi"
+          },
+          {
+            "turn": 546,
+            "action_id": "T546/V13/MaKiemKhi/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T546-MaKiemKhi"
+          },
+          {
+            "turn": 552,
+            "action_id": "T552/V13/MaKiemKhi/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T552-MaKiemKhi"
           }
         ],
         "use_receipts": {
@@ -1101,6 +1999,28 @@
             "practice_context_id": "T508-MaKiemKhi",
             "effective": true,
             "note": "Narrated effective use; no random bonus awarded"
+          },
+          "T546/V13/MaKiemKhi/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T546-MaKiemKhi",
+            "effective": true,
+            "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
+          },
+          "T552/V13/MaKiemKhi/1": {
+            "base_exp": 5,
+            "bonus_exp": 0,
+            "bonus_status": "PENDING_UNROLLED",
+            "draw": null,
+            "rng_version": null,
+            "source": "events/0536-0555.md",
+            "practice_context_id": "gieng-can-T552-MaKiemKhi",
+            "effective": true,
+            "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
           }
         },
         "next_level_effect_approved": false,
@@ -2324,7 +3244,7 @@
           "rarity": "Rare",
           "level": 2,
           "trigger": "PASSIVE_QUALIFYING_TRIGGER",
-          "skill_exp_current": 34,
+          "skill_exp_current": 44,
           "next_threshold": 135,
           "mastery_receipts": [
             {
@@ -2629,6 +3549,26 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0496-0515.md",
               "practice_context_id": "T513-HapHuyet"
+            },
+            {
+              "turn": 545,
+              "action_id": "T545/V13/HapHuyet/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T545-HapHuyet"
+            },
+            {
+              "turn": 553,
+              "action_id": "T553/V13/HapHuyet/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T553-HapHuyet"
             }
           ],
           "next_level_effect_approved": false,
@@ -2963,6 +3903,28 @@
               "practice_context_id": "T513-HapHuyet",
               "effective": true,
               "note": "Narrated effective use; no random bonus awarded"
+            },
+            "T545/V13/HapHuyet/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T545-HapHuyet",
+              "effective": true,
+              "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
+            },
+            "T553/V13/HapHuyet/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T553-HapHuyet",
+              "effective": true,
+              "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
             }
           },
           "aggregated_pending_rolls_T450": {
@@ -3207,7 +4169,7 @@
           "rarity": "Rare",
           "level": 1,
           "trigger": "ACTIVE",
-          "skill_exp_current": 5,
+          "skill_exp_current": 10,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -3219,6 +4181,16 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0496-0515.md",
               "practice_context_id": "T511-PhaGiap"
+            },
+            {
+              "turn": 545,
+              "action_id": "T545/V13/PhaGiap/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T545-PhaGiap"
             }
           ],
           "use_receipts": {
@@ -3232,6 +4204,17 @@
               "practice_context_id": "T511-PhaGiap",
               "effective": true,
               "note": "Narrated effective use; no random bonus awarded"
+            },
+            "T545/V13/PhaGiap/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T545-PhaGiap",
+              "effective": true,
+              "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
             }
           },
           "next_level_effect_approved": false,
@@ -3471,13 +4454,36 @@
           "rarity": "UNVERIFIED",
           "level": 1,
           "trigger": "ACTIVE",
-          "skill_exp_current": 0,
+          "skill_exp_current": 5,
           "next_threshold": null,
-          "mastery_receipts": [],
+          "mastery_receipts": [
+            {
+              "turn": 554,
+              "action_id": "T554/V13/MaLucHoiPhuc/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T554-MaLucHoiPhuc"
+            }
+          ],
           "next_level_effect_approved": false,
           "bonus_randomness_status": "MUST_PROVIDE_VERIFIABLE_ROLL_BEFORE_AWARD",
           "rarity_note": "Existing canon did not establish a Common or Rare classification for this ability. Track earned Skill EXP normally but do not apply class-specific promotion threshold until rarity is verified/approved.",
-          "use_receipts": {},
+          "use_receipts": {
+            "T554/V13/MaLucHoiPhuc/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T554-MaLucHoiPhuc",
+              "effective": true,
+              "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
+            }
+          },
           "converted_turn": 497,
           "cost_MANA": 4,
           "cost_STA": 5,
@@ -3489,7 +4495,7 @@
           "rarity": "UNVERIFIED",
           "level": null,
           "trigger": "ACTIVE",
-          "skill_exp_current": 42,
+          "skill_exp_current": 57,
           "next_threshold": null,
           "mastery_receipts": [
             {
@@ -3582,6 +4588,36 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0516-0535.md",
               "practice_context_id": "T523-MaLucCamTri"
+            },
+            {
+              "turn": 540,
+              "action_id": "T540/V13/MaLucCamTri/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T540-MaLucCamTri"
+            },
+            {
+              "turn": 543,
+              "action_id": "T543/V13/MaLucCamTri/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T543-MaLucCamTri"
+            },
+            {
+              "turn": 549,
+              "action_id": "T549/V13/MaLucCamTri/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T549-MaLucCamTri"
             }
           ],
           "next_level_effect_approved": false,
@@ -3687,6 +4723,39 @@
               "practice_context_id": "T523-MaLucCamTri",
               "effective": true,
               "note": "Narrated qualifying context; no random bonus awarded; batch trials credited once"
+            },
+            "T540/V13/MaLucCamTri/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T540-MaLucCamTri",
+              "effective": true,
+              "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
+            },
+            "T543/V13/MaLucCamTri/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T543-MaLucCamTri",
+              "effective": true,
+              "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
+            },
+            "T549/V13/MaLucCamTri/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T549-MaLucCamTri",
+              "effective": true,
+              "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
             }
           },
           "converted_turn": 497,
@@ -3699,7 +4768,7 @@
           "level": 1,
           "trigger": "ACTIVE",
           "learned_turn": 498,
-          "skill_exp_current": 15,
+          "skill_exp_current": 25,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -3731,6 +4800,26 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0496-0515.md",
               "practice_context_id": "T510-HuyetLoi"
+            },
+            {
+              "turn": 544,
+              "action_id": "T544/V13/HuyetLoi/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T544-HuyetLoi"
+            },
+            {
+              "turn": 550,
+              "action_id": "T550/V13/HuyetLoi/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T550-HuyetLoi"
             }
           ],
           "use_receipts": {
@@ -3766,6 +4855,28 @@
               "practice_context_id": "T510-HuyetLoi",
               "effective": true,
               "note": "Narrated effective use; no random bonus awarded"
+            },
+            "T544/V13/HuyetLoi/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T544-HuyetLoi",
+              "effective": true,
+              "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
+            },
+            "T550/V13/HuyetLoi/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T550-HuyetLoi",
+              "effective": true,
+              "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
             }
           },
           "next_level_effect_approved": false,
@@ -3793,7 +4904,7 @@
           "level": 1,
           "trigger": "ACTIVE",
           "learned_turn": 498,
-          "skill_exp_current": 15,
+          "skill_exp_current": 25,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -3825,6 +4936,26 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0496-0515.md",
               "practice_context_id": "T508-MaKiemKhi"
+            },
+            {
+              "turn": 546,
+              "action_id": "T546/V13/MaKiemKhi/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T546-MaKiemKhi"
+            },
+            {
+              "turn": 552,
+              "action_id": "T552/V13/MaKiemKhi/1",
+              "skill_exp_delta": 5,
+              "effective": true,
+              "bonus": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T552-MaKiemKhi"
             }
           ],
           "use_receipts": {
@@ -3860,6 +4991,28 @@
               "practice_context_id": "T508-MaKiemKhi",
               "effective": true,
               "note": "Narrated effective use; no random bonus awarded"
+            },
+            "T546/V13/MaKiemKhi/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T546-MaKiemKhi",
+              "effective": true,
+              "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
+            },
+            "T552/V13/MaKiemKhi/1": {
+              "base_exp": 5,
+              "bonus_exp": 0,
+              "bonus_status": "PENDING_UNROLLED",
+              "draw": null,
+              "rng_version": null,
+              "source": "events/0536-0555.md",
+              "practice_context_id": "gieng-can-T552-MaKiemKhi",
+              "effective": true,
+              "note": "Explicit narrated mastery receipt only; no random bonus or retroactive gain"
             }
           },
           "next_level_effect_approved": false,
@@ -3963,8 +5116,38 @@
             "STA": 25
           },
           "trial_minutes": 120,
-          "first_live_combat_test": "NOT_YET",
-          "current_encounter_regen_used": 0
+          "first_live_combat_test": "VERIFIED_NARRATED_T544",
+          "current_encounter_regen_used": 21,
+          "actual_regen_receipts": [
+            {
+              "turn": 544,
+              "actual": 3
+            },
+            {
+              "turn": 545,
+              "actual": 3
+            },
+            {
+              "turn": 546,
+              "actual": 3
+            },
+            {
+              "turn": 550,
+              "actual": 3
+            },
+            {
+              "turn": 551,
+              "actual": 3
+            },
+            {
+              "turn": 552,
+              "actual": 3
+            },
+            {
+              "turn": 553,
+              "actual": 3
+            }
+          ]
         },
         "HacViemBao": {
           "name": "Hắc Viêm Bạo",
@@ -4447,7 +5630,51 @@
       "combat_MANA_regen": 3,
       "combat_MANA_regen_cap_per_encounter": 30,
       "combat_MANA_regen_used_current_encounter": 0,
-      "auto_HP_BLOOD": false
+      "auto_HP_BLOOD": false,
+      "status": "Historical; superseded by T555"
+    },
+    "character_levelup_T553_T555": {
+      "from": 7,
+      "to": 8,
+      "exp_before": 490,
+      "kill_exp": 25,
+      "exp_consumed": 500,
+      "exp_after": 15,
+      "exp_next": 600,
+      "unallocated_points_granted_T554": 3,
+      "allocated_T555": {
+        "STR": 0,
+        "VIT": 3
+      },
+      "VIT_before": 15,
+      "VIT_after": 18,
+      "maxHP_before": 170,
+      "maxHP_after": 200,
+      "maxSTA_before": 110,
+      "maxSTA_after": 125,
+      "attributes_auto_changed": false,
+      "resource_auto_recovery": false,
+      "source": "events/0536-0555.md",
+      "threshold_and_grant": "GM ruling T554, precedent T372; not universal formula"
+    },
+    "recovery_T555": {
+      "safe_rest_STA_per_full_hour": 20,
+      "safe_rest_MANA_per_full_hour": 15,
+      "combat_MANA_regen": 3,
+      "combat_MANA_regen_cap_per_encounter": 30,
+      "combat_MANA_regen_used_current_encounter": 21,
+      "auto_HP_BLOOD": false,
+      "encounter_id": "gieng-can-intrusion-T544",
+      "encounter_reset": false,
+      "first_combat_test_T544": true,
+      "rest_T555": {
+        "hours": 2,
+        "STA": 40,
+        "MANA_actual": 21,
+        "HP": 0,
+        "BLOOD": 0
+      },
+      "note": "Two hours with Maela on watch and door chocked; no arrival observed. Local rest only, entire site not cleared. Retain encounter budget until genuine new encounter established."
     }
   },
   "equipment": {
@@ -4468,14 +5695,14 @@
     "HuyetDuocQuanDung": 2,
     "heal_HP_each": 30,
     "TinhLucDuoc": 1,
-    "steel_bolts": 2,
+    "steel_bolts": 7,
     "NanhCotTien": 1,
     "black_claw_hyena_fang_pairs": 0,
     "LoiXuongXam": 0,
     "DaoNganThuong": 2,
     "TheSatBaVetKhia": 1,
     "steel_bolts_loaded": 0,
-    "steel_bolts_total_owned": 2,
+    "steel_bolts_total_owned": 7,
     "NoSanGoCu": 0,
     "TenNoTho": 2,
     "TuiDaBanVeDuongNui": 1,
@@ -4690,7 +5917,7 @@
       "MaTinhTinhLuyen": 2,
       "latest_update_turn": 535
     },
-    "carried_rations_T515": 1,
+    "carried_rations_T515": 6,
     "carried_rations_last_updated_T534": 1,
     "MaMachDien_T535": {
       "PhiếnLệnhThủMôn": {
@@ -4735,6 +5962,51 @@
         "status": "unusable; found T528, no functional value"
       },
       "AnHacThiet": "same complete carried seal, updated Tier III mark T531; no duplicate item"
+    },
+    "Maela_ArrowStatus_T555": {
+      "ordinary": 11,
+      "AP": 9,
+      "source": "events/0536-0555.md"
+    },
+    "carried_rations_T555": 6,
+    "carried_rations_last_updated_T534_note": "historical1 at T534; T536 bought6; T539 used1; current6",
+    "GiengCan_T555": {
+      "steel_bolts_added_T554": 5,
+      "steel_bolts_total": 7,
+      "copper_received": 26,
+      "copper_current_from_last_known_77": 103,
+      "copper_source": "77 T535 +8 T548 +6+12 T554; no copper expenses",
+      "badge_DungLinh": 1,
+      "key_cells": 1,
+      "badge_NoiDuong": 1,
+      "key_bronze": {
+        "quantity": 1,
+        "mark": "Tam Hoàn",
+        "matched_lock": "UNKNOWN"
+      },
+      "Nerath_staff": {
+        "quantity": 1,
+        "status": "disarmed T548, custody in room09; no equipped or sold claim"
+      },
+      "stash_room09": {
+        "source": "A T548",
+        "items": [
+          "Thương Hộ Vệ Uncommon",
+          "Khiên Sắt Gia Cố Uncommon",
+          "Giáp Sắt Hộ Vệ Uncommon"
+        ]
+      },
+      "stash_cellIII": {
+        "source": "D/E T554",
+        "items": [
+          "Nỏ quân dụng Uncommon (unloaded)",
+          "Giáp da Uncommon",
+          "Trọng Kiếm Nội Đường Rare",
+          "Khiên Hắc Thiết Uncommon",
+          "Giáp Sắt Gia Cố Uncommon"
+        ],
+        "status": "left near cell III; not retrieved on return to room09"
+      }
     }
   },
   "base_storage": {
@@ -4848,10 +6120,11 @@
     },
     "potential_quest_living_vessels": {
       "name": "Những Vật Chứa Còn Sống",
-      "status": "OFFERED_NOT_ACCEPTED",
+      "status": "ACCEPTED_T538; see active_quests.living_vessels",
       "source": "events/0376-0395.md",
       "objective": "Find Elian, investigate Giếng Cạn and detainees",
-      "reward": "UNKNOWN"
+      "reward": "UNKNOWN",
+      "progress": "Elian, Mira, Tarin freed inside B1, not evacuated"
     },
     "ba_vach_northern_checkpoint_T415": {
       "D": "dead T397, first loot T403",
@@ -5053,7 +6326,8 @@
           "cost": 8
         },
         "independent_action_economy": true,
-        "live_combat_test": "NOT_YET"
+        "live_combat_test": "NOT_YET",
+        "status_T536": "left at temple standby; not present at Giếng Cạn"
       },
       "gate": {
         "closed_T534": true,
@@ -5076,6 +6350,243 @@
       "ancient_link": "Aldrek prior Tier III controller verified by guard archive T521; old journal confirms two separate systems connected to foreign energy and living vessel research; modern Dung Linh affiliation unproven",
       "core": "operational infrastructure, not loot; supply capacity unknown; backup damage suspected",
       "last_verified_turn": 534
+    },
+    "gieng_can_T555": {
+      "location_verified_T540": true,
+      "route": "Dốc Đá Xám→Mốc Đá Đen→NW branch→Thung lũng Tro Xám→Giếng Cạn",
+      "route_evidence": "T538 wagoner direction, T539 observed abandoned village, T540 inscription verified",
+      "well": {
+        "diameter_m_approx": 2,
+        "depth_m_approx": 9,
+        "iron_rungs_checked_and_used_T542": true,
+        "east_tunnel_m_approx": 12,
+        "symbol": "broken crown three rings",
+        "water": "dry"
+      },
+      "surface": {
+        "east_warehouse": "door opened/closed T541, metal sound T540, tracks/rope observed, occupants unknown; stairs from B1 alleged only",
+        "trees": "dead, weak underground anomaly sensed T540, source unknown"
+      },
+      "B1": {
+        "room09": "cleared A, B surrendered; current party shelter, inner door chocked, known retreat clear, tools and ritual device not searched",
+        "main_corridor": "20m to cell junction",
+        "cells": "I Mira II Tarin freed; III open, no visible occupant, gear cache",
+        "east": "unexplored; ritual room and stores reported; no map verified",
+        "rest_T555": "2h with Maela watch, no approach detected; wider site not cleared"
+      },
+      "enemies": {
+        "A": {
+          "name": "Hộ Vệ Dung Linh",
+          "level": 8,
+          "rank": "Enhanced",
+          "HP": 0,
+          "maxHP": 135,
+          "ATK": [
+            32,
+            41
+          ],
+          "DEF": 25,
+          "MR": 5,
+          "skills": {
+            "ThuongXuyen": {
+              "multiplier": 1.3,
+              "range_m": 2.5,
+              "CD": 2
+            },
+            "KhienThu": {
+              "post_DEF_physical_reduction": 0.3,
+              "CD": 3
+            }
+          },
+          "killed_T546": true,
+          "looted_T548": true
+        },
+        "B": {
+          "id": "enemy:gieng-can-B-T543",
+          "name": "Nerath (self-reported)",
+          "rank": "Elite",
+          "level": 9,
+          "HP": {
+            "current": 39,
+            "max": 175
+          },
+          "MANA": {
+            "current": 41,
+            "max": 55
+          },
+          "ATK": [
+            38,
+            49
+          ],
+          "DEF": 14,
+          "MR": 24,
+          "shield": 0,
+          "skills": {
+            "MaDan": {
+              "magic_multiplier": 1.2,
+              "range_m": 12,
+              "MANA": 6,
+              "CD": 1
+            },
+            "MaLucTroiBuoc": {
+              "slow": 0.5,
+              "duration": 1,
+              "range_m": 8,
+              "MANA": 10,
+              "CD": 3
+            },
+            "MaLucHoThuan": {
+              "shield": 25,
+              "duration": 3,
+              "MANA": 8,
+              "CD": 4
+            }
+          },
+          "status": "surrendered T547, tied/disarmed T548, verified still tied T555; alive, no kill EXP or loot Souls",
+          "location": "Giếng Cạn — B1, phòng vật chứa 09",
+          "last_verified": 555
+        },
+        "D": {
+          "name": "Xạ Thủ Dung Linh",
+          "level": 7,
+          "rank": "Normal",
+          "HP": 0,
+          "maxHP": 95,
+          "ATK": [
+            29,
+            38
+          ],
+          "DEF": 12,
+          "MR": 3,
+          "contract": "one loaded bolt, one reload action, no special skill",
+          "killed_T550": true,
+          "looted_T554": true
+        },
+        "E": {
+          "name": "Hộ Vệ Nội Đường",
+          "level": 9,
+          "rank": "Elite",
+          "HP": 0,
+          "maxHP": 160,
+          "ATK": [
+            39,
+            48
+          ],
+          "DEF": 29,
+          "MR": 8,
+          "skills": {
+            "TrongKiemTram": {
+              "multiplier": 1.45,
+              "CD": 3
+            },
+            "KhienKich": {
+              "multiplier": 0.8,
+              "possible_offbalance": true,
+              "CD": 2
+            },
+            "KhienThu": {
+              "post_DEF_physical_reduction": 0.3,
+              "CD": 3
+            }
+          },
+          "killed_T553": true,
+          "looted_T554": true
+        },
+        "GiamNghi": {
+          "status": "reported by Nerath and Tarin, location/level/stats/skills UNKNOWN, no direct sighting",
+          "description": "black robe, large key reported by Tarin; title Giám Nghi confirmed by Nerath",
+          "possible_presence": "ritual room, unverified"
+        }
+      },
+      "elian": {
+        "id": "npc:elian-sample09",
+        "name": "Elian",
+        "sample": "09",
+        "status": "alive, conscious, severely weak, able to walk slowly with aid, cannot climb 9m well unassisted",
+        "location": "Giếng Cạn — B1, phòng vật chứa 09",
+        "locks": {
+          "wrists": 2,
+          "neck": 1,
+          "intact": true
+        },
+        "released_from_chair_T549": true,
+        "evacuated": false,
+        "HP": "UNKNOWN",
+        "level": "UNKNOWN",
+        "energy": "unstable chest source, coupled locks; second soul unverified",
+        "last_verified": 555
+      },
+      "mira": {
+        "name": "Mira",
+        "age": 31,
+        "occupation": "weaver",
+        "status": "freed T554, weak but walking, one wrist Hắc Tỏa intact",
+        "location": "Giếng Cạn — B1, phòng vật chứa 09",
+        "evacuated": false,
+        "last_verified": 555
+      },
+      "tarin": {
+        "name": "Tarin",
+        "age": 15,
+        "occupation": "child of herder",
+        "status": "freed T554, weak, old leg injury, assisted movement, no Hắc Tỏa seen",
+        "location": "Giếng Cạn — B1, phòng vật chứa 09",
+        "evacuated": false,
+        "last_verified": 555
+      },
+      "nerath": {
+        "id": "enemy:gieng-can-B-T543",
+        "name": "Nerath (self-reported)",
+        "rank": "Elite",
+        "level": 9,
+        "HP": {
+          "current": 39,
+          "max": 175
+        },
+        "MANA": {
+          "current": 41,
+          "max": 55
+        },
+        "ATK": [
+          38,
+          49
+        ],
+        "DEF": 14,
+        "MR": 24,
+        "shield": 0,
+        "skills": {
+          "MaDan": {
+            "magic_multiplier": 1.2,
+            "range_m": 12,
+            "MANA": 6,
+            "CD": 1
+          },
+          "MaLucTroiBuoc": {
+            "slow": 0.5,
+            "duration": 1,
+            "range_m": 8,
+            "MANA": 10,
+            "CD": 3
+          },
+          "MaLucHoThuan": {
+            "shield": 25,
+            "duration": 3,
+            "MANA": 8,
+            "CD": 4
+          }
+        },
+        "status": "surrendered T547, tied/disarmed T548, verified still tied T555; alive, no kill EXP or loot Souls",
+        "location": "Giếng Cạn — B1, phòng vật chứa 09",
+        "last_verified": 555
+      },
+      "claims": {
+        "Morvath": "historical order signed; whereabouts unknown, Nerath alleges departed",
+        "hierarchy": "Nerath alleges mysterious Chủ Ấn→Nội Đường/Thánh Đường Không Mặt→Morvath→Giếng Cạn/Ngoại Đường; NOT verified fully, not V's TierIII",
+        "ritual": "Nerath claims living vessel for another soul, unknown soul; Aldrek similarities not direct proof",
+        "other_captives": "Mira recalls >=4 moved toward ritual room, heard Hạ Tầng; Tarin remembers bell; fate unknown",
+        "ritual_room": "Mira recalls circular test apparatus and another door; Tarin reports black-robed Giám Nghi with large key; Nerath confirms title, no location proof"
+      },
+      "last_completed_turn": 555
     }
   },
   "npc_last_verified_T93": {
@@ -5812,6 +7323,86 @@
     "T535": {
       "source": "events/0516-0535.md",
       "summary": "Show Edran journal/command tablet/seal, discuss old research similarities but no direct modern affiliation established. No transfer, no new treatment trial, lower seal not opened. Care for Kharzug and pup: grooming, water, bedding; no new external injury, no training/evolution/stats. All resources unchanged; V HP170 STA110 B50 M65 EXP465 Souls283, MR10; Maela17 ordinary9AP; golem420HP52MANA. At temple."
+    },
+    "T536": {
+      "source": "events/0536-0555.md",
+      "summary": "Durgan seen repairing wheel; armor inspected superficial scratches, no DEF change. City market/warehouse/residential life; some western freight delayed, merchants hiring escorts confirmed by Garrick, armed men Dốc Đá Xám rumor unverified. Buy6 rations at2 Souls each, 283→271 Souls, carried1→7. Golem left temple standby HP420 M52. Maela travels."
+    },
+    "T537": {
+      "source": "events/0536-0555.md",
+      "summary": "Give Maela40 Souls 271→231, her prior total unknown. Garrick map schematic, no new precise geography. Travel west1h, stuck wagon, four grey boars sighted peaceful, wagoner asks help. No combat."
+    },
+    "T538": {
+      "source": "events/0536-0555.md",
+      "summary": "Accept Những Vật Chứa Còn Sống per owner, previously offered T386. Help wagon−5STA, wagoner reports Giếng Cạn abandoned village NW via Mốc Đá Đen. Revisit Dốc Đá Xám, no hostile sighted; old records T378–408 checked, Elian09 alive at record date not current proof. STA105."
+    },
+    "T539": {
+      "source": "events/0536-0555.md",
+      "summary": "Walk through old Ba Vạch posts to Mốc Đá Đen (~2h), NW branch into Thung lũng Tro Xám; goats/stream, dead trees near abandoned settlement, stone well seen ~180m. Unconfirmed identity. STA100, rations6."
+    },
+    "T540": {
+      "source": "events/0536-0555.md",
+      "summary": "Approach village edge with Maela, inscription Giếng Cạn confirms. Horse tracks to east warehouse, rope, signs of use, metal noise. Cảm Tri−5STA +5 mastery47 detects weak uneven underground anomaly, cause unknown. STA95."
+    },
+    "T541": {
+      "source": "events/0536-0555.md",
+      "summary": "Inspect central well ~2m diameter, iron rungs, draft, dry impact sound, broken-crown three-ring motif matching dossier; warehouse door briefly opened/closed, source unseen, retreat low wall. No resources."
+    },
+    "T542": {
+      "source": "events/0536-0555.md",
+      "summary": "Both climb down verified iron rungs ~9m, −5STA→90. East tunnel12m, door ajar, two voices and cough, mention locks and transfer. No combat, not detected confirmed."
+    },
+    "T543": {
+      "source": "events/0536-0555.md",
+      "summary": "Cảm Tri−5STA mastery52, three signals including restrained unstable source; view room12x9m, A Lv8 Enhanced HP135 ATK32–41 DEF25 MR5; B Lv9 Elite HP175 ATK38–49 DEF14 MR24 M55; C living prisoner two wrist locks+neck ring. Public skill contracts before combat; V~5.5m A,10.5m B obstructed, B-C2m, area attack risky. STA85."
+    },
+    "T544": {
+      "source": "events/0536-0555.md",
+      "summary": "Open door and Huyết Lôi B floor59*1.8−24=82 actual B175→93, −10B−10M−10STA mastery20; B interrupted no spell. A Thương Xuyên floor37*1.3−32=16 V170→154. Maela ordinary45−25=20 A135→115, arrows16. Ma Vương Chi Mạch+3 actual first combat test, used3/30. HP154 STA75 B40 M58."
+    },
+    "T545": {
+      "source": "events/0536-0555.md",
+      "summary": "Phá Giáp A floor60*1.25−ceil25*.7=57 actual A115→58, heal8 V154→162, −10B−20STA mastery Phá10 Hấp39. Maela ordinary46−25=21 A58→37, arrows15. A ordinary36−32=4 V158; B Ma Đạn floor44*1.2−10=42 V116, B M49. Regen3 used6. HP116 STA55 B30 M61."
+    },
+    "T546": {
+      "source": "events/0536-0555.md",
+      "summary": "Ma Kiếm Khí B floor60*1.3−24=54 B93→39, −7M−8STA mastery20. Maela Xuyên floor48*1.15−18=37 A37→0, arrows14 Xuyên20; A kill EXP15→480. B shield25 cost8 M41, no attack. Regen3 used9. HP116 STA47 B30 M57. A unlooted."
+    },
+    "T547": {
+      "source": "events/0536-0555.md",
+      "summary": "Offer surrender and promise life if complies. B sets staff down, alive HP39 M41 shield25 not yet tied. Claims C Elian09; Elian asks Lyria, identity corroborated. No attack/regen/reward. CD tick. No site clear."
+    },
+    "T548": {
+      "source": "events/0536-0555.md",
+      "summary": "Disarm and tie B (self-reported Nerath), shield expires, no kill reward. Interrogate: locks needed, chair separable, soul-vessel purpose alleged, Morvath under Nội Đường, Giếng Cạn cells/ritual/storage stair and guards reported, no direct proof identity of mysterious Chủ Ấn. Elian conscious weak unable climb alone. Loot A once +27 Souls (231→258), copper8, spear/shield/armor staged room09, Dung Linh badge and cell key carried. All CD0."
+    },
+    "T549": {
+      "source": "events/0536-0555.md",
+      "summary": "Release Elian chair keep3 locks, water, assisted walking. Cảm Tri−5STA mastery57; coupled neck/wrist restraints, unstable chest energy, second soul unverified. Heal self once +12HP −4M−5STA; no mastery explicitly awarded on this turn. Nerath reports sword/shield guard, crossbow guard, ritual mage. Leave Elian/Nerath room09 unguarded; proceed20m to junction D Lv7 Normal HP95 ATK29–38 DEF12 MR3 loaded crossbow, one reload action. HP128 STA37 B30 M53. No reset budget."
+    },
+    "T550": {
+      "source": "events/0536-0555.md",
+      "summary": "Huyết Lôi D floor58*1.8−3=101 capped95 kill before shot, −10B−10M−10STA mastery25. EXP+10→490. Regen3 used12. See woman and youth alive cells I/II; III open no visible person. Footsteps east. HP128 STA27 B20 M46. D unlooted."
+    },
+    "T551": {
+      "source": "events/0536-0555.md",
+      "summary": "Ambush E Lv9 Elite HP160 ATK39–48 DEF29 MR8, contracts 145% heavy slash CD3,80% shield bash possible offbalance CD2, shield guard 30% after DEF CD3. Maela ordinary47−29=18 E142, arrows13. E approaches ~3m, V holds, no hit. Regen3 used15. M49."
+    },
+    "T552": {
+      "source": "events/0536-0555.md",
+      "summary": "Ma Kiếm Khí E floor62*1.3−8=72 E142→70, −7M−8STA mastery25. Maela Xuyên floor46*1.15−ceil29*.7=31 E70→39, arrows12 Xuyên25. E heavy slash floor45*1.45−32=33 V95. Regen3 used18. HP95 STA19 B20 M45."
+    },
+    "T553": {
+      "source": "events/0536-0555.md",
+      "summary": "Ordinary sword E61−29=32 E39→7, heal4 V99, B+7→27, Hấp44. Maela ordinary45−29=16 capped7 kills E, arrows11. +25EXP490→515, Lv8 consume500 carry15. Regen3 used21. HP99 STA19 M48. E and D unlooted; all V CD0. No auto refill."
+    },
+    "T554": {
+      "source": "events/0536-0555.md",
+      "summary": "Loot D+16 E+50 Souls→324, copper6+12, 5 steel bolts including loaded bolt, staged D crossbow/leather and E rare greatsword/shield/armor by cellIII, inner badge/copper key carried. Open both cells with A key. Mira31 weaver weak one wrist Hắc Tỏa, Tarin15 weak old leg injury no Hắc Tỏa; both freed but not evacuated. Mira reports >=4 taken ritual room/Hạ Tầng, Tarin bells. Heal +12HP−4M−5STA and explicit +5 Hồi Phục mastery. GM grant3 attribute points and next threshold600 by precedent, no allocation yet. HP111 STA14 M44 B27 EXP15/600."
+    },
+    "T555": {
+      "source": "events/0536-0555.md",
+      "summary": "Owner allocates all3 VIT: VIT15→18, maxHP170→200 maxSTA110→125, no current refill; points0. Return Mira/Tarin to room09 assisted, Elian and tied Nerath still there, no signs of entry. Mira circular test device/other door; Tarin black robe Giám Nghi large key, Nerath confirms title, whereabouts unknown. Copper key Tam Hoàn, specific lock unknown; inner badge not Chủ Ấn authority. Chock inner corridor door, retain well retreat, Maela watches during2h uninterrupted rest, STA14→54 M44→65, no HP/BLOOD/food change. Golem remote. Encounter budget21/30 not reset. V Lv8 HP111/200 STA54/125 B27/50 M65/65 EXP15/600 Souls324; all cooldowns ready after rest, no new combat. Rescue evacuation pending, ritual room not explored."
     }
   },
   "provenance": {
@@ -6059,7 +7650,8 @@
           "verification": "MOTIF_SIMILARITY_ONLY"
         }
       ],
-      "report_T534": "Edran relays wagoner rumor of merchants avoiding western route due to robbery; unverified; no chief identification or bounty completion"
+      "report_T534": "Edran relays wagoner rumor of merchants avoiding western route due to robbery; unverified; no chief identification or bounty completion",
+      "report_T536": "Garrick confirms changed merchant schedules and hired escorts; armed people near Dốc Đá Xám reported by wagoner, unverified. Chief unknown; bounty still unpaid."
     },
     "black_claw_hyenas_east_scrapyard": {
       "id": "quest:black-claw-hyenas-east-scrapyard",
@@ -6257,6 +7849,54 @@
       "no_repeat_reward": true,
       "source": "events/0516-0535.md",
       "ongoing_responsibility": "maintain site and lower seal, guard orders; distinct from resolved succession quest"
+    },
+    "living_vessels": {
+      "id": "quest:living-vessels",
+      "name": "Những Vật Chứa Còn Sống",
+      "status": "ACTIVE",
+      "offered_turn": 386,
+      "accepted_turn": 538,
+      "reward": "UNKNOWN",
+      "reward_received": false,
+      "objectives": [
+        {
+          "name": "Rescue Lyria",
+          "done": true
+        },
+        {
+          "name": "Lyria safe",
+          "done": true
+        },
+        {
+          "name": "Dung Linh documents",
+          "done": true
+        },
+        {
+          "name": "Locate Giếng Cạn",
+          "done": true
+        },
+        {
+          "name": "Find Elian",
+          "done": true
+        },
+        {
+          "name": "Investigate other captives",
+          "done": true,
+          "note": "Mira and Tarin found and freed; other transferred persons missing; evacuation pending"
+        },
+        {
+          "name": "Clarify ritual purpose",
+          "done": false,
+          "note": "Nerath testimony plausible, transfer of another soul, unknown target identity, primary evidence still unexamined"
+        }
+      ],
+      "evacuation_pending": [
+        "Elian",
+        "Mira",
+        "Tarin"
+      ],
+      "completion_not_claimed": true,
+      "source": "events/0536-0555.md"
     }
   },
   "archery_training": {
@@ -7038,6 +8678,54 @@
         "claimed": true,
         "encounter_bonus": 0,
         "precommit_note": "public stats before combat, mana source disclosed on inspection after battle; no hidden precommit or retroactive absorption"
+      },
+      "enemy:gieng-can-A-T543": {
+        "claim_id": "claim:T548:gieng-can-A:v1.3",
+        "source": "events/0536-0555.md",
+        "kill_turn": 546,
+        "loot_turn": 548,
+        "player_level_at_kill": 7,
+        "L_reward": 8,
+        "rank": "enhanced",
+        "rank_multiplier": 1.5,
+        "D": 1,
+        "souls": 27,
+        "MANA_source": 0,
+        "claimed": true,
+        "encounter_bonus": 0,
+        "precommit_note": "Stats disclosed before combat, GM adjudication, no hidden template or RNG claimed"
+      },
+      "enemy:gieng-can-D-T549": {
+        "claim_id": "claim:T554:gieng-can-D:v1.3",
+        "source": "events/0536-0555.md",
+        "kill_turn": 550,
+        "loot_turn": 554,
+        "player_level_at_kill": 7,
+        "L_reward": 7,
+        "rank": "normal",
+        "rank_multiplier": 1,
+        "D": 1,
+        "souls": 16,
+        "MANA_source": 0,
+        "claimed": true,
+        "encounter_bonus": 0,
+        "precommit_note": "Stats disclosed before combat, GM adjudication, no hidden template or RNG claimed"
+      },
+      "enemy:gieng-can-E-T551": {
+        "claim_id": "claim:T554:gieng-can-E:v1.3",
+        "source": "events/0536-0555.md",
+        "kill_turn": 553,
+        "loot_turn": 554,
+        "player_level_at_kill": 7,
+        "L_reward": 9,
+        "rank": "elite",
+        "rank_multiplier": 2.5,
+        "D": 1,
+        "souls": 50,
+        "MANA_source": 0,
+        "claimed": true,
+        "encounter_bonus": 0,
+        "precommit_note": "Stats disclosed before combat, GM adjudication, no hidden template or RNG claimed"
       }
     },
     "C_status": "DEAD_T199_FIRST_SOUL_CLAIM_COMPLETE_T200_NO_DUPLICATE",
@@ -7185,12 +8873,12 @@
     }
   },
   "checkpoint": {
-    "id": "HN-T535-IN-CHAT-CHECKPOINT",
-    "last_completed_turn": 535,
-    "previous_verified_commit": "dd6e8ebe0e88aa2a326aa52f0a98e3fc30d1ce43",
-    "previous_verified_turn": 515,
+    "id": "HN-T555-IN-CHAT-CHECKPOINT",
+    "last_completed_turn": 555,
+    "previous_verified_commit": "6f3ee1707087dd8a3a86a90f1b2ac2874d32bf66",
+    "previous_verified_turn": 535,
     "source_events": [
-      "events/0516-0535.md"
+      "events/0536-0555.md"
     ],
     "status": "CHECKPOINT_CREATED_FROM_NARRATED_TURNS",
     "gameplay_retcon": false
@@ -7354,8 +9042,8 @@
     "checkpoint_every_completed_turns": 20,
     "effective_from_owner_instruction_turn": 363,
     "early_flush": "Explicit save or session handoff/imminent context loss; no automatic early flush for routine combat or ordinary stat changes",
-    "last_saved_turn": 535,
-    "next_periodic_save_turn": 555,
+    "last_saved_turn": 555,
+    "next_periodic_save_turn": 575,
     "batch_action_turn_effective": 484
   },
   "scene_state_T395": {
@@ -8609,5 +10297,515 @@
     },
     "title": "Chủ Ấn Ma Mạch Điện",
     "T536_NOT_PLAYED": true
+  },
+  "npc_current_T555": {
+    "Maela": {
+      "autonomous": true,
+      "health": "healthy",
+      "bow": "Hắc Thiết Cường Cung Rare",
+      "ordinary_ATK": [
+        40,
+        49
+      ],
+      "DEF": 14,
+      "armor": "reinforced leather Uncommon",
+      "ordinary_arrows": 11,
+      "AP_arrows": 9,
+      "AP_ignore_DEF": 0.15,
+      "AP_nonstacking": "maximum penetration, not sum",
+      "skills": {
+        "XuyenGiapTien": {
+          "rarity": "Rare",
+          "level": 1,
+          "mastery": 25,
+          "next_threshold": 60,
+          "multiplier": 1.15,
+          "ignore_DEF": 0.3,
+          "CD": 3,
+          "current_CD": 0,
+          "uses": [
+            501,
+            506,
+            510,
+            546,
+            552
+          ]
+        },
+        "DoanMachTien": {
+          "rarity": "Rare",
+          "level": 1,
+          "mastery": 5,
+          "next_threshold": 60,
+          "multiplier": 0.9,
+          "CD": 4,
+          "current_CD": 0,
+          "situational_interrupt": true,
+          "uses": [
+            508
+          ]
+        }
+      },
+      "prior_funds_unknown": true,
+      "completed_turn": 496,
+      "location": "Giếng Cạn — B1, phòng vật chứa 09",
+      "last_seen": 555,
+      "souls_received_T537": 40,
+      "personal_funds_total": "UNKNOWN; +40 Souls T537, previous independently managed holdings not inferred",
+      "current_role": "healthy autonomous ally; on watch during T555 rest"
+    },
+    "MaTinhKhoiLoi": {
+      "id": "npc:ma-tinh-khoi-loi-T517",
+      "name": "Ma Tinh Khôi Lỗi",
+      "rank": "Mini-Boss",
+      "level": 10,
+      "HP": {
+        "current": 420,
+        "max": 420
+      },
+      "MANA": {
+        "current": 52,
+        "max": 60
+      },
+      "ATK": [
+        52,
+        65
+      ],
+      "DEF": 38,
+      "MR": 28,
+      "bloodless": true,
+      "controller": "Vô Danh",
+      "control_verified_T532": true,
+      "party_joined_T533": true,
+      "current_order": "standby at Điện Tế Huyết, left behind T536, no new movement or expense",
+      "location": "Điện Tế Huyết",
+      "skills": {
+        "MaTinhTrongTram": {
+          "rarity": "Rare",
+          "physical_multiplier": 1.5,
+          "melee": true,
+          "MANA": 5,
+          "CD": 2,
+          "current_CD": 0
+        },
+        "MaLucPhao": {
+          "rarity": "Rare",
+          "magic_multiplier": 1.8,
+          "range_m": 15,
+          "MANA": 12,
+          "CD": 3,
+          "current_CD": 0
+        },
+        "MaTinhHoThuan": {
+          "rarity": "Rare",
+          "shield_HP": 50,
+          "duration": 3,
+          "after_DEF": true,
+          "MANA": 10,
+          "CD": 4,
+          "current_CD": 0
+        },
+        "ThuVeHoChu": {
+          "rarity": "Rare",
+          "range_m": 3,
+          "requires_feasible_position_and_reaction": true,
+          "MANA": 5,
+          "CD": 2,
+          "current_CD": 0
+        }
+      },
+      "operating_cost": {
+        "ordinary_attack_MANA": 1,
+        "combat_upkeep_MANA_per_turn": 1,
+        "outside_travel_MANA_per_hour": 2,
+        "hibernation": 0
+      },
+      "repair_required_for_HP": true,
+      "outside_auto_regen": false,
+      "charging": {
+        "tested_dock_T533": 12,
+        "unit": "MANA/hour",
+        "before": 36,
+        "after": 60,
+        "hours": 2,
+        "player_transfer": "UNTESTED",
+        "raw_crystal": "UNTESTED",
+        "core_capacity": "UNKNOWN"
+      },
+      "travel_T534": {
+        "hours": 4,
+        "cost": 8
+      },
+      "independent_action_economy": true,
+      "live_combat_test": "NOT_YET",
+      "last_verified_T536": 536,
+      "current_status": "last observed HP420 MANA52, current remote status unknown"
+    },
+    "Elian": {
+      "id": "npc:elian-sample09",
+      "name": "Elian",
+      "sample": "09",
+      "status": "alive, conscious, severely weak, able to walk slowly with aid, cannot climb 9m well unassisted",
+      "location": "Giếng Cạn — B1, phòng vật chứa 09",
+      "locks": {
+        "wrists": 2,
+        "neck": 1,
+        "intact": true
+      },
+      "released_from_chair_T549": true,
+      "evacuated": false,
+      "HP": "UNKNOWN",
+      "level": "UNKNOWN",
+      "energy": "unstable chest source, coupled locks; second soul unverified",
+      "last_verified": 555
+    },
+    "Mira": {
+      "name": "Mira",
+      "age": 31,
+      "occupation": "weaver",
+      "status": "freed T554, weak but walking, one wrist Hắc Tỏa intact",
+      "location": "Giếng Cạn — B1, phòng vật chứa 09",
+      "evacuated": false,
+      "last_verified": 555
+    },
+    "Tarin": {
+      "name": "Tarin",
+      "age": 15,
+      "occupation": "child of herder",
+      "status": "freed T554, weak, old leg injury, assisted movement, no Hắc Tỏa seen",
+      "location": "Giếng Cạn — B1, phòng vật chứa 09",
+      "evacuated": false,
+      "last_verified": 555
+    },
+    "Nerath": {
+      "id": "enemy:gieng-can-B-T543",
+      "name": "Nerath (self-reported)",
+      "rank": "Elite",
+      "level": 9,
+      "HP": {
+        "current": 39,
+        "max": 175
+      },
+      "MANA": {
+        "current": 41,
+        "max": 55
+      },
+      "ATK": [
+        38,
+        49
+      ],
+      "DEF": 14,
+      "MR": 24,
+      "shield": 0,
+      "skills": {
+        "MaDan": {
+          "magic_multiplier": 1.2,
+          "range_m": 12,
+          "MANA": 6,
+          "CD": 1
+        },
+        "MaLucTroiBuoc": {
+          "slow": 0.5,
+          "duration": 1,
+          "range_m": 8,
+          "MANA": 10,
+          "CD": 3
+        },
+        "MaLucHoThuan": {
+          "shield": 25,
+          "duration": 3,
+          "MANA": 8,
+          "CD": 4
+        }
+      },
+      "status": "surrendered T547, tied/disarmed T548, verified still tied T555; alive, no kill EXP or loot Souls",
+      "location": "Giếng Cạn — B1, phòng vật chứa 09",
+      "last_verified": 555
+    },
+    "Durgan": {
+      "status": "seen working T536, armor inspected no serious damage; current remote status unknown"
+    },
+    "Edran": {
+      "location": "Điện Tế Huyết",
+      "status": "well, continues Hắc Tỏa research",
+      "T535": "shown Aldrek journal, Phiến Lệnh and Ấn; discussed similarity, not proof of direct link; no transfer, no new treatment trial",
+      "last_seen": 535
+    },
+    "Lyria": {
+      "location": "Điện Tế Huyết",
+      "status": "stable, both Hắc Tỏa intact, ambulatory within base, not ready for long travel",
+      "last_seen": 534
+    },
+    "Kharzug": {
+      "location": "temple courtyard",
+      "status": "alive, blind, stable old injuries, no new external injury detected; groomed/water/bedding T535",
+      "last_seen": 535
+    },
+    "HuyetLangPup": {
+      "location": "temple courtyard",
+      "status": "healthy, unnamed, not ready for dangerous hunt; cared for T535",
+      "last_seen": 535
+    }
+  },
+  "scene_state_T555": {
+    "last_completed_turn": 555,
+    "next_turn": 556,
+    "location": "Giếng Cạn — B1, phòng vật chứa 09",
+    "map_id": "gieng-can-b1",
+    "resources": {
+      "HP": {
+        "current": 111,
+        "max": 200
+      },
+      "STA": {
+        "current": 54,
+        "max": 125
+      },
+      "BLOOD": {
+        "current": 27,
+        "max": 50
+      },
+      "souls": 324,
+      "MANA": {
+        "current": 65,
+        "max": 65
+      }
+    },
+    "level": 8,
+    "EXP": 15,
+    "EXP_next": 600,
+    "unallocated_points": 0,
+    "STR_effective": 23,
+    "VIT": 18,
+    "DEF": 32,
+    "MR": 10,
+    "ATK": "52–64",
+    "carried_rations": 6,
+    "maela": {
+      "autonomous": true,
+      "health": "healthy",
+      "bow": "Hắc Thiết Cường Cung Rare",
+      "ordinary_ATK": [
+        40,
+        49
+      ],
+      "DEF": 14,
+      "armor": "reinforced leather Uncommon",
+      "ordinary_arrows": 11,
+      "AP_arrows": 9,
+      "AP_ignore_DEF": 0.15,
+      "AP_nonstacking": "maximum penetration, not sum",
+      "skills": {
+        "XuyenGiapTien": {
+          "rarity": "Rare",
+          "level": 1,
+          "mastery": 25,
+          "next_threshold": 60,
+          "multiplier": 1.15,
+          "ignore_DEF": 0.3,
+          "CD": 3,
+          "current_CD": 0,
+          "uses": [
+            501,
+            506,
+            510,
+            546,
+            552
+          ]
+        },
+        "DoanMachTien": {
+          "rarity": "Rare",
+          "level": 1,
+          "mastery": 5,
+          "next_threshold": 60,
+          "multiplier": 0.9,
+          "CD": 4,
+          "current_CD": 0,
+          "situational_interrupt": true,
+          "uses": [
+            508
+          ]
+        }
+      },
+      "prior_funds_unknown": true,
+      "completed_turn": 496,
+      "location": "Giếng Cạn — B1, phòng vật chứa 09",
+      "last_seen": 555,
+      "souls_received_T537": 40,
+      "personal_funds_total": "UNKNOWN; +40 Souls T537, previous independently managed holdings not inferred",
+      "current_role": "healthy autonomous ally; on watch during T555 rest"
+    },
+    "remote_golem": {
+      "id": "npc:ma-tinh-khoi-loi-T517",
+      "name": "Ma Tinh Khôi Lỗi",
+      "rank": "Mini-Boss",
+      "level": 10,
+      "HP": {
+        "current": 420,
+        "max": 420
+      },
+      "MANA": {
+        "current": 52,
+        "max": 60
+      },
+      "ATK": [
+        52,
+        65
+      ],
+      "DEF": 38,
+      "MR": 28,
+      "bloodless": true,
+      "controller": "Vô Danh",
+      "control_verified_T532": true,
+      "party_joined_T533": true,
+      "current_order": "standby at Điện Tế Huyết, left behind T536, no new movement or expense",
+      "location": "Điện Tế Huyết",
+      "skills": {
+        "MaTinhTrongTram": {
+          "rarity": "Rare",
+          "physical_multiplier": 1.5,
+          "melee": true,
+          "MANA": 5,
+          "CD": 2,
+          "current_CD": 0
+        },
+        "MaLucPhao": {
+          "rarity": "Rare",
+          "magic_multiplier": 1.8,
+          "range_m": 15,
+          "MANA": 12,
+          "CD": 3,
+          "current_CD": 0
+        },
+        "MaTinhHoThuan": {
+          "rarity": "Rare",
+          "shield_HP": 50,
+          "duration": 3,
+          "after_DEF": true,
+          "MANA": 10,
+          "CD": 4,
+          "current_CD": 0
+        },
+        "ThuVeHoChu": {
+          "rarity": "Rare",
+          "range_m": 3,
+          "requires_feasible_position_and_reaction": true,
+          "MANA": 5,
+          "CD": 2,
+          "current_CD": 0
+        }
+      },
+      "operating_cost": {
+        "ordinary_attack_MANA": 1,
+        "combat_upkeep_MANA_per_turn": 1,
+        "outside_travel_MANA_per_hour": 2,
+        "hibernation": 0
+      },
+      "repair_required_for_HP": true,
+      "outside_auto_regen": false,
+      "charging": {
+        "tested_dock_T533": 12,
+        "unit": "MANA/hour",
+        "before": 36,
+        "after": 60,
+        "hours": 2,
+        "player_transfer": "UNTESTED",
+        "raw_crystal": "UNTESTED",
+        "core_capacity": "UNKNOWN"
+      },
+      "travel_T534": {
+        "hours": 4,
+        "cost": 8
+      },
+      "independent_action_economy": true,
+      "live_combat_test": "NOT_YET",
+      "last_verified_T536": 536,
+      "current_status": "last observed HP420 MANA52, current remote status unknown"
+    },
+    "elian": {
+      "id": "npc:elian-sample09",
+      "name": "Elian",
+      "sample": "09",
+      "status": "alive, conscious, severely weak, able to walk slowly with aid, cannot climb 9m well unassisted",
+      "location": "Giếng Cạn — B1, phòng vật chứa 09",
+      "locks": {
+        "wrists": 2,
+        "neck": 1,
+        "intact": true
+      },
+      "released_from_chair_T549": true,
+      "evacuated": false,
+      "HP": "UNKNOWN",
+      "level": "UNKNOWN",
+      "energy": "unstable chest source, coupled locks; second soul unverified",
+      "last_verified": 555
+    },
+    "mira": {
+      "name": "Mira",
+      "age": 31,
+      "occupation": "weaver",
+      "status": "freed T554, weak but walking, one wrist Hắc Tỏa intact",
+      "location": "Giếng Cạn — B1, phòng vật chứa 09",
+      "evacuated": false,
+      "last_verified": 555
+    },
+    "tarin": {
+      "name": "Tarin",
+      "age": 15,
+      "occupation": "child of herder",
+      "status": "freed T554, weak, old leg injury, assisted movement, no Hắc Tỏa seen",
+      "location": "Giếng Cạn — B1, phòng vật chứa 09",
+      "evacuated": false,
+      "last_verified": 555
+    },
+    "nerath": {
+      "id": "enemy:gieng-can-B-T543",
+      "name": "Nerath (self-reported)",
+      "rank": "Elite",
+      "level": 9,
+      "HP": {
+        "current": 39,
+        "max": 175
+      },
+      "MANA": {
+        "current": 41,
+        "max": 55
+      },
+      "ATK": [
+        38,
+        49
+      ],
+      "DEF": 14,
+      "MR": 24,
+      "shield": 0,
+      "skills": {
+        "MaDan": {
+          "magic_multiplier": 1.2,
+          "range_m": 12,
+          "MANA": 6,
+          "CD": 1
+        },
+        "MaLucTroiBuoc": {
+          "slow": 0.5,
+          "duration": 1,
+          "range_m": 8,
+          "MANA": 10,
+          "CD": 3
+        },
+        "MaLucHoThuan": {
+          "shield": 25,
+          "duration": 3,
+          "MANA": 8,
+          "CD": 4
+        }
+      },
+      "status": "surrendered T547, tied/disarmed T548, verified still tied T555; alive, no kill EXP or loot Souls",
+      "location": "Giếng Cạn — B1, phòng vật chứa 09",
+      "last_verified": 555
+    },
+    "known_hostiles": [],
+    "unknown_GiamNghi": true,
+    "combat_MANA_regen_used": 21,
+    "all_CD_ready": true,
+    "T556_NOT_PLAYED": true
   }
 }
