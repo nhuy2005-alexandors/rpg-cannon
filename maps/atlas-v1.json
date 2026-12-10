@@ -1931,8 +1931,8 @@
       "id": "hac-nham-II-valley",
       "name": "Thung lũng Hắc Nham II",
       "extent": "schematic",
-      "revision": 1,
-      "grounded_through_turn": 691,
+      "revision": 2,
+      "grounded_through_turn": 775,
       "objects": [
         {
           "id": "junction",
@@ -1953,8 +1953,14 @@
           "id": "east-cavern",
           "label": "Hang Xích Huyết Địa Long",
           "status": "scouted T690–691; undetected; boss alive"
+        },
+        {
+          "id": "expedition-wagon-T774",
+          "name": "Xe Viễn Chinh",
+          "status": "outside Long môn, cargo840kg estimated"
         }
-      ]
+      ],
+      "status": "dragon dead/looted T766; mine conditional instruction; north Long môn opened"
     },
     {
       "id": "vong-linh-ma-ky-si-tomb",
@@ -2037,6 +2043,84 @@
           "label": "U Minh Thâm Uyên",
           "status": "B1 seal decoded, unopened; B3 sealed"
         }
+      ]
+    },
+    {
+      "id": "long-dien-I",
+      "name": "Long Điện Cổ — Tầng I",
+      "revision": 1,
+      "grounded_through_turn": 775,
+      "extent": "schematic, north up; no metric dimensions",
+      "objects": [
+        {
+          "id": "tru",
+          "name": "Long Tâm Trụ",
+          "position": "central hall",
+          "status": "owned"
+        },
+        {
+          "id": "long-kho",
+          "name": "Long Khố",
+          "position": "west",
+          "status": "looted"
+        },
+        {
+          "id": "truyen-thua",
+          "name": "Điện Truyền Thừa",
+          "position": "east",
+          "status": "owned; two guards"
+        },
+        {
+          "id": "stair-II",
+          "name": "North stair",
+          "status": "open"
+        }
+      ],
+      "connections": [
+        "hac-nham-II-valley",
+        "long-dien-II"
+      ]
+    },
+    {
+      "id": "long-dien-II",
+      "name": "Điện Kế Thừa",
+      "revision": 1,
+      "grounded_through_turn": 775,
+      "extent": "schematic only; no metric distances",
+      "objects": [
+        {
+          "id": "forge",
+          "name": "Lò luyện cổ đại",
+          "position": "west",
+          "status": "uninspected"
+        },
+        {
+          "id": "archive",
+          "name": "Thư khố",
+          "position": "east",
+          "status": "closed"
+        },
+        {
+          "id": "north-gate",
+          "name": "Cổng kim loại đen",
+          "position": "north",
+          "status": "sealed"
+        },
+        {
+          "id": "guardian",
+          "name": "Long Thần Vệ",
+          "position": "center",
+          "status": "neutral"
+        },
+        {
+          "id": "south-stair",
+          "name": "Stair to I",
+          "position": "south",
+          "status": "open"
+        }
+      ],
+      "connections": [
+        "long-dien-I"
       ]
     }
   ],

@@ -1,25 +1,87 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 755,
-  "next_turn": 756,
-  "map_id": "dien-te-huyet",
-  "status_source": "events/0736-0755.md",
+  "last_completed_turn": 775,
+  "next_turn": 776,
+  "map_id": "long-dien-II",
+  "status_source": "events/0756-0775.md",
   "current": {
-    "map_id": "dien-te-huyet",
-    "location": "Điện Tế Huyết — prepared expedition",
-    "status": "SAFE_OWNED_TERRITORY",
-    "tokens": [],
+    "map_id": "long-dien-II",
+    "location": "Long Điện II — Điện Kế Thừa, southern approach",
+    "status": "NEUTRAL_GUARDIAN_AWAKE_NO_COMBAT",
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "label": "V",
+        "category": "player",
+        "position": "south approach",
+        "facing": "N"
+      },
+      {
+        "id": "tan-vuong",
+        "label": "TV",
+        "category": "ally",
+        "position": "front of party",
+        "facing": "N"
+      },
+      {
+        "id": "brann",
+        "label": "BR",
+        "category": "ally",
+        "position": "south approach",
+        "facing": "N"
+      },
+      {
+        "id": "maela",
+        "label": "M",
+        "category": "ally",
+        "position": "rear",
+        "facing": "N"
+      },
+      {
+        "id": "npc:long-than-ve-T775",
+        "label": "LTV",
+        "category": "neutral",
+        "position": "central hall",
+        "facing": "S",
+        "HP_current": 2800
+      }
+    ],
     "visible_hostiles": [],
+    "visible_neutrals": [
+      {
+        "id": "npc:long-than-ve-T775",
+        "name": "Long Thần Vệ",
+        "rarity": "Legendary",
+        "level": 18,
+        "rank": "BOSS",
+        "HP": 2800,
+        "maxHP": 2800,
+        "MANA": 500,
+        "maxMANA": 500,
+        "ATK": [
+          180,
+          210
+        ],
+        "DEF": 125,
+        "MR": 115,
+        "attitude": "NEUTRAL",
+        "awakened": true,
+        "skills": "UNKNOWN",
+        "combat_active": false,
+        "trial_accepted": false,
+        "location": "Long Điện II central hall"
+      }
+    ],
     "last_seen_hostiles": [],
     "corpses": [],
     "combat_active": false,
     "notes": [
-      "T755 purchase completed. Four expedition members at base; U Minh golems remain home. Dragon not engaged."
+      "schematic only; metric distances not established; no trial accepted; retreat stair open; no unobserved rooms revealed"
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": false,
-  "current_player_location": "Điện Tế Huyết — prepared expedition",
+  "current_player_location": "Long Điện II — Điện Kế Thừa, southern approach",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,
