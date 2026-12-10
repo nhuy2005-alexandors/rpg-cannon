@@ -1,68 +1,87 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 575,
-  "next_turn": 576,
-  "map_id": "dien-te-huyet",
-  "status_source": "events/0556-0575.md",
+  "last_completed_turn": 595,
+  "next_turn": 596,
+  "map_id": "gieng-can-b2-stabilization",
+  "status_source": "events/0576-0595.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
-        "status": "HP200 STA75 B20 M11, armor at forge"
+        "label": "V",
+        "category": "player",
+        "status": "HP194 STA77 B35 M59"
       },
       {
         "id": "maela",
-        "status": "healthy, armor pending, arrows7/9/10"
+        "label": "M",
+        "category": "ally",
+        "status": "healthy 7/9/7 arrows"
       },
       {
-        "id": "golem",
-        "status": "stationary entrance guard HP420 M52"
+        "id": "brann",
+        "label": "BR",
+        "category": "ally",
+        "status": "HP310 M55 lucid"
       },
       {
-        "id": "edran",
-        "status": "research and care"
-      },
-      {
-        "id": "lyria",
-        "status": "two locks stable"
-      },
-      {
-        "id": "elian",
-        "status": "three locks, weak"
-      },
-      {
-        "id": "mira",
-        "status": "one lock, recovering"
-      },
-      {
-        "id": "tarin",
-        "status": "leg wound recovering"
-      },
-      {
-        "id": "orven",
-        "status": "glyphs weak, recovering"
-      },
-      {
-        "id": "nerath",
-        "status": "prisoner separate room"
-      },
-      {
-        "id": "kharzug",
-        "status": "stable"
-      },
-      {
-        "id": "pup",
-        "status": "healthy"
+        "id": "vessel06",
+        "label": "06",
+        "category": "protected_npc",
+        "status": "alive unconscious, connected"
       }
     ],
     "visible_hostiles": [],
+    "last_seen_hostiles": [],
+    "corpses": [
+      {
+        "id": "enemy:gieng-can-construct-A-T591",
+        "kill_turn": 592,
+        "loot_turn": 595,
+        "level": 9,
+        "rank": "ELITE",
+        "souls": 50,
+        "status": "DEAD_FIRST_LOOT_T595"
+      },
+      {
+        "id": "enemy:gieng-can-construct-B-T591",
+        "kill_turn": 594,
+        "loot_turn": 595,
+        "level": 9,
+        "rank": "ELITE",
+        "souls": 50,
+        "status": "DEAD_FIRST_LOOT_T595"
+      }
+    ],
+    "observed_static_objects": [
+      {
+        "id": "life-support",
+        "status": "intact active, three levers untouched, seal recognition no authorization"
+      },
+      {
+        "id": "cart",
+        "status": "surface warehouse, unattended, 9 gear"
+      },
+      {
+        "id": "construct-loot",
+        "status": "staged B2"
+      },
+      {
+        "id": "north-arch",
+        "status": "unexplored"
+      },
+      {
+        "id": "B2-door",
+        "status": "open"
+      }
+    ],
     "notes": [
-      "Temple training ground behind temple; current room locations schematic only. Golem guards entrance. Three paid forge orders awaiting collection. Giếng Cạn B2 locked T566, no clearance claim."
+      "No metric coordinates invented. East waterway surveyed, Brann isolation vacated, 06 not evacuated. Further hostiles unknown."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": true,
-  "current_player_location": "Điện Tế Huyết",
+  "current_player_location": "Giếng Cạn B2 — buồng ổn định vật chứa 06",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,
@@ -1103,6 +1122,62 @@
     ],
     "notes": [
       "Room09 inner door chocked, well retreat open, 2h local watch safe. All 3 rescued persons still underground. Eastern ritual room/warehouse stair reported only; Giám Nghi unseen. Gear stash by cellIII and room09. No new measured coordinates."
+    ]
+  },
+  "archived_current_T575": {
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "status": "HP200 STA75 B20 M11, armor at forge"
+      },
+      {
+        "id": "maela",
+        "status": "healthy, armor pending, arrows7/9/10"
+      },
+      {
+        "id": "golem",
+        "status": "stationary entrance guard HP420 M52"
+      },
+      {
+        "id": "edran",
+        "status": "research and care"
+      },
+      {
+        "id": "lyria",
+        "status": "two locks stable"
+      },
+      {
+        "id": "elian",
+        "status": "three locks, weak"
+      },
+      {
+        "id": "mira",
+        "status": "one lock, recovering"
+      },
+      {
+        "id": "tarin",
+        "status": "leg wound recovering"
+      },
+      {
+        "id": "orven",
+        "status": "glyphs weak, recovering"
+      },
+      {
+        "id": "nerath",
+        "status": "prisoner separate room"
+      },
+      {
+        "id": "kharzug",
+        "status": "stable"
+      },
+      {
+        "id": "pup",
+        "status": "healthy"
+      }
+    ],
+    "visible_hostiles": [],
+    "notes": [
+      "Temple training ground behind temple; current room locations schematic only. Golem guards entrance. Three paid forge orders awaiting collection. Giếng Cạn B2 locked T566, no clearance claim."
     ]
   }
 }

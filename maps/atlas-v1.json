@@ -1726,6 +1726,33 @@
       "known_limitations": [
         "Brann current condition unknown, 02 death unverified,06 missing; no clear claim"
       ]
+    },
+    {
+      "id": "gai-xam-forest",
+      "name": "Rừng Trũng Gai Xám",
+      "status": "observed T580-583",
+      "notes": [
+        "NW of temple ~1h outbound",
+        "boar encounter ended; juveniles fled"
+      ],
+      "source": "events/0576-0595.md"
+    },
+    {
+      "id": "gieng-can-b2-stabilization",
+      "name": "Giếng Cạn B2 — buồng ổn định",
+      "status": "observed T588-595",
+      "connections": [
+        "B1 stairs",
+        "west isolation",
+        "east waterway ~40m",
+        "north arch unexplored"
+      ],
+      "notes": [
+        "06 alive connected",
+        "A/B killed/looted",
+        "surface warehouse cart"
+      ],
+      "source": "events/0576-0595.md"
     }
   ],
   "update_contract": {

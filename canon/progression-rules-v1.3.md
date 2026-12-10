@@ -70,3 +70,7 @@ Lv7 EXP490+25=515 at T553; consume500 and carry15 to Lv8. T554 GM grants3 points
 
 ## T556–T575 amendments
 T561 Sareth Lv10 mini-boss EXP90 instance-specific. T564 Tinh Lực Dược +40 STA cap, T569 buy 10 Rare arrows40% DEF penetration nonstack max, HP potion12 Souls STA potion10 Souls prices for this transaction. T571/T572 forge payments and planned effects, no stat grant before collection. T567 actual exit ends intrusion regen budget30/30; next combat starts0. T573 fusion designs only, actual dual costs B=M after existing discount, no double discount. Owner correction: Liên Trảm no burn, only Bạo Hỏa Lôi burn. Source skills not retired before learning. T575 Huyết Lôi60/60 blocked pending approved Lv2 contract; Hắc26/60, burn not stabilized. T575 no mastery from cyclic replenishment. No change to approved current skill contracts, no hidden bonus or fabricated RNG. Checkpoint T595 next.
+
+
+## T578–595 adjudications
+Bạo Hỏa Lôi Epic1 learned T578; source Lôi/Hắc retired; actual 15B15M12STA, CD4, 220% primary/110% secondary magic range15 R3, conditional 35% magic burn next3 nonstack, MR each tick, friendly fire, no lifesteal/absorption. Only this fusion burns. No bonus RNG granted. Autonomous settlement T585–586 separate funds, observed in-game changes only. Ally Brann independent, one action per actor; unverified ally healing not cast T595. Public encounter contracts retained in event ledger.
