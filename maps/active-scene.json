@@ -1,26 +1,25 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 735,
-  "next_turn": 736,
-  "map_id": "u-minh-vuong-lang",
-  "status_source": "events/0716-0735.md",
+  "last_completed_turn": 755,
+  "next_turn": 756,
+  "map_id": "dien-te-huyet",
+  "status_source": "events/0736-0755.md",
   "current": {
-    "map_id": "u-minh-vuong-lang",
+    "map_id": "dien-te-huyet",
+    "location": "Điện Tế Huyết — prepared expedition",
     "status": "SAFE_OWNED_TERRITORY",
-    "location": "Vương Lăng U Minh — công trình cổ trận đang nâng cấp",
     "tokens": [],
     "visible_hostiles": [],
     "last_seen_hostiles": [],
     "corpses": [],
     "combat_active": false,
     "notes": [
-      "Siege completed T729, core300, all golems repaired T733.",
-      "T735 construction started0/24h, Vương Khôi queued0/48h; no time advanced."
+      "T755 purchase completed. Four expedition members at base; U Minh golems remain home. Dragon not engaged."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": false,
-  "current_player_location": "Vương Lăng U Minh — công trình cổ trận đang nâng cấp",
+  "current_player_location": "Điện Tế Huyết — prepared expedition",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,

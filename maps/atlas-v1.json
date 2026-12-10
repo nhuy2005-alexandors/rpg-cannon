@@ -1,6 +1,6 @@
 {
   "schema": "HN-MAP-ATLAS-V1",
-  "title": "Hắc Nhật — persistent editable area maps",
+  "title": "WORLD — persistent editable area maps",
   "canonical_geography_policy": "Coordinates are schematic normalized 0..100, NOT meters, not discoverable distances. GitHub state/events outrank illustrations; no non-canon hidden places.",
   "north": "up",
   "facing_degrees": {
@@ -874,11 +874,11 @@
     },
     {
       "id": "hac-nhat-world",
-      "name": "HẮC NHẬT — Bản đồ thế giới (phần đã biết)",
+      "name": "WORLD — phần đã biết",
       "level": "WORLD",
       "extent": "unexplored world, conceptual scale",
       "revision": 1,
-      "grounded_through_turn": 204,
+      "grounded_through_turn": 755,
       "evidence_level": "SCHEMATIC",
       "evidence_sources": [
         "canon/world/places.md"
@@ -905,11 +905,12 @@
           "map_id": "vung-hac-nha",
           "point_id": "vung-hac-nha-marker"
         }
-      ]
+      ],
+      "world_map_V3_approval": "approved visual in chat, no georeferenced topology"
     },
     {
       "id": "vung-hac-nha",
-      "name": "VÙNG HẮC NHA — Bản đồ khu vực đã biết",
+      "name": "Vùng Khởi Nguyên — phần đã biết",
       "level": "REGION",
       "parent_map_id": "hac-nhat-world",
       "extent": "schematic Hắc Nha region; 0–100 NOT distance",
@@ -2003,8 +2004,8 @@
       "id": "u-minh-vuong-lang",
       "name": "U Minh cổ điện — Vương Lăng",
       "extent": "schematic connectivity",
-      "revision": 2,
-      "grounded_through_turn": 735,
+      "revision": 3,
+      "grounded_through_turn": 750,
       "objects": [
         {
           "id": "central",
@@ -2024,17 +2025,17 @@
         {
           "id": "north",
           "label": "Vương Lăng",
-          "status": "owned T729, Tàn Vương contracted T731"
+          "status": "owned; governors Serath/Malrik/Varkas; Tàn Vương mobile"
         },
         {
           "id": "workshop",
-          "label": "Linh Khôi Chế Tạo Trận",
-          "status": "Legendary upgrade0/24h T735"
+          "label": "Đại Xưởng Linh Khôi",
+          "status": "Legendary active; miner4/8h"
         },
         {
           "id": "depths",
           "label": "U Minh Thâm Uyên",
-          "status": "sealed unknown threat, no entry"
+          "status": "B1 seal decoded, unopened; B3 sealed"
         }
       ]
     }
@@ -2051,5 +2052,74 @@
     "source_feature_commit": "06b6eb62a18c2f3c5b2fe8a8a20263b4d53ec284",
     "base_main_commit": "0e559ed2fe25954a4b92ff1aad267e9fa599f33c",
     "policy": "Retain ALL existing main map entries by ID; append unseen feature maps; preserve T345 scene separately; world/regional remain schematic"
+  },
+  "display_aliases": {
+    "Hắc Nhật": "WORLD",
+    "Vùng Hắc Nha": "Vùng Khởi Nguyên",
+    "Hắc Nha Thành": "Thành Khởi Nguyên",
+    "Lò Rèn Hắc Nha": "Lò Rèn Khởi Nguyên",
+    "Huyết Nha Ma Long Thần Kiếm": "Thần Kiếm Huyết Long",
+    "Cổ Ma Huyết Cốt Giáp": "Giáp Huyết Cốt",
+    "Hắc Long Chiến Khôi": "Mũ Hắc Long",
+    "Long Huyết Ma Thủ": "Găng Long Huyết",
+    "Huyết Ma Trấn Mạch Đai": "Đai Huyết Ma",
+    "Hắc Nham Ma Hành Ngoa": "Ủng Hắc Nham",
+    "Tam Mạch Thần Giới": "Thần Nhẫn Tam Mạch",
+    "Huyết Ma Tam Mạch Chung": "Chuông Tam Mạch",
+    "U Minh Vương Hồn Tinh": "Vương Hồn Tinh",
+    "U Minh Thần Tinh": "Thần Tinh U Minh",
+    "U Minh Ma Kim": "Ma Kim U Minh",
+    "U Minh Hồn Thạch": "Hồn Thạch U Minh",
+    "Cổ Linh Khôi Tinh Hạch": "Lõi Linh Khôi Cổ",
+    "U Minh Tàng Hồn Châu": "Châu Tàng Hồn",
+    "Phệ Ma Linh Tâm": "Lõi Phệ Ma",
+    "Linh Khôi Chế Tạo Trận": "Xưởng Linh Khôi",
+    "U Minh Thần Khôi Đại Trận": "Đại Xưởng Linh Khôi",
+    "U Minh Vương Khôi": "Vương Khôi",
+    "U Minh Trọng Vệ": "Trọng Vệ",
+    "U Minh Kiếm Vệ": "Kiếm Vệ",
+    "U Minh Pháp Vệ": "Pháp Vệ"
+  },
+  "world_expansion": {
+    "title": "WORLD",
+    "display_aliases": {
+      "Hắc Nhật": "WORLD",
+      "Vùng Hắc Nha": "Vùng Khởi Nguyên",
+      "Hắc Nha Thành": "Thành Khởi Nguyên",
+      "Lò Rèn Hắc Nha": "Lò Rèn Khởi Nguyên",
+      "Huyết Nha Ma Long Thần Kiếm": "Thần Kiếm Huyết Long",
+      "Cổ Ma Huyết Cốt Giáp": "Giáp Huyết Cốt",
+      "Hắc Long Chiến Khôi": "Mũ Hắc Long",
+      "Long Huyết Ma Thủ": "Găng Long Huyết",
+      "Huyết Ma Trấn Mạch Đai": "Đai Huyết Ma",
+      "Hắc Nham Ma Hành Ngoa": "Ủng Hắc Nham",
+      "Tam Mạch Thần Giới": "Thần Nhẫn Tam Mạch",
+      "Huyết Ma Tam Mạch Chung": "Chuông Tam Mạch",
+      "U Minh Vương Hồn Tinh": "Vương Hồn Tinh",
+      "U Minh Thần Tinh": "Thần Tinh U Minh",
+      "U Minh Ma Kim": "Ma Kim U Minh",
+      "U Minh Hồn Thạch": "Hồn Thạch U Minh",
+      "Cổ Linh Khôi Tinh Hạch": "Lõi Linh Khôi Cổ",
+      "U Minh Tàng Hồn Châu": "Châu Tàng Hồn",
+      "Phệ Ma Linh Tâm": "Lõi Phệ Ma",
+      "Linh Khôi Chế Tạo Trận": "Xưởng Linh Khôi",
+      "U Minh Thần Khôi Đại Trận": "Đại Xưởng Linh Khôi",
+      "U Minh Vương Khôi": "Vương Khôi",
+      "U Minh Trọng Vệ": "Trọng Vệ",
+      "U Minh Kiếm Vệ": "Kiếm Vệ",
+      "U Minh Pháp Vệ": "Pháp Vệ"
+    },
+    "stable_ids": true,
+    "map_V3": "OWNER_APPROVED_IN_CHAT; image binary not included; no precise distances",
+    "rules": [
+      "multiple asymmetric continents, islands, interior seas, polar, sky, subterranean, deep sea, other dimensions",
+      "ecology, finite geography-bound resources, no boss auto respawn or scaling",
+      "independent civilizations and factions",
+      "fog of war",
+      "squad level warfare; personal tactical rules unchanged",
+      "existing canon immutable absent explicit decision"
+    ],
+    "not_discovered_by_approval": true,
+    "old_map_V1_V2_not_approved": true
   }
 }
