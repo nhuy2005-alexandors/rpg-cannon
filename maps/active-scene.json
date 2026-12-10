@@ -1,54 +1,159 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 675,
-  "next_turn": 676,
-  "map_id": "dien-te-huyet",
-  "status_source": "events/0656-0675.md",
+  "last_completed_turn": 695,
+  "next_turn": 696,
+  "map_id": "vong-linh-ma-ky-si-tomb",
+  "status_source": "events/0676-0695.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
         "label": "V",
         "category": "player",
-        "status": "Lv9 HP260 STA148 B80/90 M90/105 Souls92"
+        "x": 170,
+        "y": 255,
+        "facing_deg": 0,
+        "status": "Lv9 HP260 STA151 B90 M115 Souls208"
       },
       {
-        "id": "brann",
-        "label": "BR",
-        "category": "ally",
-        "status": "Lv11 HP440 EXP600/900 autonomous training gift75"
-      },
-      {
-        "id": "maela",
-        "label": "M",
-        "category": "ally",
-        "status": "Lv9 HP190 EXP0/700 arrows2/9/17 autonomous training gift75"
+        "id": "enemy:vong-linh-ma-ky-si-T695",
+        "label": "K",
+        "category": "hostile",
+        "x": 170,
+        "y": 85,
+        "facing_deg": 180,
+        "status": "Lv13 HP580 M120 all CD0 shield0 sword150 chest180"
       }
     ],
-    "visible_hostiles": [],
+    "visible_hostiles": [
+      {
+        "id": "enemy:vong-linh-ma-ky-si-T695",
+        "name": "Vong Linh Ma Kỵ Sĩ",
+        "level": 13,
+        "rank": "MINIBOSS",
+        "HP": {
+          "current": 580,
+          "max": 580
+        },
+        "MANA": {
+          "current": 120,
+          "max": 120
+        },
+        "ATK": [
+          90,
+          104
+        ],
+        "DEF": 66,
+        "MR": 60,
+        "bloodless": true,
+        "move_m": 4,
+        "skills": {
+          "TrongTram": {
+            "multiplier": 1.7,
+            "type": "physical",
+            "range_m": 3,
+            "CD": 2,
+            "current_CD": 0
+          },
+          "HacMaKiemKhi": {
+            "multiplier": 1.5,
+            "type": "magic",
+            "range_m": 15,
+            "cost_MANA": 15,
+            "CD": 3,
+            "current_CD": 0
+          },
+          "UMinhXungKich": {
+            "multiplier": 1.6,
+            "type": "physical",
+            "range_m": 8,
+            "charge": true,
+            "CD": 3,
+            "current_CD": 0
+          },
+          "HoThuan": {
+            "shield": 80,
+            "duration": 3,
+            "cost_MANA": 20,
+            "CD": 4,
+            "current_CD": 0
+          }
+        },
+        "parts": {
+          "MaVanTrongKiem": {
+            "HP": 150,
+            "max": 150,
+            "break_disables": "HacMaKiemKhi"
+          },
+          "HoTamMaGiap": {
+            "HP": 180,
+            "max": 180,
+            "break_disables": "HoThuan",
+            "DEF_after": 46
+          }
+        },
+        "part_damage_counts_shared_HP_once": true,
+        "mana_absorption_compatibility": "UNKNOWN until sensed",
+        "rewards": {
+          "EXP": 120,
+          "Souls_first_loot": 140,
+          "bounty": 100,
+          "claimed": false
+        }
+      }
+    ],
     "last_seen_hostiles": [],
     "corpses": [],
     "observed_static_objects": [
       {
-        "id": "dien-te-huyet",
-        "status": "base, 11 residents, Edran isolation3 eggs"
+        "id": "aisle",
+        "status": "clear center aisle x90–250 retreat south"
       },
       {
-        "id": "mine",
-        "status": "6 workers offsite, stock22, revenue24"
-      },
-      {
-        "id": "co-lo-long-nham",
-        "status": "forge operational, 2 guards renewal pending"
+        "id": "pillars",
+        "positions": [
+          [
+            65,
+            65
+          ],
+          [
+            275,
+            65
+          ],
+          [
+            65,
+            165
+          ],
+          [
+            275,
+            165
+          ],
+          [
+            65,
+            265
+          ],
+          [
+            275,
+            265
+          ]
+        ],
+        "status": "stone pillars"
       }
     ],
+    "coordinate_system": {
+      "width": 340,
+      "height": 340,
+      "px_per_m": 10,
+      "north": "up"
+    },
+    "distance_m": 17,
     "notes": [
-      "No combat. T676 not played."
+      "Encounter T695; no combat actions. V solo."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
   "scene_active": true,
-  "current_player_location": "Điện Tế Huyết",
+  "current_player_location": "Lăng mộ cổ — Vong Linh Ma Kỵ Sĩ",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,

@@ -1825,7 +1825,7 @@
       "name": "Hắc Nham — Thạch Long & Cổ Lô Long Nham",
       "extent": "schematic region",
       "revision": 1,
-      "grounded_through_turn": 674,
+      "grounded_through_turn": 694,
       "objects": [
         {
           "id": "hac-nham-mine",
@@ -1852,7 +1852,7 @@
           "status": "operational fixed forge 80m beyond lair, no guard"
         }
       ],
-      "outpost_status": "operational; two trial guards awaiting renewal"
+      "outpost_status": "Durgan+assistant, 2 guards renewed T676 expiry unverified, tested refining batch and expansion target"
     },
     {
       "id": "phe-ma-tri-chu-lair",
@@ -1911,6 +1911,92 @@
         }
       ],
       "unplaced_known_names": []
+    },
+    {
+      "id": "hac-giap-ma-hat-lair",
+      "name": "Khe núi Ma Hạt",
+      "extent": "schematic",
+      "revision": 1,
+      "grounded_through_turn": 681,
+      "objects": [
+        {
+          "id": "lair",
+          "label": "Hang Ma Hạt",
+          "status": "Elite dead looted; small vein marked; 4h base"
+        }
+      ]
+    },
+    {
+      "id": "hac-nham-II-valley",
+      "name": "Thung lũng Hắc Nham II",
+      "extent": "schematic",
+      "revision": 1,
+      "grounded_through_turn": 691,
+      "objects": [
+        {
+          "id": "junction",
+          "label": "Ngã ba",
+          "status": "south exit west ore north gate east dragon"
+        },
+        {
+          "id": "west-vein",
+          "label": "Mỏ Hắc Nham II",
+          "status": "samples collected; 6h base; no extraction"
+        },
+        {
+          "id": "north-gate",
+          "label": "Cổ Long Phong Môn",
+          "status": "sealed Long channel missing"
+        },
+        {
+          "id": "east-cavern",
+          "label": "Hang Xích Huyết Địa Long",
+          "status": "scouted T690–691; undetected; boss alive"
+        }
+      ]
+    },
+    {
+      "id": "vong-linh-ma-ky-si-tomb",
+      "name": "Lăng mộ cổ — Ma Kỵ Sĩ",
+      "extent": "340px ×340px;10px/m",
+      "revision": 1,
+      "grounded_through_turn": 695,
+      "objects": [
+        {
+          "id": "aisle",
+          "status": "clear center aisle x90–250 retreat south"
+        },
+        {
+          "id": "pillars",
+          "positions": [
+            [
+              65,
+              65
+            ],
+            [
+              275,
+              65
+            ],
+            [
+              65,
+              165
+            ],
+            [
+              275,
+              165
+            ],
+            [
+              65,
+              265
+            ],
+            [
+              275,
+              265
+            ]
+          ],
+          "status": "stone pillars"
+        }
+      ]
     }
   ],
   "update_contract": {

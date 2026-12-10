@@ -92,3 +92,7 @@ New Huyết Mạch Hợp Nhất T645, Huyết Ma Thiên Trảm T647 (owner-appro
 
 ## T656–675 gameplay addendum
 T661 shared HP boss body, independent head durability; single HP deduction, head destruction disables head-specific skills, any head loss disables resonance. T674 Legendary ring refund contract in current state/event log, distinct from passive regen. Brann Lv12 threshold900 from T671; companion gifts T675 do not confer automatic advancement. Current T675 roster and funds in state; next T676 unplayed. Next periodic T695. No replay or retroactive random awards.
+
+
+## T676–695 addendum
+T682 approved Ma Mạch Hợp Nhất Epic2 threshold90: base maxM90 rest25/h combat5 cap50 pure magic cost ceil(.7*original), fixed fusion exempt, no refill. Lv3 contract absent. T677 narrated Maela Xuyên Giáp Rare2 130% AP35% max-only CD3 threshold135; no further auto promotions. T694 Brann Hắc Nham Ma Thể Epic1 replaces old intrinsic, incremental +50 maxHP +10 DEF +8 MR knockback20%, no stack/refill; consent/core consumed. Separate world/ally/player funds, no auto XP or unobserved output. T695 knight public contract in state/event. T696 unplayed; next checkpoint T715. No retroactive RNG.
