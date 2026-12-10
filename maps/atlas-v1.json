@@ -1819,6 +1819,39 @@
           "status": "guarded outpost"
         }
       ]
+    },
+    {
+      "id": "co-lo-long-nham",
+      "name": "Hắc Nham — Thạch Long & Cổ Lô Long Nham",
+      "extent": "schematic region",
+      "revision": 1,
+      "grounded_through_turn": 635,
+      "objects": [
+        {
+          "id": "hac-nham-mine",
+          "type": "landmark",
+          "label": "Mỏ Hắc Nham",
+          "x": 22,
+          "y": 65,
+          "status": "cleared; recruitment pending; 3h from base"
+        },
+        {
+          "id": "dragon-lair",
+          "type": "landmark",
+          "label": "Hang Thạch Long",
+          "x": 53,
+          "y": 40,
+          "status": "cleared; 5h from base"
+        },
+        {
+          "id": "co-lo-long-nham",
+          "type": "landmark",
+          "label": "Cổ Lô Long Nham",
+          "x": 77,
+          "y": 24,
+          "status": "operational fixed forge 80m beyond lair, no guard"
+        }
+      ]
     }
   ],
   "update_contract": {

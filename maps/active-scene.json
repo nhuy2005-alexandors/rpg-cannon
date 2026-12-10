@@ -1,71 +1,50 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 615,
-  "next_turn": 616,
-  "map_id": "hac-nham-cu-hung-west-ravine",
-  "status_source": "events/0596-0615.md",
+  "last_completed_turn": 635,
+  "next_turn": 636,
+  "map_id": "co-lo-long-nham",
+  "status_source": "events/0616-0635.md",
   "current": {
     "tokens": [
       {
         "id": "vo-danh",
         "label": "V",
         "category": "player",
-        "status": "HP200 STA107 B35 M79",
-        "distance_to_enemy_m": 9
+        "status": "HP200 STA85 B50 M55 Legendary sword"
       },
       {
         "id": "brann",
         "label": "BR",
         "category": "ally",
-        "status": "HP330 M85",
-        "distance_to_enemy_m": 2.5
+        "status": "HP400 M85 Epic gear"
       },
       {
         "id": "maela",
         "label": "M",
         "category": "ally",
-        "status": "healthy arrows7/9/6",
-        "distance_to_enemy_m": 15
+        "status": "HP180 EXP280/600 arrows2/9/0"
       }
     ],
-    "visible_hostiles": [
-      {
-        "id": "enemy:hac-nham-cu-hung-T614",
-        "level": 11,
-        "rank": "MINIBOSS",
-        "HP": 276,
-        "maxHP": 420,
-        "MANA": 60,
-        "maxMANA": 60,
-        "ATK": "64–78",
-        "DEF": 55,
-        "MR": 22,
-        "burn": {
-          "damage": 19,
-          "ticks_remaining": 3,
-          "next_turn": 616,
-          "source_ATK": 70
-        },
-        "cooldowns": {
-          "LietTrao": 2,
-          "ChanDia": 0,
-          "XungPhong": 0,
-          "HoThe": 0
-        },
-        "skills": "Bear encounter established Lv11 miniboss HP420 M60 ATK64–78 DEF55 MR22; Liệt Trảo170% phys3m CD2, Chấn Địa150% phys R4 CD3, Xung Phong140% phys8m CD3, Hộ Thể shield60 3turn15M CD5. No extra armor reduction. Party V9m BR7.5m M15m undetected, travel -6STA.",
-        "shield": 0
-      }
-    ],
+    "visible_hostiles": [],
     "last_seen_hostiles": [],
-    "corpses": [],
+    "corpses": [
+      {
+        "id": "enemy:hac-tinh-thach-long-T623",
+        "status": "dead T632, first loot completed T633"
+      }
+    ],
     "observed_static_objects": [
       {
-        "id": "rock-cover",
-        "status": "several boulders; retreat path south"
+        "id": "co-lo-long-nham",
+        "status": "restored operational fixed forge; no formal guard/outpost"
+      },
+      {
+        "id": "dragon-lair",
+        "status": "cleared, forge 80m deeper"
       }
     ],
     "notes": [
-      "Combat active; T616 burn tick19 before subsequent actions; no kill or loot."
+      "No active combat; all CD0; food0. Next T636 not played."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",

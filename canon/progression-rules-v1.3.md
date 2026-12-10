@@ -78,3 +78,6 @@ Bạo Hỏa Lôi Epic1 learned T578; source Lôi/Hắc retired; actual 15B15M12S
 
 ## T600 / T604 / T615 amendments
 T600 streamline related noncombat actions, no repetitive verification; preserve cost/action economy. T604 Ma Mạch Hợp Nhất replaces four source passives: max80, rest20/h, combat4 cap40, ceil(.75*base M) excluding fixed fusion costs. T615 Bạo Hỏa Lôi burn only: max(0,floor(.35*ATK)-ceil(.2*MR)), next three turns, nonstack and resistance unchanged; no retroactive application. Huyết Ma Liên Trảm remains no burn.
+
+## T621–635 prospective equipment/progression addendum
+Owner-directed Maela one-time rebalance T621 Lv8 HP180 ATK53–64 EXP0/600, same participating combat EXP, +10 maxHP +3 ATK per level, no retroactive XP or enemy scaling. AP max-only for bow, ammo and skill; Epic bow intrinsic20%, Brann Epic fist skill15%, Legendary Huyết Nha physical sword20%. Huyết Nha ordinary eligible living melee +12B, no auto magic or extra skill BLOOD. Phá Giáp Rare2 retains60% DEF, cost unchanged. T635 armor design not active. Preserve narrated combat outcomes, including prior adjudicated rounding, no retroactive damage/mastery. T600 lean pacing remains.
