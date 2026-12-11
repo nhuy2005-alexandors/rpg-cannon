@@ -2179,6 +2179,29 @@
       "connections": [
         "dong-linh-border"
       ]
+    },
+    {
+      "id": "bach-ha-bridge-tactical",
+      "name": "Cầu Bạch Hà",
+      "grounded_through_turn": 835,
+      "status": "active battle; west-east 36m by8m",
+      "connections": [
+        "dong-linh-border"
+      ],
+      "objects": [
+        {
+          "id": "west",
+          "name": "Đầu cầu tây"
+        },
+        {
+          "id": "east",
+          "name": "Đầu cầu đông"
+        },
+        {
+          "id": "ford",
+          "name": "Bãi cạn 800m nam, passage unverified"
+        }
+      ]
     }
   ],
   "update_contract": {

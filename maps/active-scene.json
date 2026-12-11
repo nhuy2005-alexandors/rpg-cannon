@@ -1,51 +1,68 @@
 {
   "schema": "HN-MAP-SCENE-V1",
-  "last_completed_turn": 815,
-  "next_turn": 816,
-  "map_id": "dong-linh-hq",
-  "status_source": "events/0796-0815.md",
+  "last_completed_turn": 835,
+  "next_turn": 836,
+  "map_id": "bach-ha-bridge-tactical",
+  "status_source": "events/0816-0835.md",
   "current": {
-    "map_id": "dong-linh-hq",
-    "location": "Đông Lĩnh — bộ chỉ huy phòng tuyến Bạch Hà",
-    "status": "FRIENDLY_HQ_NO_COMBAT",
+    "map_id": "bach-ha-bridge-tactical",
+    "location": "Cầu Bạch Hà — đầu cầu phía đông",
+    "status": "COMBAT_ACTIVE_R16_COMPLETE",
+    "combat_active": true,
+    "next_round": 17,
+    "bridge": {
+      "length_m": 36,
+      "width_m": 8,
+      "orientation": "west-east"
+    },
     "tokens": [
       {
         "id": "vo-danh",
         "label": "V",
-        "category": "player"
+        "position": "mid bridge, Darius ~17m unless later movement confirmed",
+        "facing": "east"
       },
       {
         "id": "tan-vuong",
         "label": "TV",
-        "category": "ally"
-      },
-      {
-        "id": "brann",
-        "label": "BR",
-        "category": "ally"
+        "position": "east bridgehead, within3m of Darius"
       },
       {
         "id": "maela",
         "label": "M",
-        "category": "ally"
+        "position": "bow lane on bridge, Darius23m or less, no recent movement"
       },
       {
-        "id": "edric",
-        "label": "E",
-        "category": "friendly_npc"
+        "id": "brann",
+        "label": "BR",
+        "position": "rear with4 guards, looting"
+      },
+      {
+        "id": "darius",
+        "label": "D",
+        "HP": 166,
+        "maxHP": 780,
+        "position": "east bridgehead"
       }
     ],
-    "visible_hostiles": [],
-    "last_seen_hostiles": [],
-    "corpses": [],
-    "combat_active": false,
+    "visible_hostiles": [
+      "Darius",
+      "second-line heavy and infantry",
+      "four mages"
+    ],
+    "corpses": {
+      "team_eligible": 28,
+      "claimed": 15,
+      "unclaimed": 13
+    },
     "notes": [
-      "No metric tactical positions yet; mission offers only; enemy stats unknown; service starts now."
+      "Relative range and position authoritative; prior diagrams schematic had inconsistent scale, avoid inventing exact coordinates.",
+      "No reset combat caps; no new action played. Darius preparing counterattack."
     ]
   },
   "contract": "Increment only current tokens, movement, confirmed terrain object updates. Never move static terrain because of a narrative turn alone. Display north and facing arrows distinctly.",
-  "scene_active": false,
-  "current_player_location": "Đông Lĩnh — bộ chỉ huy phòng tuyến Bạch Hà",
+  "scene_active": true,
+  "current_player_location": "Cầu Bạch Hà — đầu cầu phía đông",
   "_cold_archive": {
     "schema": "HN-COLD-ARCHIVE-V1",
     "turn": 345,

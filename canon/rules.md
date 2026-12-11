@@ -230,3 +230,7 @@ Owner requires diversification of exploration and independent world systems, no 
 
 ## T796–815 — combat extensions and frontier campaign
 Owner approved Bạo II T796, Thiên II T799, Thần Mạch II prospective threshold150 and Linh Thuẫn II prospective90. T798 Siêu Tải, T800 Linh Thuẫn, T802 Cường Thể, T807 Huyết Ma Bộ learned; exact costs, cooldowns, caps, geometry and promotion in events/0796-0815.md and state. One main action/actor; pre-main modifier allowed, one defensive reaction (Ảnh Thiểm or parry), residual automatic shield independent; no free attack or artificial combat regen/refund; no extra mastery solely from overload. T808 economy settled. T811 S border contract, T812 advance75, T815 service starts at HQ, seven days, mission not yet selected. No automatic loot or enemy scaling. Next periodic checkpoint835.
+
+
+## T816–835 — Bạch Hà field campaign
+Actual war engagement, not siege simulation. Shared participating party EXP Normal10 in this encounter, Kral Elite40 instance-specific; exclude army-only kills. Souls first valid unique corpse claim only, Brann authorized to loot and stage in rear; 294 earned through T835, 13 eligible corpses still unclaimed. No repeat claims or remote physical transfer. Preserve narrated prior outcomes and disclose uncertain reward levels. One action per actor, orders maintained, no FF immunity. Ring and Thần Mạch caps exhausted for this same engagement. Maela pending postcombat promotion, no auto-refill. See events/0816-0835.md and hot T835 state. Next periodic855.

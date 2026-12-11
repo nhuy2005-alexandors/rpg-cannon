@@ -1,14 +1,14 @@
 {
-  "snapshot_version": "WORLD-T815-CHECKPOINT",
-  "last_completed_turn": 815,
-  "next_turn": 816,
-  "as_of": "T815",
-  "location": "Đông Lĩnh — bộ chỉ huy phòng tuyến Bạch Hà",
+  "snapshot_version": "WORLD-T835-CHECKPOINT",
+  "last_completed_turn": 835,
+  "next_turn": 836,
+  "as_of": "T835",
+  "location": "Cầu Bạch Hà — đầu cầu phía đông",
   "player": {
     "name": "Vô Danh",
     "class": "Huyết Ma Kiếm Sư",
     "level": 11,
-    "exp": 0,
+    "exp": 310,
     "exp_next": 900,
     "unallocated_points": 0,
     "attributes": {
@@ -29,22 +29,22 @@
     },
     "resources": {
       "HP": {
-        "current": 395,
+        "current": 375,
         "max": 395
       },
       "STA": {
-        "current": 205,
+        "current": 96,
         "max": 215
       },
       "BLOOD": {
-        "current": 115,
+        "current": 24,
         "max": 115
       },
       "MANA": {
-        "current": 130,
+        "current": 34,
         "max": 130
       },
-      "souls": 98
+      "souls": 392
     },
     "passives": {
       "HapHuyet": {
@@ -915,7 +915,7 @@
         "level": 1,
         "trigger": "PASSIVE",
         "learned_turn": 708,
-        "skill_exp_current": 75,
+        "skill_exp_current": 110,
         "next_threshold": 150,
         "next_level_effect_approved": true,
         "active": true,
@@ -941,8 +941,8 @@
         "excludes_same_turn_ordinary_sword_BLOOD_gain": true,
         "no_HP_heal": true,
         "no_artificial_combat_farming": true,
-        "current_encounter_BLOOD_regen_used": 0,
-        "current_encounter_MANA_regen_used": 0,
+        "current_encounter_BLOOD_regen_used": 50,
+        "current_encounter_MANA_regen_used": 60,
         "independent_of_ring": true,
         "trial": {
           "turn": 708,
@@ -1002,10 +1002,124 @@
             "skill_exp_delta": 5,
             "bonus": 0,
             "source": "events/0716-0735.md"
+          },
+          {
+            "turn": 795,
+            "action_id": "T795/HuyetMaThanMach/1",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "practice_context_id": "balance under pressure",
+            "source": "events/0776-0795.md"
+          },
+          {
+            "turn": 795,
+            "action_id": "T795/HuyetMaThanMach/2",
+            "skill_exp_delta": 5,
+            "effective": true,
+            "bonus": 0,
+            "practice_context_id": "stabilize after high flow",
+            "source": "events/0776-0795.md"
+          },
+          {
+            "turn": 798,
+            "action_id": "T798/HuyetMaThanMach/drills",
+            "skill_exp_delta": 15,
+            "bonus": 0,
+            "source": "events/0796-0815.md",
+            "qualifying_drills": 3
+          },
+          {
+            "turn": 802,
+            "action_id": "T802/HuyetMaThanMach/drills",
+            "skill_exp_delta": 15,
+            "bonus": 0,
+            "source": "events/0796-0815.md",
+            "qualifying_drills": 3
+          },
+          {
+            "turn": 821,
+            "action_id": "T821/HuyetMaThanMach/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
+          },
+          {
+            "turn": 822,
+            "action_id": "T822/HuyetMaThanMach/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
+          },
+          {
+            "turn": 824,
+            "action_id": "T824/HuyetMaThanMach/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
+          },
+          {
+            "turn": 825,
+            "action_id": "T825/HuyetMaThanMach/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
+          },
+          {
+            "turn": 826,
+            "action_id": "T826/HuyetMaThanMach/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
+          },
+          {
+            "turn": 831,
+            "action_id": "T831/HuyetMaThanMach/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
+          },
+          {
+            "turn": 833,
+            "action_id": "T833/HuyetMaThanMach/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
           }
         ],
         "cooldown_remaining": 0,
-        "last_encounter_note": "T758–765 closed; preserve narrated resource totals; no retroactive cap changes"
+        "last_encounter_note": "T758–765 closed; preserve narrated resource totals; no retroactive cap changes",
+        "next_level_proposal_T795": {
+          "status": "APPROVED_T796",
+          "threshold": 150,
+          "level": 2,
+          "maxB_with_ring": 130,
+          "maxM_with_ring": 150,
+          "combat_B": 6,
+          "combat_M": 8,
+          "cap_B": 60,
+          "cap_M": 80,
+          "pure_B_multiplier": 0.75,
+          "pure_M_multiplier": 0.6,
+          "rest_B_per_h": 25,
+          "rest_M_per_h": 30,
+          "fixed_fusion_unchanged": true,
+          "no_refill": true
+        }
       },
       "UMinhThongLinhPhap": {
         "name": "U Minh Thống Linh Pháp",
@@ -1482,7 +1596,7 @@
         "rarity": "Rare",
         "level": 1,
         "trigger": "ACTIVE",
-        "skill_exp_current": 20,
+        "skill_exp_current": 25,
         "next_threshold": 60,
         "mastery_receipts": [
           {
@@ -1524,6 +1638,15 @@
             "bonus_status": "PENDING_UNROLLED",
             "source": "events/0556-0575.md",
             "practice_context_id": "T563:real blood recovery"
+          },
+          {
+            "turn": 832,
+            "action_id": "T832/HuyetMachNghichChuyen/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
           }
         ],
         "use_receipts": {
@@ -2893,7 +3016,7 @@
         "level": 2,
         "trigger": "ACTIVE",
         "learned_turn": 578,
-        "skill_exp_current": 0,
+        "skill_exp_current": 15,
         "next_threshold": 205,
         "mastery_receipts": [
           {
@@ -2972,6 +3095,33 @@
             "bonus": 0,
             "practice_context_id": "burn control",
             "source": "events/0776-0795.md"
+          },
+          {
+            "turn": 821,
+            "action_id": "T821/HuyetMaBaoHoaLoi/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
+          },
+          {
+            "turn": 825,
+            "action_id": "T825/HuyetMaBaoHoaLoi/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
+          },
+          {
+            "turn": 831,
+            "action_id": "T831/HuyetMaBaoHoaLoi/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
           }
         ],
         "use_receipts": {
@@ -3085,7 +3235,7 @@
         "level": 2,
         "trigger": "ACTIVE",
         "learned_turn": 647,
-        "skill_exp_current": 0,
+        "skill_exp_current": 20,
         "next_threshold": 205,
         "cost_BLOOD": 10,
         "cost_MANA": 10,
@@ -3136,6 +3286,42 @@
             "bonus": 0,
             "source": "events/0796-0815.md",
             "qualifying_drills": 3
+          },
+          {
+            "turn": 822,
+            "action_id": "T822/HuyetMaThienTram/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
+          },
+          {
+            "turn": 824,
+            "action_id": "T824/HuyetMaThienTram/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
+          },
+          {
+            "turn": 826,
+            "action_id": "T826/HuyetMaThienTram/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
+          },
+          {
+            "turn": 833,
+            "action_id": "T833/HuyetMaThienTram/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
           }
         ],
         "next_level_effect_approved": false,
@@ -3171,7 +3357,7 @@
         "rarity": "Epic",
         "level": 1,
         "trigger": "CAST_MODIFIER",
-        "skill_exp_current": 15,
+        "skill_exp_current": 25,
         "next_threshold": 90,
         "learned_turn": 798,
         "tiers": [
@@ -3206,6 +3392,24 @@
             "bonus": 0,
             "source": "events/0796-0815.md",
             "qualifying_drills": 3
+          },
+          {
+            "turn": 825,
+            "action_id": "T825/HuyetMaSieuTai/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
+          },
+          {
+            "turn": 831,
+            "action_id": "T831/HuyetMaSieuTai/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
           }
         ]
       },
@@ -3215,7 +3419,7 @@
         "level": 1,
         "trigger": "PRE_MAIN_MODIFIER",
         "learned_turn": 802,
-        "skill_exp_current": 20,
+        "skill_exp_current": 30,
         "next_threshold": 90,
         "modes": {
           "strength": {
@@ -3272,6 +3476,24 @@
             "bonus": 0,
             "source": "events/0796-0815.md",
             "qualifying_drills": 1
+          },
+          {
+            "turn": 820,
+            "action_id": "T820/HuyetMaCuongThe/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
+          },
+          {
+            "turn": 830,
+            "action_id": "T830/HuyetMaCuongThe/1",
+            "skill_exp_delta": 5,
+            "bonus": 0,
+            "source": "events/0816-0835.md",
+            "effective": true,
+            "bonus_status": "PENDING_UNROLLED"
           }
         ]
       },
@@ -5755,7 +5977,7 @@
           "rarity": "Rare",
           "level": 1,
           "trigger": "ACTIVE",
-          "skill_exp_current": 20,
+          "skill_exp_current": 25,
           "next_threshold": 60,
           "mastery_receipts": [
             {
@@ -5797,6 +6019,15 @@
               "bonus_status": "PENDING_UNROLLED",
               "source": "events/0556-0575.md",
               "practice_context_id": "T563:real blood recovery"
+            },
+            {
+              "turn": 832,
+              "action_id": "T832/HuyetMachNghichChuyen/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
             }
           ],
           "use_receipts": {
@@ -5857,7 +6088,9 @@
             "HP": 20,
             "STA": 15
           },
-          "trial_BLOOD_gain": 15
+          "trial_BLOOD_gain": 15,
+          "cooldown_remaining": 0,
+          "next_available_turn": 836
         },
         "PhaGiap": {
           "name": "Phá Giáp",
@@ -6504,7 +6737,7 @@
           "rarity": "UNVERIFIED",
           "level": null,
           "trigger": "ACTIVE",
-          "skill_exp_current": 107,
+          "skill_exp_current": 112,
           "next_threshold": null,
           "mastery_receipts": [
             {
@@ -6696,6 +6929,15 @@
               "bonus": 0,
               "practice_context_id": "perception seal flow",
               "source": "events/0776-0795.md"
+            },
+            {
+              "turn": 817,
+              "action_id": "T817/MaLucCamTri/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
             }
           ],
           "next_level_effect_approved": false,
@@ -7983,7 +8225,7 @@
           "level": 2,
           "trigger": "ACTIVE",
           "learned_turn": 578,
-          "skill_exp_current": 0,
+          "skill_exp_current": 15,
           "next_threshold": 205,
           "mastery_receipts": [
             {
@@ -8062,6 +8304,33 @@
               "bonus": 0,
               "practice_context_id": "burn control",
               "source": "events/0776-0795.md"
+            },
+            {
+              "turn": 821,
+              "action_id": "T821/HuyetMaBaoHoaLoi/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 825,
+              "action_id": "T825/HuyetMaBaoHoaLoi/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 831,
+              "action_id": "T831/HuyetMaBaoHoaLoi/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
             }
           ],
           "use_receipts": {
@@ -8357,7 +8626,7 @@
           "level": 2,
           "trigger": "ACTIVE",
           "learned_turn": 647,
-          "skill_exp_current": 0,
+          "skill_exp_current": 20,
           "next_threshold": 205,
           "cost_BLOOD": 10,
           "cost_MANA": 10,
@@ -8408,6 +8677,42 @@
               "bonus": 0,
               "source": "events/0796-0815.md",
               "qualifying_drills": 3
+            },
+            {
+              "turn": 822,
+              "action_id": "T822/HuyetMaThienTram/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 824,
+              "action_id": "T824/HuyetMaThienTram/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 826,
+              "action_id": "T826/HuyetMaThienTram/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 833,
+              "action_id": "T833/HuyetMaThienTram/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
             }
           ],
           "next_level_effect_approved": false,
@@ -8445,7 +8750,7 @@
           "level": 1,
           "trigger": "PASSIVE",
           "learned_turn": 708,
-          "skill_exp_current": 75,
+          "skill_exp_current": 110,
           "next_threshold": 150,
           "next_level_effect_approved": true,
           "active": true,
@@ -8471,8 +8776,8 @@
           "excludes_same_turn_ordinary_sword_BLOOD_gain": true,
           "no_HP_heal": true,
           "no_artificial_combat_farming": true,
-          "current_encounter_BLOOD_regen_used": 0,
-          "current_encounter_MANA_regen_used": 0,
+          "current_encounter_BLOOD_regen_used": 50,
+          "current_encounter_MANA_regen_used": 60,
           "independent_of_ring": true,
           "trial": {
             "turn": 708,
@@ -8566,6 +8871,69 @@
               "bonus": 0,
               "source": "events/0796-0815.md",
               "qualifying_drills": 3
+            },
+            {
+              "turn": 821,
+              "action_id": "T821/HuyetMaThanMach/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 822,
+              "action_id": "T822/HuyetMaThanMach/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 824,
+              "action_id": "T824/HuyetMaThanMach/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 825,
+              "action_id": "T825/HuyetMaThanMach/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 826,
+              "action_id": "T826/HuyetMaThanMach/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 831,
+              "action_id": "T831/HuyetMaThanMach/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 833,
+              "action_id": "T833/HuyetMaThanMach/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
             }
           ],
           "cooldown_remaining": 0,
@@ -8619,7 +8987,7 @@
           "rarity": "Epic",
           "level": 1,
           "trigger": "CAST_MODIFIER",
-          "skill_exp_current": 15,
+          "skill_exp_current": 25,
           "next_threshold": 90,
           "learned_turn": 798,
           "tiers": [
@@ -8654,6 +9022,24 @@
               "bonus": 0,
               "source": "events/0796-0815.md",
               "qualifying_drills": 3
+            },
+            {
+              "turn": 825,
+              "action_id": "T825/HuyetMaSieuTai/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 831,
+              "action_id": "T831/HuyetMaSieuTai/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
             }
           ]
         },
@@ -8714,7 +9100,7 @@
           "level": 1,
           "trigger": "PRE_MAIN_MODIFIER",
           "learned_turn": 802,
-          "skill_exp_current": 20,
+          "skill_exp_current": 30,
           "next_threshold": 90,
           "modes": {
             "strength": {
@@ -8771,8 +9157,27 @@
               "bonus": 0,
               "source": "events/0796-0815.md",
               "qualifying_drills": 1
+            },
+            {
+              "turn": 820,
+              "action_id": "T820/HuyetMaCuongThe/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 830,
+              "action_id": "T830/HuyetMaCuongThe/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
             }
-          ]
+          ],
+          "next_available_turn": 836
         },
         "HuyetMaBo": {
           "name": "Huyết Ma Bộ",
@@ -8780,7 +9185,7 @@
           "level": 1,
           "trigger": "DUAL_MODE",
           "learned_turn": 807,
-          "skill_exp_current": 10,
+          "skill_exp_current": 20,
           "next_threshold": 90,
           "replaces": [
             "HuyetAnhBo"
@@ -8818,6 +9223,24 @@
               "bonus": 0,
               "source": "events/0796-0815.md",
               "qualifying_drills": 2
+            },
+            {
+              "turn": 820,
+              "action_id": "T820/HuyetMaBo/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
+            },
+            {
+              "turn": 830,
+              "action_id": "T830/HuyetMaBo/1",
+              "skill_exp_delta": 5,
+              "bonus": 0,
+              "source": "events/0816-0835.md",
+              "effective": true,
+              "bonus_status": "PENDING_UNROLLED"
             }
           ]
         }
@@ -9738,7 +10161,7 @@
   "inventory": {
     "HuyetDuocQuanDung": 10,
     "heal_HP_each": 30,
-    "TinhLucDuoc": 14,
+    "TinhLucDuoc": 13,
     "steel_bolts": 7,
     "NanhCotTien": 1,
     "black_claw_hyena_fang_pairs": 0,
@@ -10836,6 +11259,175 @@
       },
       "cargo": "field supplies, tools; personal materials retained at temple",
       "free_cargo_kg_estimated": 1200
+    },
+    "Maela_ArrowStatus_T835": {
+      "ordinary": 44,
+      "AP15": 8,
+      "AP40": 21
+    },
+    "carried_rations_T835": 8,
+    "expedition_T835": {
+      "harvest_kit": {
+        "name": "Bộ Thu Hoạch Ma Thú",
+        "rarity": "Epic",
+        "quantity": 1,
+        "cost_Souls": 30,
+        "harvest_time_reduction": 0.25,
+        "damage_risk_reduction": "situational",
+        "no_extra_loot": true
+      },
+      "general_kit": {
+        "quantity": 1,
+        "cost_Souls": 12,
+        "contents": [
+          "rope",
+          "hooks",
+          "tarp",
+          "lamp",
+          "repair supplies"
+        ]
+      },
+      "wagon": {
+        "name": "Xe Viễn Chinh",
+        "rarity": "Rare",
+        "quantity": 1,
+        "cost_Souls": 65,
+        "cargo_kg": 1200,
+        "ordinary_person_capacity": 4,
+        "horses_required": 2,
+        "good_road_kmh": 6,
+        "bad_road_kmh": 3,
+        "actual_load_not_measured": true,
+        "cargo_current_kg_estimated": 0,
+        "location": "Đông Lĩnh HQ last confirmed; not brought onto bridge",
+        "horses": 2,
+        "cargo": "field supplies only, exact weight not established"
+      },
+      "purchase": {
+        "total": 180,
+        "HP_pots": 5,
+        "STA_pots": 2,
+        "rations": 14,
+        "ordinary_arrows": 20
+      },
+      "cargo": "field supplies, tools; personal materials retained at temple",
+      "free_cargo_kg_estimated": 1200
+    },
+    "BachHaLoot_T835": {
+      "held_by": "Brann rear staging",
+      "claimed": 15,
+      "pending": 13,
+      "Souls": 294,
+      "claims": [
+        {
+          "turn": 828,
+          "ids": [
+            "Kral"
+          ],
+          "levels": [
+            13
+          ],
+          "souls": 70
+        },
+        {
+          "turn": 829,
+          "ids": [
+            "BH-N01",
+            "BH-N02"
+          ],
+          "levels": [
+            7,
+            7
+          ],
+          "souls": 24
+        },
+        {
+          "turn": 830,
+          "ids": [
+            "BH-N03",
+            "BH-N04"
+          ],
+          "levels": [
+            8,
+            10
+          ],
+          "souls": 36
+        },
+        {
+          "turn": 831,
+          "ids": [
+            "BH-N05",
+            "BH-N06"
+          ],
+          "levels": [
+            9,
+            9
+          ],
+          "souls": 40
+        },
+        {
+          "turn": 832,
+          "ids": [
+            "BH-N07",
+            "BH-N08"
+          ],
+          "levels": [
+            8,
+            8
+          ],
+          "souls": 28
+        },
+        {
+          "turn": 833,
+          "ids": [
+            "BH-N09",
+            "BH-N10"
+          ],
+          "levels": [
+            7,
+            7
+          ],
+          "souls": 24
+        },
+        {
+          "turn": 834,
+          "ids": [
+            "BH-N11",
+            "BH-N12"
+          ],
+          "levels": [
+            8,
+            8
+          ],
+          "souls": 28
+        },
+        {
+          "turn": 835,
+          "ids": [
+            "BH-N13",
+            "BH-N14"
+          ],
+          "levels": [
+            10,
+            10
+          ],
+          "souls": 44
+        }
+      ],
+      "claim_id_note": "ledger IDs represent distinct already claimed corpses; not retroactive mapping to individual battle names",
+      "gear": {
+        "Rare_ThietPhongTrongKiem": 1,
+        "Rare_XichKyTrongGiap": 1,
+        "officer_badge": 1,
+        "unopened_order_pouch": 1,
+        "Common_iron_swords": 2,
+        "Common_leather_armor": 2,
+        "longsword": 1,
+        "iron_spear": 1,
+        "military_armor_explicit": 6,
+        "other_weapons_explicit": 4,
+        "remaining_gear": "some later claims did not specify; no inferred inventory"
+      }
     }
   },
   "base_storage": {
@@ -17834,6 +18426,131 @@
         "selected_mission": null
       },
       "location": "Đông Lĩnh — bộ chỉ huy phòng tuyến Bạch Hà"
+    },
+    "dong_linh_T835": {
+      "factions": {
+        "DongLinh": {
+          "ruler": "Aldric",
+          "reported_army": 1200
+        },
+        "XichKy": {
+          "reported_army_range": [
+            1800,
+            2500
+          ],
+          "description": "highland lords alliance"
+        },
+        "DongHa": {
+          "neutral_trade": true
+        }
+      },
+      "intelligence": "preliminary employer reports; opposing account unknown",
+      "village_incident": {
+        "refugee": "Oren",
+        "estimated_tracks": [
+          30,
+          50
+        ],
+        "unmarked_uniform_soldiers": true,
+        "culprit": "UNKNOWN",
+        "reported_to_Gareth": true
+      },
+      "travel": {
+        "days_traveled": 2,
+        "hq_from_checkpoint_km": 18
+      },
+      "quest": {
+        "id": "quest:dong-linh-border-war-T811",
+        "name": "Chiến sự biên giới",
+        "rank": "S",
+        "status": "ACTIVE_SERVICE_STARTED_T815",
+        "accepted_turn": 811,
+        "issuer": "Đông Lĩnh, Count Aldric, field commander Edric",
+        "base_reward": 300,
+        "advance_paid": 75,
+        "remaining": 225,
+        "service_days": 7,
+        "service_start_turn": 815,
+        "service_elapsed_hours": 0,
+        "bonus": {
+          "officer": [
+            30,
+            80
+          ],
+          "general": [
+            100,
+            300
+          ],
+          "verified_contribution": true,
+          "capture_eligible": true
+        },
+        "objective": "protect civilian settlements; independent team",
+        "loot_rules": {
+          "enemy_military_weapons_armor": "retain",
+          "Souls": "retain",
+          "strategic_supplies": "declare",
+          "civilian_property": "return",
+          "prisoners": "transfer to army, potential reward"
+        },
+        "missions": [
+          {
+            "id": "phong-mach",
+            "name": "Làng Phong Mạch",
+            "civilians_reported": 180,
+            "friendly_troops_reported": 22,
+            "enemy": "reported approaching Xích Kỳ detachment, strength unknown"
+          },
+          {
+            "id": "thach-quan",
+            "name": "Đồi Thạch Quan",
+            "missing_scouts": 12,
+            "status": "unknown survival"
+          },
+          {
+            "id": "bach-ha-bridge",
+            "name": "Cầu Bạch Hà",
+            "status": "contested conventional forces, mages, officers"
+          }
+        ],
+        "selected_mission": "bach-ha-bridge",
+        "service_elapsed_hours_lower_bound": 3,
+        "progress": "Repelled first assault; fighting at east bridgehead. Kral slain badge retained, Darius wounded166HP. No reward paid beyond75 advance. Friendly fire recorded.",
+        "bonus_pending": [
+          "Kral"
+        ]
+      },
+      "location": "Cầu Bạch Hà — đầu cầu phía đông",
+      "bridge": {
+        "length_m": 36,
+        "width_m": 8,
+        "local_force_reports": {
+          "DongLinh": 340,
+          "XichKy_est": 520
+        },
+        "ford_south_m": 800,
+        "ford_status": "possible, unverified depth/current,8 patrol reported"
+      },
+      "first_wave": {
+        "initial_melee": 48,
+        "remaining_melee": 23,
+        "retreat": true,
+        "archers_initial": 12,
+        "mages_initial": 4,
+        "officer": "Kral dead"
+      },
+      "second_wave": {
+        "heavy_initial": 12,
+        "heavy_remaining": 7,
+        "infantry": 16,
+        "mages": 4,
+        "officer": "Darius active"
+      },
+      "friendly_casualties": {
+        "Roland_dead": 2,
+        "other_dead": 1,
+        "FF_dead": 2,
+        "FF_wounded": "heavy132 + heavy180; one heavy evacuated at10HP"
+      }
     }
   },
   "npc_last_verified_T93": {
@@ -19666,7 +20383,12 @@
           "status": "contested conventional forces, mages, officers"
         }
       ],
-      "selected_mission": null
+      "selected_mission": "bach-ha-bridge",
+      "service_elapsed_hours_lower_bound": 3,
+      "progress": "Repelled first assault; fighting at east bridgehead. Kral slain badge retained, Darius wounded166HP. No reward paid beyond75 advance. Friendly fire recorded.",
+      "bonus_pending": [
+        "Kral"
+      ]
     }
   },
   "archery_training": {
@@ -20750,12 +21472,12 @@
     }
   },
   "checkpoint": {
-    "id": "WORLD-T815-CHECKPOINT",
-    "last_completed_turn": 815,
-    "previous_verified_commit": "89d665c33a353070386066071ae1906df86e9fa3",
-    "previous_verified_turn": 795,
+    "id": "WORLD-T835-CHECKPOINT",
+    "last_completed_turn": 835,
+    "previous_verified_commit": "871431a82ab9972283147c1224ee13aa55c3238e",
+    "previous_verified_turn": 815,
     "source_events": [
-      "events/0796-0815.md"
+      "events/0816-0835.md"
     ],
     "status": "CHECKPOINT_CREATED_FROM_NARRATED_TURNS"
   },
@@ -20918,10 +21640,10 @@
     "checkpoint_every_completed_turns": 20,
     "effective_from_owner_instruction_turn": 363,
     "early_flush": "Explicit save or session handoff/imminent context loss; no automatic early flush for routine combat or ordinary stat changes",
-    "last_saved_turn": 815,
-    "next_periodic_save_turn": 835,
+    "last_saved_turn": 835,
+    "next_periodic_save_turn": 855,
     "batch_action_turn_effective": 484,
-    "last_save_reason": "periodic T815",
+    "last_save_reason": "periodic T835",
     "bot_role": "index/recovery; GM authoritative writer"
   },
   "scene_state_T395": {
@@ -29634,7 +30356,7 @@
   },
   "current_authority_T815": "Hot T815 aliases and events/0796-0815.md supersede historical state. New learned free modifiers/reaction/auto shield obey main action and resource caps. Economy T808 settled; no invented outputs. Border war independent NPC factions; no enemy scaling. No selected field mission or combat yet.",
   "pending_action_T816": {
-    "status": "NOT_PLAYED",
+    "status": "COMPLETED",
     "choices": [
       "Bảo vệ làng Phong Mạch",
       "Giải cứu trinh sát đồi Thạch Quan",
@@ -29642,6 +30364,749 @@
       "Hỏi tình báo đối phương và các tướng lĩnh",
       "Thương lượng quyền tự do tác chiến",
       "Khảo sát lực lượng pháp sư và tinh nhuệ"
+    ]
+  },
+  "npc_current_T835": {
+    "Maela": {
+      "level": 9,
+      "HP": 200,
+      "maxHP": 200,
+      "EXP": 910,
+      "EXP_next": 700,
+      "ATK": "83–97",
+      "DEF": 36,
+      "MR": 34,
+      "arrows": [
+        44,
+        8,
+        21
+      ],
+      "skills": "Xuyên Giáp Rare2 10/135 last confirmed,145% physical AP45% CD3; Đoạn Mạch Rare1 20/60 90% conditional interrupt CD4; Long Ma Tiễn Epic1 5/90 200%magic MRpen30%25m20M1arrow CD3 +20% part durability; all CD0",
+      "gear": [
+        "Hắc Nham Phá Ma Cung +1 Epic AP25% max-only",
+        "Phệ Ma Khinh Giáp Epic",
+        "Tam Uyên Kháng Ma Phù Epic"
+      ],
+      "progression": "T767 balance: +15 maxHP +4 ATK per future level; +5 maxMANA per future level after T772; no refill",
+      "poison_resistance": 0.2,
+      "development_T675": {
+        "gift": 75,
+        "spent": 0,
+        "prior_funds_unknown": true,
+        "autonomous": true,
+        "focus": [
+          "Xuyên Giáp Lv2",
+          "interrupt",
+          "moving targets",
+          "Epic archery"
+        ],
+        "no_instant_gain": true
+      },
+      "development_T695": {
+        "gift": 75,
+        "spent": 10,
+        "remaining": 65,
+        "prior_funds_unknown": true,
+        "autonomous": true,
+        "location": "Điện Tế Huyết"
+      },
+      "location": "Tuyến bắn trên cầu, Darius in range",
+      "gear_status": "T695 last verified, no new level/mastery",
+      "MANA": 20,
+      "maxMANA": 80,
+      "MaMachXaThu": {
+        "rarity": "Rare",
+        "level": 1,
+        "maxMANA": 80,
+        "rest_MANA_per_hour": 15,
+        "combat_regen": 0,
+        "per_level_maxMANA": 5
+      },
+      "LongMaTien": {
+        "rarity": "Epic",
+        "level": 1,
+        "mastery": 20,
+        "threshold": 90,
+        "magic_multiplier": 2,
+        "MR_pen": 0.3,
+        "range_m": 25,
+        "MANA": 20,
+        "arrow_cost": 1,
+        "CD": 3,
+        "part_damage_bonus": 0.2,
+        "learned_T772": true,
+        "next_available_turn": 838
+      },
+      "orders": "lead 10 archers and 2 mages; support king",
+      "promotion_pending": true,
+      "XuyenGiap_mastery": 20
+    },
+    "Brann": {
+      "level": 12,
+      "rank": "MINIBOSS",
+      "HP": 424,
+      "maxHP": 540,
+      "MANA": 85,
+      "maxMANA": 85,
+      "ATK": "84–98",
+      "DEF": 88,
+      "MR": 60,
+      "skills": "Trọng Quyền160% physical2.5m CD3; Xung Kích135% physical6m CD3; Long Ma Chấn Epic1 180%magic R6 MRpen20%25M CD4 conditional interrupt friendly fire",
+      "all_CD": 0,
+      "gear": [
+        "Hắc Nham Bá Quyền Epic",
+        "Hắc Nham Ma Thể Giáp +1 Epic",
+        "Ma Nham Trấn Thể Đai Epic"
+      ],
+      "status": "lucid; Giếng Cạn signal disabled; other instability not cured",
+      "EXP_received_since_T623": 600,
+      "EXP_threshold": 1000,
+      "EXP": 610,
+      "EXP_next": 1000,
+      "development_T675": {
+        "gift": 75,
+        "spent": 0,
+        "prior_funds_unknown": true,
+        "autonomous": true,
+        "focus": [
+          "physical durability",
+          "Địa Liệt Trọng Quyền",
+          "positioning/ally defense",
+          "Edran stability"
+        ],
+        "no_instant_gain": true
+      },
+      "passive": {
+        "name": "Hắc Nham Ma Thể",
+        "rarity": "Epic",
+        "level": 1,
+        "mastery": 0,
+        "next_threshold": 90,
+        "incremental_maxHP": 50,
+        "incremental_DEF": 10,
+        "incremental_MR": 8,
+        "knockback_resistance": 0.2,
+        "replaces": "Ma Bì Cường Thể",
+        "learned_T694": true,
+        "old_instability_cure_unverified": true
+      },
+      "development_T695": {
+        "gift": 75,
+        "spent": 15,
+        "remaining": 60,
+        "prior_funds_unknown": true,
+        "autonomous": true,
+        "training_mastery_record": 10,
+        "skill_rank_unverified": true,
+        "location": "Điện Tế Huyết"
+      },
+      "location": "Tuyến sau cầu Bạch Hà, 4 lính bảo vệ",
+      "gear_status": "T695 last verified, HP470 preserved",
+      "LongMaChan": {
+        "rarity": "Epic",
+        "level": 1,
+        "mastery": 5,
+        "threshold": 90,
+        "magic_multiplier": 1.8,
+        "MR_pen": 0.2,
+        "radius_m": 6,
+        "MANA": 25,
+        "CD": 4,
+        "replaces": "Ma Mạch Chấn Động",
+        "learned_T773": true
+      },
+      "orders": "loot2 eligible corpses/turn if safe",
+      "loot_held_Souls": 294
+    },
+    "Silas": {
+      "status": "unconscious last known, stable rechargeable support Edran custody"
+    },
+    "ChấpVệ": {
+      "level": 13,
+      "rank": "BOSS",
+      "HP": 560,
+      "MANA": 100,
+      "ATK": "72–88",
+      "DEF": 48,
+      "MR": 36,
+      "status": "stationary Giếng Cạn guard; cannot leave without replacement",
+      "skills": "B3 copper door opened by seal; Chấp Vệ Lv13 Boss HP560 M100 ATK72–88 DEF48 MR36, physical160%3m CD2, magic180%15m15M CD3, magic140%R6 20M CD4, shield80 3turn15M CD5. Cổ Chung Epic fixed installation found; quest5/5, no reward narrated."
+    },
+    "notes": "V solo knight; allies at base. No new training results T695.",
+    "U_Minh_Tan_Vuong": {
+      "name": "Tàn Vương",
+      "level": 16,
+      "rank": "BOSS",
+      "HP": {
+        "current": 1940,
+        "max": 2000
+      },
+      "MANA": {
+        "current": 220,
+        "max": 400
+      },
+      "ATK": [
+        155,
+        175
+      ],
+      "DEF": 110,
+      "MR": 100,
+      "neutral": false,
+      "combat_not_started": false,
+      "skill_contract_incomplete": false,
+      "owner": "Vô Danh",
+      "contract_T731": true,
+      "role": "Đại tướng viễn chinh",
+      "can_leave": true,
+      "anchor_cost_raw_mana_per_day": 0,
+      "salary_Souls": 0,
+      "autonomy": "authorized research, defense, training and approved projects only; general budget autonomy not granted",
+      "anchor_debit_not_yet_booked": false,
+      "rarity": "Legendary",
+      "transferred_T748": true,
+      "location": "Đầu cầu đông, trong 3m Darius",
+      "move_m": 5,
+      "skills": {
+        "VuongKiem": {
+          "rarity": "Epic",
+          "physical_multiplier": 2.2,
+          "DEF_pen": 0.25,
+          "range_m": 4,
+          "MANA": 20,
+          "CD": 3,
+          "current_CD": 0,
+          "mastery_delta_T786": 15,
+          "mastery_total": "UNKNOWN",
+          "next_level_proposal": {
+            "level": 2,
+            "physical_multiplier": 2.35,
+            "DEF_pen": 0.3,
+            "range_m": 4,
+            "MANA": 20,
+            "CD": 3,
+            "status": "NOT_PROMOTED"
+          }
+        },
+        "VanHonChan": {
+          "rarity": "Epic",
+          "magic_multiplier": 1.8,
+          "radius_m": 8,
+          "MANA": 30,
+          "CD": 4,
+          "current_CD": 2,
+          "friendly_fire": true,
+          "conditional_interrupt": true,
+          "next_available_turn": 838
+        },
+        "BatDietVuongGiap": {
+          "rarity": "Legendary",
+          "shield": 300,
+          "knockback_reduction": 0.5,
+          "duration": 3,
+          "MANA": 40,
+          "CD": 6,
+          "current_CD": 1,
+          "next_available_turn": 837
+        },
+        "VuongQuyenHieuLenh": {
+          "rarity": "Legendary",
+          "ATK_multiplier": 1.2,
+          "DEF_add": 10,
+          "MR_add": 10,
+          "radius_m": 30,
+          "duration": 3,
+          "MANA": 35,
+          "CD": 5,
+          "current_CD": 0,
+          "authorized_golems_only": true
+        },
+        "UMinhTaiSinh": {
+          "rarity": "Legendary",
+          "heal_fraction": 0.15,
+          "MANA": 60,
+          "once_per_encounter": true,
+          "used": false,
+          "no_resurrection": true
+        }
+      },
+      "passives": {
+        "biological_poison_immunity": true,
+        "bleed_immunity": true,
+        "fear_duration_reduction": 0.5,
+        "command_points": 40,
+        "range_m": 100,
+        "no_auto_regen": true
+      },
+      "EXP_gained_T765": 600,
+      "EXP_threshold": "UNKNOWN",
+      "ordinary_range_m": 3,
+      "EXP_campaign_T820_T835": 310
+    },
+    "U_Minh_golems": [
+      {
+        "id": "trong-ve",
+        "name": "U Minh Trọng Vệ",
+        "rarity": "Rare",
+        "level": 10,
+        "HP": {
+          "current": 360,
+          "max": 360
+        },
+        "MANA": {
+          "current": 60,
+          "max": 60
+        },
+        "ATK": [
+          48,
+          60
+        ],
+        "DEF": 65,
+        "MR": 40,
+        "move_m": 3,
+        "skills": {
+          "TrongThuan": {
+            "shield": 80,
+            "duration": 3,
+            "cost_MANA": 10,
+            "CD": 4,
+            "current_CD": 0
+          },
+          "TrongKich": {
+            "multiplier": 1.5,
+            "type": "physical",
+            "range_m": 2,
+            "CD": 3,
+            "current_CD": 0
+          }
+        },
+        "owner": "Vô Danh",
+        "temporary_command_authorized": false,
+        "permanent_transfer_pending": false,
+        "permanent_command_authorized": true,
+        "repaired_T733": true,
+        "location": "Vương Lăng U Minh",
+        "field_commander": "Varkas",
+        "direct_player_link_in_range": false,
+        "display_name": "Trọng Vệ"
+      },
+      {
+        "id": "kiem-ve",
+        "name": "U Minh Kiếm Vệ",
+        "rarity": "Rare",
+        "level": 10,
+        "HP": {
+          "current": 240,
+          "max": 240
+        },
+        "MANA": {
+          "current": 50,
+          "max": 50
+        },
+        "ATK": [
+          65,
+          79
+        ],
+        "DEF": 42,
+        "MR": 30,
+        "move_m": 5,
+        "skills": {
+          "LienTram": {
+            "multipliers": [
+              1,
+              1
+            ],
+            "type": "physical",
+            "range_m": 2,
+            "CD": 3,
+            "current_CD": 0
+          },
+          "XungKich": {
+            "multiplier": 1.4,
+            "type": "physical",
+            "range_m": 6,
+            "charge": true,
+            "CD": 3,
+            "current_CD": 0
+          }
+        },
+        "owner": "Vô Danh",
+        "temporary_command_authorized": false,
+        "permanent_transfer_pending": false,
+        "permanent_command_authorized": true,
+        "repaired_T733": true,
+        "location": "Vương Lăng U Minh",
+        "field_commander": "Varkas",
+        "direct_player_link_in_range": false,
+        "display_name": "Kiếm Vệ"
+      },
+      {
+        "id": "phap-ve",
+        "name": "U Minh Pháp Vệ",
+        "rarity": "Rare",
+        "level": 10,
+        "HP": {
+          "current": 180,
+          "max": 180
+        },
+        "MANA": {
+          "current": 100,
+          "max": 100
+        },
+        "ATK": [
+          58,
+          72
+        ],
+        "DEF": 25,
+        "MR": 55,
+        "move_m": 4,
+        "skills": {
+          "MaDan": {
+            "multiplier": 1.7,
+            "type": "magic",
+            "range_m": 15,
+            "cost_MANA": 10,
+            "CD": 2,
+            "current_CD": 0
+          },
+          "TiepTe": {
+            "transfer_MANA": 20,
+            "range_m": 8,
+            "CD": 3,
+            "current_CD": 0
+          }
+        },
+        "owner": "Vô Danh",
+        "temporary_command_authorized": false,
+        "permanent_transfer_pending": false,
+        "permanent_command_authorized": true,
+        "repaired_T733": true,
+        "location": "Vương Lăng U Minh",
+        "field_commander": "Varkas",
+        "direct_player_link_in_range": false,
+        "display_name": "Pháp Vệ"
+      }
+    ],
+    "U_Minh_managers": {
+      "Serath": {
+        "rarity": "Rare",
+        "level": 10,
+        "role": "Tổng quản thường trực",
+        "HP": 240,
+        "MANA": 120,
+        "ATK": [
+          25,
+          35
+        ],
+        "DEF": 25,
+        "MR": 45,
+        "raw_mana_per_day": 1,
+        "recruited_T748": true
+      },
+      "Malrik": {
+        "rarity": "Epic",
+        "level": 12,
+        "role": "Trưởng ban công nghệ",
+        "raw_mana_per_day": 2,
+        "recruited_T748": true,
+        "combat_stats": "UNKNOWN"
+      },
+      "Varkas": {
+        "rarity": "Epic",
+        "level": 13,
+        "role": "Thống lĩnh phòng thủ",
+        "HP": 780,
+        "MANA": 150,
+        "ATK": [
+          92,
+          112
+        ],
+        "DEF": 72,
+        "MR": 55,
+        "raw_mana_per_day": 2,
+        "recruited_T748": true
+      }
+    },
+    "LongDien_guards": [
+      {
+        "id": "long-ve-T770",
+        "name": "Long Vệ",
+        "rarity": "Epic",
+        "level": 13,
+        "HP": 800,
+        "maxHP": 800,
+        "MANA": 120,
+        "maxMANA": 120,
+        "ATK": [
+          95,
+          115
+        ],
+        "DEF": 80,
+        "MR": 55,
+        "move_m": 4,
+        "skills": {
+          "LongKich": {
+            "physical": 1.7,
+            "DEF_pen": 0.2,
+            "range_m": 3,
+            "CD": 3
+          },
+          "LongThuan": {
+            "shield": 180,
+            "duration": 3,
+            "MANA": 20,
+            "CD": 4
+          }
+        },
+        "owner": "Vô Danh",
+        "location": "Long Điện I",
+        "outside_control": false
+      },
+      {
+        "id": "long-anh-T770",
+        "name": "Long Ảnh",
+        "rarity": "Epic",
+        "level": 12,
+        "HP": 450,
+        "maxHP": 450,
+        "MANA": 160,
+        "maxMANA": 160,
+        "ATK": [
+          70,
+          90
+        ],
+        "DEF": 40,
+        "MR": 65,
+        "move_m": 6,
+        "skills": {
+          "LongMaDan": {
+            "magic": 1.8,
+            "range_m": 20,
+            "MANA": 15,
+            "CD": 2
+          },
+          "LongAnhBo": {
+            "range_m": 6,
+            "MANA": 10,
+            "CD": 3
+          }
+        },
+        "owner": "Vô Danh",
+        "location": "Long Điện I",
+        "outside_control": false
+      }
+    ],
+    "LongThanVe": {
+      "id": "npc:long-than-ve-T775",
+      "name": "Long Thần Vệ",
+      "rarity": "Legendary",
+      "level": 18,
+      "rank": "BOSS",
+      "HP": 2800,
+      "maxHP": 2800,
+      "MANA": 500,
+      "maxMANA": 500,
+      "ATK": [
+        180,
+        210
+      ],
+      "DEF": 125,
+      "MR": 115,
+      "attitude": "COOPERATIVE_NEUTRAL",
+      "awakened": true,
+      "skills": "UNKNOWN",
+      "combat_active": false,
+      "trial_accepted": false,
+      "location": "Long Điện II central hall",
+      "role": "maintains unstable deep mana vein seal",
+      "sword": {
+        "name": "Long Thần Kiếm",
+        "rarity": "Legendary",
+        "weapon_ATK": [
+          125,
+          145
+        ],
+        "DEF_pen": 0.35,
+        "sword_skill_MR_pen": 0.25,
+        "construct_damage_bonus": 0.2,
+        "STR_effective_required": 45
+      },
+      "exchange": {
+        "priority_reserved_T784": true,
+        "conditions": "equivalent compatible durable Legendary weapon >=120–140 OR lasting stabilization and then negotiate",
+        "no_deposit": true,
+        "transfer_guaranteed": false
+      },
+      "training_offers": {
+        "TrongKiemPhaThe": {
+          "rarity": "Rare",
+          "physical": 1.6,
+          "DEF_pen": 0.3,
+          "STA": 25,
+          "CD": 3,
+          "STR_effective_required": 30,
+          "learned": false
+        },
+        "LongKiemPhanChan": {
+          "rarity": "Epic",
+          "melee_physical_reduction": 0.4,
+          "counter_physical": 1,
+          "STA": 18,
+          "CD": 3,
+          "requires_parry_level": 3,
+          "no_double_reaction": true,
+          "learned": false
+        }
+      }
+    },
+    "Khôi_Khai_Khoáng_II": {
+      "rarity": "Rare",
+      "HP": 260,
+      "maxHP": 260,
+      "maxMANA": 80,
+      "MANA": 44,
+      "status": "operating 2 days as of T808, subsequent usage not settled",
+      "miner_equivalent": 4,
+      "location": "Hắc Nham II"
+    },
+    "Gareth": {
+      "name": "Gareth",
+      "rank": "Bách trưởng",
+      "level": 12,
+      "HP": 380,
+      "ATK": [
+        65,
+        85
+      ],
+      "DEF": 55,
+      "MR": 40,
+      "faction": "Đông Lĩnh",
+      "location": "border checkpoint"
+    },
+    "Edric": {
+      "name": "Edric",
+      "rank": "Tướng quân",
+      "role": "commander Bạch Hà defense",
+      "faction": "Đông Lĩnh",
+      "stats": "UNKNOWN",
+      "location": "Đông Lĩnh — bộ chỉ huy phòng tuyến Bạch Hà"
+    },
+    "Roland": {
+      "rank": "Thập trưởng",
+      "faction": "Đông Lĩnh",
+      "initial": 40,
+      "alive": 38,
+      "rear_guards": 4,
+      "ranged_under_Maela": 12,
+      "remaining_front_melee": 22,
+      "command": "temporary tactical authority only"
+    },
+    "Darius": {
+      "rank": "MINIBOSS",
+      "level": 14,
+      "HP": 166,
+      "maxHP": 780,
+      "ATK": [
+        105,
+        125
+      ],
+      "DEF": 105,
+      "MR": 65,
+      "location": "east bridgehead",
+      "shield": 0,
+      "burn_ticks": 0,
+      "telegraph": "counterattack king",
+      "skills": {
+        "ThietThanhHoThuan": {
+          "rarity": "Epic",
+          "shield": 180,
+          "duration": 3,
+          "CD": 5,
+          "next_available_turn": 837
+        }
+      },
+      "MANA": "UNKNOWN"
+    },
+    "Kral": {
+      "rank": "ELITE",
+      "level": 13,
+      "HP": 0,
+      "maxHP": 460,
+      "ATK": [
+        80,
+        100
+      ],
+      "DEF": 65,
+      "MR": 45,
+      "corpse_claimed": true,
+      "claim_turn": 828,
+      "Souls": 70
+    }
+  },
+  "scene_state_T835": {
+    "map_id": "bach-ha-bridge-tactical",
+    "location": "Cầu Bạch Hà — đầu cầu phía đông",
+    "status": "COMBAT_ACTIVE_R16_COMPLETE",
+    "combat_active": true,
+    "next_round": 17,
+    "bridge": {
+      "length_m": 36,
+      "width_m": 8,
+      "orientation": "west-east"
+    },
+    "tokens": [
+      {
+        "id": "vo-danh",
+        "label": "V",
+        "position": "mid bridge, Darius ~17m unless later movement confirmed",
+        "facing": "east"
+      },
+      {
+        "id": "tan-vuong",
+        "label": "TV",
+        "position": "east bridgehead, within3m of Darius"
+      },
+      {
+        "id": "maela",
+        "label": "M",
+        "position": "bow lane on bridge, Darius23m or less, no recent movement"
+      },
+      {
+        "id": "brann",
+        "label": "BR",
+        "position": "rear with4 guards, looting"
+      },
+      {
+        "id": "darius",
+        "label": "D",
+        "HP": 166,
+        "maxHP": 780,
+        "position": "east bridgehead"
+      }
+    ],
+    "visible_hostiles": [
+      "Darius",
+      "second-line heavy and infantry",
+      "four mages"
+    ],
+    "corpses": {
+      "team_eligible": 28,
+      "claimed": 15,
+      "unclaimed": 13
+    },
+    "notes": [
+      "Relative range and position authoritative; prior diagrams schematic had inconsistent scale, avoid inventing exact coordinates.",
+      "No reset combat caps; no new action played. Darius preparing counterattack."
+    ]
+  },
+  "current_authority_T835": "Hot T835 aliases, events/0816-0835.md. Preserve accepted arithmetic/outcomes incl prior minor inconsistencies. Corpses claimed once; 294 field Souls included in392 party HUD, not remotely spendable. Party shared kill EXP, army-only excluded. No automatic leveling during active combat. Next T836.",
+  "pending_action_T836": {
+    "status": "NOT_PLAYED",
+    "choices": [
+      "Tàn Vương Vương Kiếm kết liễu Darius, V tiến5m",
+      "Tật Bộ áp sát, king attacks",
+      "Nghịch Chuyển, king attacks",
+      "Giữ vị trí, tập trung hỏa lực Darius",
+      "Gọi Brann trở lại"
     ]
   }
 }
