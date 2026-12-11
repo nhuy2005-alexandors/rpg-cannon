@@ -226,3 +226,7 @@ Owner approved Level System V2 effective Lv11 (T767), +5 free attributes, +15HP 
 
 ## T776–795 — GM pacing and equipment progression
 Owner requires diversification of exploration and independent world systems, no repetitive boss-inheritance-golem-skill-territory loop, keep canon. Legendary scarcity, no guaranteed tailored loot. T789 ordinary economy autonomy and reinvestment approved, personal and Legendary assets protected, meaningful reports only. T790 Legendary Giáp Cổ Long equipped; T793 Epic gloves and boots+1, move5/Huyết Ảnh Bộ6. T795 Bạo90/90, promotion BLOCKED_PENDING_CONTRACT until owner accepts proposed Lv2; Thần Mạch45 proposed threshold150 and L2 not approved. No artificial combat regeneration, no random award. T794 city visit superseded by training. Next checkpoint815. Details events/0776-0795.md.
+
+
+## T796–815 — combat extensions and frontier campaign
+Owner approved Bạo II T796, Thiên II T799, Thần Mạch II prospective threshold150 and Linh Thuẫn II prospective90. T798 Siêu Tải, T800 Linh Thuẫn, T802 Cường Thể, T807 Huyết Ma Bộ learned; exact costs, cooldowns, caps, geometry and promotion in events/0796-0815.md and state. One main action/actor; pre-main modifier allowed, one defensive reaction (Ảnh Thiểm or parry), residual automatic shield independent; no free attack or artificial combat regen/refund; no extra mastery solely from overload. T808 economy settled. T811 S border contract, T812 advance75, T815 service starts at HQ, seven days, mission not yet selected. No automatic loot or enemy scaling. Next periodic checkpoint835.

@@ -2130,6 +2130,55 @@
       "status": "historical only, not metric or current; east of mountain range; three historic routes, no current confirmations",
       "source": "events/0776-0795.md",
       "grounded_through_turn": 795
+    },
+    {
+      "id": "dong-linh-border",
+      "name": "Đông Lĩnh — phòng tuyến Bạch Hà",
+      "grounded_through_turn": 815,
+      "status": "Gareth briefing schematic, no metric except checkpoint-HQ18km",
+      "objects": [
+        {
+          "id": "checkpoint",
+          "name": "Trạm Gareth"
+        },
+        {
+          "id": "hq",
+          "name": "Bộ chỉ huy Đông Lĩnh"
+        },
+        {
+          "id": "bach-ha",
+          "name": "Thành Bạch Hà"
+        },
+        {
+          "id": "bridge",
+          "name": "Cầu Bạch Hà",
+          "status": "contested"
+        },
+        {
+          "id": "river",
+          "name": "Sông Bạch Hà",
+          "status": "Xích Kỳ reported east bank"
+        },
+        {
+          "id": "phong-mach",
+          "name": "Làng Phong Mạch",
+          "status": "reported civilians180, friendly22"
+        },
+        {
+          "id": "thach-quan",
+          "name": "Đồi Thạch Quan",
+          "status": "12 scouts missing"
+        }
+      ]
+    },
+    {
+      "id": "dong-linh-hq",
+      "name": "Bộ chỉ huy Đông Lĩnh",
+      "grounded_through_turn": 815,
+      "status": "arrived, friendly, no combat, layout unknown",
+      "connections": [
+        "dong-linh-border"
+      ]
     }
   ],
   "update_contract": {
