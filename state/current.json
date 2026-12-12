@@ -1,14 +1,14 @@
 {
   "snapshot_version": "WORLD-T975",
-  "last_completed_turn": 1015,
-  "next_turn": 1016,
+  "last_completed_turn": 1035,
+  "next_turn": 1036,
   "as_of": "2026-12-12",
-  "location": "Kestrel — hẻm núi phía đông, cách chướng ngại ~90m",
+  "location": "Saren — khu thương hội / xưởng Astrid",
   "player": {
     "name": "Vô Danh",
     "class": "Huyết Ma Thần Sứ",
     "level": 17,
-    "exp": 40,
+    "exp": 1080,
     "exp_next": 1500,
     "unallocated_points": 0,
     "attributes": {
@@ -54,7 +54,7 @@
         "current": 325,
         "max": 325
       },
-      "souls": 9182
+      "souls": 10718
     },
     "passives": {
       "HapHuyet": {
@@ -2679,7 +2679,7 @@
         "rarity": "UNVERIFIED",
         "level": 1,
         "trigger": "ACTIVE",
-        "skill_exp_current": 30,
+        "skill_exp_current": 35,
         "next_threshold": null,
         "mastery_receipts": [
           {
@@ -3075,7 +3075,7 @@
         "level": 2,
         "trigger": "ACTIVE",
         "learned_turn": 578,
-        "skill_exp_current": 101,
+        "skill_exp_current": 111,
         "next_threshold": 205,
         "mastery_receipts": [
           {
@@ -3287,7 +3287,7 @@
           "other_rules_unchanged": true
         },
         "promotion_status": "PROMOTED_T796",
-        "next_available_turn": 1016,
+        "next_available_turn": 1036,
         "base_cost_before_class": 15
       },
       "HuyetMaThienTram": {
@@ -3296,7 +3296,7 @@
         "level": 2,
         "trigger": "ACTIVE",
         "learned_turn": 647,
-        "skill_exp_current": 150,
+        "skill_exp_current": 170,
         "next_threshold": 205,
         "cost_BLOOD": 9,
         "cost_MANA": 9,
@@ -3387,7 +3387,7 @@
         ],
         "next_level_effect_approved": false,
         "promotion_status": "PROMOTED_T799",
-        "next_available_turn": 1016,
+        "next_available_turn": 1036,
         "base_cost_before_class": 10
       },
       "HuyetMaHoGioi": {
@@ -3396,7 +3396,7 @@
         "level": 1,
         "trigger": "ACTIVE",
         "learned_turn": 648,
-        "skill_exp_current": 5,
+        "skill_exp_current": 10,
         "next_threshold": 90,
         "shield_HP": 70,
         "active_shield": 0,
@@ -3420,7 +3420,7 @@
         "rarity": "Epic",
         "level": 2,
         "trigger": "CAST_MODIFIER",
-        "skill_exp_current": 25,
+        "skill_exp_current": 35,
         "next_threshold": 205,
         "learned_turn": 798,
         "tiers": [
@@ -3475,7 +3475,7 @@
             "bonus_status": "PENDING_UNROLLED"
           }
         ],
-        "next_available_turn": 1016,
+        "next_available_turn": 1036,
         "surcharge_discount_equipped_sword": 0.25,
         "actual_surcharge_each": [
           4,
@@ -3567,7 +3567,7 @@
             "bonus_status": "PENDING_UNROLLED"
           }
         ],
-        "next_available_turn": 1016
+        "next_available_turn": 1036
       },
       "HuyetMaBo": {
         "name": "Huyết Ma Bộ",
@@ -3575,7 +3575,7 @@
         "level": 1,
         "trigger": "DUAL_MODE",
         "learned_turn": 807,
-        "skill_exp_current": 50,
+        "skill_exp_current": 60,
         "next_threshold": 90,
         "replaces": [
           "HuyetAnhBo"
@@ -3616,7 +3616,7 @@
           }
         ],
         "cooldown_remaining": 0,
-        "next_available_turn": 1016
+        "next_available_turn": 1036
       },
       "HuyetMaLinhThuan": {
         "name": "Huyết Ma Linh Thuẫn",
@@ -3689,7 +3689,7 @@
         "cost_MANA": 20,
         "CD": 6,
         "cooldown_remaining": 0,
-        "next_available_turn": 1016,
+        "next_available_turn": 1036,
         "nonstack_same_type": true,
         "authorized_units_only": true,
         "seal_consumed": false,
@@ -12765,6 +12765,291 @@
         "HP_restored": 408,
         "Souls": 268
       }
+    },
+    "current_T1035": {
+      "custody": "T1035 authority; older aliases historical not additive",
+      "HuyetDuoc": 0,
+      "TinhLucDuoc": 29,
+      "poison_pots": 10,
+      "rations": 60,
+      "military_mana_crystals": 123,
+      "personal_refined_iron": 0,
+      "personal_refined_mana": 0,
+      "raw_mana_upper_bound": 413,
+      "raw_blood": 6,
+      "raw_black_iron_last_reported": 14,
+      "dragon_blood": 5,
+      "protected": {
+        "Long_Nguyen_Tinh": 0,
+        "Huyet_Long_Tinh": 0,
+        "Long_Hon_Thach": 0,
+        "HuyetMaVuongHach": 1,
+        "HuyetMaVuongGiapPhien": 8
+      },
+      "research_remaining": {
+        "UMinhMaTam": 1,
+        "LongVanCoPhien": 1,
+        "HacLoiKiemPhap": "unlearned",
+        "other_ancient_documents": "retain previous records"
+      },
+      "note": "raw black iron18 from T917 report minus4 T924; historical source for18 uncertain. T918 all3 Epic appraised: two consumed sword, third armor. All12 Rare transferred to allies; no sale. No double count.",
+      "ration_note": "Travel and rest ration consumption not fully quantified; last booked100 expedition and60 personal not confirmed current; don't treat as exact",
+      "new_loot_T949": {
+        "HacHuyetTrongThuong_Epic": 1,
+        "HuyetMachMaTruong_Epic": 1,
+        "HacHuyetKyTran_document": 1,
+        "rare_spears": 6,
+        "rare_bows": 4,
+        "rare_heavy_armor": 4,
+        "military_crystals": 24,
+        "officer_badges": 2,
+        "transport_map": 1,
+        "appraised": false
+      },
+      "repair_T955": {
+        "iron_bought": 40,
+        "iron_consumed": 40,
+        "Souls": 460,
+        "hours": 12
+      },
+      "new_loot_T965": {
+        "HacHuyetVuongThuong_Legendary": 1,
+        "HacHuyetVuongGiap_Legendary": 1,
+        "HacHuyetVuongHach_Legendary": 1,
+        "HacHuyetVuongQuyet_Epic": 1,
+        "HuyetMaTinhHach_Epic": 3,
+        "MaTinhHach_Rare": 9,
+        "HacHuyetMaKim_Epic": 8,
+        "rare_spears": 6,
+        "rare_heavy_armor": 8,
+        "rare_bows": 4,
+        "military_crystals_added": 36,
+        "appraised": true,
+        "armor_damaged": true,
+        "appraisal": {
+          "spear": {
+            "name": "Vương Thương Valther",
+            "rarity": "Legendary",
+            "weapon_ATK": [
+              155,
+              180
+            ],
+            "DEF_pen": 0.35,
+            "range_m": 4,
+            "mounted_charge_damage_bonus": 0.25,
+            "STR_required": 45
+          },
+          "armor": {
+            "name": "Chiến Giáp Valther",
+            "rarity": "Legendary",
+            "DEF": 95,
+            "MR": 65,
+            "HP": 120,
+            "knockback_resistance": 0.3,
+            "damaged": true,
+            "not_equipped": true
+          },
+          "core": {
+            "name": "Vương Hạch Valther",
+            "rarity": "Legendary",
+            "compatibility": "UNKNOWN",
+            "distinct_from_old_protected_core": true
+          },
+          "manual": {
+            "name": "Chiến Quyết Valther",
+            "rarity": "Epic",
+            "learned": false
+          }
+        }
+      },
+      "documents_T966": [
+        "Hắc Huyết Quân Trận complete",
+        "Thiết kế Ma Lực Tích Trữ Đa Hạch",
+        "Sổ điều phối hậu cần Xích Kỳ",
+        "Bản đồ mạng lưới hậu cần phía đông"
+      ],
+      "captured_custody_T975": {
+        "status": "HISTORICAL_SUPERSEDED_BY_captured_T995"
+      },
+      "captured_T995": {
+        "owner": "Vô Danh T979",
+        "location": "Lò Varn",
+        "free": {
+          "iron": 58,
+          "refined_mana": 60,
+          "raw_mana": 240,
+          "epic_metal": 8,
+          "core_Epic": 2,
+          "core_Rare": 12,
+          "military_crystals": 115,
+          "HP_pots": 31,
+          "STA_pots": 25,
+          "rations": 729,
+          "wagons": 8,
+          "horses": 8
+        },
+        "reserved": {
+          "TramNgaBa": {
+            "iron": 20
+          },
+          "Nexus": {
+            "iron": 12,
+            "refined_mana": 20,
+            "epic_metal": 4,
+            "core_Epic": 2,
+            "core_Rare": 4
+          }
+        },
+        "expedition_transfer": {
+          "HP_pots": 30,
+          "STA_pots": 25,
+          "military_crystals": 38,
+          "rations": 100
+        },
+        "consumed": {
+          "military_crystals": 5
+        },
+        "horses_BenSongTrang": 8,
+        "merchant_wagons": {
+          "count": 4,
+          "owned": false,
+          "sealed": true,
+          "location": "Bến Sông Trắng",
+          "purchase_negotiation_pending": true,
+          "staff": 4,
+          "TramNgaBa_transfer_pending": true
+        },
+        "expedition_usage_T1015": {
+          "HP_pots": 9,
+          "crystals": 18
+        },
+        "expedition_usage_T1035": {
+          "HP_pots_used_T1030": 11,
+          "HP_pots_bought_T1031": 30,
+          "STA_pots_bought_T1031": 10,
+          "crystals_loot_T1029": 48,
+          "crystals_used_T1030": 22
+        }
+      },
+      "expedition_purchases": {
+        "research_Lark": {
+          "ThietMoc": 12,
+          "Amber": 8,
+          "TinhMoc": 4,
+          "Eldertree": 4,
+          "DaQuang_seeds": 2,
+          "silver_fiber": 12
+        },
+        "research_Vela": {
+          "coral_Epic": 4,
+          "resonator_pair": 1
+        },
+        "poison_antidotes": 10,
+        "arrow_reserve": {
+          "normal": 60,
+          "AP40": 30,
+          "allocation": "60 ordinary/30 AP40 unallocated, separate Maela7/8/10"
+        },
+        "Brann_Tidal_equipped": true,
+        "trade_Lark_lot": "SOLD_T989, no inventory remaining",
+        "trade_receipts": {
+          "purchase": 790,
+          "sale": 1460,
+          "rental": 100,
+          "gross_profit": 670,
+          "profit_after_rental": 570,
+          "toll_not_allocated": 120
+        },
+        "Lumen": {
+          "count": 1,
+          "equipped": "Maela",
+          "paid": 420
+        }
+      },
+      "borrowed_water_gear": {
+        "status": "RETURNED_T1011",
+        "all_returned": true,
+        "owned": 0
+      },
+      "Karkenos_T1004": {
+        "claim_status": "SETTLED_ONCE",
+        "owned": true,
+        "carried": true,
+        "Legendary_core": 1,
+        "epic_shell_plates": 8,
+        "epic_tendons": 4,
+        "epic_flow_crystals": 3,
+        "rare_crustacean_cores": 3,
+        "rare_bronze_alloy_plates": 12,
+        "common_raw_mana_crystals": 36,
+        "appraised_T1010": true,
+        "compatibility": "UNKNOWN",
+        "no_consumption": true
+      },
+      "Ordel_T1005": {
+        "status": "RETURNED_ALL_T1011",
+        "owned": false,
+        "blueprint": 0,
+        "manual": 0,
+        "valves": 0,
+        "cores": 0,
+        "alloy": 0,
+        "tools": 0
+      },
+      "repair_Kestrel_T1014": {
+        "iron_purchased": 11,
+        "iron_consumed": 11,
+        "HP_restored": 408,
+        "Souls": 268
+      },
+      "Kestrel_loot_T1029": {
+        "settled_once": true,
+        "owned": true,
+        "Atlas_Mark_IV": {
+          "quantity": 1,
+          "equipped": "Tàn Vương",
+          "repaired": true
+        },
+        "Renn_core": {
+          "quantity": 1,
+          "embedded_in": "Atlas",
+          "loose": 0
+        },
+        "blueprint_Epic": 1,
+        "artillery_cores_Epic": 2,
+        "Ferron_Epic": 4,
+        "Atlas_drive_Epic": 1,
+        "flow_crystals_Epic": 0,
+        "assist_cores_Rare": 12,
+        "mechanical_armor_Rare": 16,
+        "mechanical_crossbows_Rare": 4,
+        "military_crystals_48": "already included in expedition ledger; do not sum",
+        "materials_spent": {
+          "Ferron": 12,
+          "Atlas_drive": 5,
+          "flow_crystals": 8
+        },
+        "appraised": true,
+        "transported_to": "Saren"
+      },
+      "Atlas_repairs": {
+        "T1032": {
+          "iron_bought": 12,
+          "iron_used": 12,
+          "Souls": 516
+        },
+        "T1035": {
+          "Souls": 1600,
+          "Renn_embedded": true
+        },
+        "remaining_iron": 0
+      },
+      "repair_Kestrel_T1031": {
+        "iron_bought": 7,
+        "iron_used": 7,
+        "Souls": 196,
+        "HP_restored": 305
+      }
     }
   },
   "base_storage": {
@@ -16636,6 +16921,278 @@
       "note": "1400 is available after reservations; allocations not another debit, no new income"
     },
     "HuyetLo_T1015": {
+      "owner": "Vô Danh",
+      "permanent_T895": true,
+      "transfer_by": "Edric",
+      "condition": "no production of weapons for Xích Kỳ",
+      "personal_cost": 0,
+      "manager": "On-site manager/delegate unnamed; Malrik technical authority based in U Minh, no instant transmission",
+      "outer_yard": {
+        "rarity": "Rare",
+        "status": "controlled"
+      },
+      "LuyenKhoiDien": {
+        "rarity": "Epic",
+        "bays": 6,
+        "production_max": "Epic",
+        "repair_HP_per_hour_per_bay": 150,
+        "repair_iron_per_50HP": 1,
+        "round_per_unit": true,
+        "repair_T895": {
+          "iron": 28,
+          "hours": 4,
+          "HP_restored": 1252
+        },
+        "formula_status": "not fully decoded"
+      },
+      "HuyetTamDien": {
+        "rarity": "Legendary",
+        "status": "controlled",
+        "array": {
+          "rarity": "Epic",
+          "HP": 600,
+          "maxHP": 600,
+          "DEF": 60,
+          "MR": 80,
+          "repair_pending": false
+        }
+      },
+      "warehouse": {
+        "status": "OWNED_TERRITORY_STOCK",
+        "refined_iron": 4,
+        "refined_mana": 6,
+        "raw_mana": 23,
+        "HuyetMaKim_Epic": 4,
+        "core_Rare": 2,
+        "core_Epic": 0,
+        "designs": 3,
+        "reserved_HL002": {},
+        "note": "free stock unchanged; reserved materials consumed T974"
+      },
+      "Legendary_production": "potential only; not unlocked",
+      "constructs": [
+        "HuyetLo-Trong-1",
+        "HuyetLo-Trong-2",
+        "HuyetLo-Kiem-1",
+        "HuyetLo-Kiem-2",
+        "HuyetLo-Phap-1",
+        "HuyetLo-Phap-2",
+        "HuyetLo-Kiem-3",
+        "HuyetLo-Kiem-4"
+      ],
+      "HL001": {
+        "status": "COMPLETE_T901",
+        "count": 2,
+        "prepaid_T897": true,
+        "hours": 12
+      },
+      "upgrade": {
+        "status": "PROPOSAL_T899",
+        "bays": 10,
+        "repair_HP_per_hour_per_bay": 300,
+        "max_rarity": "Legendary",
+        "ordinary_discount": 0.2,
+        "recipe": {
+          "core_Epic": 6,
+          "refined_iron": 40,
+          "refined_mana": 50,
+          "HuyetMaKim_Epic": 16,
+          "raw_mana": 100,
+          "Souls": 400,
+          "hours": 72
+        },
+        "blocker": "multi-Epic core stabilization"
+      },
+      "HL002": {
+        "status": "COMPLETE_T974_FIELD_PILOT_AUTHORIZED_T975",
+        "progress_h": 24,
+        "quantity": 2,
+        "reserved_Souls": 0,
+        "parallel_bays": 0,
+        "blocked": null,
+        "models": [
+          {
+            "name": "Khai Khoáng Khôi",
+            "rarity": "Epic",
+            "HP": 650,
+            "MANA": 200,
+            "DEF": 80,
+            "MR": 45,
+            "miner_equivalent_target": 8,
+            "mana_per_day": 25,
+            "maintenance_days": 14,
+            "recipe": {
+              "core_Epic": 1,
+              "iron": 12,
+              "metal": 2,
+              "refined_mana": 8,
+              "raw_mana": 20,
+              "Souls": 100,
+              "hours": 24
+            }
+          },
+          {
+            "name": "Vận Tải Khôi",
+            "rarity": "Epic",
+            "HP": 500,
+            "MANA": 240,
+            "DEF": 60,
+            "MR": 50,
+            "payload_kg": 1500,
+            "speed_kmh_flat": 12,
+            "mana_per_hour": 3,
+            "recipe": {
+              "core_Epic": 1,
+              "iron": 10,
+              "metal": 2,
+              "refined_mana": 6,
+              "raw_mana": 20,
+              "Souls": 100,
+              "hours": 24
+            }
+          }
+        ],
+        "pilot_not_validated": true,
+        "consumed": {
+          "core_Epic": 2,
+          "iron": 22,
+          "metal": 4,
+          "refined_mana": 14,
+          "raw_mana": 40,
+          "Souls": 200
+        },
+        "shop_test": "PASS narrated T974; no field production yet"
+      },
+      "research_T933": {
+        "dual_Epic_core_stable_lab": true,
+        "consumed": {
+          "refined_mana": 4,
+          "raw_mana": 8
+        },
+        "cores_intact_before_HL002": true,
+        "Legendary_not_unlocked": true
+      },
+      "logistics_pilot_T975": {
+        "authority": "on-site manager may arrange transport, fuel, maintenance, dispatch, coordination within existing budget; no new mass production or large spending",
+        "status": "AUTHORIZED_PREPARING_DISPATCH",
+        "destination": "Hắc Thiết Mạch, Hắc Nham",
+        "route_distance": "UNKNOWN until measured",
+        "transport_first_mission": "carry mining construct if weight and dimensions fit; otherwise arrange separate carrier",
+        "metrics": [
+          "actual extracted ore/day versus human baseline40/day and target80/day",
+          "energy and downtime",
+          "payload and travel time",
+          "maintenance and safety"
+        ],
+        "units": [
+          {
+            "name": "Khai Khoáng Khôi I",
+            "HP": 650,
+            "maxHP": 650,
+            "MANA": 200,
+            "maxMANA": 200,
+            "DEF": 80,
+            "MR": 45,
+            "location": "Huyết Lô",
+            "role": "mining",
+            "target_equivalent_workers": 8,
+            "MANA_day": 25,
+            "service_days": 14
+          },
+          {
+            "name": "Vận Tải Khôi I",
+            "HP": 500,
+            "maxHP": 500,
+            "MANA": 240,
+            "maxMANA": 240,
+            "DEF": 60,
+            "MR": 50,
+            "location": "Huyết Lô",
+            "role": "transport",
+            "payload_kg": 1500,
+            "flat_kmh": 12,
+            "MANA_hour": 3
+          }
+        ],
+        "actual_output": 0,
+        "actual_trips": 0,
+        "combat_CP": 0
+      },
+      "display_name": "Lò Varn",
+      "logistics_pilot_T995": {
+        "status": "DEPARTED_T980, no arrival or production report",
+        "destination": "Mỏ Sắt Đen",
+        "carrying_mining_construct": true,
+        "departure_HP_MANA": [
+          [
+            650,
+            200
+          ],
+          [
+            500,
+            240
+          ]
+        ],
+        "energy_debit": "unsettled",
+        "actual_output": 0,
+        "actual_trips_completed": 0
+      }
+    },
+    "joint_fund_T1035": {
+      "Souls": 1400,
+      "new_grants_only": true,
+      "spent": 0,
+      "indicative_allocation": {
+        "mining": 350,
+        "core_tech": 300,
+        "production": 200,
+        "logistics": 100,
+        "reserve": 50
+      },
+      "materials": {
+        "core_Epic": 0,
+        "core_Rare": 8,
+        "HacLongMaKim_Epic": 0,
+        "HacLongLoiHach_Legendary": 1
+      },
+      "legendary_locked": true,
+      "old_treasuries_last_settled_T808": {
+        "Mira": 151,
+        "UMinh": 165,
+        "UMinh_raw_mana": 23
+      },
+      "no_double_count": true,
+      "total_granted": 2000,
+      "reserved_HL002": 0,
+      "economic_receipts": {
+        "T932_gate_and_survey": 180,
+        "T933_revenue": 1720,
+        "T933_expenses": 1240,
+        "T933_closing": 2300
+      },
+      "new_production_stock": {
+        "ore": 168,
+        "refined_iron_total": 58,
+        "refined_iron_reserved_HL002": 0,
+        "refined_iron_free": 58
+      },
+      "spent_HL002": 200,
+      "available": 1400,
+      "reservations": {
+        "TramNgaBa": 500,
+        "Nexus": 200
+      },
+      "allocations": {
+        "Krag": 350,
+        "Nhal": 300,
+        "LoVarn": 300,
+        "CongRook": 200,
+        "DienRongCo": 100,
+        "reserve": 150
+      },
+      "note": "1400 is available after reservations; allocations not another debit, no new income"
+    },
+    "HuyetLo_T1035": {
       "owner": "Vô Danh",
       "permanent_T895": true,
       "transfer_by": "Edric",
@@ -24040,6 +24597,91 @@
       },
       "ships_note": "individual final ship breakdown not verified; aggregate final authoritative; no duplicate payout",
       "loan_returned_T1011": true
+    },
+    "edric_offers_T1035": {
+      "name": "Edric contracts",
+      "offers": [
+        {
+          "id": "SS-HacHuyetKyDoan",
+          "status": "RESOLVED_PAID_T976",
+          "reward": 2000,
+          "advance_paid": 300,
+          "remainder_paid": 1700
+        },
+        {
+          "id": "SS-DongHaTrade",
+          "name": "Khôi phục thương lộ Saren",
+          "status": "RESOLVED_PAID_T1034",
+          "accepted_T977": true,
+          "rank": "SS",
+          "reward": 1800,
+          "paid": true,
+          "progress": 4,
+          "total": 4,
+          "route_km": 154,
+          "completed_km": 154,
+          "blocked": null,
+          "completion_turn": 1034
+        },
+        {
+          "id": "SS-ThamUyenMaLo",
+          "name": "Xưởng Vực Sâu",
+          "reward": 1200,
+          "accepted": false
+        },
+        {
+          "id": "SSS-XichKyRear",
+          "reward": 3000,
+          "accepted": false
+        }
+      ]
+    },
+    "vela_ferries_T1035": {
+      "name": "Những con phà biến mất",
+      "rank": "S",
+      "accepted_T991": true,
+      "status": "RESOLVED_PAID_T1009",
+      "reward": 900,
+      "paid": true,
+      "objectives": {
+        "cause": "resolved",
+        "rescue": "58 accounted",
+        "hazard": "resolved; Ordel supervised by Hội Thuyền Nhân"
+      },
+      "ships": [
+        {
+          "name": "Silver Reed",
+          "missing_initial": 18,
+          "rescued": 7
+        },
+        {
+          "name": "Marlin",
+          "missing_initial": 24,
+          "rescued": 12
+        },
+        {
+          "name": "Northwind",
+          "missing_initial": 16,
+          "rescued": 0
+        }
+      ],
+      "cooperation_on_success": {
+        "owned_wagon_toll_discount": 0.5,
+        "route_registration": true,
+        "warehouse_rental": true,
+        "shipyard_access": true,
+        "escort_contracts": true,
+        "exclusive": false,
+        "active": true
+      },
+      "completion_turn": 1009,
+      "final_rescue": {
+        "alive": 39,
+        "dead": 19,
+        "missing": 0
+      },
+      "ships_note": "individual final ship breakdown not verified; aggregate final authoritative; no duplicate payout",
+      "loan_returned_T1011": true
     }
   },
   "archery_training": {
@@ -25070,6 +25712,36 @@
       "eligible_count": 4,
       "encounter_bonus": 0,
       "precommit_note": "Public combat levels used as reward calibration at loot, not precommitted hidden template."
+    },
+    "Kestrel_T1029": {
+      "status": "SETTLED_FIRST_LOOT_NO_REPEAT",
+      "eligible": 21,
+      "army_only_excluded": 10,
+      "prisoners_excluded": 20,
+      "groups": [
+        {
+          "id": "Viktor",
+          "count": 1,
+          "souls": 648
+        },
+        {
+          "id": "artillery",
+          "count": 2,
+          "souls": 480
+        },
+        {
+          "id": "powered_infantry",
+          "count": 16,
+          "souls": 1280
+        },
+        {
+          "id": "crossbows",
+          "count": 2,
+          "souls": 100
+        }
+      ],
+      "total": 2508,
+      "calibration": "GM adjudication accepted, not formula verified; preserve totals"
     }
   },
   "rules_corrections": [
@@ -25231,12 +25903,12 @@
     }
   },
   "checkpoint": {
-    "id": "WORLD-T1015-CHECKPOINT",
-    "last_completed_turn": 1015,
-    "previous_verified_commit": "20d537dd7fd184a9184536036e5de21d34421c3a",
-    "previous_verified_turn": 995,
+    "id": "WORLD-T1035-CHECKPOINT",
+    "last_completed_turn": 1035,
+    "previous_verified_commit": "e0750a0d1a82615dd258125a250618108c263dbb",
+    "previous_verified_turn": 1015,
     "source_events": [
-      "events/0996-1015.md"
+      "events/1016-1035.md"
     ],
     "status": "CHECKPOINT_CREATED_FROM_NARRATED_TURNS"
   },
@@ -47470,5 +48142,2018 @@
     "rescue": "Vela recurring rescue ended T1009"
   },
   "current_authority_T1015": "Read T1015-specific fields and player top-level, events/0996-1015.md, quick-start. All previous aliases historical unless explicitly referenced and unchanged; no double count. T1015 completed, T1016 pending at this immutable checkpoint. Narrative GM state, not live engine.",
-  "pending_action_T1016": "1 King+2 Trọng advance, 2 Maela archers take flank, 3 Brann/Marcus infantry formation, 4 Neris mining path, 5 request open road/surrender, 6 engineers identify artillery, 7 encircle"
+  "pending_action_T1016": "1 King+2 Trọng advance, 2 Maela archers take flank, 3 Brann/Marcus infantry formation, 4 Neris mining path, 5 request open road/surrender, 6 engineers identify artillery, 7 encircle",
+  "npc_current_T1035": {
+    "Maela": {
+      "level": 16,
+      "HP": 305,
+      "maxHP": 305,
+      "EXP": 700,
+      "EXP_next": 1400,
+      "ATK": "123–139",
+      "DEF": 44,
+      "MR": 40,
+      "arrows": [
+        7,
+        8,
+        10
+      ],
+      "skills": "Xuyên Giáp Rare2; Đoạn Mạch Rare1; Long Ma Tiễn Epic1; all ready; Phong Tiễn Epic1",
+      "gear": [
+        "Long Cốt Cung +1 Epic AP35 range35 part damage15%",
+        "Giáp nhẹ cường hóa Rare+1",
+        "Tam Uyên Kháng Ma Phù Epic",
+        "Kính ngắm Lumen Epic"
+      ],
+      "progression": "T767 balance: +15 maxHP +4 ATK per future level; +5 maxMANA per future level after T772; no refill",
+      "poison_resistance": 0.2,
+      "development_T675": {
+        "gift": 75,
+        "spent": 0,
+        "prior_funds_unknown": true,
+        "autonomous": true,
+        "focus": [
+          "Xuyên Giáp Lv2",
+          "interrupt",
+          "moving targets",
+          "Epic archery"
+        ],
+        "no_instant_gain": true
+      },
+      "development_T695": {
+        "gift": 75,
+        "spent": 10,
+        "remaining": 65,
+        "prior_funds_unknown": true,
+        "autonomous": true,
+        "location": "Điện Tế Huyết"
+      },
+      "location": "Saren",
+      "gear_status": "T933 upgraded",
+      "MANA": 115,
+      "maxMANA": 115,
+      "MaMachXaThu": {
+        "rarity": "Rare",
+        "level": 1,
+        "maxMANA": 100,
+        "rest_MANA_per_hour": 15,
+        "combat_regen": 0,
+        "per_level_maxMANA": 5
+      },
+      "LongMaTien": {
+        "rarity": "Epic",
+        "level": 1,
+        "mastery": 65,
+        "threshold": 90,
+        "magic_multiplier": 2,
+        "MR_pen": 0.3,
+        "range_m": 25,
+        "MANA": 20,
+        "arrow_cost": 1,
+        "CD": 3,
+        "part_damage_bonus": 0.2,
+        "learned_T772": true,
+        "next_available_turn": 1036,
+        "mastery_note": "T864 effective cast +5 inferred from narrated action; no random bonus"
+      },
+      "orders": "party ranged combat; no current borrowed archers",
+      "promotion_pending": false,
+      "XuyenGiap_mastery": 25,
+      "loot_held_Souls": 0,
+      "development_grant_T898": 200,
+      "spent_new_grant": 0,
+      "development_T933": {
+        "total_granted": 500,
+        "spent": 340,
+        "remaining": 160,
+        "retained": [
+          "Giáp nhẹ Rare1"
+        ]
+      },
+      "PhongTien": {
+        "rarity": "Epic",
+        "level": 1,
+        "mastery": 25,
+        "threshold": 90,
+        "type": "physical",
+        "first_multiplier": 2,
+        "subsequent_multiplier": 1.2,
+        "DEF_pen": 0.4,
+        "range_m": 50,
+        "max_targets": 3,
+        "MANA": 20,
+        "arrow_cost": 1,
+        "CD": 3,
+        "FF": true,
+        "learned_T983": true,
+        "next_available_turn": 1036,
+        "geometry": "valid straight arrow path only"
+      },
+      "Lumen": {
+        "rarity": "Epic",
+        "equipped": true,
+        "price": 420,
+        "weak_point_damage_multiplier": 1.1,
+        "requires_identified_part_hit": true
+      },
+      "ammo_note": "T1015 assumed 13/8/14; T1017/T1020/T1021/T1023/T1026/T1028 ordinary six (T1021/T1023/T1028 unspecified default ordinary), T1022/T1024/T1025/T1027 AP40 four; no reserve draw."
+    },
+    "Brann": {
+      "level": 17,
+      "rank": "MINIBOSS",
+      "HP": 720,
+      "maxHP": 720,
+      "MANA": 150,
+      "maxMANA": 150,
+      "ATK": "116–130",
+      "DEF": 108,
+      "MR": 91,
+      "skills": "Trọng Quyền160% physical2.5m CD3; Xung Kích135% physical6m CD3; Long Ma Chấn Epic1 180%magic R6 MRpen20%25M CD4 conditional interrupt friendly fire",
+      "all_CD": "ready",
+      "gear": [
+        "Long Nham Quyền Giáp Epic+1 AP20%",
+        "Trọng giáp cường hóa",
+        "Ma Nham Trấn Thể Đai Epic",
+        "Ngọc Tidal Epic MANA max+40 MR+15 water spell MANA -10%"
+      ],
+      "status": "lucid; Giếng Cạn signal disabled; other instability not cured",
+      "EXP_received_since_T623": 600,
+      "EXP_threshold": 1500,
+      "EXP": 1180,
+      "EXP_next": 1500,
+      "development_T675": {
+        "gift": 75,
+        "spent": 0,
+        "prior_funds_unknown": true,
+        "autonomous": true,
+        "focus": [
+          "physical durability",
+          "Địa Liệt Trọng Quyền",
+          "positioning/ally defense",
+          "Edran stability"
+        ],
+        "no_instant_gain": true
+      },
+      "passive": {
+        "name": "Hắc Nham Ma Thể",
+        "rarity": "Epic",
+        "level": 1,
+        "mastery": 0,
+        "next_threshold": 90,
+        "incremental_maxHP": 50,
+        "incremental_DEF": 10,
+        "incremental_MR": 8,
+        "knockback_resistance": 0.2,
+        "replaces": "Ma Bì Cường Thể",
+        "learned_T694": true,
+        "old_instability_cure_unverified": true
+      },
+      "development_T695": {
+        "gift": 75,
+        "spent": 15,
+        "remaining": 60,
+        "prior_funds_unknown": true,
+        "autonomous": true,
+        "training_mastery_record": 10,
+        "skill_rank_unverified": true,
+        "location": "Điện Tế Huyết"
+      },
+      "location": "Saren",
+      "gear_status": "T933 upgraded, maxHP increase not automatic refill; HP600 last confirmed",
+      "LongMaChan": {
+        "rarity": "Epic",
+        "level": 1,
+        "mastery": 20,
+        "threshold": 90,
+        "magic_multiplier": 1.8,
+        "MR_pen": 0.2,
+        "radius_m": 6,
+        "MANA": 25,
+        "CD": 4,
+        "replaces": "Ma Mạch Chấn Động",
+        "learned_T773": true,
+        "next_available_turn": 1036
+      },
+      "orders": "party heavy combat; no current borrowed infantry",
+      "loot_held_Souls": 0,
+      "LongMaPha": {
+        "rarity": "Epic",
+        "level": 1,
+        "mastery": 35,
+        "threshold": 90,
+        "magic_multiplier": 2.4,
+        "MR_pen": 0.25,
+        "cone_degrees": 60,
+        "range_m": 10,
+        "MANA": 30,
+        "CD": 4,
+        "shared_CD": "LongMaChan",
+        "FF": true,
+        "conditional_interrupt": true,
+        "learned_T879": true,
+        "next_available_turn": 1036
+      },
+      "development_grant_T898": 200,
+      "spent_new_grant": 0,
+      "development_T933": {
+        "total_granted": 500,
+        "spent": 400,
+        "remaining": 100
+      }
+    },
+    "Silas": {
+      "status": "unconscious last known, stable rechargeable support Edran custody"
+    },
+    "ChấpVệ": {
+      "level": 13,
+      "rank": "BOSS",
+      "HP": 560,
+      "MANA": 100,
+      "ATK": "72–88",
+      "DEF": 48,
+      "MR": 36,
+      "status": "stationary Giếng Cạn guard; cannot leave without replacement",
+      "skills": "B3 copper door opened by seal; Chấp Vệ Lv13 Boss HP560 M100 ATK72–88 DEF48 MR36, physical160%3m CD2, magic180%15m15M CD3, magic140%R6 20M CD4, shield80 3turn15M CD5. Cổ Chung Epic fixed installation found; quest5/5, no reward narrated."
+    },
+    "U_Minh_Tan_Vuong": {
+      "name": "Tàn Vương",
+      "level": 21,
+      "rank": "BOSS",
+      "HP": {
+        "current": 2650,
+        "max": 2650
+      },
+      "MANA": {
+        "current": 475,
+        "max": 475
+      },
+      "ATK": [
+        202,
+        228
+      ],
+      "DEF": 240,
+      "MR": 190,
+      "neutral": false,
+      "combat_not_started": false,
+      "skill_contract_incomplete": false,
+      "owner": "Vô Danh",
+      "contract_T731": true,
+      "role": "commands 8 owned field constructs",
+      "can_leave": true,
+      "anchor_cost_raw_mana_per_day": 0,
+      "salary_Souls": 0,
+      "autonomy": "8 owned constructs; tactical autonomy, no personal spending",
+      "anchor_debit_not_yet_booked": false,
+      "rarity": "Legendary",
+      "transferred_T748": true,
+      "location": "Saren",
+      "move_m": 5,
+      "skills": {
+        "VuongKiem": {
+          "rarity": "Epic",
+          "physical_multiplier": 2.2,
+          "DEF_pen": 0.25,
+          "range_m": 4,
+          "MANA": 20,
+          "CD": 3,
+          "current_CD": 0,
+          "mastery_delta_T786": 15,
+          "mastery_total": "UNKNOWN",
+          "next_level_proposal": {
+            "level": 2,
+            "physical_multiplier": 2.35,
+            "DEF_pen": 0.3,
+            "range_m": 4,
+            "MANA": 20,
+            "CD": 3,
+            "status": "NOT_PROMOTED"
+          },
+          "next_available_turn": 1036
+        },
+        "VanHonChan": {
+          "rarity": "Epic",
+          "magic_multiplier": 1.8,
+          "radius_m": 8,
+          "MANA": 30,
+          "CD": 4,
+          "current_CD": 0,
+          "friendly_fire": true,
+          "conditional_interrupt": true,
+          "next_available_turn": 1036,
+          "forms": {
+            "radial": {
+              "radius_m": 8,
+              "multiplier": 1.8,
+              "MANA": 30
+            },
+            "cone": {
+              "range_m": 12,
+              "cone_degrees": 90,
+              "multiplier": 2.3,
+              "MR_pen": 0.2,
+              "MANA": 35
+            }
+          },
+          "shared_CD": 4
+        },
+        "BatDietVuongGiap": {
+          "rarity": "Legendary",
+          "shield": 300,
+          "knockback_reduction": 0.5,
+          "duration": 3,
+          "MANA": 40,
+          "CD": 6,
+          "current_CD": 0,
+          "next_available_turn": 1036
+        },
+        "VuongQuyenHieuLenh": {
+          "rarity": "Legendary",
+          "ATK_multiplier": 1.2,
+          "DEF_add": 10,
+          "MR_add": 10,
+          "radius_m": 30,
+          "duration": 3,
+          "MANA": 35,
+          "CD": 5,
+          "current_CD": 0,
+          "authorized_golems_only": true,
+          "active": false,
+          "next_available_turn": 1036
+        },
+        "UMinhTaiSinh": {
+          "rarity": "Legendary",
+          "heal_fraction": 0.15,
+          "MANA": 60,
+          "once_per_encounter": true,
+          "used": false,
+          "no_resurrection": true,
+          "last_recovery_session_used_T874": true,
+          "out_of_combat_session_used": true,
+          "out_of_combat_no_reset_by_wait": true,
+          "last_heal_HP": 360,
+          "last_cost_MANA": 60,
+          "last_used_turn": 1027,
+          "last_encounter_used": true,
+          "current_CD": 0,
+          "next_available_turn": 1036,
+          "current_heal_max_floor": 397
+        },
+        "VanHonXung": {
+          "rarity": "Epic",
+          "level": 1,
+          "mastery": 20,
+          "threshold": 90,
+          "magic_multiplier": 2.3,
+          "MR_pen": 0.2,
+          "cone_degrees": 90,
+          "range_m": 12,
+          "MANA": 35,
+          "CD": 4,
+          "shared_CD": "VanHonChan",
+          "FF": true,
+          "conditional_interrupt": true,
+          "learned_T879": true,
+          "alias_of": "VanHonChan",
+          "current_CD": 0,
+          "next_available_turn": 1036
+        }
+      },
+      "passives": {
+        "biological_poison_immunity": true,
+        "bleed_immunity": true,
+        "fear_duration_reduction": 0.5,
+        "command_points": 40,
+        "range_m": 100,
+        "no_auto_regen": false,
+        "UMinhTuanHoan": {
+          "rarity": "Legendary",
+          "level": 1,
+          "mastery": 5,
+          "threshold": 150,
+          "safe_rest_HP_fraction_per_hour": 0.03,
+          "safe_rest_MANA_per_hour": 20,
+          "combat_regen": 0,
+          "no_resurrection": true,
+          "learned_T878": true,
+          "core_consumed": "HuyetMaTinhHach_Epic"
+        },
+        "no_combat_auto_regen": true
+      },
+      "EXP_gained_T765": 600,
+      "EXP_threshold": 1900,
+      "ordinary_range_m": 3,
+      "EXP_campaign_T820_T835": 310,
+      "EXP": 180,
+      "EXP_campaign_T820_T855": 600,
+      "construct_CP_used": 24,
+      "construct_CP_max": 40,
+      "construct_range_m": 100,
+      "development_grant_T898": 200,
+      "spent_new_grant": 0,
+      "development_T933": {
+        "total_granted": 800,
+        "spent": 653,
+        "remaining": 147,
+        "retained": [
+          "Hắc Thiết Trọng Kiếm Rare2",
+          "Ma Văn Pháp Trượng Rare3",
+          "Huyết Trận Tinh Hạch Rare1",
+          "Huyết Ma Tinh Hạch Rare2",
+          "Trượng Huyết Ma Rare3"
+        ],
+        "upgrade": "U Minh Vương Kiếm +2 Epic Long cores consumed; no soul change"
+      },
+      "shield": 0,
+      "EXP_next": 1900,
+      "orders": "commands 8 field constructs",
+      "base_body_T1030": {
+        "HP": 2500,
+        "MANA": 475,
+        "ATK": [
+          190,
+          210
+        ],
+        "DEF": 130,
+        "MR": 120
+      },
+      "growth_T1030": {
+        "HP": 100,
+        "MANA": 15,
+        "ATK": 5,
+        "DEF": 3,
+        "MR": 3
+      },
+      "Atlas_T1035": {
+        "name": "Atlas Mark IV — Vương Khôi",
+        "rarity": "Legendary",
+        "equipped": true,
+        "DEF": 110,
+        "MR": 70,
+        "maxHP": 150,
+        "knockback_resistance": 0.35,
+        "powered_ATK_bonus": [
+          12,
+          18
+        ],
+        "unpowered_ATK": [
+          190,
+          210
+        ],
+        "energy": {
+          "current": 200,
+          "max": 200,
+          "independent": true,
+          "combat_regen": 0,
+          "idle_cost": "not established",
+          "charge_per_military_crystal": 20,
+          "requires_compatible_station": true
+        },
+        "Renn_core": "embedded, not loose or consumed as body upgrade",
+        "shield": {
+          "HP": 450,
+          "energy_cost": 60,
+          "CD": 6,
+          "duration": 3,
+          "nonstack_with_VuongGiap": true,
+          "active": 0,
+          "cooldown_remaining": 0
+        },
+        "acceptance": "GM narrative completed T1035; initial test/charge included in fee"
+      }
+    },
+    "U_Minh_golems": [
+      {
+        "id": "trong-ve",
+        "name": "U Minh Trọng Vệ",
+        "rarity": "Rare",
+        "level": 10,
+        "HP": {
+          "current": 360,
+          "max": 360
+        },
+        "MANA": {
+          "current": 60,
+          "max": 60
+        },
+        "ATK": [
+          48,
+          60
+        ],
+        "DEF": 65,
+        "MR": 40,
+        "move_m": 3,
+        "skills": {
+          "TrongThuan": {
+            "shield": 80,
+            "duration": 3,
+            "cost_MANA": 10,
+            "CD": 4,
+            "current_CD": 0
+          },
+          "TrongKich": {
+            "multiplier": 1.5,
+            "type": "physical",
+            "range_m": 2,
+            "CD": 3,
+            "current_CD": 0
+          }
+        },
+        "owner": "Vô Danh",
+        "temporary_command_authorized": false,
+        "permanent_transfer_pending": false,
+        "permanent_command_authorized": true,
+        "repaired_T733": true,
+        "location": "Vương Lăng U Minh",
+        "field_commander": "Varkas",
+        "direct_player_link_in_range": false,
+        "display_name": "Trọng Vệ"
+      },
+      {
+        "id": "kiem-ve",
+        "name": "U Minh Kiếm Vệ",
+        "rarity": "Rare",
+        "level": 10,
+        "HP": {
+          "current": 240,
+          "max": 240
+        },
+        "MANA": {
+          "current": 50,
+          "max": 50
+        },
+        "ATK": [
+          65,
+          79
+        ],
+        "DEF": 42,
+        "MR": 30,
+        "move_m": 5,
+        "skills": {
+          "LienTram": {
+            "multipliers": [
+              1,
+              1
+            ],
+            "type": "physical",
+            "range_m": 2,
+            "CD": 3,
+            "current_CD": 0
+          },
+          "XungKich": {
+            "multiplier": 1.4,
+            "type": "physical",
+            "range_m": 6,
+            "charge": true,
+            "CD": 3,
+            "current_CD": 0
+          }
+        },
+        "owner": "Vô Danh",
+        "temporary_command_authorized": false,
+        "permanent_transfer_pending": false,
+        "permanent_command_authorized": true,
+        "repaired_T733": true,
+        "location": "Vương Lăng U Minh",
+        "field_commander": "Varkas",
+        "direct_player_link_in_range": false,
+        "display_name": "Kiếm Vệ"
+      },
+      {
+        "id": "phap-ve",
+        "name": "U Minh Pháp Vệ",
+        "rarity": "Rare",
+        "level": 10,
+        "HP": {
+          "current": 180,
+          "max": 180
+        },
+        "MANA": {
+          "current": 100,
+          "max": 100
+        },
+        "ATK": [
+          58,
+          72
+        ],
+        "DEF": 25,
+        "MR": 55,
+        "move_m": 4,
+        "skills": {
+          "MaDan": {
+            "multiplier": 1.7,
+            "type": "magic",
+            "range_m": 15,
+            "cost_MANA": 10,
+            "CD": 2,
+            "current_CD": 0
+          },
+          "TiepTe": {
+            "transfer_MANA": 20,
+            "range_m": 8,
+            "CD": 3,
+            "current_CD": 0
+          }
+        },
+        "owner": "Vô Danh",
+        "temporary_command_authorized": false,
+        "permanent_transfer_pending": false,
+        "permanent_command_authorized": true,
+        "repaired_T733": true,
+        "location": "Vương Lăng U Minh",
+        "field_commander": "Varkas",
+        "direct_player_link_in_range": false,
+        "display_name": "Pháp Vệ"
+      }
+    ],
+    "U_Minh_managers": {
+      "Serath": {
+        "rarity": "Rare",
+        "level": 10,
+        "role": "Tổng quản thường trực",
+        "HP": 240,
+        "MANA": 120,
+        "ATK": [
+          25,
+          35
+        ],
+        "DEF": 25,
+        "MR": 45,
+        "raw_mana_per_day": 1,
+        "recruited_T748": true
+      },
+      "Malrik": {
+        "rarity": "Epic",
+        "level": 12,
+        "role": "Trưởng ban công nghệ",
+        "raw_mana_per_day": 2,
+        "recruited_T748": true,
+        "combat_stats": "UNKNOWN"
+      },
+      "Varkas": {
+        "rarity": "Epic",
+        "level": 13,
+        "role": "Thống lĩnh phòng thủ",
+        "HP": 780,
+        "MANA": 150,
+        "ATK": [
+          92,
+          112
+        ],
+        "DEF": 72,
+        "MR": 55,
+        "raw_mana_per_day": 2,
+        "recruited_T748": true
+      }
+    },
+    "LongDien_guards": [
+      {
+        "id": "long-ve-T770",
+        "name": "Long Vệ",
+        "rarity": "Epic",
+        "level": 13,
+        "HP": 800,
+        "maxHP": 800,
+        "MANA": 120,
+        "maxMANA": 120,
+        "ATK": [
+          95,
+          115
+        ],
+        "DEF": 80,
+        "MR": 55,
+        "move_m": 4,
+        "skills": {
+          "LongKich": {
+            "physical": 1.7,
+            "DEF_pen": 0.2,
+            "range_m": 3,
+            "CD": 3
+          },
+          "LongThuan": {
+            "shield": 180,
+            "duration": 3,
+            "MANA": 20,
+            "CD": 4
+          }
+        },
+        "owner": "Vô Danh",
+        "location": "Long Điện I",
+        "outside_control": false
+      },
+      {
+        "id": "long-anh-T770",
+        "name": "Long Ảnh",
+        "rarity": "Epic",
+        "level": 12,
+        "HP": 450,
+        "maxHP": 450,
+        "MANA": 160,
+        "maxMANA": 160,
+        "ATK": [
+          70,
+          90
+        ],
+        "DEF": 40,
+        "MR": 65,
+        "move_m": 6,
+        "skills": {
+          "LongMaDan": {
+            "magic": 1.8,
+            "range_m": 20,
+            "MANA": 15,
+            "CD": 2
+          },
+          "LongAnhBo": {
+            "range_m": 6,
+            "MANA": 10,
+            "CD": 3
+          }
+        },
+        "owner": "Vô Danh",
+        "location": "Long Điện I",
+        "outside_control": false
+      }
+    ],
+    "LongThanVe": {
+      "id": "npc:long-than-ve-T775",
+      "name": "Long Thần Vệ",
+      "rarity": "Legendary",
+      "level": 18,
+      "rank": "BOSS",
+      "HP": 2800,
+      "maxHP": 2800,
+      "MANA": 500,
+      "maxMANA": 500,
+      "ATK": [
+        180,
+        210
+      ],
+      "DEF": 125,
+      "MR": 115,
+      "attitude": "COOPERATIVE_NEUTRAL",
+      "awakened": true,
+      "skills": "UNKNOWN",
+      "combat_active": false,
+      "trial_accepted": false,
+      "location": "Long Điện II central hall",
+      "role": "maintains unstable deep mana vein seal",
+      "sword": {
+        "name": "Long Thần Kiếm",
+        "rarity": "Legendary",
+        "weapon_ATK": [
+          125,
+          145
+        ],
+        "DEF_pen": 0.35,
+        "sword_skill_MR_pen": 0.25,
+        "construct_damage_bonus": 0.2,
+        "STR_effective_required": 45
+      },
+      "exchange": {
+        "priority_reserved_T784": true,
+        "conditions": "equivalent compatible durable Legendary weapon >=120–140 OR lasting stabilization and then negotiate",
+        "no_deposit": true,
+        "transfer_guaranteed": false
+      },
+      "training_offers": {
+        "TrongKiemPhaThe": {
+          "rarity": "Rare",
+          "physical": 1.6,
+          "DEF_pen": 0.3,
+          "STA": 25,
+          "CD": 3,
+          "STR_effective_required": 30,
+          "learned": false
+        },
+        "LongKiemPhanChan": {
+          "rarity": "Epic",
+          "melee_physical_reduction": 0.4,
+          "counter_physical": 1,
+          "STA": 18,
+          "CD": 3,
+          "requires_parry_level": 3,
+          "no_double_reaction": true,
+          "learned": false
+        }
+      }
+    },
+    "Khôi_Khai_Khoáng_II": {
+      "rarity": "Rare",
+      "HP": 260,
+      "maxHP": 260,
+      "maxMANA": 80,
+      "MANA": 44,
+      "status": "operating 2 days as of T808, subsequent usage not settled",
+      "miner_equivalent": 4,
+      "location": "Hắc Nham II"
+    },
+    "Gareth": {
+      "name": "Gareth",
+      "rank": "Bách trưởng",
+      "level": 12,
+      "HP": 380,
+      "ATK": [
+        65,
+        85
+      ],
+      "DEF": 55,
+      "MR": 40,
+      "faction": "Đông Lĩnh",
+      "location": "border checkpoint"
+    },
+    "Edric": {
+      "name": "Edric",
+      "rank": "Tướng quân",
+      "role": "commander Bạch Hà defense",
+      "faction": "Đông Lĩnh",
+      "stats": "UNKNOWN",
+      "location": "Đông Lĩnh — Bộ chỉ huy phòng tuyến Bạch Hà"
+    },
+    "Roland": {
+      "rank": "Thập trưởng",
+      "faction": "Đông Lĩnh",
+      "initial": 40,
+      "alive": 38,
+      "rear_guards": 4,
+      "ranged_under_Maela": 12,
+      "remaining_front_melee": 22,
+      "command": "returned to original unit T844"
+    },
+    "Darius": {
+      "rank": "MINIBOSS",
+      "level": 14,
+      "HP": 0,
+      "maxHP": 780,
+      "ATK": [
+        105,
+        125
+      ],
+      "DEF": 105,
+      "MR": 65,
+      "location": "east bridgehead",
+      "shield": 0,
+      "burn_ticks": 0,
+      "telegraph": "counterattack king",
+      "skills": {
+        "ThietThanhHoThuan": {
+          "rarity": "Epic",
+          "shield": 180,
+          "duration": 3,
+          "CD": 5,
+          "next_available_turn": 837
+        }
+      },
+      "MANA": "UNKNOWN",
+      "corpse_claimed": true
+    },
+    "Kral": {
+      "rank": "ELITE",
+      "level": 13,
+      "HP": 0,
+      "maxHP": 460,
+      "ATK": [
+        80,
+        100
+      ],
+      "DEF": 65,
+      "MR": 45,
+      "corpse_claimed": true,
+      "claim_turn": 828,
+      "Souls": 70
+    },
+    "Garrick": {
+      "level": 15,
+      "rank": "MINIBOSS",
+      "HP": 0,
+      "maxHP": 950,
+      "ATK": [
+        120,
+        140
+      ],
+      "DEF": 115,
+      "MR": 75,
+      "location": "melee king",
+      "skills": "UNKNOWN",
+      "shield": 0,
+      "corpse_claimed": true
+    },
+    "elite_ranged": {
+      "temporary": true,
+      "command": "none currently",
+      "archers": {
+        "name": "Hắc Vũ Phá Giáp Vệ",
+        "count": 30,
+        "level": [
+          13,
+          14
+        ],
+        "HP_each": 260,
+        "ATK": [
+          100,
+          120
+        ],
+        "DEF": 40,
+        "MR": 35,
+        "range_m": 45,
+        "normal_ammo": 372,
+        "AP40_ammo": 213,
+        "skills": {
+          "PhaGiapTienII": {
+            "multiplier": 1.5,
+            "AP": 0.45,
+            "CD": 3,
+            "arrows": 1
+          },
+          "LienXa": {
+            "hits": 2,
+            "multiplier_each": 0.8,
+            "CD": 4,
+            "arrows": 2
+          }
+        },
+        "AP_nonstack": true
+      },
+      "mages": {
+        "count": 8,
+        "level": [
+          11,
+          12
+        ],
+        "HP_each": 160,
+        "MANA_each": 80,
+        "maxMANA_each": 100,
+        "ATK": [
+          85,
+          100
+        ],
+        "DEF": 20,
+        "MR": 50,
+        "range_m": 25,
+        "skill": {
+          "multiplier": 1.5,
+          "radius_m": 3,
+          "cost_MANA": 20,
+          "CD": 3,
+          "next_available_turn": 895,
+          "FF": true
+        }
+      },
+      "groups": {
+        "A": 10,
+        "B": 10,
+        "C": 4,
+        "D": 4
+      },
+      "replaced_T873": true,
+      "status": "RETURNED_TO_EDRIC_T914",
+      "infantry": {
+        "count": 10,
+        "HP_each_max": 380,
+        "status": "returned"
+      },
+      "field_count_current": 0
+    },
+    "Hector": {
+      "rank": "BOSS",
+      "species": "human",
+      "level": 18,
+      "HP": 0,
+      "maxHP": 1700,
+      "MANA": 180,
+      "maxMANA": 300,
+      "ATK": [
+        165,
+        195
+      ],
+      "DEF": 115,
+      "MR": 85,
+      "corpse_claimed": true,
+      "balance_patch_T859": "owner approved before engagement",
+      "status": "DEAD"
+    },
+    "Veyra": {
+      "level": 16,
+      "HP": 0,
+      "status": "DEAD_T891 army only, no party rewards"
+    },
+    "HuyetMaChienVuong": {
+      "level": 19,
+      "rarity": "Legendary",
+      "rank": "BOSS",
+      "HP": 0,
+      "maxHP": 3200,
+      "status": "DEAD_T894; loot claimed T895"
+    },
+    "HuyetLo_constructs": [
+      {
+        "id": "HuyetLo-Trong-1",
+        "name": "Huyết Thiết Trọng Khôi",
+        "rarity": "Epic",
+        "rank": "MINIBOSS",
+        "level": 15,
+        "HP": 950,
+        "maxHP": 950,
+        "MANA": 120,
+        "maxMANA": 120,
+        "ATK": [
+          125,
+          145
+        ],
+        "DEF": 110,
+        "MR": 75,
+        "skills": {
+          "TrongChan": {
+            "physical": 1.8,
+            "radius_m": 3,
+            "CD": 3,
+            "FF": true
+          },
+          "ThietMaThuan": {
+            "shield": 250,
+            "MANA": 30,
+            "CD": 5
+          }
+        },
+        "owner": "Vô Danh",
+        "commander": "Tàn Vương",
+        "permanent_T895": true,
+        "biological_poison_immunity": true,
+        "bleed_immunity": true,
+        "location": "Saren",
+        "CD": "ready",
+        "repaired_T933": true,
+        "repaired_T955": true,
+        "repaired_T970": true
+      },
+      {
+        "id": "HuyetLo-Trong-2",
+        "name": "Huyết Thiết Trọng Khôi",
+        "rarity": "Epic",
+        "rank": "MINIBOSS",
+        "level": 15,
+        "HP": 950,
+        "maxHP": 950,
+        "MANA": 120,
+        "maxMANA": 120,
+        "ATK": [
+          125,
+          145
+        ],
+        "DEF": 110,
+        "MR": 75,
+        "skills": {
+          "TrongChan": {
+            "physical": 1.8,
+            "radius_m": 3,
+            "CD": 3,
+            "FF": true
+          },
+          "ThietMaThuan": {
+            "shield": 250,
+            "MANA": 30,
+            "CD": 5
+          }
+        },
+        "owner": "Vô Danh",
+        "commander": "Tàn Vương",
+        "permanent_T895": true,
+        "biological_poison_immunity": true,
+        "bleed_immunity": true,
+        "location": "Saren",
+        "CD": "ready",
+        "repaired_T933": true,
+        "repaired_T955": true,
+        "repaired_T970": true
+      },
+      {
+        "id": "HuyetLo-Kiem-1",
+        "name": "Huyết Kiếm Chiến Khôi",
+        "rarity": "Rare",
+        "rank": "ELITE",
+        "level": 14,
+        "HP": 580,
+        "maxHP": 580,
+        "MANA": 80,
+        "maxMANA": 80,
+        "ATK": [
+          115,
+          135
+        ],
+        "DEF": 75,
+        "MR": 55,
+        "skills": {
+          "LienTram": {
+            "physical": [
+              1.2,
+              1
+            ],
+            "CD": 3
+          },
+          "XungKich": {
+            "physical": 1.6,
+            "range_m": 8,
+            "CD": 3
+          }
+        },
+        "owner": "Vô Danh",
+        "commander": "Tàn Vương",
+        "permanent_T895": true,
+        "biological_poison_immunity": true,
+        "bleed_immunity": true,
+        "location": "Saren",
+        "CD": "ready",
+        "repaired_T933": true,
+        "repaired_T955": true,
+        "repaired_T970": true
+      },
+      {
+        "id": "HuyetLo-Kiem-2",
+        "name": "Huyết Kiếm Chiến Khôi",
+        "rarity": "Rare",
+        "rank": "ELITE",
+        "level": 14,
+        "HP": 580,
+        "maxHP": 580,
+        "MANA": 80,
+        "maxMANA": 80,
+        "ATK": [
+          115,
+          135
+        ],
+        "DEF": 75,
+        "MR": 55,
+        "skills": {
+          "LienTram": {
+            "physical": [
+              1.2,
+              1
+            ],
+            "CD": 3
+          },
+          "XungKich": {
+            "physical": 1.6,
+            "range_m": 8,
+            "CD": 3
+          }
+        },
+        "owner": "Vô Danh",
+        "commander": "Tàn Vương",
+        "permanent_T895": true,
+        "biological_poison_immunity": true,
+        "bleed_immunity": true,
+        "location": "Saren",
+        "CD": "ready",
+        "repaired_T933": true,
+        "repaired_T955": true,
+        "repaired_T970": true
+      },
+      {
+        "id": "HuyetLo-Phap-1",
+        "name": "Huyết Ma Pháp Khôi",
+        "rarity": "Epic",
+        "rank": "ELITE",
+        "level": 14,
+        "HP": 420,
+        "maxHP": 420,
+        "MANA": 180,
+        "maxMANA": 180,
+        "ATK": [
+          120,
+          140
+        ],
+        "DEF": 45,
+        "MR": 100,
+        "skills": {
+          "HuyetMaPhao": {
+            "magic": 2.2,
+            "range_m": 30,
+            "MANA": 25,
+            "CD": 3
+          },
+          "TiepTe": {
+            "transfer_MANA": 30,
+            "range_m": 10,
+            "CD": 3
+          }
+        },
+        "owner": "Vô Danh",
+        "commander": "Tàn Vương",
+        "permanent_T895": true,
+        "biological_poison_immunity": true,
+        "bleed_immunity": true,
+        "location": "Saren",
+        "CD": "ready",
+        "repaired_T933": true,
+        "repaired_T955": true,
+        "repaired_T970": true,
+        "underwater_T993": {
+          "speed_multiplier": 0.5,
+          "damage_multiplier": 0.8,
+          "range_m": 18,
+          "transfer_unchanged": true,
+          "test_depth_m": 5,
+          "depth_limit": "UNKNOWN"
+        }
+      },
+      {
+        "id": "HuyetLo-Phap-2",
+        "name": "Huyết Ma Pháp Khôi",
+        "rarity": "Epic",
+        "rank": "ELITE",
+        "level": 14,
+        "HP": 420,
+        "maxHP": 420,
+        "MANA": 180,
+        "maxMANA": 180,
+        "ATK": [
+          120,
+          140
+        ],
+        "DEF": 45,
+        "MR": 100,
+        "skills": {
+          "HuyetMaPhao": {
+            "magic": 2.2,
+            "range_m": 30,
+            "MANA": 25,
+            "CD": 3
+          },
+          "TiepTe": {
+            "transfer_MANA": 30,
+            "range_m": 10,
+            "CD": 3
+          }
+        },
+        "owner": "Vô Danh",
+        "commander": "Tàn Vương",
+        "permanent_T895": true,
+        "biological_poison_immunity": true,
+        "bleed_immunity": true,
+        "location": "Saren",
+        "CD": "ready",
+        "repaired_T933": true,
+        "repaired_T955": true,
+        "repaired_T970": true,
+        "underwater_T993": {
+          "speed_multiplier": 0.5,
+          "damage_multiplier": 0.8,
+          "range_m": 18,
+          "transfer_unchanged": true,
+          "test_depth_m": 5,
+          "depth_limit": "UNKNOWN"
+        }
+      },
+      {
+        "id": "HuyetLo-Kiem-3",
+        "name": "Huyết Kiếm Chiến Khôi",
+        "rarity": "Rare",
+        "rank": "ELITE",
+        "level": 14,
+        "HP": 580,
+        "maxHP": 580,
+        "MANA": 80,
+        "maxMANA": 80,
+        "ATK": [
+          115,
+          135
+        ],
+        "DEF": 75,
+        "MR": 55,
+        "skills": {
+          "LienTram": {
+            "physical": [
+              1.2,
+              1
+            ],
+            "CD": 3
+          },
+          "XungKich": {
+            "physical": 1.6,
+            "range_m": 8,
+            "CD": 3
+          }
+        },
+        "owner": "Vô Danh",
+        "commander": "Tàn Vương",
+        "permanent_T895": true,
+        "biological_poison_immunity": true,
+        "bleed_immunity": true,
+        "location": "Saren",
+        "CD": "ready",
+        "produced_T901": true,
+        "repaired_T933": true,
+        "repaired_T955": true,
+        "repaired_T970": true
+      },
+      {
+        "id": "HuyetLo-Kiem-4",
+        "name": "Huyết Kiếm Chiến Khôi",
+        "rarity": "Rare",
+        "rank": "ELITE",
+        "level": 14,
+        "HP": 580,
+        "maxHP": 580,
+        "MANA": 80,
+        "maxMANA": 80,
+        "ATK": [
+          115,
+          135
+        ],
+        "DEF": 75,
+        "MR": 55,
+        "skills": {
+          "LienTram": {
+            "physical": [
+              1.2,
+              1
+            ],
+            "CD": 3
+          },
+          "XungKich": {
+            "physical": 1.6,
+            "range_m": 8,
+            "CD": 3
+          }
+        },
+        "owner": "Vô Danh",
+        "commander": "Tàn Vương",
+        "permanent_T895": true,
+        "biological_poison_immunity": true,
+        "bleed_immunity": true,
+        "location": "Saren",
+        "CD": "ready",
+        "produced_T901": true,
+        "repaired_T933": true,
+        "repaired_T955": true,
+        "repaired_T970": true
+      }
+    ],
+    "Kael": {
+      "rarity": "Legendary",
+      "rank": "BOSS",
+      "level": 18,
+      "HP": 0,
+      "maxHP": 2600,
+      "DEF": 120,
+      "MR": 100,
+      "status": "DEAD_T910; loot claimed T911"
+    },
+    "Durgan": {
+      "role": "Legendary forge / refining",
+      "location": "Hắc Nham",
+      "owner_correction_T914": true,
+      "contract_expiry_unverified": true
+    },
+    "Ragnar": {
+      "level": 19,
+      "rank": "MINIBOSS",
+      "rarity": "Epic",
+      "HP": 0,
+      "maxHP": 1900,
+      "dead_turn": 939,
+      "killer": "Đông Lĩnh",
+      "soul_eligible": false,
+      "corpse_claimed": true
+    },
+    "Selka": {
+      "level": 18,
+      "rank": "MINIBOSS",
+      "rarity": "Epic",
+      "HP": 0,
+      "maxHP": 1400,
+      "dead_turn": 946,
+      "killer": "Vô Danh",
+      "corpse_claimed": true,
+      "souls": 228
+    },
+    "Valther": {
+      "level": 21,
+      "rank": "BOSS",
+      "rarity": "Legendary",
+      "HP": 0,
+      "maxHP": 4200,
+      "MANA": 500,
+      "maxMANA": 600,
+      "ATK": [
+        240,
+        280
+      ],
+      "DEF": 170,
+      "MR": 145,
+      "move_m": 10,
+      "skills": {
+        "XungPhong": {
+          "physical": 2.5,
+          "AP": 0.35,
+          "range_m": 20,
+          "MANA": 40,
+          "CD": 3
+        },
+        "KyVuongTram": {
+          "physical": 2.2,
+          "radius_m": 6,
+          "MANA": 35,
+          "CD": 3
+        },
+        "ChienGiap": {
+          "shield": 600,
+          "duration": 3,
+          "MANA": 60,
+          "CD": 6
+        },
+        "HieuLenh": {
+          "ATK_multiplier": 1.2,
+          "DEF_add": 10,
+          "move_add": 2,
+          "radius_m": 40,
+          "duration": 3,
+          "MANA": 50,
+          "CD": 5
+        }
+      },
+      "location": "enemy camp",
+      "combat_started": false,
+      "shield": 0,
+      "dead": true,
+      "death_turn": 959,
+      "looted": true,
+      "loot_turn": 965
+    },
+    "Orren": {
+      "level": 18,
+      "rarity": "Epic",
+      "species": "thủy tộc",
+      "role": "chuyên gia truyền dẫn ma lực, phối hợp Malrik",
+      "location": "Saren party",
+      "contract": {
+        "signed_T990": true,
+        "paid_Souls": 1200,
+        "wage_per_week": 60,
+        "wage_started": true,
+        "departure_condition": "phà khôi phục",
+        "start_turn": 1011,
+        "wage_paid_periods": 0
+      },
+      "research_Atlas_T1035": "completed with Astrid, independent Renn source integrated; no other unlock"
+    },
+    "Ivara": {
+      "level": 19,
+      "role": "thủ lĩnh Hội Thuyền Nhân",
+      "force": 46,
+      "location": "Vela",
+      "assigned_sailors": 0,
+      "quest_closed_T1009": true
+    },
+    "HelenaVoss": {
+      "level": 22,
+      "rarity": "Legendary",
+      "species": "human",
+      "role": "governor Kestrel",
+      "garrison_reported": 420,
+      "location": "Kestrel",
+      "combat_stats": "UNKNOWN",
+      "relation": "friendly"
+    },
+    "MarcusHale": {
+      "role": "commander Kestrel loan36",
+      "location": "Kestrel",
+      "combat_stats": "UNKNOWN",
+      "included_in_36": true,
+      "loan_status": "returned T1031"
+    },
+    "ViktorRenn": {
+      "role": "Liên đoàn Bánh Răng leader, former chief engineer",
+      "location": "UNKNOWN",
+      "combat_stats": "UNKNOWN",
+      "observed": false,
+      "status": "DEAD_T1029_LOOT_SETTLED",
+      "HP": 0
+    },
+    "Roderic": {
+      "role": "delegation leader",
+      "location": "Saren, delegation"
+    },
+    "Neris": {
+      "role": "scout",
+      "location": "Saren, delegation"
+    },
+    "Sigrun": {
+      "role": "Kaldor guild delegate",
+      "location": "Saren, delegation"
+    },
+    "AstridBerg": {
+      "level": 24,
+      "rarity": "Legendary",
+      "rank": "Artisan",
+      "species": "Thạch tộc",
+      "role": "Saren engineer",
+      "location": "Saren",
+      "employed_by_PC": false,
+      "service": "Atlas completed and paid T1035"
+    }
+  },
+  "territorial_governance_T1035": {
+    "territories": [
+      "Krag",
+      "Vương lăng Nhal",
+      "Điện Rồng Cổ",
+      "Lò Varn",
+      "Cổng Rook"
+    ],
+    "count": 5,
+    "city_base": "Thành Aster not owned",
+    "aliases": {
+      "Vùng Khởi Nguyên": "Aster",
+      "Thành Khởi Nguyên": "Thành Aster",
+      "Đông Lĩnh": "Alder",
+      "Bạch Hà": "Bến Sông Trắng",
+      "Đông Hà": "Saren",
+      "Long Nguyên": "Arven",
+      "Bắc Sơn": "Kaldor",
+      "Huyết Lô": "Lò Varn",
+      "Hắc Nham": "Krag",
+      "Hắc Thiết Mạch": "Mỏ Sắt Đen",
+      "U Minh": "Nhal",
+      "Vương Lăng U Minh": "Vương lăng Nhal",
+      "Long Điện I": "Điện Rồng Cổ",
+      "Long Điện II": "Điện Rồng Sâu",
+      "Ma Mạch Điện": "Điện Mạch Ngầm",
+      "Thâm Uyên Ma Lô": "Xưởng Vực Sâu",
+      "Trạm Bến Đường": "Trạm Ngã Ba",
+      "Hắc Long Quan": "Cổng Rook"
+    },
+    "council": {
+      "Mira": "economy",
+      "Serath": "coordination",
+      "Varkas": "defense",
+      "Malrik": "technical lead",
+      "Durgan": "forge",
+      "Edran": "biology",
+      "Elian": "ledger"
+    },
+    "autonomy": "ordinary operations within budget, no personal assets/Legendary/war without authorization; physical notices, receipt not confirmed",
+    "projects": {
+      "TramNgaBa": {
+        "status": "approved, 0% last report, not sixth territory",
+        "rights": "exploitation/renovation granted, permanent sovereignty pending",
+        "reserved_Souls": 500,
+        "reserved_iron": 20,
+        "estimated_days_from_start": [
+          5,
+          7
+        ],
+        "revenue_actual": 0
+      },
+      "Nexus": {
+        "status": "approved T982, no operational link or research completion report",
+        "pilot": "Varn–Krag",
+        "reserved_Souls": 200,
+        "reserved_materials": {
+          "Rare_cores": 4,
+          "Epic_cores": 2,
+          "refined_mana": 20,
+          "iron": 12,
+          "Epic_metal": 4
+        },
+        "research_hours_from_ready": [
+          24,
+          48
+        ],
+        "courier_delivery": "not confirmed",
+        "Orren": "contracted waiting Vela",
+        "goals": [
+          "signal",
+          "voice",
+          "conference",
+          "five fixed sites",
+          "portable PC"
+        ]
+      }
+    },
+    "no_new_outposts_order_T1008": true,
+    "Ordel": {
+      "owned": false,
+      "operator": "Hội Thuyền Nhân",
+      "proposal": "NOT_APPROVED; canceled T1008",
+      "investment": 0
+    },
+    "Saren": {
+      "owned": false,
+      "trade_partner": true,
+      "no_outpost": true
+    }
+  },
+  "research_T1035": {
+    "ThienLoiBao": "R6 unstable, not learned",
+    "ThanMachIII": {
+      "status": "RESEARCH_NOT_LEARNED",
+      "mastery": 15,
+      "threshold": 205,
+      "combat_B": 9,
+      "combat_M": 12,
+      "cap_B": 90,
+      "cap_M": 120,
+      "rest_B": 35,
+      "rest_M": 45,
+      "trial": "T953 three distinct passed drills"
+    },
+    "other_proposals_T952": {
+      "status": "NOT_LEARNED",
+      "ThienLoi": "single target350% MRpen45 range25 base30B/M STA20 CD5; likely superseded by direct evolution research, not automatically learned",
+      "LinhVuc": "R12 100%/turn 3turn move−25% base40B/M STA20 CD8 FF no overload",
+      "ThanGiap": "shield450 DEF/MR+20 duration3 base35B/M STA15 CD7 nonstack"
+    },
+    "King": {
+      "status": "selected T968 not activated; dossier unsent",
+      "body": {
+        "HP": 3200,
+        "MANA": 600,
+        "ATK": [
+          225,
+          255
+        ],
+        "DEF": 150,
+        "MR": 140,
+        "move": 6,
+        "CP": 60,
+        "recipe_provisional": {
+          "HacHuyetVuongHach": 1,
+          "Epic_metal": 8,
+          "iron": 24,
+          "refined_mana": 20,
+          "Souls": 400
+        },
+        "preserve_soul": true,
+        "needs_compatibility": true,
+        "facility": "U Minh"
+      },
+      "skills": {
+        "VuongKiem": {
+          "mult": 2.35,
+          "AP": 0.25,
+          "MANA": 20,
+          "CD": 3
+        },
+        "VuongGiap": {
+          "shield": 450,
+          "MANA": 50,
+          "CD": 6
+        },
+        "VanHonChan": {
+          "radial": 10,
+          "cone": 15,
+          "MANA": [
+            40,
+            45
+          ],
+          "CD": 4,
+          "FF": true
+        },
+        "TuanHoan": {
+          "HP_hour": 0.04,
+          "MANA_hour": 20
+        }
+      },
+      "distributed_command": "not selected",
+      "note": "all proposed, separate mastery trials"
+    },
+    "Maela": {
+      "status": "elemental archer selected; not promoted",
+      "target": {
+        "maxMANA": 180,
+        "restMANA": 25,
+        "LongMaTien_range": 40
+      },
+      "T969": {
+        "cost_MANA": 15,
+        "wind": "stable",
+        "ice": "disperses",
+        "lightning": "unstable"
+      },
+      "skills": {
+        "LoiTien": {
+          "main": 2.2,
+          "chain": 1.1,
+          "max_chain": 3,
+          "chain_m": 4,
+          "MRpen": 0.25,
+          "range": 40,
+          "MANA": 30,
+          "CD": 4
+        },
+        "TenBangVo": {
+          "main": 1.8,
+          "aoe": 1,
+          "radius": 4,
+          "slow": 0.35,
+          "turns": 2,
+          "range": 35,
+          "MANA": 25,
+          "CD": 4
+        },
+        "PhongTien": {
+          "main": 2,
+          "secondary": 1.2,
+          "AP": 0.4,
+          "max_targets": 3,
+          "range": 50,
+          "MANA": 20,
+          "CD": 3
+        }
+      },
+      "all_unlearned": true,
+      "arrow_cost": 1,
+      "FF": true
+    },
+    "King_dossier_status": "physical messengers departed T980 to Malrik Nhal and Durgan Krag, no confirmation, no Legendary materials sent",
+    "equipment_upgrade_status": "quotes requested only",
+    "Nexus": "see territorial_governance_T995",
+    "Maela_PhongTien": "learned T983",
+    "Karkenos_core": "appraised T1010, no integration/consumption; distinct Valther core",
+    "Ordel": "proposal retained as reference, physical docs/materials returned T1011, no unlock",
+    "Atlas": {
+      "status": "completed T1035 external armor only",
+      "independent_Renn_core": true,
+      "blueprint_carried": true,
+      "bodyII": "unchanged proposal; not started"
+    }
+  },
+  "military_T1035": {
+    "temporary": true,
+    "owner": "Đông Lĩnh",
+    "count": 72,
+    "alive": 72,
+    "archers": {
+      "count": 40,
+      "HP_each": 280,
+      "ATK": [
+        110,
+        130
+      ],
+      "DEF": 45,
+      "MR": 40,
+      "range_m": 45,
+      "normal_arrows": 704,
+      "AP40_arrows": 178,
+      "skills": {
+        "PhaGiapTienII": {
+          "physical": 1.5,
+          "AP": 0.45,
+          "CD": 3
+        },
+        "LienXa": {
+          "hits": 2,
+          "physical_each": 0.8,
+          "CD": 4
+        }
+      }
+    },
+    "infantry": {
+      "count": 20,
+      "HP_each_max": 480,
+      "ATK": [
+        100,
+        120
+      ],
+      "DEF": 95,
+      "MR": 60,
+      "HP_known_groups": [
+        {
+          "count": 20,
+          "HP": 480
+        }
+      ],
+      "note": "retain last narrated HP, not healed automatically; identity within groups unresolved",
+      "skills": {
+        "ThietLuy": {
+          "shield": 180,
+          "duration": 3,
+          "CD": 5
+        },
+        "PhaKyThuong": {
+          "physical": 1.8,
+          "AP": 0.25,
+          "range_m": 3,
+          "CD": 3
+        }
+      }
+    },
+    "mages": {
+      "count": 12,
+      "HP_each": 220,
+      "MANA_each_max": 140,
+      "ATK": [
+        105,
+        125
+      ],
+      "DEF": 30,
+      "MR": 70,
+      "range_m": 30,
+      "MANA_known_groups": [
+        {
+          "count": 8,
+          "MANA": 115
+        },
+        {
+          "count": 4,
+          "MANA": 140
+        }
+      ],
+      "skills": {
+        "MaBao": {
+          "magic": 1.7,
+          "radius_m": 4,
+          "MANA": 20,
+          "CD": 3,
+          "FF": true
+        },
+        "DiaPhuoc": {
+          "move_multiplier": 0.5,
+          "duration": 2,
+          "radius_m": 4,
+          "MANA": 25,
+          "CD": 5
+        }
+      },
+      "MANA_note": "four distinct casters spent25 each T961/962; identity/base group uncertain, aggregate last 1380 (8*115+4*140−100); no regen established"
+    },
+    "supplies": {
+      "HP_pots": 8,
+      "STA_pots": 30,
+      "crystals": 120,
+      "rations_last_booked": 1080,
+      "ration_debit": "captured rations separate; old last booked not updated"
+    },
+    "army_HP_note": "no automatic repair or heal of soldiers",
+    "all_CDs_ready": true,
+    "present": 71,
+    "courier": 1,
+    "location": "Huyết Lô",
+    "authority": "No current temporary military authority. 13 owned combat constructs, 8 field, 2 logistics separate. Historical army aliases not additive.",
+    "old_loan": {
+      "71": "quartermaster custody T979; physical departure not confirmed",
+      "courier": 1,
+      "prisoners": 14,
+      "owned": false
+    },
+    "escort": {
+      "count": 40,
+      "infantry": 12,
+      "archers": 20,
+      "mages": 8,
+      "owned": false,
+      "location": "Saren, preparing return under Roderic; departure not verified",
+      "roles": {
+        "Brann": "infantry",
+        "Maela": "archers",
+        "King": "owned constructs"
+      },
+      "archer_squads": "2 groups of10 for new force; no shots fired yet",
+      "restrictions": "escort/self-defense, no arbitrary war",
+      "split": {
+        "field": 28,
+        "guard": 12,
+        "composition": "GM specifies T1016; no retroactive combat"
+      },
+      "status": "mission completed T1034; no longer PC command"
+    },
+    "convoy": {
+      "main": 4,
+      "field_constructs": 8,
+      "escort": 40,
+      "delegation": 29,
+      "extra_drivers": 2,
+      "total": 84,
+      "wagons": 8,
+      "location": "Saren",
+      "delegation_names": [
+        "Roderic",
+        "Sigrun",
+        "Neris"
+      ],
+      "guard_and_support_present": 43,
+      "delegation_present": 29,
+      "Orren": 1,
+      "Neris": "delegation",
+      "meaning": "arrived T1033, not current owned force; delegation/escort preparing separation",
+      "owned": false
+    },
+    "Ivara_support": {
+      "status": "quest closed; returned to Vela",
+      "assigned": 0
+    },
+    "owned_combat_constructs_total": 13,
+    "new_logistics_units": 2,
+    "Kestrel_loan": {
+      "total": 36,
+      "infantry": 20,
+      "crossbows": 12,
+      "engineers": 4,
+      "commander": "Marcus Hale",
+      "commander_included": true,
+      "owner": "Kestrel",
+      "cost_to_PC": 0,
+      "mission_only": true,
+      "status": "returned T1031",
+      "current_PC_command": 0
+    },
+    "field_count": 13,
+    "field_composition": {
+      "main": 4,
+      "owned_constructs": 8,
+      "Orren": 1
+    },
+    "enemy": "Kestrel combat closed T1029; 31 dead20 captured, no remaining combatants",
+    "prisoners_current_PC": 0
+  },
+  "scene_state_T1035": {
+    "combat_active": false,
+    "location": "Saren",
+    "party": 4,
+    "owned_field_constructs": 8,
+    "employee_Orren": 1,
+    "loaned_troops_current_command": 0,
+    "escort_departure_unconfirmed": true,
+    "convoy_arrived": 84,
+    "wagons_arrived": 8,
+    "quest": "Saren SS resolved paid",
+    "Kestrel_battle": {
+      "initial_observed": 50,
+      "boss_added": 1,
+      "dead": 31,
+      "captured": 20,
+      "alive_hostiles": 0,
+      "loot_settled": true,
+      "allies_dead": 0,
+      "prisoners": "Marcus",
+      "wagons_recovered": 9,
+      "returned_to_owner": true
+    },
+    "trade_rights": {
+      "Saren": {
+        "wholesale": true,
+        "service_fee_discount": 0.1,
+        "interregional_contracts": true,
+        "legendary_auction_access": true,
+        "market_info": true,
+        "no_outpost": true
+      }
+    },
+    "market": {
+      "Zephyr": {
+        "price": 3200,
+        "weapon_ATK": [
+          125,
+          150
+        ],
+        "AP": 0.4,
+        "range": 55,
+        "moving_damage": 0.15,
+        "owned": false
+      },
+      "Titan": {
+        "price": 2900,
+        "weapon_ATK": [
+          105,
+          130
+        ],
+        "AP": 0.35,
+        "fist_skill_damage": 0.2,
+        "owned": false
+      },
+      "Celestine": {
+        "price": 3800,
+        "weapon_ATK": [
+          165,
+          195
+        ],
+        "AP": 0.4,
+        "range": 4,
+        "weakpoint_thrust_damage": 0.2
+      },
+      "Everflow": {
+        "price": 2600,
+        "maxMANA": 80,
+        "combat_regen": 5,
+        "cap": 50
+      }
+    },
+    "all_resources_ready": true
+  },
+  "gm_rules_T1035": {
+    "effective": [
+      "T961 projectile geometry",
+      "T967 worldbuilding",
+      "T969 physical communication"
+    ],
+    "projectiles": "individual eligibility, legal angles and LOS, 2x10 archer squads current escort; no invented hits/caps",
+    "worldbuilding": "diverse civilizations, languages, cultures, ecology, economies, technology, power systems and enemy behaviors; avoid overuse Hắc/Huyết/Ma/Long/Thần/Uyên/Vương and recycled boss-core-loot loops; natural Vietnamese prose; preserve existing names, no automatic scaling",
+    "communication": "physical or explicitly validated limited signal devices only; Nexus not operational",
+    "combat": "one main per combat actor, FF/LOS/range; travel tactical approach 20–30m while not directly blocked, aggregate low-decision moves; contested use actual move stats; permanent orders auto advance/fire if legal; stop at consequential decisions; account enemy fire/CD/cost; EXP immediately upon eligible kill, no double payout, no army-only EXP/Souls; Souls on loot; combat map HUD EXP CD every turn",
+    "reconciliation": "Preserve prior accepted damage and resource HUD; GM rewards T1023/T1029 not formula verified. Ordinary arrow default for unspecified shots; no retroactive replay. Rations and army ammo absolute unknown. T1035 old weapon ATK decomposition unknown, no fake delta. Atlas independent source no passive debit contract yet.",
+    "quest_focus": "No additional outposts, focus quests unless explicit owner changes; Saren resolved, next selection pending",
+    "rescue": "Vela recurring rescue ended T1009"
+  },
+  "current_authority_T1035": "Read T1035 overlays npc_current_T1035 inventory.current_T1035 military_T1035 scene_state_T1035 research_T1035 territorial_governance_T1035 gm_rules_T1035 active_quests.edric_offers_T1035 vela_ferries_T1035 and player top-level. Historical aliases not additive. T1035 complete, T1036 pending. Narrative GM state, not engine execution.",
+  "pending_action_T1036": "1 buy Zephyr3200; 2 buy Titan2900; 3 both6100; 4 view SS/SSS quests; 5 inspect assets/territories/research; 6 buy materials/ammo"
 }
