@@ -1282,7 +1282,7 @@
       "source_skill_id": "SK015",
       "branch_id": "BR-HOA-01",
       "tree_school": "Hỏa",
-      "lineage_status": "current"
+      "lineage_status": "archived"
     },
     {
       "id": "FORM009",
@@ -1675,8 +1675,31 @@
       "damage_multiplier": 1.7,
       "range_base_m": 12,
       "target": "area",
-      "status": "unlearned_prerequisite_unmet",
-      "source_item_id": "IT116"
+      "status": "learned",
+      "source_item_id": "IT116",
+      "mastery": 0,
+      "action": "main",
+      "sta": 0,
+      "damage_type": "magic",
+      "penetration": 0,
+      "ready_at_elapsed_seconds": 847800,
+      "learned_turn": 180,
+      "learning_method": "mentor_guided_lineage_promotion",
+      "damage_source": "Compatible equipped spell focus, exact equipment multipliers by elemental tag.",
+      "threshold": 90,
+      "elements": [
+        "Hỏa"
+      ],
+      "primary_element": "Hỏa",
+      "staff_range_bonus": false,
+      "friendly_fire": true,
+      "contract": "One shared source roll, center within12m radius3m, x1.7, friendly fire; no automatic burn; same lineage cooldown as SK015.",
+      "branch_id": "BR-HOA-01",
+      "tree_school": "Hỏa",
+      "lineage_version": 2,
+      "lineage_status": "current",
+      "cooldown_group": "BR-HOA-01",
+      "source_skill_id": "SK026"
     },
     {
       "id": "FORM025",
@@ -1692,6 +1715,42 @@
       "status": "unlearned_prerequisite_unmet",
       "previous_name": "Thiên Lôi Tiễn",
       "source_item_id": "IT117"
+    },
+    {
+      "id": "FORM026",
+      "name": "Sét Lan",
+      "rank": "Rare I",
+      "mastery": 0,
+      "threshold": 90,
+      "action": "main",
+      "mana": 18,
+      "sta": 0,
+      "cd": 4,
+      "ready_at_elapsed_seconds": 709800,
+      "learned_turn": 156,
+      "branch_id": "BR-LOI-03",
+      "tree_school": "Lôi",
+      "lineage_version": 1,
+      "lineage_status": "current",
+      "cooldown_group": "BR-LOI-03",
+      "elements": [
+        "Lôi",
+        "Thủy"
+      ],
+      "primary_element": "Lôi",
+      "range_base_m": 8,
+      "staff_range_bonus": false,
+      "damage_type": "magic",
+      "damage_multiplier": 1.4,
+      "secondary_damage_multiplier": 0.7,
+      "secondary_range_m": 3,
+      "target": "single_with_conditional_secondary",
+      "friendly_fire": true,
+      "contract": "Primary x1.4, one secondary x0.7 within3m connected via water; shared source roll, friendly fire, no stun.",
+      "learning_method": "verified_original_research",
+      "formula_id": "FORM026",
+      "source_skill_id": "SK024",
+      "status": "learned"
     }
   ],
   "research": {

@@ -1,16 +1,16 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 150,
-  "next_turn": 151,
+  "last_completed_turn": 180,
+  "next_turn": 181,
   "phase": "exploration",
   "clock": {
     "year": 312,
-    "day": 9,
-    "minute_of_day": 550,
+    "day": 11,
+    "minute_of_day": 210,
     "second_of_minute": 0,
-    "total_elapsed_seconds": 695400,
-    "total_elapsed_minutes": 11590
+    "total_elapsed_seconds": 847800,
+    "total_elapsed_minutes": 14130
   },
   "player": {
     "id": "PC001",
@@ -18,35 +18,35 @@
     "species": "Aetherborn",
     "origin": "Wanderer",
     "path": "Nguyên Tố Sư",
-    "level": 5,
-    "exp": 210,
-    "exp_next": 400,
+    "level": 7,
+    "exp": 245,
+    "exp_next": 550,
     "attributes": {
       "STR": 10,
       "VIT": 10,
       "AGI": 5,
-      "INT": 20,
+      "INT": 30,
       "WIL": 5
     },
     "free_points": 0,
     "resources": {
       "HP": {
-        "current": 235,
-        "max": 235
+        "current": 295,
+        "max": 305
       },
       "MANA": {
-        "current": 221,
-        "max": 225
+        "current": 199,
+        "max": 295
       },
       "STA": {
-        "current": 135,
-        "max": 135
+        "current": 118,
+        "max": 145
       }
     },
-    "def": 13,
-    "mr": 16,
+    "def": 22,
+    "mr": 18,
     "move_m": 5,
-    "cash": 564,
+    "cash": 141,
     "location": "S02",
     "traits": [
       {
@@ -118,14 +118,14 @@
         "id": "SK003",
         "name": "Cảm Nhận Ma Lực",
         "rank": "Rare I",
-        "mastery": 45,
+        "mastery": 50,
         "threshold": 90,
         "action": "minor",
         "mana": 3,
         "cd": 2,
         "radius_m": 15,
         "contract": "detect energetic sources, relative direction and intensity, traces; obstacles, masking and interference limit detection; not exact enemy stats or thoughts",
-        "ready_at_elapsed_seconds": 620130,
+        "ready_at_elapsed_seconds": 809532,
         "branch_id": "BR-SUP-02",
         "tree_school": "Bổ trợ",
         "lineage_version": 1,
@@ -164,7 +164,7 @@
         "cd": 3,
         "range_m": 10,
         "contract": "analyze clearly observed magical effect, energy type, stability, relative complexity; no automatic copying; staff range bonus does not apply to analysis",
-        "ready_at_elapsed_seconds": 620142,
+        "ready_at_elapsed_seconds": 815418,
         "branch_id": "BR-ART-01",
         "tree_school": "Ma Điển",
         "lineage_version": 1,
@@ -175,7 +175,7 @@
         "id": "SK006",
         "name": "Băng Tiễn",
         "rank": "Common I",
-        "mastery": 30,
+        "mastery": 35,
         "threshold": 50,
         "action": "main",
         "mana": 8,
@@ -187,7 +187,7 @@
         "target": "single",
         "on_hit": "movement reduced2m for2 combat rounds including cast, no stacking; refresh duration; immunity if contracted",
         "contract": "Roll derived compatible spell-focus damage once; x1.2 skill multiplier, applicable equipped focus modifier and INT magic damage passive. Use base range plus applicable focus range bonus, not a fixed bonus from an unequipped staff. Legal deterministic hit.",
-        "ready_at_elapsed_seconds": 551472,
+        "ready_at_elapsed_seconds": 805512,
         "damage_multiplier": 1.2,
         "damage_source": "compatible equipped spell focus; otherwise documented unfocused source if legal",
         "elements": [
@@ -205,7 +205,7 @@
         "id": "SK007",
         "name": "Trị Liệu",
         "rank": "Common I",
-        "mastery": 5,
+        "mastery": 10,
         "threshold": 50,
         "action": "main",
         "mana": 12,
@@ -214,7 +214,7 @@
         "range_m": 5,
         "target": "self_or_single_ally_conscious",
         "staff_bonus": false,
-        "ready_at_elapsed_seconds": 109674,
+        "ready_at_elapsed_seconds": 792924,
         "heal_scaling": {
           "source": "attribute",
           "attribute": "INT",
@@ -383,7 +383,7 @@
         "target": "self",
         "duration_seconds": 3600,
         "staff_bonus": false,
-        "ready_at_elapsed_seconds": 693912,
+        "ready_at_elapsed_seconds": 812412,
         "learned_turn": 90,
         "learning_method": "ordinary",
         "formula_id": "FORM007",
@@ -472,14 +472,14 @@
         "cooldown_group": "BR-SUP-05"
       },
       {
-        "mastery": 5,
+        "mastery": 50,
         "action": "main",
         "mana": 12,
         "sta": 0,
         "cd": 3,
         "damage_type": "magic",
         "penetration": 0,
-        "ready_at_elapsed_seconds": 552138,
+        "ready_at_elapsed_seconds": 847800,
         "learned_turn": 130,
         "learning_method": "ordinary",
         "damage_source": "Compatible equipped spell focus, exact equipment multipliers by elemental tag.",
@@ -502,18 +502,18 @@
         "branch_id": "BR-HOA-01",
         "tree_school": "Hỏa",
         "lineage_version": 1,
-        "lineage_status": "current",
+        "lineage_status": "archived",
         "cooldown_group": "BR-HOA-01"
       },
       {
-        "mastery": 10,
+        "mastery": 20,
         "action": "main",
         "mana": 12,
         "sta": 0,
         "cd": 3,
         "damage_type": "magic",
         "penetration": 0,
-        "ready_at_elapsed_seconds": 615924,
+        "ready_at_elapsed_seconds": 805530,
         "learned_turn": 130,
         "learning_method": "ordinary",
         "damage_source": "Compatible equipped spell focus, exact equipment multipliers by elemental tag.",
@@ -546,7 +546,7 @@
         "id": "SK017",
         "name": "Tứ Nguyên Cộng Hưởng",
         "rank": "Rare I",
-        "mastery": 0,
+        "mastery": 5,
         "threshold": 90,
         "action": "passive",
         "mana": 0,
@@ -583,13 +583,13 @@
         "id": "SK018",
         "name": "Phong Trảm",
         "rank": "Common II",
-        "mastery": 5,
+        "mastery": 15,
         "threshold": 50,
         "action": "main",
         "mana": 9,
         "sta": 0,
         "cd": 2,
-        "ready_at_elapsed_seconds": 615912,
+        "ready_at_elapsed_seconds": 805518,
         "learned_turn": 132,
         "learning_method": "verified_lineage_promotion",
         "formula_id": "FORM017",
@@ -620,7 +620,7 @@
         "id": "SK019",
         "name": "Hấp Thụ Ma Lực",
         "rank": "Rare I",
-        "mastery": 5,
+        "mastery": 15,
         "threshold": 90,
         "action": "main",
         "mana": 0,
@@ -781,13 +781,98 @@
         "executable_as_active": false,
         "retired_turn": 147,
         "retirement_reason": "Redundant role / does not meet agreed elemental design standard"
+      },
+      {
+        "id": "SK024",
+        "name": "Sét Lan",
+        "rank": "Rare I",
+        "mastery": 0,
+        "threshold": 90,
+        "action": "main",
+        "mana": 18,
+        "sta": 0,
+        "cd": 4,
+        "ready_at_elapsed_seconds": 709800,
+        "learned_turn": 156,
+        "branch_id": "BR-LOI-03",
+        "tree_school": "Lôi",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-LOI-03",
+        "elements": [
+          "Lôi",
+          "Thủy"
+        ],
+        "primary_element": "Lôi",
+        "range_base_m": 8,
+        "staff_range_bonus": false,
+        "damage_type": "magic",
+        "damage_multiplier": 1.4,
+        "secondary_damage_multiplier": 0.7,
+        "secondary_range_m": 3,
+        "target": "single_with_conditional_secondary",
+        "friendly_fire": true,
+        "contract": "Primary x1.4, one secondary x0.7 within3m connected via water; shared source roll, friendly fire, no stun.",
+        "learning_method": "verified_original_research",
+        "formula_id": "FORM026"
+      },
+      {
+        "id": "SK025",
+        "name": "Khắc Ấn Rune",
+        "rank": "Common I",
+        "mastery": 5,
+        "threshold": 50,
+        "action": "craft",
+        "mana": 0,
+        "sta": 0,
+        "cd": 0,
+        "ready_at_elapsed_seconds": 715200,
+        "learned_turn": 157,
+        "branch_id": "BR-CRAFT-01",
+        "tree_school": "Chế tác",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-CRAFT-01",
+        "contract": "Basic rune engraving/repair and assembly from understood plans; actual recipe, time, MP/materials required. No free upgrades."
+      },
+      {
+        "mastery": 0,
+        "action": "main",
+        "mana": 16,
+        "sta": 0,
+        "cd": 3,
+        "damage_type": "magic",
+        "penetration": 0,
+        "ready_at_elapsed_seconds": 847800,
+        "learned_turn": 180,
+        "learning_method": "mentor_guided_lineage_promotion",
+        "damage_source": "Compatible equipped spell focus, exact equipment multipliers by elemental tag.",
+        "id": "SK026",
+        "name": "Liệt Hỏa Cầu",
+        "rank": "Rare I",
+        "threshold": 90,
+        "formula_id": "FORM024",
+        "elements": [
+          "Hỏa"
+        ],
+        "primary_element": "Hỏa",
+        "range_base_m": 12,
+        "aoe_radius_m": 3,
+        "target": "area",
+        "damage_multiplier": 1.7,
+        "staff_range_bonus": false,
+        "friendly_fire": true,
+        "contract": "One shared source roll, center within12m radius3m, x1.7, friendly fire; no automatic burn; same lineage cooldown as SK015.",
+        "branch_id": "BR-HOA-01",
+        "tree_school": "Hỏa",
+        "lineage_version": 2,
+        "lineage_status": "current",
+        "cooldown_group": "BR-HOA-01"
       }
     ],
     "artifact_id": "ART001",
     "equipped_item_ids": [
       "IT002",
-      "IT037",
-      "IT038",
       "IT070",
       "IT088",
       "IT093",
@@ -796,14 +881,17 @@
       "IT096",
       "IT097",
       "IT100",
-      "IT121"
+      "IT121",
+      "IT137",
+      "IT138",
+      "IT139"
     ],
     "status": "ready",
     "stat_basis": "No character ATK from T051 v11. Damage derived from selected equipped compatible weapon, documented innate attack, or spell-specific source. Stored attributes and weapon contracts are authoritative; displayed damage range is derived, never stored as a separate player attack stat. STR allocations no longer add universal ATK; earned levels no longer add ATK. Prior allocation and level receipts remain valid.",
-    "accuracy_bonus_from_alloc": 5,
+    "accuracy_bonus_from_alloc": 8,
     "evasion_bonus_from_alloc": 0,
     "currency": "Gold",
-    "local_location": "L19",
+    "local_location": "L22",
     "milestones": {
       "pending": [],
       "completed": [
@@ -862,6 +950,16 @@
         "level": 5,
         "earned_turn": 124,
         "total": 5
+      },
+      {
+        "level": 6,
+        "turn": 158,
+        "points": 5
+      },
+      {
+        "level": 7,
+        "turn": 173,
+        "points": 5
       }
     ],
     "attribute_allocations": [
@@ -920,6 +1018,16 @@
         "total": 5,
         "free_points_before": 5,
         "free_points_after": 0
+      },
+      {
+        "turn": 159,
+        "attribute": "INT",
+        "points": 5
+      },
+      {
+        "turn": 174,
+        "attribute": "INT",
+        "points": 5
       }
     ],
     "attribute_breakthroughs": {
@@ -982,7 +1090,15 @@
           "passive": "Thông Thái II",
           "turn": 125
         }
-      ]
+      ],
+      "latest_INT": {
+        "threshold": 30,
+        "passive": "Đại Hiền Triết",
+        "effects": {
+          "magic_damage_bonus_percent": 50
+        },
+        "unlocked_turn": 174
+      }
     },
     "combined_attribute_traits": {
       "policy_id": "ASTER-D010",
@@ -1030,8 +1146,8 @@
       }
     },
     "guild_quest_access": {
-      "max_rank": "D",
-      "granted_turn": 103,
+      "max_rank": "C",
+      "granted_turn": 158,
       "contact": "NPC004",
       "basis": "Avelorn and predator hunt accomplishments; no further exam for current D offers",
       "trial_rank": "C",
@@ -1046,7 +1162,7 @@
           "id": "CB-HOA",
           "name": "Hỏa",
           "skill_ids": [
-            "SK015"
+            "SK026"
           ]
         },
         {
@@ -1075,7 +1191,8 @@
           "id": "CB-LOI",
           "name": "Lôi",
           "skill_ids": [
-            "SK016"
+            "SK016",
+            "SK024"
           ]
         },
         {
@@ -1144,12 +1261,14 @@
         "IT100"
       ],
       "body": [
-        "IT037"
+        "IT138"
       ],
       "cloak": [
-        "IT038"
+        "IT139"
       ],
-      "hands": [],
+      "hands": [
+        "IT137"
+      ],
       "legs": [],
       "feet": [
         "IT095"
@@ -1180,7 +1299,7 @@
         "STR": 10,
         "VIT": 10,
         "AGI": 5,
-        "INT": 30,
+        "INT": 43,
         "WIL": 10
       },
       "move_bonus_m": 1,
@@ -1207,10 +1326,10 @@
           "archived_skill_ids": [
             "SK008"
           ],
-          "shared_ready_at_elapsed_seconds": 615912,
+          "shared_ready_at_elapsed_seconds": 805518,
           "progression": {
             "rank": "Common II",
-            "mastery": 5,
+            "mastery": 15,
             "threshold": 50,
             "lifetime_mastery": 50,
             "mastery_spent": 50
@@ -1271,10 +1390,10 @@
             "SK006"
           ],
           "archived_skill_ids": [],
-          "shared_ready_at_elapsed_seconds": 551472,
+          "shared_ready_at_elapsed_seconds": 805512,
           "progression": {
             "rank": "Common I",
-            "mastery": 30,
+            "mastery": 35,
             "threshold": 50
           },
           "origin": "existing",
@@ -1328,18 +1447,22 @@
           "id": "BR-HOA-01",
           "school": "Hỏa",
           "role": "Bộc phá diện rộng",
-          "name": "Hỏa Cầu",
-          "active_skill_id": "SK015",
-          "active_formula_id": "FORM008",
+          "name": "Liệt Hỏa Cầu",
+          "active_skill_id": "SK026",
+          "active_formula_id": "FORM024",
           "version_skill_ids": [
+            "SK015",
+            "SK026"
+          ],
+          "archived_skill_ids": [
             "SK015"
           ],
-          "archived_skill_ids": [],
-          "shared_ready_at_elapsed_seconds": 552138,
+          "shared_ready_at_elapsed_seconds": 847800,
           "progression": {
-            "rank": "Common II",
-            "mastery": 5,
-            "threshold": 50
+            "rank": "Rare I",
+            "mastery": 0,
+            "threshold": 90,
+            "lifetime_mastery_spent": 50
           },
           "origin": "ordinary",
           "status": "learned"
@@ -1355,10 +1478,10 @@
             "SK016"
           ],
           "archived_skill_ids": [],
-          "shared_ready_at_elapsed_seconds": 615924,
+          "shared_ready_at_elapsed_seconds": 805530,
           "progression": {
             "rank": "Rare I",
-            "mastery": 10,
+            "mastery": 20,
             "threshold": 90
           },
           "origin": "ordinary",
@@ -1415,10 +1538,10 @@
             "SK007"
           ],
           "archived_skill_ids": [],
-          "shared_ready_at_elapsed_seconds": 109674,
+          "shared_ready_at_elapsed_seconds": 792924,
           "progression": {
             "rank": "Common I",
-            "mastery": 5,
+            "mastery": 10,
             "threshold": 50
           },
           "origin": "existing",
@@ -1435,10 +1558,10 @@
             "SK003"
           ],
           "archived_skill_ids": [],
-          "shared_ready_at_elapsed_seconds": 620130,
+          "shared_ready_at_elapsed_seconds": 809532,
           "progression": {
             "rank": "Rare I",
-            "mastery": 45,
+            "mastery": 50,
             "threshold": 90
           },
           "origin": "existing",
@@ -1475,7 +1598,7 @@
             "SK012"
           ],
           "archived_skill_ids": [],
-          "shared_ready_at_elapsed_seconds": 693912,
+          "shared_ready_at_elapsed_seconds": 812412,
           "progression": {
             "rank": "Common I",
             "mastery": 0,
@@ -1515,7 +1638,7 @@
             "SK005"
           ],
           "archived_skill_ids": [],
-          "shared_ready_at_elapsed_seconds": 620142,
+          "shared_ready_at_elapsed_seconds": 815418,
           "progression": {
             "rank": null,
             "mastery": null,
@@ -1558,7 +1681,7 @@
           "shared_ready_at_elapsed_seconds": 543900,
           "progression": {
             "rank": "Rare I",
-            "mastery": 0,
+            "mastery": 5,
             "threshold": 90
           },
           "origin": "verified_original_structure",
@@ -1578,7 +1701,7 @@
           "shared_ready_at_elapsed_seconds": 621318,
           "progression": {
             "rank": "Rare I",
-            "mastery": 5,
+            "mastery": 15,
             "threshold": 90
           },
           "origin": "verified_original_research",
@@ -1667,6 +1790,46 @@
           },
           "origin": "ordinary",
           "status": "research_only"
+        },
+        {
+          "id": "BR-LOI-03",
+          "school": "Lôi",
+          "name": "Sét Lan",
+          "role": "Sét Lan",
+          "active_skill_id": "SK024",
+          "active_formula_id": "FORM026",
+          "version_skill_ids": [
+            "SK024"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 709800,
+          "progression": {
+            "rank": "Rare I",
+            "mastery": 0,
+            "threshold": 90
+          },
+          "origin": "research",
+          "status": "learned"
+        },
+        {
+          "id": "BR-CRAFT-01",
+          "school": "Chế tác",
+          "name": "Khắc Ấn Rune",
+          "role": "Khắc Ấn Rune",
+          "active_skill_id": "SK025",
+          "active_formula_id": null,
+          "version_skill_ids": [
+            "SK025"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 715200,
+          "progression": {
+            "rank": "Common I",
+            "mastery": 5,
+            "threshold": 50
+          },
+          "origin": "research",
+          "status": "learned"
         }
       ],
       "school_order": [
@@ -1691,13 +1854,6 @@
           "contract_pending": true
         },
         {
-          "branch_id": "BR-HOA-01",
-          "manual_id": "IT116",
-          "name": "Liệt Hỏa Cầu",
-          "mastery_required": 50,
-          "status": "not_met"
-        },
-        {
           "branch_id": "BR-LOI-01",
           "manual_id": "IT117",
           "name": "Thiên Lôi",
@@ -1715,20 +1871,21 @@
         "Lôi"
       ],
       "active_offensive_skill_ids": [
-        "SK015",
+        "SK026",
         "SK006",
         "SK021",
         "SK020",
         "SK018",
         "SK016",
-        "SK001"
+        "SK001",
+        "SK024"
       ]
     }
   },
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T151 Day9 09:10: underground storage L19, HP235/235 MP221/225 STA135/135 EXP210/400 Gold564, ration1. Q017 ready report 350G240XP unpaid. Choose auxiliary room, reservoir, inspect tracks, or return aboveground. Quang Cầu12m active until09:45; rope deployed at well. Canon v21 active.",
+    "pending_choice": "T181 Day11 03:30, L22 friendly Hỏa Linh, HP295/305 MP199/295 STA118/145 EXP245/550 Gold141, Lv7 base INT30 effective43. Choose rest, pact, absorption evolution, egg transport, or return guild Q016/Q018 rewards900G560XP.",
     "discovered_regions": [
       "R02"
     ],
@@ -1746,7 +1903,7 @@
       "SP57",
       "SP58"
     ],
-    "local_location": "L19",
+    "local_location": "L22",
     "discovered_local_areas": [
       "L01",
       "L02",
@@ -1766,9 +1923,14 @@
       "L16",
       "L17",
       "L18",
-      "L19"
+      "L19",
+      "L20",
+      "L21",
+      "L22"
     ],
-    "visible_creatures": [],
+    "visible_creatures": [
+      "CRE015"
+    ],
     "features": [
       {
         "id": "FEAT001",
@@ -1925,7 +2087,7 @@
         "name": "Tháp Pháp Sư",
         "location": "L18",
         "status": "restored_partially_explored",
-        "notes": "Four floors24m; Q017 investigated complete not paid. Ownership not established. Floor1 control array powered guardian destroyed. F2 Rune workbench intact, F3 library searched, F4 regulator repaired. No production, research bonus, or automatic defense."
+        "notes": "Four floors24m; Q017 investigated complete not paid. Ownership not established. Floor1 control array powered guardian destroyed. F2 Rune workbench intact, F3 library searched, F4 regulator repaired. No production, research bonus, or automatic defense. Q017 paid T158; temporary management granted T162, permanent title pending."
       },
       {
         "id": "FEAT021",
@@ -1939,7 +2101,7 @@
         "name": "Phòng nghiên cứu và thư viện",
         "location": "L18",
         "status": "looted",
-        "notes": "F2 research desks, glass cabinet opened with IT105, Rune workbench intact; F3 preserved books removed, remaining decayed. No Rune skill learned."
+        "notes": "F2 research desks, glass cabinet opened with IT105, Rune workbench intact; F3 preserved books removed, remaining decayed. No Rune skill learned. Khắc Ấn Rune learned T157."
       },
       {
         "id": "FEAT023",
@@ -1953,14 +2115,14 @@
         "name": "Nhà kho và giếng cạn",
         "location": "L18",
         "status": "looted",
-        "notes": "Shed and iron chest emptied T148; dry well8m, lateral passage. IT064 rope15m fixed to rim, remains deployed. No ownership."
+        "notes": "Shed and iron chest emptied T148; dry well8m, lateral passage. IT064 rope15m fixed to rim, remains deployed. No ownership. Rope retrieved T158, redeployed at L21 T176."
       },
       {
         "id": "FEAT025",
         "name": "Hành lang công trình ngầm",
         "location": "L19",
         "status": "partially_explored",
-        "notes": "20m from well, three doors. Left reservoir audible water, central storage unlocked T150, right auxiliary blue glow/machine hum, small tracks unidentified. Map IT130. No creature contact."
+        "notes": "20m from well, three doors. Left reservoir audible water, central storage unlocked T150, right auxiliary blue glow/machine hum, small tracks unidentified. Map IT130. No creature contact. Auxiliary and reservoir explored T151–152; deeper water route unvisited."
       },
       {
         "id": "FEAT026",
@@ -1968,6 +2130,41 @@
         "location": "L19",
         "status": "looted",
         "notes": "8x6m storage, tunnel key IT129 opened; all usable crates recovered T150, guardian parts and design, alloy/crystal/oil/gold. Mana conduit toward auxiliary room. Reservoir and auxiliary interior not explored."
+      },
+      {
+        "id": "FEAT027",
+        "name": "Phòng phụ trợ",
+        "location": "L19",
+        "status": "operational",
+        "notes": "Water pump, filter and mana buffer operating; cabinet and crystal compartments observed."
+      },
+      {
+        "id": "FEAT028",
+        "name": "Bể chứa nước",
+        "location": "L19",
+        "status": "partially_explored",
+        "notes": "8x6m reservoir supplied by groundwater; two neutral Slimes, no damage."
+      },
+      {
+        "id": "FEAT029",
+        "name": "Hang ổ Lôi Lang",
+        "location": "L20",
+        "status": "surveyed",
+        "notes": "15m den, old pouch and violet electric mineral vein."
+      },
+      {
+        "id": "FEAT030",
+        "name": "Hang Hỏa Tích",
+        "location": "L21",
+        "status": "partially_explored",
+        "notes": "Three red eggs, fire crystal vein, deep hot fissure; no adult seen."
+      },
+      {
+        "id": "FEAT031",
+        "name": "Bệ Rune Hỏa hệ",
+        "location": "L22",
+        "status": "operational",
+        "notes": "Fixed red crystal and rune conduits sustain Hỏa Linh."
       }
     ],
     "discovered_creatures": [
@@ -1978,11 +2175,15 @@
       "CRE005",
       "CRE006",
       "CRE008",
-      "CRE009"
+      "CRE009",
+      "CRE011",
+      "CRE012",
+      "CRE013",
+      "CRE014",
+      "CRE015"
     ],
     "position": {
-      "description": "Underground storage chamber, door unlocked, corridor leads to reservoir and auxiliary room",
-      "feature_id": "FEAT026"
+      "description": "Beside repaired fire rune altar, Hỏa Linh friendly, rope to L21"
     },
     "phase": "exploration",
     "library_access": {
@@ -1995,16 +2196,7 @@
       "CRE007",
       "CRE010"
     ],
-    "active_effects": [
-      {
-        "skill_id": "SK012",
-        "name": "Quang Cầu",
-        "source": "PC001",
-        "radius_m": 12,
-        "expires_at_elapsed_seconds": 697500,
-        "cast_turn": 149
-      }
-    ]
+    "active_effects": []
   },
   "entities": {
     "npcs": [
@@ -2548,6 +2740,126 @@
           "status": "recovered",
           "remaining_recoverable_items": []
         }
+      },
+      {
+        "id": "CRE011",
+        "name": "Lôi Lang số 1",
+        "level": 9,
+        "hp": {
+          "current": 0,
+          "max": 180
+        },
+        "mr": 12,
+        "move_m": 7,
+        "xp_reward": 100,
+        "location": "L20",
+        "status": "dead",
+        "disposition": "hostile",
+        "gold_reward": 0,
+        "loot_source_id": "LOOT-CRE011",
+        "defeated_turn": 164,
+        "loot_resolution": {
+          "turn": 168,
+          "status": "recovered",
+          "remaining_recoverable_items": []
+        }
+      },
+      {
+        "id": "CRE012",
+        "name": "Lôi Lang số 2",
+        "level": 9,
+        "hp": {
+          "current": 0,
+          "max": 180
+        },
+        "mr": 12,
+        "move_m": 7,
+        "xp_reward": 100,
+        "location": "L20",
+        "status": "dead",
+        "disposition": "hostile",
+        "gold_reward": 0,
+        "loot_source_id": "LOOT-CRE012",
+        "defeated_turn": 166,
+        "loot_resolution": {
+          "turn": 168,
+          "status": "recovered",
+          "remaining_recoverable_items": []
+        }
+      },
+      {
+        "id": "CRE013",
+        "name": "Lôi Lang đầu đàn",
+        "level": 14,
+        "hp": {
+          "current": 0,
+          "max": 420
+        },
+        "mr": 22,
+        "move_m": 8,
+        "xp_reward": 220,
+        "elemental_resistance": {
+          "Lôi": 50
+        },
+        "location": "L20",
+        "status": "dead",
+        "disposition": "hostile",
+        "gold_reward": 0,
+        "loot_source_id": "LOOT-CRE013",
+        "defeated_turn": 167,
+        "loot_resolution": {
+          "turn": 168,
+          "status": "recovered",
+          "remaining_recoverable_items": []
+        }
+      },
+      {
+        "id": "CRE014",
+        "name": "Hỏa Tích",
+        "level": 15,
+        "location": "L21",
+        "status": "dead",
+        "hp": {
+          "current": 0,
+          "max": 480
+        },
+        "mr": 24,
+        "move_m": 6,
+        "elemental_weakness": {
+          "Thủy": 25
+        },
+        "xp_reward": 250,
+        "gold_reward": 0,
+        "loot_source_id": "LOOT-CRE014",
+        "defeated_turn": 173,
+        "loot_resolution": {
+          "turn": 174,
+          "status": "recovered",
+          "remaining_recoverable_items": []
+        }
+      },
+      {
+        "id": "CRE015",
+        "name": "Hỏa Linh",
+        "level": 18,
+        "location": "L22",
+        "status": "alive",
+        "disposition": "friendly",
+        "hp": {
+          "current": 560,
+          "max": 560
+        },
+        "mr": 32,
+        "def": 8,
+        "move_m": 7,
+        "physical_resistance": 70,
+        "elemental_resistance": {
+          "Hỏa": 100
+        },
+        "elemental_weakness": {
+          "Thủy": 50
+        },
+        "notes": "Sentient elemental linked to fixed rune altar, communicates by mana oscillation; no contract. Repaired altar T179; mentor trust, compatible surplus30MP/h; no pact or relocation."
       }
     ],
     "constructs": [
@@ -2716,7 +3028,7 @@
         "id": "IT008",
         "name": "Thuốc hồi MANA",
         "kind": "consumable",
-        "qty": 0,
+        "qty": 2,
         "owner": "PC001",
         "restore_mana": 20,
         "status": "consumed"
@@ -2962,7 +3274,7 @@
         "name": "Khẩu phần",
         "kind": "consumable",
         "rank": "Common",
-        "qty": 1,
+        "qty": 12,
         "owner": "PC001",
         "acquired_turn": 30,
         "source_quote": "MQ029-07",
@@ -3070,7 +3382,7 @@
         "name": "Giáp Da Gia Cố",
         "kind": "armor",
         "rank": "Common II",
-        "qty": 1,
+        "qty": 0,
         "owner": "PC001",
         "acquired_turn": 53,
         "source_quote": "MQ052-03",
@@ -3080,14 +3392,14 @@
           "replacement_of": "IT003",
           "def_delta": 3
         },
-        "equipped": true
+        "equipped": false
       },
       {
         "id": "IT038",
         "name": "Áo Choàng Rune",
         "kind": "clothing",
         "rank": "Common II",
-        "qty": 1,
+        "qty": 0,
         "owner": "PC001",
         "acquired_turn": 53,
         "source_quote": "MQ052-05",
@@ -3098,7 +3410,7 @@
           "mr_delta": 2,
           "max_mana_delta": 10
         },
-        "equipped": true
+        "equipped": false
       },
       {
         "id": "IT039",
@@ -3473,10 +3785,9 @@
         },
         "deployment": {
           "status": "deployed_fixed",
-          "location": "L18 well",
-          "length_m": 15,
-          "turn": 149,
-          "notes": "Still owned by PC, not carried for other use until retrieved; fixed to well rim."
+          "location": "L21 fissure",
+          "turn": 176,
+          "length_m": 15
         }
       },
       {
@@ -4103,7 +4414,7 @@
         "id": "IT104",
         "name": "Tinh thể ma lực",
         "rank": "Rare I",
-        "qty": 2,
+        "qty": 0,
         "kind": "material",
         "owner": "PC001",
         "source_id": "LOOT-TOWER-F1-DESK",
@@ -4172,7 +4483,7 @@
         "id": "IT109",
         "name": "Hợp kim dẫn ma",
         "rank": "Rare I",
-        "qty": 6,
+        "qty": 4,
         "kind": "material",
         "owner": "PC001",
         "source_id": "LOOT-CRE010",
@@ -4227,7 +4538,7 @@
         "id": "IT112",
         "name": "Tinh thể ma lực tinh khiết",
         "rank": "Rare II",
-        "qty": 6,
+        "qty": 2,
         "kind": "material",
         "owner": "PC001",
         "source_id": "LOOT-TOWER-F2",
@@ -4251,7 +4562,7 @@
         "id": "IT114",
         "name": "Mực dẫn ma",
         "rank": "Rare I",
-        "qty": 3,
+        "qty": 2,
         "kind": "material",
         "owner": "PC001",
         "source_id": "LOOT-TOWER-F2",
@@ -4392,7 +4703,7 @@
         "id": "IT122",
         "name": "Nhẫn Hộ Pháp",
         "rank": "Rare I",
-        "qty": 1,
+        "qty": 0,
         "kind": "accessory",
         "owner": "PC001",
         "source_id": "LOOT-TOWER-F4-CHEST",
@@ -4427,7 +4738,7 @@
         "id": "IT124",
         "name": "Thỏi sắt",
         "rank": "Common II",
-        "qty": 6,
+        "qty": 0,
         "kind": "material",
         "owner": "PC001",
         "source_id": "LOOT-TOWER-SHED",
@@ -4439,7 +4750,7 @@
         "id": "IT125",
         "name": "Gỗ cứng",
         "rank": "Common I",
-        "qty": 8,
+        "qty": 0,
         "kind": "material",
         "owner": "PC001",
         "source_id": "LOOT-TOWER-SHED",
@@ -4463,7 +4774,7 @@
         "id": "IT127",
         "name": "Cuộn dây đồng",
         "rank": "Common II",
-        "qty": 2,
+        "qty": 0,
         "kind": "material",
         "owner": "PC001",
         "source_id": "LOOT-TOWER-SHED",
@@ -4475,7 +4786,7 @@
         "id": "IT128",
         "name": "Tinh thể tích ma",
         "rank": "Rare II",
-        "qty": 3,
+        "qty": 1,
         "kind": "material",
         "owner": "PC001",
         "source_id": "LOOT-TOWER-SHED",
@@ -4552,6 +4863,366 @@
           "known_contents": "Stone body, control core, connection to floor1 control array. No executable spell, recipe or ownership automatically granted."
         },
         "equipped": false
+      },
+      {
+        "id": "IT134",
+        "name": "Bộ lọc dự phòng",
+        "rank": "Common III",
+        "qty": 2,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 152,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT135",
+        "name": "Bộ dụng cụ cơ khí",
+        "rank": "Rare I",
+        "qty": 1,
+        "kind": "utility",
+        "owner": "PC001",
+        "acquired_turn": 152,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT136",
+        "name": "Bản thiết kế hệ thống phụ trợ",
+        "rank": "Document",
+        "qty": 1,
+        "kind": "document",
+        "owner": "PC001",
+        "acquired_turn": 152,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT137",
+        "name": "Giáp Tay Pháp Ấn",
+        "rank": "Rare III",
+        "qty": 1,
+        "kind": "armor",
+        "owner": "PC001",
+        "acquired_turn": 160,
+        "contract": {
+          "slot": "hands",
+          "def": 4,
+          "max_hp": 20,
+          "attribute_bonus": {
+            "INT": 3
+          }
+        },
+        "equipped": true
+      },
+      {
+        "id": "IT138",
+        "name": "Giáp Da Thạch Bì",
+        "rank": "Rare II",
+        "qty": 1,
+        "kind": "armor",
+        "owner": "PC001",
+        "acquired_turn": 160,
+        "contract": {
+          "slot": "body",
+          "def": 6,
+          "max_hp": 30
+        },
+        "equipped": true
+      },
+      {
+        "id": "IT139",
+        "name": "Áo Choàng Pháp Sư",
+        "rank": "Rare I",
+        "qty": 1,
+        "kind": "clothing",
+        "owner": "PC001",
+        "acquired_turn": 160,
+        "contract": {
+          "slot": "cloak",
+          "def": 2,
+          "mr": 4,
+          "max_mana": 20
+        },
+        "equipped": true
+      },
+      {
+        "id": "IT140",
+        "name": "Xe ngựa viễn chinh",
+        "rank": "Common III",
+        "qty": 1,
+        "kind": "vehicle",
+        "owner": "PC001",
+        "acquired_turn": 161,
+        "contract": {
+          "cargo_capacity_kg": 250,
+          "passengers": 2,
+          "road_km_day": [
+            35,
+            40
+          ],
+          "rough_km_day": [
+            20,
+            25
+          ],
+          "horse_feed_gold_day": 4,
+          "horse_owned": true,
+          "harness_included": true,
+          "owner": "PC001",
+          "location": "Outside L21 canyon",
+          "cargo_notes": "All harvested wolf/fire loot loaded, 93kg before fire crystals; total including supplies not yet weighed. Horse safe last observed, feed11 and ration12 as last explicit count; no extra consumption silently assumed."
+        },
+        "equipped": false
+      },
+      {
+        "id": "IT141",
+        "name": "Thức ăn cho ngựa",
+        "rank": "Common",
+        "qty": 11,
+        "kind": "consumable",
+        "owner": "PC001",
+        "acquired_turn": 162,
+        "contract": {
+          "unit": "day ration",
+          "purchased": 12,
+          "consumed": 1
+        },
+        "equipped": false
+      },
+      {
+        "id": "IT142",
+        "name": "Bộ dụng cụ sửa xe",
+        "rank": "Common II",
+        "qty": 1,
+        "kind": "utility",
+        "owner": "PC001",
+        "acquired_turn": 162,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT143",
+        "name": "Thùng chứa nước 20 lít",
+        "rank": "Common I",
+        "qty": 1,
+        "kind": "utility",
+        "owner": "PC001",
+        "acquired_turn": 162,
+        "contract": {
+          "capacity_liters": 20
+        },
+        "equipped": false
+      },
+      {
+        "id": "IT144",
+        "name": "Lõi Lôi Lang đầu đàn",
+        "rank": "Rare III",
+        "qty": 1,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 168,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT145",
+        "name": "Da Lôi Lang đầu đàn",
+        "rank": "Rare II",
+        "qty": 1,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 168,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT146",
+        "name": "Nanh đầu đàn",
+        "rank": "Rare II",
+        "qty": 2,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 168,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT147",
+        "name": "Lõi Lôi Lang",
+        "rank": "Rare I",
+        "qty": 2,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 168,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT148",
+        "name": "Da Lôi Lang",
+        "rank": "Rare I",
+        "qty": 2,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 168,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT149",
+        "name": "Nanh Lôi Lang",
+        "rank": "Common III",
+        "qty": 4,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 168,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT150",
+        "name": "Vuốt dẫn điện",
+        "rank": "Rare I",
+        "qty": 6,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 168,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT151",
+        "name": "Gân Lôi Lang",
+        "rank": "Common III",
+        "qty": 6,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 168,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT152",
+        "name": "Vải chống thấm",
+        "rank": "Common II",
+        "qty": 1,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 169,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT153",
+        "name": "Nhật ký thám hiểm",
+        "rank": "Document",
+        "qty": 1,
+        "kind": "document",
+        "owner": "PC001",
+        "acquired_turn": 169,
+        "contract": {
+          "clue": "Hot canyon southeast"
+        },
+        "equipped": false
+      },
+      {
+        "id": "IT154",
+        "name": "Tinh Thể Lôi",
+        "rank": "Rare II",
+        "qty": 5,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 169,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT155",
+        "name": "Lõi Hỏa Tích",
+        "rank": "Rare III",
+        "qty": 1,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 174,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT156",
+        "name": "Vảy Hỏa Tích",
+        "rank": "Rare II",
+        "qty": 12,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 174,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT157",
+        "name": "Tuyến Hỏa Viêm",
+        "rank": "Rare III",
+        "qty": 1,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 174,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT158",
+        "name": "Da Hỏa Tích",
+        "rank": "Rare II",
+        "qty": 1,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 174,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT159",
+        "name": "Nanh Hỏa Tích",
+        "rank": "Rare I",
+        "qty": 4,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 174,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT160",
+        "name": "Móng Hỏa Tích",
+        "rank": "Rare I",
+        "qty": 4,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 174,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT161",
+        "name": "Xương chịu nhiệt",
+        "rank": "Rare I",
+        "qty": 6,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 174,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT162",
+        "name": "Tinh Thể Hỏa",
+        "rank": "Rare II",
+        "qty": 5,
+        "kind": "material",
+        "owner": "PC001",
+        "acquired_turn": 175,
+        "contract": {},
+        "equipped": false
       }
     ],
     "organizations": [],
@@ -4576,7 +5247,7 @@
         },
         {
           "item_id": "IT008",
-          "qty": 0
+          "qty": 2
         },
         {
           "item_id": "IT009",
@@ -4616,7 +5287,7 @@
         },
         {
           "item_id": "IT028",
-          "qty": 1
+          "qty": 12
         },
         {
           "item_id": "IT035",
@@ -4628,11 +5299,11 @@
         },
         {
           "item_id": "IT037",
-          "qty": 1
+          "qty": 0
         },
         {
           "item_id": "IT038",
-          "qty": 1
+          "qty": 0
         },
         {
           "item_id": "IT039",
@@ -4740,7 +5411,7 @@
         },
         {
           "item_id": "IT104",
-          "qty": 2
+          "qty": 0
         },
         {
           "item_id": "IT105",
@@ -4760,7 +5431,7 @@
         },
         {
           "item_id": "IT109",
-          "qty": 6
+          "qty": 4
         },
         {
           "item_id": "IT110",
@@ -4772,7 +5443,7 @@
         },
         {
           "item_id": "IT112",
-          "qty": 6
+          "qty": 2
         },
         {
           "item_id": "IT113",
@@ -4780,7 +5451,7 @@
         },
         {
           "item_id": "IT114",
-          "qty": 3
+          "qty": 2
         },
         {
           "item_id": "IT115",
@@ -4812,7 +5483,7 @@
         },
         {
           "item_id": "IT122",
-          "qty": 1
+          "qty": 0
         },
         {
           "item_id": "IT123",
@@ -4820,11 +5491,11 @@
         },
         {
           "item_id": "IT124",
-          "qty": 6
+          "qty": 0
         },
         {
           "item_id": "IT125",
-          "qty": 8
+          "qty": 0
         },
         {
           "item_id": "IT126",
@@ -4832,11 +5503,11 @@
         },
         {
           "item_id": "IT127",
-          "qty": 2
+          "qty": 0
         },
         {
           "item_id": "IT128",
-          "qty": 3
+          "qty": 1
         },
         {
           "item_id": "IT129",
@@ -4857,6 +5528,122 @@
         {
           "item_id": "IT133",
           "qty": 1
+        },
+        {
+          "item_id": "IT134",
+          "qty": 2
+        },
+        {
+          "item_id": "IT135",
+          "qty": 1
+        },
+        {
+          "item_id": "IT136",
+          "qty": 1
+        },
+        {
+          "item_id": "IT137",
+          "qty": 1
+        },
+        {
+          "item_id": "IT138",
+          "qty": 1
+        },
+        {
+          "item_id": "IT139",
+          "qty": 1
+        },
+        {
+          "item_id": "IT140",
+          "qty": 1
+        },
+        {
+          "item_id": "IT141",
+          "qty": 11
+        },
+        {
+          "item_id": "IT142",
+          "qty": 1
+        },
+        {
+          "item_id": "IT143",
+          "qty": 1
+        },
+        {
+          "item_id": "IT144",
+          "qty": 1
+        },
+        {
+          "item_id": "IT145",
+          "qty": 1
+        },
+        {
+          "item_id": "IT146",
+          "qty": 2
+        },
+        {
+          "item_id": "IT147",
+          "qty": 2
+        },
+        {
+          "item_id": "IT148",
+          "qty": 2
+        },
+        {
+          "item_id": "IT149",
+          "qty": 4
+        },
+        {
+          "item_id": "IT150",
+          "qty": 6
+        },
+        {
+          "item_id": "IT151",
+          "qty": 6
+        },
+        {
+          "item_id": "IT152",
+          "qty": 1
+        },
+        {
+          "item_id": "IT153",
+          "qty": 1
+        },
+        {
+          "item_id": "IT154",
+          "qty": 5
+        },
+        {
+          "item_id": "IT155",
+          "qty": 1
+        },
+        {
+          "item_id": "IT156",
+          "qty": 12
+        },
+        {
+          "item_id": "IT157",
+          "qty": 1
+        },
+        {
+          "item_id": "IT158",
+          "qty": 1
+        },
+        {
+          "item_id": "IT159",
+          "qty": 4
+        },
+        {
+          "item_id": "IT160",
+          "qty": 4
+        },
+        {
+          "item_id": "IT161",
+          "qty": 6
+        },
+        {
+          "item_id": "IT162",
+          "qty": 5
         }
       ]
     },
@@ -5677,16 +6464,16 @@
       "rank": "C",
       "issuer": "Hội Mạo Hiểm",
       "contact": "NPC004",
-      "status": "available",
+      "status": "active",
       "offered_turn": 133,
-      "accepted_turn": null,
+      "accepted_turn": 163,
       "location": "R02",
       "objectives": [
         {
           "id": "Q016-O1",
           "type": "hunt",
           "target": "Locate and defeat lightning wolf pack leader",
-          "current": 0,
+          "current": 1,
           "target_count": 1
         }
       ],
@@ -5697,7 +6484,9 @@
       "fee": 0,
       "paid": false,
       "eligibility": "Trial C access granted T133, formal rank C after first completion",
-      "notes": "Eastern Elderwood, hunters withdrew; pack stats not yet established"
+      "notes": "Eastern Elderwood, hunters withdrew; pack stats not yet established",
+      "turn_in_ready": true,
+      "ready_turn": 167
     },
     {
       "id": "Q017",
@@ -5705,7 +6494,7 @@
       "rank": "C",
       "issuer": "Hội Mạo Hiểm",
       "contact": "NPC004",
-      "status": "active",
+      "status": "completed",
       "offered_turn": 133,
       "accepted_turn": 134,
       "location": "L18",
@@ -5723,11 +6512,17 @@
         "xp": 240
       },
       "fee": 0,
-      "paid": false,
+      "paid": true,
       "eligibility": "Trial C access granted T133, formal rank C after first completion",
       "notes": "Tower deep forest, northeast of Larkwood; investigation, not required repair",
-      "turn_in_ready": true,
-      "ready_turn": 144
+      "turn_in_ready": false,
+      "ready_turn": 144,
+      "completed_turn": 158,
+      "reward_receipts": [
+        "MASTERY-T158-001",
+        "LEDGER-T158-001",
+        "XP-T158-001"
+      ]
     },
     {
       "id": "Q018",
@@ -5735,16 +6530,16 @@
       "rank": "C",
       "issuer": "Hội Mạo Hiểm",
       "contact": "NPC004",
-      "status": "available",
+      "status": "active",
       "offered_turn": 133,
-      "accepted_turn": null,
+      "accepted_turn": 163,
       "location": "R02",
       "objectives": [
         {
           "id": "Q018-O1",
           "type": "hunt",
           "target": "Remove fire beast obstructing mining site",
-          "current": 0,
+          "current": 1,
           "target_count": 1
         }
       ],
@@ -5755,10 +6550,49 @@
       "fee": 0,
       "paid": false,
       "eligibility": "Trial C access granted T133, formal rank C after first completion",
-      "notes": "Mine canyon, exact threat stats unknown"
+      "notes": "Mine canyon, exact threat stats unknown",
+      "turn_in_ready": true,
+      "ready_turn": 173
+    },
+    {
+      "id": "Q019",
+      "title": "Hộ tống thương đoàn",
+      "rank": "C",
+      "issuer": "Hội Mạo Hiểm",
+      "contact": "NPC004",
+      "status": "available",
+      "offered_turn": 162,
+      "accepted_turn": null,
+      "location": "RT03",
+      "objectives": [
+        {
+          "id": "Q019-O1",
+          "type": "escort",
+          "target": "Emberhold caravan",
+          "current": 0,
+          "target_count": 1
+        }
+      ],
+      "reward": {
+        "gold": 650,
+        "xp": 350
+      },
+      "paid": false,
+      "fee": 0
     }
   ],
-  "contracts": [],
+  "contracts": [
+    {
+      "id": "CON-TOWER-PC001",
+      "type": "temporary_management",
+      "location": "L18",
+      "holder": "PC001",
+      "granted_turn": 162,
+      "status": "active",
+      "permanent_title": "pending verification",
+      "rights": "Use, storage, repair, defense; no permanent title yet"
+    }
+  ],
   "faction_relations": [
     {
       "faction_id": "F01",
@@ -5817,7 +6651,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 550,
+    "last_processed_minute": 210,
     "active_regions": [
       "R02"
     ],
@@ -6982,6 +7816,206 @@
         "payee": "PC001",
         "amount": 36,
         "balance_after": 564
+      },
+      {
+        "id": "LEDGER-T158-001",
+        "turn": 158,
+        "currency": "Gold",
+        "type": "income",
+        "amount": 350,
+        "payee": "PC001",
+        "reason": "Q017 reward",
+        "balance_after": 914
+      },
+      {
+        "id": "LEDGER-T160-001",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "expense",
+        "amount": 340,
+        "payer": "PC001",
+        "reason": "Purchase Giáp Tay Pháp Ấn",
+        "balance_after": 574
+      },
+      {
+        "id": "LEDGER-T160-002",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "expense",
+        "amount": 230,
+        "payer": "PC001",
+        "reason": "Purchase Giáp Da Thạch Bì",
+        "balance_after": 344
+      },
+      {
+        "id": "LEDGER-T160-003",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "expense",
+        "amount": 195,
+        "payer": "PC001",
+        "reason": "Purchase Áo Choàng Pháp Sư",
+        "balance_after": 149
+      },
+      {
+        "id": "LEDGER-T160-004",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "income",
+        "amount": 100,
+        "payee": "PC001",
+        "reason": "Sale Nhẫn Hộ Pháp",
+        "balance_after": 249
+      },
+      {
+        "id": "LEDGER-T160-005",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "income",
+        "amount": 35,
+        "payee": "PC001",
+        "reason": "Sale Giáp Da Gia Cố",
+        "balance_after": 284
+      },
+      {
+        "id": "LEDGER-T160-006",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "income",
+        "amount": 35,
+        "payee": "PC001",
+        "reason": "Sale Áo Choàng Rune",
+        "balance_after": 319
+      },
+      {
+        "id": "LEDGER-T160-007",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "income",
+        "amount": 88,
+        "payee": "PC001",
+        "reason": "Sale Hợp kim dẫn ma",
+        "balance_after": 407
+      },
+      {
+        "id": "LEDGER-T160-008",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "income",
+        "amount": 140,
+        "payee": "PC001",
+        "reason": "Sale Tinh thể ma lực tinh khiết",
+        "balance_after": 547
+      },
+      {
+        "id": "LEDGER-T160-009",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "income",
+        "amount": 120,
+        "payee": "PC001",
+        "reason": "Sale Tinh thể tích ma",
+        "balance_after": 667
+      },
+      {
+        "id": "LEDGER-T160-010",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "income",
+        "amount": 30,
+        "payee": "PC001",
+        "reason": "Sale Tinh thể ma lực",
+        "balance_after": 697
+      },
+      {
+        "id": "LEDGER-T160-011",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "income",
+        "amount": 30,
+        "payee": "PC001",
+        "reason": "Sale Thỏi sắt",
+        "balance_after": 727
+      },
+      {
+        "id": "LEDGER-T160-012",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "income",
+        "amount": 16,
+        "payee": "PC001",
+        "reason": "Sale Gỗ cứng",
+        "balance_after": 743
+      },
+      {
+        "id": "LEDGER-T160-013",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "income",
+        "amount": 10,
+        "payee": "PC001",
+        "reason": "Sale Cuộn dây đồng",
+        "balance_after": 753
+      },
+      {
+        "id": "LEDGER-T160-014",
+        "turn": 160,
+        "currency": "Gold",
+        "type": "expense",
+        "amount": 20,
+        "payer": "PC001",
+        "reason": "Refundable carriage seat deposit",
+        "balance_after": 733
+      },
+      {
+        "id": "LEDGER-T161-001",
+        "turn": 161,
+        "currency": "Gold",
+        "type": "income",
+        "amount": 20,
+        "payee": "PC001",
+        "reason": "Cancel carriage seat deposit",
+        "balance_after": 753
+      },
+      {
+        "id": "LEDGER-T161-002",
+        "turn": 161,
+        "currency": "Gold",
+        "type": "expense",
+        "amount": 480,
+        "payer": "PC001",
+        "reason": "Own horse280, covered wagon180, harness20",
+        "balance_after": 273
+      },
+      {
+        "id": "LEDGER-T162-001",
+        "turn": 162,
+        "currency": "Gold",
+        "type": "expense",
+        "amount": 126,
+        "payer": "PC001",
+        "reason": "12 rations,12 horse feeds, repair kit, water container",
+        "balance_after": 147
+      },
+      {
+        "id": "LEDGER-T162-002",
+        "turn": 162,
+        "currency": "Gold",
+        "type": "expense",
+        "amount": 30,
+        "payer": "PC001",
+        "reason": "Tower management filing fee",
+        "balance_after": 117
+      },
+      {
+        "id": "LEDGER-T169-001",
+        "turn": 169,
+        "currency": "Gold",
+        "type": "income",
+        "amount": 24,
+        "payee": "PC001",
+        "reason": "LOOT-WOLF-DEN",
+        "balance_after": 141
       }
     ],
     "market_quotes": [
@@ -9699,6 +10733,189 @@
         "retirement_reason": "Redundant role / does not meet agreed elemental design standard"
       },
       "retired_formula_turn": 147
+    },
+    {
+      "id": "PRJ016",
+      "name": "Guardian design deciphered",
+      "status": "completed",
+      "completed_turn": 153,
+      "output_contract": {
+        "rank": "Rare III",
+        "level": 12,
+        "hp": 360,
+        "def": 36,
+        "mr": 18,
+        "move_m": 4,
+        "damage": [
+          30,
+          40
+        ],
+        "range": 2.5,
+        "mana": 40,
+        "minutes": 180,
+        "required_effective_INT": 25,
+        "required_skill": "Khắc Ấn Rune",
+        "materials": {
+          "IT131": 1,
+          "IT107": 1,
+          "IT108": 3,
+          "IT109": 4,
+          "IT112": 2,
+          "IT128": 1,
+          "IT114": 2,
+          "IT132": 1
+        },
+        "condition": "Reuse body and hall array; no off-array travel or auto HP recovery. Verify source on activation."
+      }
+    },
+    {
+      "id": "PRJ017",
+      "name": "Fusion theory first three",
+      "status": "completed",
+      "completed_turn": 154,
+      "output_contract": [
+        [
+          "Sét Lan",
+          "Lôi",
+          "Thủy",
+          18,
+          8,
+          4,
+          "Primary x1.4, one secondary x0.7 within3m connected via water; shared source roll, friendly fire, no stun."
+        ],
+        [
+          "Bùn Lầy",
+          "Thổ",
+          "Thủy",
+          15,
+          8,
+          5,
+          "Radius3m mud on suitable soil,3 rounds, movement -2m inside; no damage."
+        ],
+        [
+          "Màn Sương",
+          "Thủy",
+          "Phong",
+          12,
+          6,
+          4,
+          "Radius3m fog obscures both sides2 rounds, strong wind disperses."
+        ]
+      ]
+    },
+    {
+      "id": "PRJ018",
+      "name": "Fusion theory second three",
+      "status": "completed",
+      "completed_turn": 155,
+      "output_contract": [
+        [
+          "Tường Lửa",
+          "Hỏa",
+          "Phong",
+          18,
+          8,
+          5,
+          "Wall5x1m lasts2 rounds, x0.7 contact once/target/round, friendly fire."
+        ],
+        [
+          "Sét Xuyên",
+          "Lôi",
+          "Phong",
+          16,
+          12,
+          4,
+          "Two collinear targets x1.2 and x0.75; no obstacle penetration or stun."
+        ],
+        [
+          "Phản Lực",
+          "Thủy",
+          "Hỏa",
+          10,
+          6,
+          4,
+          "Move6m up to2m height, consumes move and main, no damage/teleport."
+        ]
+      ]
+    },
+    {
+      "id": "PRJ019",
+      "name": "Sét Lan",
+      "status": "completed",
+      "completed_turn": 156,
+      "output_contract": {
+        "id": "SK024",
+        "name": "Sét Lan",
+        "rank": "Rare I",
+        "mastery": 0,
+        "threshold": 90,
+        "action": "main",
+        "mana": 18,
+        "sta": 0,
+        "cd": 4,
+        "ready_at_elapsed_seconds": 709800,
+        "learned_turn": 156,
+        "branch_id": "BR-LOI-03",
+        "tree_school": "Lôi",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-LOI-03",
+        "elements": [
+          "Lôi",
+          "Thủy"
+        ],
+        "primary_element": "Lôi",
+        "range_base_m": 8,
+        "staff_range_bonus": false,
+        "damage_type": "magic",
+        "damage_multiplier": 1.4,
+        "secondary_damage_multiplier": 0.7,
+        "secondary_range_m": 3,
+        "target": "single_with_conditional_secondary",
+        "friendly_fire": true,
+        "contract": "Primary x1.4, one secondary x0.7 within3m connected via water; shared source roll, friendly fire, no stun.",
+        "learning_method": "verified_original_research",
+        "formula_id": "FORM026"
+      }
+    },
+    {
+      "id": "PRJ020",
+      "name": "Khắc Ấn Rune",
+      "status": "completed",
+      "completed_turn": 157,
+      "output_contract": {
+        "id": "SK025",
+        "name": "Khắc Ấn Rune",
+        "rank": "Common I",
+        "mastery": 5,
+        "threshold": 50,
+        "action": "craft",
+        "mana": 0,
+        "sta": 0,
+        "cd": 0,
+        "ready_at_elapsed_seconds": 715200,
+        "learned_turn": 157,
+        "branch_id": "BR-CRAFT-01",
+        "tree_school": "Chế tác",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-CRAFT-01",
+        "contract": "Basic rune engraving/repair and assembly from understood plans; actual recipe, time, MP/materials required. No free upgrades."
+      }
+    },
+    {
+      "id": "PRJ021",
+      "name": "Liệt Hỏa Cầu mentor promotion",
+      "status": "completed",
+      "completed_turn": 180,
+      "output_contract": {
+        "source": "IT116 and Hỏa Linh",
+        "mastery_spent": 50,
+        "exercises": 8,
+        "mana": 96,
+        "minutes": 120,
+        "skill_id": "SK026"
+      }
     }
   ],
   "receipts": {
@@ -9861,6 +11078,46 @@
         "actor": "PC001",
         "source_entity": "CRE010",
         "amount": 160,
+        "verified": true
+      },
+      {
+        "id": "XP-T158-001",
+        "turn": 158,
+        "actor": "PC001",
+        "amount": 240,
+        "source_entity": "Q017",
+        "verified": true
+      },
+      {
+        "id": "XP-T164-001",
+        "turn": 164,
+        "actor": "PC001",
+        "amount": 100,
+        "source_entity": "CRE011",
+        "verified": true
+      },
+      {
+        "id": "XP-T166-001",
+        "turn": 166,
+        "actor": "PC001",
+        "amount": 100,
+        "source_entity": "CRE012",
+        "verified": true
+      },
+      {
+        "id": "XP-T167-001",
+        "turn": 167,
+        "actor": "PC001",
+        "amount": 220,
+        "source_entity": "CRE013",
+        "verified": true
+      },
+      {
+        "id": "XP-T173-001",
+        "turn": 173,
+        "actor": "PC001",
+        "amount": 250,
+        "source_entity": "CRE014",
         "verified": true
       }
     ],
@@ -10568,6 +11825,172 @@
           }
         ],
         "gold": 36,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T152-001",
+        "turn": 152,
+        "actor": "PC001",
+        "source_id": "LOOT-TOWER-AUX",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT128",
+            "qty": 2
+          },
+          {
+            "item_id": "IT109",
+            "qty": 2
+          },
+          {
+            "item_id": "IT134",
+            "qty": 2
+          },
+          {
+            "item_id": "IT135",
+            "qty": 1
+          },
+          {
+            "item_id": "IT136",
+            "qty": 1
+          }
+        ],
+        "gold": 0,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T168-001",
+        "turn": 168,
+        "actor": "PC001",
+        "source_id": "LOOT-WOLF-PACK",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT144",
+            "qty": 1
+          },
+          {
+            "item_id": "IT145",
+            "qty": 1
+          },
+          {
+            "item_id": "IT146",
+            "qty": 2
+          },
+          {
+            "item_id": "IT147",
+            "qty": 2
+          },
+          {
+            "item_id": "IT148",
+            "qty": 2
+          },
+          {
+            "item_id": "IT149",
+            "qty": 4
+          },
+          {
+            "item_id": "IT150",
+            "qty": 6
+          },
+          {
+            "item_id": "IT151",
+            "qty": 6
+          }
+        ],
+        "gold": 0,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T169-001",
+        "turn": 169,
+        "actor": "PC001",
+        "source_id": "LOOT-WOLF-DEN",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT008",
+            "qty": 2
+          },
+          {
+            "item_id": "IT152",
+            "qty": 1
+          },
+          {
+            "item_id": "IT153",
+            "qty": 1
+          }
+        ],
+        "gold": 24,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T169-002",
+        "turn": 169,
+        "actor": "PC001",
+        "source_id": "LOOT-LIGHTNING-VEIN",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT154",
+            "qty": 5
+          }
+        ],
+        "gold": 0,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T174-001",
+        "turn": 174,
+        "actor": "PC001",
+        "source_id": "LOOT-CRE014",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT155",
+            "qty": 1
+          },
+          {
+            "item_id": "IT156",
+            "qty": 12
+          },
+          {
+            "item_id": "IT157",
+            "qty": 1
+          },
+          {
+            "item_id": "IT158",
+            "qty": 1
+          },
+          {
+            "item_id": "IT159",
+            "qty": 4
+          },
+          {
+            "item_id": "IT160",
+            "qty": 4
+          },
+          {
+            "item_id": "IT161",
+            "qty": 6
+          }
+        ],
+        "gold": 0,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T175-001",
+        "turn": 175,
+        "actor": "PC001",
+        "source_id": "LOOT-FIRE-VEIN",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT162",
+            "qty": 6
+          }
+        ],
+        "gold": 0,
         "verified": true
       }
     ],
@@ -11297,6 +12720,69 @@
         "item_ids": [
           "IT102"
         ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T160-001",
+        "turn": 160,
+        "actor": "PC001",
+        "amount": 340,
+        "payer": "PC001",
+        "purpose": "Purchase Giáp Tay Pháp Ấn",
+        "verified": true
+      },
+      {
+        "id": "PAY-T160-002",
+        "turn": 160,
+        "actor": "PC001",
+        "amount": 230,
+        "payer": "PC001",
+        "purpose": "Purchase Giáp Da Thạch Bì",
+        "verified": true
+      },
+      {
+        "id": "PAY-T160-003",
+        "turn": 160,
+        "actor": "PC001",
+        "amount": 195,
+        "payer": "PC001",
+        "purpose": "Purchase Áo Choàng Pháp Sư",
+        "verified": true
+      },
+      {
+        "id": "PAY-T160-004",
+        "turn": 160,
+        "actor": "PC001",
+        "amount": 20,
+        "payer": "PC001",
+        "purpose": "Refundable carriage seat deposit",
+        "verified": true
+      },
+      {
+        "id": "PAY-T161-001",
+        "turn": 161,
+        "actor": "PC001",
+        "amount": 480,
+        "payer": "PC001",
+        "purpose": "Own horse280, covered wagon180, harness20",
+        "verified": true
+      },
+      {
+        "id": "PAY-T162-001",
+        "turn": 162,
+        "actor": "PC001",
+        "amount": 126,
+        "payer": "PC001",
+        "purpose": "12 rations,12 horse feeds, repair kit, water container",
+        "verified": true
+      },
+      {
+        "id": "PAY-T162-002",
+        "turn": 162,
+        "actor": "PC001",
+        "amount": 30,
+        "payer": "PC001",
+        "purpose": "Tower management filing fee",
         "verified": true
       }
     ],
@@ -12738,6 +14224,316 @@
           }
         ],
         "verified": true
+      },
+      {
+        "id": "TRANSFER-T152-001",
+        "turn": 152,
+        "actor": "PC001",
+        "source": "LOOT-TOWER-AUX",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT128",
+            "qty": 2
+          },
+          {
+            "item_id": "IT109",
+            "qty": 2
+          },
+          {
+            "item_id": "IT134",
+            "qty": 2
+          },
+          {
+            "item_id": "IT135",
+            "qty": 1
+          },
+          {
+            "item_id": "IT136",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T160-001",
+        "turn": 160,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "Larkwood merchants",
+        "items": [
+          {
+            "item_id": "IT122",
+            "qty": 1
+          }
+        ],
+        "sale": true,
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T160-002",
+        "turn": 160,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "Larkwood merchants",
+        "items": [
+          {
+            "item_id": "IT037",
+            "qty": 1
+          }
+        ],
+        "sale": true,
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T160-003",
+        "turn": 160,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "Larkwood merchants",
+        "items": [
+          {
+            "item_id": "IT038",
+            "qty": 1
+          }
+        ],
+        "sale": true,
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T160-004",
+        "turn": 160,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "Larkwood merchants",
+        "items": [
+          {
+            "item_id": "IT109",
+            "qty": 4
+          }
+        ],
+        "sale": true,
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T160-005",
+        "turn": 160,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "Larkwood merchants",
+        "items": [
+          {
+            "item_id": "IT112",
+            "qty": 4
+          }
+        ],
+        "sale": true,
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T160-006",
+        "turn": 160,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "Larkwood merchants",
+        "items": [
+          {
+            "item_id": "IT128",
+            "qty": 4
+          }
+        ],
+        "sale": true,
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T160-007",
+        "turn": 160,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "Larkwood merchants",
+        "items": [
+          {
+            "item_id": "IT104",
+            "qty": 2
+          }
+        ],
+        "sale": true,
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T160-008",
+        "turn": 160,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "Larkwood merchants",
+        "items": [
+          {
+            "item_id": "IT124",
+            "qty": 6
+          }
+        ],
+        "sale": true,
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T160-009",
+        "turn": 160,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "Larkwood merchants",
+        "items": [
+          {
+            "item_id": "IT125",
+            "qty": 8
+          }
+        ],
+        "sale": true,
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T160-010",
+        "turn": 160,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "Larkwood merchants",
+        "items": [
+          {
+            "item_id": "IT127",
+            "qty": 2
+          }
+        ],
+        "sale": true,
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T168-001",
+        "turn": 168,
+        "actor": "PC001",
+        "source": "LOOT-WOLF-PACK",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT144",
+            "qty": 1
+          },
+          {
+            "item_id": "IT145",
+            "qty": 1
+          },
+          {
+            "item_id": "IT146",
+            "qty": 2
+          },
+          {
+            "item_id": "IT147",
+            "qty": 2
+          },
+          {
+            "item_id": "IT148",
+            "qty": 2
+          },
+          {
+            "item_id": "IT149",
+            "qty": 4
+          },
+          {
+            "item_id": "IT150",
+            "qty": 6
+          },
+          {
+            "item_id": "IT151",
+            "qty": 6
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T169-001",
+        "turn": 169,
+        "actor": "PC001",
+        "source": "LOOT-WOLF-DEN",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT008",
+            "qty": 2
+          },
+          {
+            "item_id": "IT152",
+            "qty": 1
+          },
+          {
+            "item_id": "IT153",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T169-002",
+        "turn": 169,
+        "actor": "PC001",
+        "source": "LOOT-LIGHTNING-VEIN",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT154",
+            "qty": 5
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T174-001",
+        "turn": 174,
+        "actor": "PC001",
+        "source": "LOOT-CRE014",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT155",
+            "qty": 1
+          },
+          {
+            "item_id": "IT156",
+            "qty": 12
+          },
+          {
+            "item_id": "IT157",
+            "qty": 1
+          },
+          {
+            "item_id": "IT158",
+            "qty": 1
+          },
+          {
+            "item_id": "IT159",
+            "qty": 4
+          },
+          {
+            "item_id": "IT160",
+            "qty": 4
+          },
+          {
+            "item_id": "IT161",
+            "qty": 6
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T175-001",
+        "turn": 175,
+        "actor": "PC001",
+        "source": "LOOT-FIRE-VEIN",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT162",
+            "qty": 6
+          }
+        ],
+        "verified": true
       }
     ],
     "skill_mastery": [
@@ -13186,20 +14982,240 @@
         "reason": "Distinct successful sustained ambient mana absorption at stable tower",
         "mastery_after": 5,
         "verified": true
+      },
+      {
+        "id": "MASTERY-T158-001",
+        "turn": 158,
+        "actor": "PC001",
+        "skill_id": "SK019",
+        "branch_id": "BR-SUP-06",
+        "delta": 5,
+        "mastery_after": 10,
+        "reason": "Distinct absorption at restored tower before departure",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T164-001",
+        "turn": 164,
+        "actor": "PC001",
+        "skill_id": "SK018",
+        "branch_id": "BR-PHO-01",
+        "delta": 5,
+        "mastery_after": 10,
+        "reason": "Distinct meaningful application",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T165-001",
+        "turn": 165,
+        "actor": "PC001",
+        "skill_id": "SK016",
+        "branch_id": "BR-LOI-01",
+        "delta": 5,
+        "mastery_after": 15,
+        "reason": "Distinct meaningful application",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T166-001",
+        "turn": 166,
+        "actor": "PC001",
+        "skill_id": "SK015",
+        "branch_id": "BR-HOA-01",
+        "delta": 5,
+        "mastery_after": 10,
+        "reason": "Distinct meaningful application",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T166-002",
+        "turn": 166,
+        "actor": "PC001",
+        "skill_id": "SK017",
+        "branch_id": "BR-PAS-01",
+        "delta": 5,
+        "mastery_after": 5,
+        "reason": "First successful resonance echo",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T170-001",
+        "turn": 170,
+        "actor": "PC001",
+        "skill_id": "SK007",
+        "branch_id": "BR-SUP-01",
+        "delta": 5,
+        "mastery_after": 10,
+        "reason": "Distinct meaningful application",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T171-001",
+        "turn": 171,
+        "actor": "PC001",
+        "skill_id": "SK006",
+        "branch_id": "BR-BAN-01",
+        "delta": 5,
+        "mastery_after": 35,
+        "reason": "Distinct meaningful application",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T172-001",
+        "turn": 172,
+        "actor": "PC001",
+        "skill_id": "SK018",
+        "branch_id": "BR-PHO-01",
+        "delta": 5,
+        "mastery_after": 15,
+        "reason": "Distinct meaningful application",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T173-001",
+        "turn": 173,
+        "actor": "PC001",
+        "skill_id": "SK016",
+        "branch_id": "BR-LOI-01",
+        "delta": 5,
+        "mastery_after": 20,
+        "reason": "Distinct meaningful application",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T175-001",
+        "turn": 175,
+        "actor": "PC001",
+        "skill_id": "SK003",
+        "branch_id": "BR-SUP-02",
+        "delta": 5,
+        "mastery_after": 50,
+        "reason": "Distinct meaningful application",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T179-001",
+        "turn": 179,
+        "actor": "PC001",
+        "skill_id": "SK025",
+        "branch_id": "BR-CRAFT-01",
+        "delta": 5,
+        "mastery_after": 5,
+        "reason": "Repair two broken fire altar conduits",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T180-001",
+        "turn": 180,
+        "actor": "PC001",
+        "skill_id": "SK019",
+        "branch_id": "BR-SUP-06",
+        "delta": 5,
+        "mastery_after": 15,
+        "reason": "Distinct successful absorption at Hỏa Linh chamber",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T180-002",
+        "turn": 180,
+        "actor": "PC001",
+        "skill_id": "SK015",
+        "branch_id": "BR-HOA-01",
+        "delta": 5,
+        "mastery_after": 15,
+        "reason": "Distinct mentor exercise 1",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T180-003",
+        "turn": 180,
+        "actor": "PC001",
+        "skill_id": "SK015",
+        "branch_id": "BR-HOA-01",
+        "delta": 5,
+        "mastery_after": 20,
+        "reason": "Distinct mentor exercise 2",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T180-004",
+        "turn": 180,
+        "actor": "PC001",
+        "skill_id": "SK015",
+        "branch_id": "BR-HOA-01",
+        "delta": 5,
+        "mastery_after": 25,
+        "reason": "Distinct mentor exercise 3",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T180-005",
+        "turn": 180,
+        "actor": "PC001",
+        "skill_id": "SK015",
+        "branch_id": "BR-HOA-01",
+        "delta": 5,
+        "mastery_after": 30,
+        "reason": "Distinct mentor exercise 4",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T180-006",
+        "turn": 180,
+        "actor": "PC001",
+        "skill_id": "SK015",
+        "branch_id": "BR-HOA-01",
+        "delta": 5,
+        "mastery_after": 35,
+        "reason": "Distinct mentor exercise 5",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T180-007",
+        "turn": 180,
+        "actor": "PC001",
+        "skill_id": "SK015",
+        "branch_id": "BR-HOA-01",
+        "delta": 5,
+        "mastery_after": 40,
+        "reason": "Distinct mentor exercise 6",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T180-008",
+        "turn": 180,
+        "actor": "PC001",
+        "skill_id": "SK015",
+        "branch_id": "BR-HOA-01",
+        "delta": 5,
+        "mastery_after": 45,
+        "reason": "Distinct mentor exercise 7",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T180-009",
+        "turn": 180,
+        "actor": "PC001",
+        "skill_id": "SK015",
+        "branch_id": "BR-HOA-01",
+        "delta": 5,
+        "mastery_after": 50,
+        "reason": "Distinct mentor exercise 8",
+        "verified": true
       }
     ]
   },
   "rng": {
     "algorithm": "xorshift32",
-    "seed": 2558134405,
-    "draw_index": 73
+    "seed": 2462266843,
+    "draw_index": 83
   },
   "journal": {
-    "last_event_id": "ASTER-T150",
-    "last_durable_turn": 150,
+    "last_event_id": "ASTER-T180",
+    "last_durable_turn": 180,
     "checkpoint_interval": 30,
-    "last_archived_turn": 150,
-    "next_periodic_checkpoint": 180,
+    "last_archived_turn": 180,
+    "next_periodic_checkpoint": 210,
     "turn_semantics_version": 6
   },
   "pending_questions": [],
@@ -13407,7 +15423,7 @@
           "optimized": false,
           "branch_id": "BR-HOA-01",
           "lineage_version": 1,
-          "lineage_status": "current",
+          "lineage_status": "archived",
           "tree_school": "Hỏa",
           "elements": [
             "Hỏa"
@@ -13553,6 +15569,31 @@
           "retired_turn": 147,
           "tree_school": "Ma lực thuần",
           "elements": []
+        },
+        {
+          "id": "FORM026",
+          "name": "Sét Lan",
+          "source_skill_id": "SK024",
+          "status": "understood",
+          "learned_turn": 156,
+          "accessible_from_turn": 156,
+          "branch_id": "BR-LOI-03",
+          "lineage_version": 1,
+          "lineage_status": "current",
+          "optimized": false
+        },
+        {
+          "id": "FORM024",
+          "name": "Liệt Hỏa Cầu",
+          "source_skill_id": "SK026",
+          "status": "understood",
+          "learned_turn": 180,
+          "accessible_from_turn": 180,
+          "branch_id": "BR-HOA-01",
+          "lineage_version": 2,
+          "lineage_status": "current",
+          "optimized": false,
+          "research_basis": "IT116 + Hỏa Linh mentorship"
         }
       ],
       "active_optimization": "FORM010",
@@ -13617,6 +15658,30 @@
         },
         {
           "id": "PRJ015",
+          "status": "completed"
+        },
+        {
+          "id": "PRJ016",
+          "status": "completed"
+        },
+        {
+          "id": "PRJ017",
+          "status": "completed"
+        },
+        {
+          "id": "PRJ018",
+          "status": "completed"
+        },
+        {
+          "id": "PRJ019",
+          "status": "completed"
+        },
+        {
+          "id": "PRJ020",
+          "status": "completed"
+        },
+        {
+          "id": "PRJ021",
           "status": "completed"
         }
       ],

@@ -1,0 +1,1207 @@
+{
+  "world_id": "asterra",
+  "events": [
+    {
+      "id": "ASTER-T151",
+      "turn": 151,
+      "action": "Inspect auxiliary room then reservoir",
+      "elapsed_minutes": 25,
+      "elapsed_seconds": 1500,
+      "changes": [
+        "Day9 09:35; three operating devices; two neutral Slimes. No costs."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Inspect auxiliary room then reservoir"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T151-S01",
+          "elapsed_seconds": 1500,
+          "action": "Inspect auxiliary room then reservoir",
+          "changes": [
+            "Day9 09:35; three operating devices; two neutral Slimes. No costs."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T152",
+      "turn": 152,
+      "action": "Loot auxiliary, analyze buffer and two Slimes, renew light",
+      "elapsed_minutes": 35,
+      "elapsed_seconds": 2100,
+      "changes": [
+        "Buffer Rare III fixed 120/150MP, pump backup no direct PC transfer; ordinary Slime and mana-absorbing Slime neutral, not tamed. MP202."
+      ],
+      "receipts": [
+        "LOOT-T152-001",
+        "TRANSFER-T152-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Loot auxiliary, analyze buffer and two Slimes, renew light"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T152-S01",
+          "elapsed_seconds": 2100,
+          "action": "Loot auxiliary, analyze buffer and two Slimes, renew light",
+          "changes": [
+            "Buffer Rare III fixed 120/150MP, pump backup no direct PC transfer; ordinary Slime and mana-absorbing Slime neutral, not tamed. MP202."
+          ],
+          "receipt_ids": [
+            "LOOT-T152-001",
+            "TRANSFER-T152-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T153",
+      "turn": 153,
+      "action": "Return to floor2 and decipher guardian design",
+      "elapsed_minutes": 60,
+      "elapsed_seconds": 3600,
+      "changes": [
+        "Recipe established; no construction/material consumption; MP197."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Return to floor2 and decipher guardian design"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T153-S01",
+          "elapsed_seconds": 3600,
+          "action": "Return to floor2 and decipher guardian design",
+          "changes": [
+            "Recipe established; no construction/material consumption; MP197."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T154",
+      "turn": 154,
+      "action": "Study fusion theory",
+      "elapsed_minutes": 60,
+      "elapsed_seconds": 3600,
+      "changes": [
+        "Three theoretical candidates, each creation90min20MP; MP192."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Study fusion theory"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T154-S01",
+          "elapsed_seconds": 3600,
+          "action": "Study fusion theory",
+          "changes": [
+            "Three theoretical candidates, each creation90min20MP; MP192."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T155",
+      "turn": 155,
+      "action": "Study further fusion candidates, rename for clarity",
+      "elapsed_minutes": 60,
+      "elapsed_seconds": 3600,
+      "changes": [
+        "Six total proposals, no new skill; MP187."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Study further fusion candidates, rename for clarity"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T155-S01",
+          "elapsed_seconds": 3600,
+          "action": "Study further fusion candidates, rename for clarity",
+          "changes": [
+            "Six total proposals, no new skill; MP187."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T156",
+      "turn": 156,
+      "action": "Create and learn Sét Lan",
+      "elapsed_minutes": 90,
+      "elapsed_seconds": 5400,
+      "changes": [
+        "MP167; no component consumption."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Create and learn Sét Lan"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T156-S01",
+          "elapsed_seconds": 5400,
+          "action": "Create and learn Sét Lan",
+          "changes": [
+            "MP167; no component consumption."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T157",
+      "turn": 157,
+      "action": "Learn basic Rune engraving from IT120",
+      "elapsed_minutes": 90,
+      "elapsed_seconds": 5400,
+      "changes": [
+        "MP152, no consumed materials; guardian recipe now eligible."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Learn basic Rune engraving from IT120"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T157-S01",
+          "elapsed_seconds": 5400,
+          "action": "Learn basic Rune engraving from IT120",
+          "changes": [
+            "MP152, no consumed materials; guardian recipe now eligible."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T158",
+      "turn": 158,
+      "action": "Absorb150min, collect rope, travel150min, report Q017",
+      "elapsed_minutes": 325,
+      "elapsed_seconds": 19500,
+      "changes": [
+        "Gold914; Lv6 EXP50/475; HP235/245 MP225/230 STA135/140; no remaining discovered loose loot. Tower ownership pending."
+      ],
+      "receipts": [
+        "MASTERY-T158-001",
+        "LEDGER-T158-001",
+        "XP-T158-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Absorb150min, collect rope, travel150min, report Q017"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T158-S01",
+          "elapsed_seconds": 19500,
+          "action": "Absorb150min, collect rope, travel150min, report Q017",
+          "changes": [
+            "Gold914; Lv6 EXP50/475; HP235/245 MP225/230 STA135/140; no remaining discovered loose loot. Tower ownership pending."
+          ],
+          "receipt_ids": [
+            "MASTERY-T158-001",
+            "LEDGER-T158-001",
+            "XP-T158-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T159",
+      "turn": 159,
+      "action": "Allocate5 INT, inspect equipment shop",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "Base INT25 effective35 MP255, accuracy+6; quotes first four new items340/245/310/210, existing stock available."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Allocate5 INT, inspect equipment shop"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T159-S01",
+          "elapsed_seconds": 900,
+          "action": "Allocate5 INT, inspect equipment shop",
+          "changes": [
+            "Base INT25 effective35 MP255, accuracy+6; quotes first four new items340/245/310/210, existing stock available."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T160",
+      "turn": 160,
+      "action": "Purchase/equip three items, liquidate listed surplus, deposit carriage",
+      "elapsed_minutes": 35,
+      "elapsed_seconds": 2100,
+      "changes": [
+        "Gold733. Retain guardian recipe materials, books and tools. HP235/295 MP225/265."
+      ],
+      "receipts": [
+        "LEDGER-T160-001",
+        "PAY-T160-001",
+        "LEDGER-T160-002",
+        "PAY-T160-002",
+        "LEDGER-T160-003",
+        "PAY-T160-003",
+        "TRANSFER-T160-001",
+        "LEDGER-T160-004",
+        "TRANSFER-T160-002",
+        "LEDGER-T160-005",
+        "TRANSFER-T160-003",
+        "LEDGER-T160-006",
+        "TRANSFER-T160-004",
+        "LEDGER-T160-007",
+        "TRANSFER-T160-005",
+        "LEDGER-T160-008",
+        "TRANSFER-T160-006",
+        "LEDGER-T160-009",
+        "TRANSFER-T160-007",
+        "LEDGER-T160-010",
+        "TRANSFER-T160-008",
+        "LEDGER-T160-011",
+        "TRANSFER-T160-009",
+        "LEDGER-T160-012",
+        "TRANSFER-T160-010",
+        "LEDGER-T160-013",
+        "LEDGER-T160-014",
+        "PAY-T160-004"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Purchase/equip three items, liquidate listed surplus, deposit carriage"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T160-S01",
+          "elapsed_seconds": 2100,
+          "action": "Purchase/equip three items, liquidate listed surplus, deposit carriage",
+          "changes": [
+            "Gold733. Retain guardian recipe materials, books and tools. HP235/295 MP225/265."
+          ],
+          "receipt_ids": [
+            "LEDGER-T160-001",
+            "PAY-T160-001",
+            "LEDGER-T160-002",
+            "PAY-T160-002",
+            "LEDGER-T160-003",
+            "PAY-T160-003",
+            "TRANSFER-T160-001",
+            "LEDGER-T160-004",
+            "TRANSFER-T160-002",
+            "LEDGER-T160-005",
+            "TRANSFER-T160-003",
+            "LEDGER-T160-006",
+            "TRANSFER-T160-004",
+            "LEDGER-T160-007",
+            "TRANSFER-T160-005",
+            "LEDGER-T160-008",
+            "TRANSFER-T160-006",
+            "LEDGER-T160-009",
+            "TRANSFER-T160-007",
+            "LEDGER-T160-010",
+            "TRANSFER-T160-008",
+            "LEDGER-T160-011",
+            "TRANSFER-T160-009",
+            "LEDGER-T160-012",
+            "TRANSFER-T160-010",
+            "LEDGER-T160-013",
+            "LEDGER-T160-014",
+            "PAY-T160-004"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T161",
+      "turn": 161,
+      "action": "Refund seat and buy own wagon",
+      "elapsed_minutes": 20,
+      "elapsed_seconds": 1200,
+      "changes": [
+        "Gold273; wagon and horse owned, no hired driver."
+      ],
+      "receipts": [
+        "LEDGER-T161-001",
+        "LEDGER-T161-002",
+        "PAY-T161-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Refund seat and buy own wagon"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T161-S01",
+          "elapsed_seconds": 1200,
+          "action": "Refund seat and buy own wagon",
+          "changes": [
+            "Gold273; wagon and horse owned, no hired driver."
+          ],
+          "receipt_ids": [
+            "LEDGER-T161-001",
+            "LEDGER-T161-002",
+            "PAY-T161-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T162",
+      "turn": 162,
+      "action": "Rest overnight, provision wagon, register tower, view quests",
+      "elapsed_minutes": 565,
+      "elapsed_seconds": 33900,
+      "changes": [
+        "Gold117; ration12, feed11, HP294/295 MP265 STA140. Temporary tower management granted."
+      ],
+      "receipts": [
+        "LEDGER-T162-001",
+        "PAY-T162-001",
+        "LEDGER-T162-002",
+        "PAY-T162-002"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Rest overnight, provision wagon, register tower, view quests"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T162-S01",
+          "elapsed_seconds": 33900,
+          "action": "Rest overnight, provision wagon, register tower, view quests",
+          "changes": [
+            "Gold117; ration12, feed11, HP294/295 MP265 STA140. Temporary tower management granted."
+          ],
+          "receipt_ids": [
+            "LEDGER-T162-001",
+            "PAY-T162-001",
+            "LEDGER-T162-002",
+            "PAY-T162-002"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T163",
+      "turn": 163,
+      "action": "Accept Q016 Q018, drive8km and scout wolves",
+      "elapsed_minutes": 135,
+      "elapsed_seconds": 8100,
+      "changes": [
+        "Wagon parked100m away; initial gaps20m ordinary and25m alpha."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Accept Q016 Q018, drive8km and scout wolves"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T163-S01",
+          "elapsed_seconds": 8100,
+          "action": "Accept Q016 Q018, drive8km and scout wolves",
+          "changes": [
+            "Wagon parked100m away; initial gaps20m ordinary and25m alpha."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T164",
+      "turn": 164,
+      "action": "Advance6m, Phong Trảm nearest wolf",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "210 damage actual180; XP100; MP256; remaining gaps7m/11m; resonance Phong."
+      ],
+      "receipts": [
+        "MASTERY-T164-001",
+        "XP-T164-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 74,
+          "seed_before": 2558134405,
+          "raw": 4096934448,
+          "seed_after": 4096934448,
+          "sides": 9,
+          "result": 7,
+          "purpose": "Phong Trảm vs CRE011"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Advance6m, Phong Trảm nearest wolf"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T164-S01",
+          "elapsed_seconds": 6,
+          "action": "Advance6m, Phong Trảm nearest wolf",
+          "changes": [
+            "210 damage actual180; XP100; MP256; remaining gaps7m/11m; resonance Phong."
+          ],
+          "receipt_ids": [
+            "MASTERY-T164-001",
+            "XP-T164-001"
+          ],
+          "rng_draw_indices": [
+            74
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T165",
+      "turn": 165,
+      "action": "Lôi Kích alpha, enemy counterattack",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "106 damage after Lôi resistance50%, alpha314, HP257, MP244; resonance Phong/Lôi."
+      ],
+      "receipts": [
+        "MASTERY-T165-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 75,
+          "seed_before": 4096934448,
+          "raw": 855088458,
+          "seed_after": 855088458,
+          "sides": 9,
+          "result": 7,
+          "purpose": "Lôi Kích alpha"
+        },
+        {
+          "draw_index": 76,
+          "seed_before": 855088458,
+          "raw": 3934847301,
+          "seed_after": 3934847301,
+          "sides": 11,
+          "result": 1,
+          "purpose": "Wolf bite"
+        },
+        {
+          "draw_index": 77,
+          "seed_before": 3934847301,
+          "raw": 2660845237,
+          "seed_after": 2660845237,
+          "sides": 13,
+          "result": 12,
+          "purpose": "Alpha discharge"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Lôi Kích alpha, enemy counterattack"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T165-S01",
+          "elapsed_seconds": 6,
+          "action": "Lôi Kích alpha, enemy counterattack",
+          "changes": [
+            "106 damage after Lôi resistance50%, alpha314, HP257, MP244; resonance Phong/Lôi."
+          ],
+          "receipt_ids": [
+            "MASTERY-T165-001"
+          ],
+          "rng_draw_indices": [
+            75,
+            76,
+            77
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T166",
+      "turn": 166,
+      "action": "Retreat6m Hỏa Cầu both, Thủy echo",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "183 ordinary kill,176 alpha+80 echo; HP240 MP232 EXP250, alpha58 gap1m."
+      ],
+      "receipts": [
+        "MASTERY-T166-001",
+        "XP-T166-001",
+        "MASTERY-T166-002"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 78,
+          "seed_before": 2660845237,
+          "raw": 2142769106,
+          "seed_after": 2142769106,
+          "sides": 9,
+          "result": 3,
+          "purpose": "Hỏa Cầu shared"
+        },
+        {
+          "draw_index": 79,
+          "seed_before": 2142769106,
+          "raw": 3054268051,
+          "seed_after": 3054268051,
+          "sides": 13,
+          "result": 4,
+          "purpose": "Alpha bite"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Retreat6m Hỏa Cầu both, Thủy echo"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T166-S01",
+          "elapsed_seconds": 6,
+          "action": "Retreat6m Hỏa Cầu both, Thủy echo",
+          "changes": [
+            "183 ordinary kill,176 alpha+80 echo; HP240 MP232 EXP250, alpha58 gap1m."
+          ],
+          "receipt_ids": [
+            "MASTERY-T166-001",
+            "XP-T166-001",
+            "MASTERY-T166-002"
+          ],
+          "rng_draw_indices": [
+            78,
+            79
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T167",
+      "turn": 167,
+      "action": "Retreat6m Phong Trảm finish alpha",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "184 damage actual58, EXP470/475, MP223; no repeat mastery."
+      ],
+      "receipts": [
+        "XP-T167-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 80,
+          "seed_before": 3054268051,
+          "raw": 1075608828,
+          "seed_after": 1075608828,
+          "sides": 9,
+          "result": 1,
+          "purpose": "Phong Trảm alpha"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Retreat6m Phong Trảm finish alpha"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T167-S01",
+          "elapsed_seconds": 6,
+          "action": "Retreat6m Phong Trảm finish alpha",
+          "changes": [
+            "184 damage actual58, EXP470/475, MP223; no repeat mastery."
+          ],
+          "receipt_ids": [
+            "XP-T167-001"
+          ],
+          "rng_draw_indices": [
+            80
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T168",
+      "turn": 168,
+      "action": "Salvage three wolves, load38kg and locate den",
+      "elapsed_minutes": 64.6,
+      "elapsed_seconds": 3876,
+      "changes": [
+        "No new combat; clock rounded to11:30 after24s combat."
+      ],
+      "receipts": [
+        "LOOT-T168-001",
+        "TRANSFER-T168-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Salvage three wolves, load38kg and locate den"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T168-S01",
+          "elapsed_seconds": 3876,
+          "action": "Salvage three wolves, load38kg and locate den",
+          "changes": [
+            "No new combat; clock rounded to11:30 after24s combat."
+          ],
+          "receipt_ids": [
+            "LOOT-T168-001",
+            "TRANSFER-T168-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T169",
+      "turn": 169,
+      "action": "Loot pouch, analyze and mine lightning vein",
+      "elapsed_minutes": 45,
+      "elapsed_seconds": 2700,
+      "changes": [
+        "Gold141 MP218 STA130, cargo loot41kg. Vein exhausted."
+      ],
+      "receipts": [
+        "LOOT-T169-001",
+        "TRANSFER-T169-001",
+        "LEDGER-T169-001",
+        "LOOT-T169-002",
+        "TRANSFER-T169-002"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Loot pouch, analyze and mine lightning vein"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T169-S01",
+          "elapsed_seconds": 2700,
+          "action": "Loot pouch, analyze and mine lightning vein",
+          "changes": [
+            "Gold141 MP218 STA130, cargo loot41kg. Vein exhausted."
+          ],
+          "receipt_ids": [
+            "LOOT-T169-001",
+            "TRANSFER-T169-001",
+            "LEDGER-T169-001",
+            "LOOT-T169-002",
+            "TRANSFER-T169-002"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T170",
+      "turn": 170,
+      "action": "Heal, analyze alpha core and crystals, travel to Fire Lizard",
+      "elapsed_minutes": 210,
+      "elapsed_seconds": 12600,
+      "changes": [
+        "MP191 HP295, 25m initial gap; research supports future Thiên Lôi but no prerequisite bypass."
+      ],
+      "receipts": [
+        "MASTERY-T170-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Heal, analyze alpha core and crystals, travel to Fire Lizard"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T170-S01",
+          "elapsed_seconds": 12600,
+          "action": "Heal, analyze alpha core and crystals, travel to Fire Lizard",
+          "changes": [
+            "MP191 HP295, 25m initial gap; research supports future Thiên Lôi but no prerequisite bypass."
+          ],
+          "receipt_ids": [
+            "MASTERY-T170-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T171",
+      "turn": 171,
+      "action": "Advance6m Băng Tiễn",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "187 damage, slow -3m2 rounds, gap16m, MP183."
+      ],
+      "receipts": [
+        "MASTERY-T171-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 81,
+          "seed_before": 1075608828,
+          "raw": 1072757917,
+          "seed_after": 1072757917,
+          "sides": 9,
+          "result": 2,
+          "purpose": "Băng Tiễn vs Hỏa Tích"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Advance6m Băng Tiễn"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T171-S01",
+          "elapsed_seconds": 6,
+          "action": "Advance6m Băng Tiễn",
+          "changes": [
+            "187 damage, slow -3m2 rounds, gap16m, MP183."
+          ],
+          "receipt_ids": [
+            "MASTERY-T171-001"
+          ],
+          "rng_draw_indices": [
+            81
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T172",
+      "turn": 172,
+      "action": "Retreat3m Phong Trảm",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Corrected RNG82 source62 raw200 MR18 damage182, HP111, MP174, STA130, slow expires after enemy movement, gap16m."
+      ],
+      "receipts": [
+        "MASTERY-T172-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 82,
+          "seed_before": 1072757917,
+          "raw": 738908460,
+          "seed_after": 738908460,
+          "sides": 9,
+          "result": 1,
+          "purpose": "Phong Trảm vs Hỏa Tích"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Retreat3m Phong Trảm"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T172-S01",
+          "elapsed_seconds": 6,
+          "action": "Retreat3m Phong Trảm",
+          "changes": [
+            "Corrected RNG82 source62 raw200 MR18 damage182, HP111, MP174, STA130, slow expires after enemy movement, gap16m."
+          ],
+          "receipt_ids": [
+            "MASTERY-T172-001"
+          ],
+          "rng_draw_indices": [
+            82
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": [
+        "T172 displayed erroneous source65 and MP/STA; corrected T173 per replay."
+      ]
+    },
+    {
+      "id": "ASTER-T173",
+      "turn": 173,
+      "action": "Advance4m Lôi Kích finish",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "212 damage actual111, Lv7 EXP245/550, HP295/305 MP162/270 STA130/145, free5. No living echo target; no extra mastery."
+      ],
+      "receipts": [
+        "MASTERY-T173-001",
+        "XP-T173-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 83,
+          "seed_before": 738908460,
+          "raw": 2462266843,
+          "seed_after": 2462266843,
+          "sides": 9,
+          "result": 8,
+          "purpose": "Lôi Kích vs Hỏa Tích"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Advance4m Lôi Kích finish"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T173-S01",
+          "elapsed_seconds": 6,
+          "action": "Advance4m Lôi Kích finish",
+          "changes": [
+            "212 damage actual111, Lv7 EXP245/550, HP295/305 MP162/270 STA130/145, free5. No living echo target; no extra mastery."
+          ],
+          "receipt_ids": [
+            "MASTERY-T173-001",
+            "XP-T173-001"
+          ],
+          "rng_draw_indices": [
+            83
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T174",
+      "turn": 174,
+      "action": "Loot52kg, allocate5 INT, explore den",
+      "elapsed_minutes": 64.7,
+      "elapsed_seconds": 3882,
+      "changes": [
+        "Base INT30 effective43, MP max295, Đại Hiền Triết +50% replaces +35%; cargo loot93kg."
+      ],
+      "receipts": [
+        "LOOT-T174-001",
+        "TRANSFER-T174-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Loot52kg, allocate5 INT, explore den"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T174-S01",
+          "elapsed_seconds": 3882,
+          "action": "Loot52kg, allocate5 INT, explore den",
+          "changes": [
+            "Base INT30 effective43, MP max295, Đại Hiền Triết +50% replaces +35%; cargo loot93kg."
+          ],
+          "receipt_ids": [
+            "LOOT-T174-001",
+            "TRANSFER-T174-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T175",
+      "turn": 175,
+      "action": "Mine fire crystals, analyze eggs, sense fissure",
+      "elapsed_minutes": 50,
+      "elapsed_seconds": 3000,
+      "changes": [
+        "MP149 STA118. Eggs3 viable RareII, hatch6–8 days,40–50C, remain in nest. Two signals12m down."
+      ],
+      "receipts": [
+        "LOOT-T175-001",
+        "TRANSFER-T175-001",
+        "MASTERY-T175-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Mine fire crystals, analyze eggs, sense fissure"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T175-S01",
+          "elapsed_seconds": 3000,
+          "action": "Mine fire crystals, analyze eggs, sense fissure",
+          "changes": [
+            "MP149 STA118. Eggs3 viable RareII, hatch6–8 days,40–50C, remain in nest. Two signals12m down."
+          ],
+          "receipt_ids": [
+            "LOOT-T175-001",
+            "TRANSFER-T175-001",
+            "MASTERY-T175-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T176",
+      "turn": 176,
+      "action": "Descend rope and light chamber",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "MP145, Hỏa Linh14m altar16m, no hostile contact."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Descend rope and light chamber"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T176-S01",
+          "elapsed_seconds": 900,
+          "action": "Descend rope and light chamber",
+          "changes": [
+            "MP145, Hỏa Linh14m altar16m, no hostile contact."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T177",
+      "turn": 177,
+      "action": "Approach5m, analyze and communicate with Hỏa Linh",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "MP140; confirmed stats, neutral and wants repair; no binding or skill."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Approach5m, analyze and communicate with Hỏa Linh"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T177-S01",
+          "elapsed_seconds": 900,
+          "action": "Approach5m, analyze and communicate with Hỏa Linh",
+          "changes": [
+            "MP140; confirmed stats, neutral and wants repair; no binding or skill."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T178",
+      "turn": 178,
+      "action": "Ask Hỏa Linh about advanced fire magic",
+      "elapsed_minutes": 20,
+      "elapsed_seconds": 1200,
+      "changes": [
+        "Mentor explains thermal compression; Liệt Hỏa Cầu prerequisite unchanged50; Thiên Hỏa theoretical only; training offer conditional repair."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Ask Hỏa Linh about advanced fire magic"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T178-S01",
+          "elapsed_seconds": 1200,
+          "action": "Ask Hỏa Linh about advanced fire magic",
+          "changes": [
+            "Mentor explains thermal compression; Liệt Hỏa Cầu prerequisite unchanged50; Thiên Hỏa theoretical only; training offer conditional repair."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T179",
+      "turn": 179,
+      "action": "Repair altar and verify ambient absorption",
+      "elapsed_minutes": 70,
+      "elapsed_seconds": 4200,
+      "changes": [
+        "MP120, ink2 fire crystals5; Rune mastery5/50; training unlocked."
+      ],
+      "receipts": [
+        "MASTERY-T179-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Repair altar and verify ambient absorption"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T179-S01",
+          "elapsed_seconds": 4200,
+          "action": "Repair altar and verify ambient absorption",
+          "changes": [
+            "MP120, ink2 fire crystals5; Rune mastery5/50; training unlocked."
+          ],
+          "receipt_ids": [
+            "MASTERY-T179-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T180",
+      "turn": 180,
+      "action": "Absorb350min then eight distinct fire training exercises120min",
+      "elapsed_minutes": 470,
+      "elapsed_seconds": 28200,
+      "changes": [
+        "MP120->295->199; Hấp Thụ15/90, Hỏa Cầu10->50 spent, successor Liệt Hỏa Cầu RareI0/90 learned immediately; no additional fee, XP or RNG."
+      ],
+      "receipts": [
+        "MASTERY-T180-001",
+        "MASTERY-T180-002",
+        "MASTERY-T180-003",
+        "MASTERY-T180-004",
+        "MASTERY-T180-005",
+        "MASTERY-T180-006",
+        "MASTERY-T180-007",
+        "MASTERY-T180-008",
+        "MASTERY-T180-009"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Absorb350min then eight distinct fire training exercises120min"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T180-S01",
+          "elapsed_seconds": 28200,
+          "action": "Absorb350min then eight distinct fire training exercises120min",
+          "changes": [
+            "MP120->295->199; Hấp Thụ15/90, Hỏa Cầu10->50 spent, successor Liệt Hỏa Cầu RareI0/90 learned immediately; no additional fee, XP or RNG."
+          ],
+          "receipt_ids": [
+            "MASTERY-T180-001",
+            "MASTERY-T180-002",
+            "MASTERY-T180-003",
+            "MASTERY-T180-004",
+            "MASTERY-T180-005",
+            "MASTERY-T180-006",
+            "MASTERY-T180-007",
+            "MASTERY-T180-008",
+            "MASTERY-T180-009"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "T181 Day11 03:30, L22 friendly Hỏa Linh, HP295/305 MP199/295 STA118/145 EXP245/550 Gold141, Lv7 base INT30 effective43. Choose rest, pact, absorption evolution, egg transport, or return guild Q016/Q018 rewards900G560XP.",
+      "adjudications": []
+    }
+  ]
+}

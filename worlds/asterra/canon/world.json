@@ -844,6 +844,33 @@
       "role": "Well access; underground corridor, reservoir, storage and auxiliary room",
       "status": "partially explored",
       "discovered_turn": 149
+    },
+    {
+      "id": "L20",
+      "name": "Lãnh địa Lôi Lang",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "role": "Eastern Elderwood stream and den",
+      "status": "partially explored",
+      "discovered_turn": 163
+    },
+    {
+      "id": "L21",
+      "name": "Hẻm núi Hỏa Tích",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "role": "Southeast Elderwood hot rocky canyon and den",
+      "status": "partially explored",
+      "discovered_turn": 170
+    },
+    {
+      "id": "L22",
+      "name": "Khoang ngầm Hỏa Linh",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "role": "12m fissure beneath fire lizard den, chamber18x14m",
+      "status": "partially explored",
+      "discovered_turn": 176
     }
   ]
 }

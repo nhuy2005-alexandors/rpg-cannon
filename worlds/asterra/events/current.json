@@ -2,40 +2,53 @@
   "world_id": "asterra",
   "events": [
     {
-      "id": "ASTER-T150",
-      "turn": 150,
-      "action": "Open underground storage with tunnel key, explore and loot",
-      "elapsed_minutes": 15,
-      "elapsed_seconds": 900,
+      "id": "ASTER-T180",
+      "turn": 180,
+      "action": "Absorb350min then eight distinct fire training exercises120min",
+      "elapsed_minutes": 470,
+      "elapsed_seconds": 28200,
       "changes": [
-        "8x6m, no creatures, all usable crate contents recovered: component kit1, conducting alloy3, storage crystal1, oil2, guardian design1, 36G. Gold564; see mana conduit through wall toward auxiliary room. No additional casting or RNG."
+        "MP120->295->199; Hấp Thụ15/90, Hỏa Cầu10->50 spent, successor Liệt Hỏa Cầu RareI0/90 learned immediately; no additional fee, XP or RNG."
       ],
       "receipts": [
-        "LOOT-T150-001",
-        "TRANSFER-T150-001",
-        "LEDGER-T150-001"
+        "MASTERY-T180-001",
+        "MASTERY-T180-002",
+        "MASTERY-T180-003",
+        "MASTERY-T180-004",
+        "MASTERY-T180-005",
+        "MASTERY-T180-006",
+        "MASTERY-T180-007",
+        "MASTERY-T180-008",
+        "MASTERY-T180-009"
       ],
       "rng_draws": [],
       "status": "complete",
       "player_decisions": [
-        "Open underground storage with tunnel key, explore and loot"
+        "Absorb350min then eight distinct fire training exercises120min"
       ],
       "substeps": [
         {
-          "id": "ASTER-T150-S01",
-          "elapsed_seconds": 900,
-          "action": "Open underground storage with tunnel key, explore and loot",
+          "id": "ASTER-T180-S01",
+          "elapsed_seconds": 28200,
+          "action": "Absorb350min then eight distinct fire training exercises120min",
           "changes": [
-            "8x6m, no creatures, all usable crate contents recovered: component kit1, conducting alloy3, storage crystal1, oil2, guardian design1, 36G. Gold564; see mana conduit through wall toward auxiliary room. No additional casting or RNG."
+            "MP120->295->199; Hấp Thụ15/90, Hỏa Cầu10->50 spent, successor Liệt Hỏa Cầu RareI0/90 learned immediately; no additional fee, XP or RNG."
           ],
           "receipt_ids": [
-            "LOOT-T150-001",
-            "TRANSFER-T150-001",
-            "LEDGER-T150-001"
-          ]
+            "MASTERY-T180-001",
+            "MASTERY-T180-002",
+            "MASTERY-T180-003",
+            "MASTERY-T180-004",
+            "MASTERY-T180-005",
+            "MASTERY-T180-006",
+            "MASTERY-T180-007",
+            "MASTERY-T180-008",
+            "MASTERY-T180-009"
+          ],
+          "rng_draw_indices": []
         }
       ],
-      "pending": "T151 Day9 09:10: underground storage L19, HP235/235 MP221/225 STA135/135 EXP210/400 Gold564, ration1. Q017 ready report 350G240XP unpaid. Choose auxiliary room, reservoir, inspect tracks, or return aboveground. Quang Cầu12m active until09:45; rope deployed at well. Canon v21 active.",
+      "pending": "T181 Day11 03:30, L22 friendly Hỏa Linh, HP295/305 MP199/295 STA118/145 EXP245/550 Gold141, Lv7 base INT30 effective43. Choose rest, pact, absorption evolution, egg transport, or return guild Q016/Q018 rewards900G560XP.",
       "adjudications": []
     }
   ]
