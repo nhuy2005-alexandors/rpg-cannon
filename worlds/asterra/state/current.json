@@ -1,16 +1,16 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 8,
-  "next_turn": 9,
-  "phase": "combat",
+  "last_completed_turn": 23,
+  "next_turn": 24,
+  "phase": "exploration",
   "clock": {
     "year": 312,
     "day": 1,
-    "minute_of_day": 561,
-    "total_elapsed_minutes": 81,
-    "second_of_minute": 18,
-    "total_elapsed_seconds": 4878
+    "minute_of_day": 580,
+    "total_elapsed_minutes": 100,
+    "second_of_minute": 12,
+    "total_elapsed_seconds": 6012
   },
   "player": {
     "id": "PC001",
@@ -19,7 +19,7 @@
     "origin": "Wanderer",
     "path": "Unbound",
     "level": 1,
-    "exp": 0,
+    "exp": 20,
     "exp_next": 100,
     "attributes": {
       "STR": 5,
@@ -35,11 +35,11 @@
         "max": 150
       },
       "MANA": {
-        "current": 57,
+        "current": 47,
         "max": 80
       },
       "STA": {
-        "current": 115,
+        "current": 103,
         "max": 115
       }
     },
@@ -50,7 +50,7 @@
     "def": 5,
     "mr": 8,
     "move_m": 5,
-    "cash": 30,
+    "cash": 40,
     "location": "S02",
     "traits": [
       {
@@ -90,13 +90,13 @@
         "id": "SK002",
         "name": "Cường Kích",
         "rank": "Common I",
-        "mastery": 0,
+        "mastery": 10,
         "threshold": 50,
         "action": "main",
         "mana": 0,
         "sta": 6,
         "cd": 2,
-        "ready_turn": 1,
+        "ready_turn": 17,
         "range_m": 2.5,
         "damage_type": "physical",
         "atk_multiplier": 1.5,
@@ -134,7 +134,7 @@
         "action": "minor",
         "mana": 5,
         "cd": 3,
-        "ready_turn": 1,
+        "ready_turn": 25,
         "range_m": 10,
         "contract": "analyze clearly observed magical effect, energy type, stability, relative complexity; no automatic copying; staff range bonus does not apply to analysis"
       }
@@ -156,45 +156,8 @@
   },
   "scene": {
     "location": "S02",
-    "combat": {
-      "id": "COMBAT-T006-001",
-      "started_turn": 6,
-      "initiative_order": [
-        "PC001",
-        "CRE001"
-      ],
-      "initiative": [
-        {
-          "entity_id": "PC001",
-          "total": 22,
-          "agi": 5,
-          "roll": 17
-        },
-        {
-          "entity_id": "CRE001",
-          "total": 17,
-          "agi": 0,
-          "roll": 17
-        }
-      ],
-      "participants": [
-        "PC001",
-        "CRE001"
-      ],
-      "distance_m": 10,
-      "los": true,
-      "cover_rating": 0,
-      "player_position": "north bank pursuit route; 10m from CRE001",
-      "target_position": "toward reeds along bank",
-      "next_actor": "PC001",
-      "pending_queued_action": {
-        "action": "collect Silverleaf",
-        "quest_id": "Q002",
-        "when": "after hunt, subject to player choice"
-      },
-      "notes": "Relative distance only; prior diagrams illustrative. Established fleeing move 5m; no counterattack yet. Initiative from v4 retained."
-    },
-    "pending_choice": "T009: choose next combat action; Brook Slime CRE001 fleeing at 10m, visible, HP20/35. Ma Lực Xung and Aether Sense available T010. Tập Trung Thi Triển available T009. Silverleaf collection deferred. Rules v5 effective now, no hit dice.",
+    "combat": null,
+    "pending_choice": "T024: CRE004 Brook Slime beneath east footbridge, neutral, 5m away, no combat. Choose attack, bridge inspection, or other action. SK005 ready T025, all other skills ready.",
     "discovered_regions": [
       "R02"
     ],
@@ -223,8 +186,7 @@
       "L12"
     ],
     "visible_creatures": [
-      "CRE001",
-      "CRE003"
+      "CRE004"
     ],
     "features": [
       {
@@ -233,8 +195,9 @@
         "type": "harvestable",
         "location": "L10",
         "visibility": "visible",
-        "available_estimate": 6,
-        "notes": "A cluster of silver-veined herbs along the north bank; more may grow downstream."
+        "available_estimate": 0,
+        "notes": "Six harvested at T012; roots intact, regrowth not yet scheduled",
+        "status": "harvested"
       },
       {
         "id": "FEAT002",
@@ -253,9 +216,32 @@
         "location": "L10",
         "visibility": "visible",
         "source_entity": "CRE003",
-        "notes": "A Mana-fed Slime is visibly drawing faint blue motes from the stream. Not yet formally logged for Q003."
+        "notes": "CRE003 ambient mana absorption formally observed and analyzed T019; Q003 observation recorded."
+      },
+      {
+        "id": "FEAT004",
+        "name": "Downstream Silverleaf patch",
+        "type": "harvestable",
+        "location": "L10",
+        "visibility": "discovered",
+        "available_estimate": 0,
+        "status": "harvested",
+        "notes": "Two mature plants discovered and harvested T013"
       }
-    ]
+    ],
+    "discovered_creatures": [
+      "CRE001",
+      "CRE002",
+      "CRE003",
+      "CRE004"
+    ],
+    "position": {
+      "description": "east-bank approach at damaged footbridge, CRE004 visible below; 5m relative range",
+      "target_id": "CRE004",
+      "distance_m": 5,
+      "los": true,
+      "cover_rating": 0
+    }
   },
   "entities": {
     "npcs": [
@@ -341,13 +327,13 @@
         "variant": "Brook",
         "level": 2,
         "location": "L10",
-        "position": "north bank along the pursuit route toward reeds; 10m from PC001, still visible",
+        "position": "last pursuit location at Silverbrook",
         "allegiance": null,
-        "disposition": "fleeing after player attack",
-        "intent": "escape toward reeds",
-        "status": "alive",
+        "disposition": "none",
+        "intent": "none",
+        "status": "dead",
         "hp": {
-          "current": 20,
+          "current": 0,
           "max": 35
         },
         "atk": [
@@ -379,7 +365,15 @@
         "xp_reward": 10,
         "gold_reward": 5,
         "quest_eligible": true,
-        "notes": "No combat initiated. Rewards only on eligible player contribution; unique loot source."
+        "notes": "Defeated and killed by PC001; unique loot source resolved and recovered.",
+        "loot_resolution": {
+          "turn": 11,
+          "source_id": "LOOT-CRE001",
+          "receipt_id": "LOOT-T011-001",
+          "status": "recovered",
+          "core_drop": false,
+          "remaining_recoverable_items": []
+        }
       },
       {
         "id": "CRE002",
@@ -388,13 +382,13 @@
         "variant": "Brook",
         "level": 2,
         "location": "L10",
-        "position": "shallow water beside reeds",
+        "position": "last pursuit location at Silverbrook",
         "allegiance": null,
-        "disposition": "neutral",
-        "intent": "drifting with the current",
-        "status": "alive",
+        "disposition": "none",
+        "intent": "none",
+        "status": "dead",
         "hp": {
-          "current": 35,
+          "current": 0,
           "max": 35
         },
         "atk": [
@@ -426,7 +420,15 @@
         "xp_reward": 10,
         "gold_reward": 5,
         "quest_eligible": true,
-        "notes": "No combat initiated. Rewards only on eligible player contribution; unique loot source."
+        "notes": "Defeated and killed by PC001; unique loot source resolved and recovered.",
+        "loot_resolution": {
+          "turn": 18,
+          "source_id": "LOOT-CRE002",
+          "receipt_id": "LOOT-T018-001",
+          "status": "recovered",
+          "core_drop": true,
+          "remaining_recoverable_items": []
+        }
       },
       {
         "id": "CRE003",
@@ -703,6 +705,56 @@
         "source": "Larkwood Library",
         "usable_as": "reference for Origin research",
         "contract": "theory only; grants no spell and no consumable reagent"
+      },
+      {
+        "id": "IT015",
+        "name": "Slime gel sample",
+        "kind": "material",
+        "rank": "Common",
+        "qty": 1,
+        "owner": "PC001",
+        "source_id": "LOOT-CRE001",
+        "acquired_turn": 11
+      },
+      {
+        "id": "IT018",
+        "name": "Slime gel sample",
+        "kind": "material",
+        "rank": "Common",
+        "qty": 1,
+        "owner": "PC001",
+        "source_id": "LOOT-CRE002",
+        "acquired_turn": 18
+      },
+      {
+        "id": "IT019",
+        "name": "Slime Core",
+        "kind": "material",
+        "rank": "Common",
+        "qty": 1,
+        "owner": "PC001",
+        "source_id": "LOOT-CRE002",
+        "acquired_turn": 18
+      },
+      {
+        "id": "IT016",
+        "name": "Silverleaf",
+        "kind": "herb",
+        "rank": "Common",
+        "qty": 6,
+        "owner": "PC001",
+        "source_id": "FEAT001",
+        "acquired_turn": 12
+      },
+      {
+        "id": "IT017",
+        "name": "Silverleaf",
+        "kind": "herb",
+        "rank": "Common",
+        "qty": 2,
+        "owner": "PC001",
+        "source_id": "FEAT004",
+        "acquired_turn": 13
       }
     ],
     "organizations": [],
@@ -768,6 +820,26 @@
         {
           "item_id": "IT014",
           "qty": 1
+        },
+        {
+          "item_id": "IT015",
+          "qty": 1
+        },
+        {
+          "item_id": "IT018",
+          "qty": 1
+        },
+        {
+          "item_id": "IT019",
+          "qty": 1
+        },
+        {
+          "item_id": "IT016",
+          "qty": 6
+        },
+        {
+          "item_id": "IT017",
+          "qty": 2
         }
       ]
     }
@@ -788,7 +860,7 @@
           "type": "kill",
           "species": "SP55",
           "qualifier": "obstructing water route",
-          "current": 0,
+          "current": 2,
           "target": 5
         },
         {
@@ -796,7 +868,8 @@
           "type": "deliver",
           "item": "Slime core",
           "current": 0,
-          "target": 2
+          "target": 2,
+          "held": 1
         }
       ],
       "reward": {
@@ -821,7 +894,7 @@
           "id": "Q002-O1",
           "type": "gather",
           "item": "Silverleaf",
-          "current": 0,
+          "current": 8,
           "target": 8
         }
       ],
@@ -830,7 +903,8 @@
         "xp": 20
       },
       "fee": 0,
-      "paid": false
+      "paid": false,
+      "turn_in_ready": true
     },
     {
       "id": "Q003",
@@ -846,7 +920,7 @@
           "id": "Q003-O1",
           "type": "gather",
           "item": "Slime gel sample",
-          "current": 0,
+          "current": 2,
           "target": 3
         },
         {
@@ -854,7 +928,7 @@
           "type": "observe",
           "species": "SP55",
           "condition": "witness mana absorption",
-          "current": 0,
+          "current": 1,
           "target": 1
         }
       ],
@@ -986,7 +1060,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 561,
+    "last_processed_minute": 580,
     "active_regions": [
       "R02"
     ],
@@ -1018,6 +1092,26 @@
           }
         ],
         "balance_after": 30
+      },
+      {
+        "id": "LEDGER-T011-001",
+        "turn": 11,
+        "type": "kill_reward",
+        "source_entity": "CRE001",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 5,
+        "balance_after": 35
+      },
+      {
+        "id": "LEDGER-T018-001",
+        "turn": 18,
+        "type": "kill_reward",
+        "source_entity": "CRE002",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 5,
+        "balance_after": 40
       }
     ],
     "market_quotes": [],
@@ -1025,8 +1119,64 @@
   },
   "research": [],
   "receipts": {
-    "xp": [],
-    "loot": [],
+    "xp": [
+      {
+        "id": "XP-T011-001",
+        "turn": 11,
+        "actor": "PC001",
+        "source_entity": "CRE001",
+        "amount": 10,
+        "verified": true
+      },
+      {
+        "id": "XP-T018-001",
+        "turn": 18,
+        "actor": "PC001",
+        "source_entity": "CRE002",
+        "amount": 10,
+        "verified": true
+      }
+    ],
+    "loot": [
+      {
+        "id": "LOOT-T011-001",
+        "turn": 11,
+        "actor": "PC001",
+        "source_entity": "CRE001",
+        "source_id": "LOOT-CRE001",
+        "source": "LOOT-CRE001",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT015",
+            "qty": 1
+          }
+        ],
+        "core_roll": 64,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T018-001",
+        "turn": 18,
+        "actor": "PC001",
+        "source_entity": "CRE002",
+        "source_id": "LOOT-CRE002",
+        "source": "LOOT-CRE002",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT018",
+            "qty": 1
+          },
+          {
+            "item_id": "IT019",
+            "qty": 1
+          }
+        ],
+        "core_roll": 12,
+        "verified": true
+      }
+    ],
     "payments": [
       {
         "id": "PAY-T004-001",
@@ -1040,9 +1190,58 @@
           "IT013"
         ],
         "verified": true
+      },
+      {
+        "id": "PAY-T011-001",
+        "turn": 11,
+        "actor": "PC001",
+        "source_entity": "CRE001",
+        "amount": 5,
+        "currency": "Gold",
+        "purpose": "eligible kill reward",
+        "verified": true
+      },
+      {
+        "id": "PAY-T018-001",
+        "turn": 18,
+        "actor": "PC001",
+        "source_entity": "CRE002",
+        "amount": 5,
+        "currency": "Gold",
+        "purpose": "eligible kill reward",
+        "verified": true
       }
     ],
-    "transfers": [],
+    "transfers": [
+      {
+        "id": "TRANSFER-T012-001",
+        "turn": 12,
+        "source": "FEAT001",
+        "destination": "INV001",
+        "actor": "PC001",
+        "items": [
+          {
+            "item_id": "IT016",
+            "qty": 6
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T013-001",
+        "turn": 13,
+        "source": "FEAT004",
+        "destination": "INV001",
+        "actor": "PC001",
+        "items": [
+          {
+            "item_id": "IT017",
+            "qty": 2
+          }
+        ],
+        "verified": true
+      }
+    ],
     "skill_mastery": [
       {
         "id": "MASTERY-T006-001",
@@ -1075,18 +1274,35 @@
         "skill_id": "SK001",
         "delta": 1,
         "reason": "meaningful failed spell under v4"
+      },
+      {
+        "id": "MASTERY-T010-001",
+        "turn": 10,
+        "actor": "PC001",
+        "skill_id": "SK002",
+        "delta": 5,
+        "reason": "effective Cường Kích vs CRE001"
+      },
+      {
+        "id": "MASTERY-T015-001",
+        "turn": 15,
+        "actor": "PC001",
+        "skill_id": "SK002",
+        "delta": 5,
+        "reason": "effective Cường Kích vs new target CRE002"
       }
     ]
   },
   "rng": {
     "algorithm": "xorshift32",
-    "seed": 1769954645,
-    "draw_index": 5
+    "seed": 3741798711,
+    "draw_index": 11
   },
   "journal": {
-    "last_event_id": "ASTER-T008",
-    "last_durable_turn": 8,
-    "checkpoint_interval": 20
+    "last_event_id": "ASTER-T023",
+    "last_durable_turn": 23,
+    "checkpoint_interval": 20,
+    "last_archived_turn": 20
   },
   "pending_questions": [],
   "old_world_imports": [],
@@ -1159,6 +1375,33 @@
           "type": "public_reference",
           "status": "available",
           "acquired_turn": 4
+        }
+      ],
+      "research_notes": [
+        {
+          "id": "NOTE001",
+          "turn": 19,
+          "source_entity": "CRE003",
+          "name": "Hấp Thụ Ma Lực",
+          "type": "observational_evidence",
+          "findings": [
+            "ambient stream mana, passive gel-body uptake",
+            "observed approx1 MANA per5min in stream",
+            "stable during observation"
+          ],
+          "limitations": "No executable formula, copying, or character recovery; more research required"
+        },
+        {
+          "id": "NOTE002",
+          "turn": 22,
+          "source_item": "IT019",
+          "name": "Cấu trúc Slime Core",
+          "type": "material_analysis",
+          "findings": [
+            "weak relatively stable stored mana",
+            "potential research reagent"
+          ],
+          "limitations": "Direct absorption safety and usable energy capacity unknown; item intact"
         }
       ]
     }

@@ -1,0 +1,631 @@
+{
+  "world_id": "asterra",
+  "events": [
+    {
+      "id": "ASTER-T000",
+      "turn": 0,
+      "action": "bootstrap and finalize character creation; no gameplay yet",
+      "elapsed_minutes": 0,
+      "changes": [
+        "player instantiated",
+        "VIT+5",
+        "starter equipment and artifact granted",
+        "Origin archive 1/3, no completed research",
+        "location S02"
+      ],
+      "receipts": [
+        "ASTER-C001"
+      ],
+      "rng_draws": [],
+      "status": "character_ready",
+      "player_decisions": [
+        "Vô Danh, custom Aetherborn, Wanderer, Unbound, S02",
+        "Origin + staff",
+        "minor actions accepted",
+        "5 VIT"
+      ],
+      "pending": "T001 initial action in Larkwood",
+      "design_decisions": [
+        {
+          "id": "ASTER-D001",
+          "scope": "design approval, not gameplay",
+          "decision": "User approved downstream systems but withheld geography design approval. Keep original geography as draft and block T001 until approval.",
+          "source": "user message: duyệt mấy cái dưới nhưng chưa duyệt thiết kế địa lý world",
+          "elapsed_minutes": 0
+        },
+        {
+          "id": "ASTER-D002",
+          "scope": "geography and species expansion",
+          "decision": "User accepted revised map and asked to create character. Six major polities, 12 zones, 54 species, special domains. GM assigned local hubs and route estimates. T001 unplayed.",
+          "elapsed_minutes": 0
+        },
+        {
+          "id": "ASTER-D003",
+          "scope": "starter build reconciliation",
+          "decision": "Retain latest staff baseline, apply VIT once, restore Origin 3-slot earlier design and research-only fusion. No optimization initially. Retain original armor/clothing and utility starter kit. No gameplay advanced.",
+          "elapsed_minutes": 0
+        },
+        {
+          "id": "ASTER-D004",
+          "scope": "reward and currency",
+          "decision": "User approved Gold/EXP auto eligible kill rewards, loot recovery, 1:1 Crown conversion; 80 Gold no economic change",
+          "elapsed_minutes": 0
+        }
+      ]
+    },
+    {
+      "id": "ASTER-T001",
+      "turn": 1,
+      "action": "meet NPCs at adventurers guild and accept first quest",
+      "elapsed_minutes": 15,
+      "changes": [
+        "move within S02 to L02",
+        "meet NPC002 NPC004 NPC005",
+        "accept Q001 without fee",
+        "record local areas and Slime species"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "approve Gold system",
+        "learn NPCs and accept first quest"
+      ],
+      "pending": "T002: choose travel to Silverbrook, research, equipment, or NPC conversation"
+    },
+    {
+      "id": "ASTER-T002",
+      "turn": 2,
+      "action": "review the adventurers guild quest board",
+      "elapsed_minutes": 5,
+      "changes": [
+        "reveal Q002 through Q005; no acceptance"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "inspect additional quests"
+      ],
+      "pending": "choose contracts and destination"
+    },
+    {
+      "id": "ASTER-T003",
+      "turn": 3,
+      "action": "accept Q002 Q003 Q004 and visit Larkwood Library",
+      "elapsed_minutes": 15,
+      "changes": [
+        "accept Q002 Q003 Q004",
+        "Q005 remains available not accepted",
+        "visit L03",
+        "meet Elias Rowan NPC006",
+        "review spell catalogue"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "accept Q002 Q003 Q004",
+        "visit library"
+      ],
+      "pending": "choose formula purchases and onward route"
+    },
+    {
+      "id": "ASTER-T004",
+      "turn": 4,
+      "action": "purchase two formula sources, obtain public reference and travel to Silverbrook",
+      "elapsed_minutes": 45,
+      "changes": [
+        "purchase IT012 Băng Tiễn for20 Gold",
+        "purchase IT013 Trị Liệu for30 Gold",
+        "cash80 to30",
+        "receive IT014 free public Mana reference",
+        "travel via South Gate to Silverbrook L10",
+        "no encounter or loot generated",
+        "instantiate five local Slime entities with fixed stats and unique loot sources",
+        "reveal six Silverleaf plants in north-bank patch and damaged eastern footbridge",
+        "observe visible Mana-fed Slime drawing ambient mana; Q003 observation not yet formally recorded"
+      ],
+      "receipts": [
+        "PAY-T004-001",
+        "LEDGER-T004-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "buy Băng Tiễn",
+        "buy Trị Liệu",
+        "ask about free research materials",
+        "travel to Silverbrook"
+      ],
+      "pending": "T005: choose how to approach visible Brook Slime CRE001 and Mana-fed Slime CRE003, collect Silverleaf, formally observe mana absorption, or inspect eastern footbridge. Combat not started."
+    },
+    {
+      "id": "ASTER-T005",
+      "turn": 5,
+      "action": "approach Brook Slime; defer collecting Silverleaf until after hunt",
+      "elapsed_minutes": 1,
+      "elapsed_seconds": 60,
+      "changes": [
+        "approach CRE001 to 10m",
+        "no combat or costs",
+        "queue Silverleaf collection, not yet performed"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "3 hunt Brook Slime",
+        "4 collect Silverleaf"
+      ],
+      "pending": "T006 choose attack method",
+      "adjudications": [
+        "GM established 10m range and one minute travel, exact coordinates unspecified"
+      ]
+    },
+    {
+      "id": "ASTER-T006",
+      "turn": 6,
+      "action": "Tập Trung Thi Triển + Ma Lực Xung",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "start combat order PC001 22 then CRE001 17",
+        "MANA80->68",
+        "hit roll15+3=18 vs10; ATK14; floor(14*1.3*1.15)-5=15 damage",
+        "CRE001 HP35->20; flees5m, distance10->15m",
+        "SK001 and SK004 mastery +5 each; ready turns8 and9"
+      ],
+      "receipts": [
+        "MASTERY-T006-001",
+        "MASTERY-T006-002"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 1,
+          "seed_before": 246813579,
+          "raw": 1411754216,
+          "seed_after": 1411754216,
+          "sides": 20,
+          "result": 17,
+          "purpose": "PC initiative"
+        },
+        {
+          "draw_index": 2,
+          "seed_before": 1411754216,
+          "raw": 3324237556,
+          "seed_after": 3324237556,
+          "sides": 20,
+          "result": 17,
+          "purpose": "CRE001 initiative"
+        },
+        {
+          "draw_index": 3,
+          "seed_before": 3324237556,
+          "raw": 593238474,
+          "seed_after": 593238474,
+          "sides": 20,
+          "result": 15,
+          "purpose": "spell hit under rules v4"
+        },
+        {
+          "draw_index": 4,
+          "seed_before": 593238474,
+          "raw": 2898540280,
+          "seed_after": 2898540280,
+          "sides": 6,
+          "result": 5,
+          "purpose": "ATK range 10..15",
+          "atk_result": 14
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Tập Trung Thi Triển + Ma Lực Xung"
+      ],
+      "pending": "T007 choose pursuit or abandon",
+      "adjudications": [
+        "missing creature AGI/evasion default0; CRE001 flees rather than attacks; move5m"
+      ]
+    },
+    {
+      "id": "ASTER-T007",
+      "turn": 7,
+      "action": "dash after Slime",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "PC moves10m, CRE001 flees5m, distance15->10m",
+        "no STA cost specified by v4"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Chạy nước rút đuổi theo Slime"
+      ],
+      "pending": "T008 choose action"
+    },
+    {
+      "id": "ASTER-T008",
+      "turn": 8,
+      "action": "move5m + Aether Sense + Ma Lực Xung",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "distance10->5m before attack",
+        "MANA68->57",
+        "Aether Sense detects CRE001 and ambient stream mana; other sources unclear",
+        "v4 hit roll6 vs10 misses; no damage roll",
+        "CRE001 flees5m, distance5->10m, still visible",
+        "SK003 mastery +5; SK001 mastery +1; both ready T010"
+      ],
+      "receipts": [
+        "MASTERY-T008-001",
+        "MASTERY-T008-002"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 5,
+          "seed_before": 2898540280,
+          "raw": 1769954645,
+          "seed_after": 1769954645,
+          "sides": 20,
+          "result": 6,
+          "purpose": "spell hit under rules v4"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Di chuyển 5m + Aether Sense + Ma Lực Xung"
+      ],
+      "pending": "T009: choose next combat action; Brook Slime CRE001 fleeing at 10m, visible, HP20/35. Ma Lực Xung and Aether Sense available T010. Tập Trung Thi Triển available T009. Silverleaf collection deferred. Rules v5 effective now, no hit dice.",
+      "design_decisions": [
+        {
+          "id": "ASTER-D005",
+          "scope": "combat rules amendment, not gameplay",
+          "decision": "Player approved removing attack-hit dice and retaining randomness only for damage ranges, loot and explicitly probabilistic effects. Deterministic defense/initiative and accuracy conversion implemented by GM; prior outcomes and established initiative retained. No gameplay time or RNG consumed by design change.",
+          "source": "user accepted proposal to remove attack-hit dice: ok",
+          "elapsed_minutes": 0,
+          "effective_turn": 9
+        }
+      ],
+      "adjudications": [
+        "no formal Q003 observation; no loot, kill or quest progression; no retroactive reroll"
+      ]
+    },
+    {
+      "id": "ASTER-T009",
+      "turn": 9,
+      "action": "dash to close on CRE001",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "PC moves10m, CRE001 moves5m; distance10->5m",
+        "no resource changes"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Chạy nước rút áp sát Slime"
+      ],
+      "pending": "T010 choose attack",
+      "adjudications": [
+        "dash takes main; no STA cost defined"
+      ]
+    },
+    {
+      "id": "ASTER-T010",
+      "turn": 10,
+      "action": "move5m + attempted Origin analysis + Cường Kích",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "distance5->0m",
+        "SK005 not activated: no clearly observed magical effect, no MANA or cooldown spent",
+        "STA115->109",
+        "ATK15; floor(15*1.5)-2=20; CRE001 HP20->0, incapacitated",
+        "SK002 mastery +5 ready T012"
+      ],
+      "receipts": [
+        "MASTERY-T010-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 6,
+          "seed_before": 1769954645,
+          "raw": 3630316511,
+          "seed_after": 3630316511,
+          "sides": 6,
+          "result": 6,
+          "purpose": "Cường Kích ATK range 10..15"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Di chuyển 5m + Origin: Phân Tích + Cường Kích"
+      ],
+      "pending": "T011 choose lethal follow-up or spare",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T011",
+      "turn": 11,
+      "action": "lethal follow-up and recover CRE001 loot",
+      "elapsed_minutes": 1.1,
+      "elapsed_seconds": 66,
+      "changes": [
+        "CRE001 dead; unique source recovered",
+        "EXP0->10, Gold30->35",
+        "gel +1, core roll64 fails",
+        "Q001 kill0->1, Q003 gel0->1"
+      ],
+      "receipts": [
+        "XP-T011-001",
+        "PAY-T011-001",
+        "LOOT-T011-001",
+        "LEDGER-T011-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 7,
+          "seed_before": 3630316511,
+          "raw": 2083200563,
+          "seed_after": 2083200563,
+          "sides": 100,
+          "result": 64,
+          "purpose": "CRE001 core drop, <=50 succeeds"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "1 2: finish and recover loot, then gather herbs; duplicate kill intent merged"
+      ],
+      "pending": "T012 fulfill requested herb collection",
+      "adjudications": [
+        "6s lethal follow-up, 60s recovery; no additional damage roll necessary on incapacitated target"
+      ]
+    },
+    {
+      "id": "ASTER-T012",
+      "turn": 12,
+      "action": "harvest north-bank Silverleaf",
+      "elapsed_minutes": 3,
+      "elapsed_seconds": 180,
+      "changes": [
+        "FEAT001 harvestable6->0",
+        "IT016 Silverleaf+6; roots left intact",
+        "Q002 gather0->6"
+      ],
+      "receipts": [
+        "TRANSFER-T012-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "queued herb collection from T011"
+      ],
+      "pending": "T013 choose next action",
+      "adjudications": [
+        "harvest time GM adjudication"
+      ]
+    },
+    {
+      "id": "ASTER-T013",
+      "turn": 13,
+      "action": "search downstream and harvest two Silverleaf",
+      "elapsed_minutes": 5,
+      "elapsed_seconds": 300,
+      "changes": [
+        "discover FEAT004 downstream mature herbs2, harvest2->0",
+        "IT017 Silverleaf+2; Q002 gather6->8; reward not paid"
+      ],
+      "receipts": [
+        "TRANSFER-T013-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "1 3: find more Silverleaf, then hunt next Slime"
+      ],
+      "pending": "T014 approach next Slime",
+      "adjudications": [
+        "new patch and search time deterministic"
+      ]
+    },
+    {
+      "id": "ASTER-T014",
+      "turn": 14,
+      "action": "locate and approach CRE002",
+      "elapsed_minutes": 1,
+      "elapsed_seconds": 60,
+      "changes": [
+        "CRE002 revealed by reeds in shallow water, distance5m, neutral, full HP",
+        "no combat yet"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "queued hunt request"
+      ],
+      "pending": "T015 choose attack",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T015",
+      "turn": 15,
+      "action": "approach CRE002 + Cường Kích",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "new encounter COMBAT-T015-001, PC AGI5 first vs CRE002 default0",
+        "distance5->0m; STA109->103",
+        "ATK15; damage20; CRE002 HP35->15",
+        "CRE002 flees5m, distance5m",
+        "SK002 mastery5->10; ready T017"
+      ],
+      "receipts": [
+        "MASTERY-T015-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 8,
+          "seed_before": 2083200563,
+          "raw": 3796060517,
+          "seed_after": 3796060517,
+          "sides": 6,
+          "result": 6,
+          "purpose": "Cường Kích ATK range 10..15"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Áp sát + Cường Kích"
+      ],
+      "pending": "T016 choose action",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T016",
+      "turn": 16,
+      "action": "approach + normal attack CRE002",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "distance5->0m, ATK12-DEF2=10",
+        "CRE002 HP15->5, flees5m",
+        "no resource cost"
+      ],
+      "receipts": [],
+      "rng_draws": [
+        {
+          "draw_index": 9,
+          "seed_before": 3796060517,
+          "raw": 3868866194,
+          "seed_after": 3868866194,
+          "sides": 6,
+          "result": 3,
+          "purpose": "normal attack ATK range 10..15"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Áp sát + đánh thường"
+      ],
+      "pending": "T017 choose action",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T017",
+      "turn": 17,
+      "action": "approach + normal attack CRE002",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "distance5->0m",
+        "ATK10-DEF2=8; actual HP loss5; CRE002 HP5->0, incapacitated"
+      ],
+      "receipts": [],
+      "rng_draws": [
+        {
+          "draw_index": 10,
+          "seed_before": 3868866194,
+          "raw": 2840391798,
+          "seed_after": 2840391798,
+          "sides": 6,
+          "result": 1,
+          "purpose": "normal attack ATK range 10..15"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Áp sát + đánh thường + kết liễu khi gục + thu hồi vật phẩm"
+      ],
+      "pending": "T018 execute expressly authorized lethal follow-up and loot",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T018",
+      "turn": 18,
+      "action": "finish CRE002 and recover loot",
+      "elapsed_minutes": 1,
+      "elapsed_seconds": 60,
+      "changes": [
+        "CRE002 dead; unique source recovered",
+        "EXP10->20, Gold35->40",
+        "gel+1, core roll12 succeeds; core+1",
+        "Q001 kills1->2; Q003 gel1->2; Q001 core held1, delivered0"
+      ],
+      "receipts": [
+        "XP-T018-001",
+        "PAY-T018-001",
+        "LOOT-T018-001",
+        "LEDGER-T018-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 11,
+          "seed_before": 2840391798,
+          "raw": 3741798711,
+          "seed_after": 3741798711,
+          "sides": 100,
+          "result": 12,
+          "purpose": "CRE002 core drop, <=50 succeeds"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "queued authorized follow-up and recovery"
+      ],
+      "pending": "T019 choose action",
+      "adjudications": [
+        "60s total for follow-up and recovery as previously narrated"
+      ]
+    },
+    {
+      "id": "ASTER-T019",
+      "turn": 19,
+      "action": "approach CRE003, observe ambient mana absorption, Origin analysis",
+      "elapsed_minutes": 6,
+      "elapsed_seconds": 360,
+      "changes": [
+        "approach5m; observe five minutes",
+        "SK005 legal at T019, MANA57->52, ready T022",
+        "record NOTE001: passive ambient mana absorption approx1/5min, stable stream conditions, no executable formula",
+        "Q003 observation0->1; CRE003 remains neutral and uninjured"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "1 2 3: observe and analyze Mana-fed Slime, analyze core, find next hunt target"
+      ],
+      "pending": "T020 wait for analysis cooldown",
+      "adjudications": [
+        "60s approach+300s observation; evidence only, no quantified offscreen mana bank or player healing"
+      ]
+    },
+    {
+      "id": "ASTER-T020",
+      "turn": 20,
+      "action": "inspect core visually while analysis cools down",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "IT019 remains intact; SK005 unavailable until T022; no costs"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "queued core analysis, wait prerequisite"
+      ],
+      "pending": "T021 continue cooldown wait",
+      "adjudications": [
+        "safe waiting implied by requested sequence; no resource recovery"
+      ]
+    }
+  ]
+}
