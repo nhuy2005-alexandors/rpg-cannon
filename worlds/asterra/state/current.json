@@ -226,12 +226,52 @@
         "free_points_after": 0
       }
     ],
-    "atk_bonus_from_str_alloc": 5
+    "atk_bonus_from_str_alloc": 5,
+    "attribute_breakthroughs": {
+      "effective_turn": 51,
+      "active": {
+        "STR": {
+          "threshold": 10,
+          "passive": "Cường Lực",
+          "effects": {
+            "physical_atk_damage_bonus_percent": 10
+          },
+          "event_utility": "Physical leverage, lifting, forcing or holding objects, strength-gated gear; check actual weight, structural strength, tools and circumstances.",
+          "unlocked_at_turn": 51,
+          "source": "ASTER-D009"
+        },
+        "VIT": {
+          "threshold": 10,
+          "passive": "Thể Chất Cường Kiện",
+          "effects": {
+            "physical_damage_reduction_percent": 5
+          },
+          "event_utility": "Endurance, environmental hardships and bodily stress checks; no automatic immunity, resource recovery or extra HP beyond existing per-point rules.",
+          "unlocked_at_turn": 51,
+          "source": "ASTER-D009"
+        }
+      },
+      "policy_id": "ASTER-D009",
+      "unlocked": [
+        {
+          "attribute": "STR",
+          "threshold": 10,
+          "passive": "Cường Lực",
+          "turn": 51
+        },
+        {
+          "attribute": "VIT",
+          "threshold": 10,
+          "passive": "Thể Chất Cường Kiện",
+          "turn": 51
+        }
+      ]
+    }
   },
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T051: allocate 5 points (STR now +1 shared ATK per point); order Rune matrix (35G/3 Lam Thạch/90min), recover mana, shop, return to cave, visit ecology institute. ATK19–24 shared. No action taken by rule change.",
+    "pending_choice": "T051: allocate 5 free points or choose an available action. Shared ATK19–24, STR10 Cường Lực +10% physical ATK-based damage, VIT10 Thể Chất Cường Kiện 5% physical damage reduction after DEF. INT5/AGI5/WIL5 below first threshold. No points allocated. Order Rune matrix35G/3 Lam Thạch/90min, recover mana, shop, return to cave or visit ecology institute.",
     "discovered_regions": [
       "R02"
     ],

@@ -1008,7 +1008,8 @@
         "Q005/Q006/Q007 completed and paid; Gold40->245; EXP95+140->Lv3 EXP60/250; +5 unallocated; maxHP170 maxMP90 maxSTA125; unified ATK14–19 before v8, physical melee19–24; no refill",
         "Rune matrix quote35G+3 Lam Thạch,90min, no order",
         "IT035 iron pickaxe1 25G, IT036 torch1 4G; Gold245->216",
-        "Rules v8 effective T051: shared ATK19–24, former melee-only modifier migrated once; 5 free points unchanged."
+        "Rules v8 effective T051: shared ATK19–24, former melee-only modifier migrated once; 5 free points unchanged.",
+        "Rules v9 effective T051: automatic STR10 Cường Lực +10% physical damage and VIT10 Thể Chất Cường Kiện 5% physical reduction. No other stats or resources changed; 5 free points remain."
       ],
       "receipts": [
         "XP-T050-001",
@@ -1064,7 +1065,7 @@
           ]
         }
       ],
-      "pending": "T051: allocate 5 points (STR now +1 shared ATK per point); order Rune matrix (35G/3 Lam Thạch/90min), recover mana, shop, return to cave, visit ecology institute. ATK19–24 shared. No action taken by rule change.",
+      "pending": "T051: allocate 5 free points or choose an available action. Shared ATK19–24, STR10 Cường Lực +10% physical ATK-based damage, VIT10 Thể Chất Cường Kiện 5% physical damage reduction after DEF. INT5/AGI5/WIL5 below first threshold. No points allocated. Order Rune matrix35G/3 Lam Thạch/90min, recover mana, shop, return to cave or visit ecology institute.",
       "adjudications": [
         "90min combined duration published; exact subdivisions not recorded. User now requests one unified ATK, effective T051, no time/action/RNG; preserve all prior combat."
       ],
@@ -1075,6 +1076,14 @@
           "effective_turn": 51,
           "decision": "User explicitly requests one ATK type. One shared stored atk range for normal and all ATK-based skills. STR allocation adds +1 to both shared ATK bounds; T030 +5 formerly melee-only migrates once into stored ATK14–19 ->19–24 at T050 boundary. Never add a separate STR/melee bonus again. Keep skill multipliers, staff direct spell modifier, DEF/MR, healing fixed values, prior outcomes and starting baseline unchanged. Known ordinary materials show name/rank/common use without mandatory Origin analysis; hidden properties and magic research retain analysis. No action/time/RNG or point use.",
           "source": "user: thống nhất 1 loại atk thôi; earlier user: tại sao phải phân tích nhiều thế?",
+          "elapsed_minutes": 0
+        },
+        {
+          "id": "ASTER-D009",
+          "version": 9,
+          "effective_turn": 51,
+          "decision": "User asks for differentiated attribute threshold passives and event options while keeping one ATK. GM defines permanent thresholds10/20/30/50 for STR, INT, VIT, AGI, WIL, with only highest tier's numeric bonus applying. STR Cường Lực and VIT Thể Chất Cường Kiện activate immediately because both permanent attributes already10. No attribute allocations, no retroactive outcomes, no turn/time/RNG. All other existing per-point and level milestones unchanged. Explicit GM decisions: thresholds, bonus percentages, rounding, application order, utility check requirements and actor scope.",
+          "source": "user: atk chung nhưng các chỉ số như STR, INT bổ sung thứ gì đó cho nhánh phép hoặc int ví dụ int giá trị X gain passive tăng dmg phép thông thái, dùng vượt qua các sự kiện nhất định,.. str giá trị X thì có superstreng,...",
           "elapsed_minutes": 0
         }
       ]
