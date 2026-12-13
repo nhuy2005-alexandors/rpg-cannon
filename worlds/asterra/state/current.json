@@ -1,16 +1,16 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 131,
-  "next_turn": 132,
+  "last_completed_turn": 132,
+  "next_turn": 133,
   "phase": "exploration",
   "clock": {
     "year": 312,
     "day": 7,
-    "minute_of_day": 905,
+    "minute_of_day": 1065,
     "second_of_minute": 0,
-    "total_elapsed_seconds": 543900,
-    "total_elapsed_minutes": 9065
+    "total_elapsed_seconds": 553500,
+    "total_elapsed_minutes": 9225
   },
   "player": {
     "id": "PC001",
@@ -35,7 +35,7 @@
         "max": 235
       },
       "MANA": {
-        "current": 153,
+        "current": 73,
         "max": 195
       },
       "STA": {
@@ -46,7 +46,7 @@
     "def": 13,
     "mr": 13,
     "move_m": 5,
-    "cash": 392,
+    "cash": 232,
     "location": "S02",
     "traits": [
       {
@@ -175,7 +175,7 @@
         "id": "SK006",
         "name": "Băng Tiễn",
         "rank": "Common I",
-        "mastery": 20,
+        "mastery": 30,
         "threshold": 50,
         "action": "main",
         "mana": 8,
@@ -187,7 +187,7 @@
         "target": "single",
         "on_hit": "movement reduced2m for2 combat rounds including cast, no stacking; refresh duration; immunity if contracted",
         "contract": "Roll derived compatible spell-focus damage once; x1.2 skill multiplier, applicable equipped focus modifier and INT magic damage passive. Use base range plus applicable focus range bonus, not a fixed bonus from an unequipped staff. Legal deterministic hit.",
-        "ready_at_elapsed_seconds": 466554,
+        "ready_at_elapsed_seconds": 551472,
         "damage_multiplier": 1.2,
         "damage_source": "compatible equipped spell focus; otherwise documented unfocused source if legal",
         "elements": [
@@ -232,13 +232,13 @@
         "id": "SK008",
         "name": "Lưỡi Gió",
         "rank": "Common I",
-        "mastery": 25,
+        "mastery": 50,
         "threshold": 50,
         "action": "main",
         "mana": 8,
         "sta": 0,
         "cd": 2,
-        "ready_at_elapsed_seconds": 475008,
+        "ready_at_elapsed_seconds": 550152,
         "learned_turn": 59,
         "learning_method": "ordinary",
         "formula_id": "FORM004",
@@ -255,8 +255,15 @@
         "branch_id": "BR-PHO-01",
         "tree_school": "Phong",
         "lineage_version": 1,
-        "lineage_status": "current",
-        "cooldown_group": "BR-PHO-01"
+        "lineage_status": "archived",
+        "cooldown_group": "BR-PHO-01",
+        "archived_turn": 132,
+        "successor_skill_id": "SK018",
+        "mastery_accounting": {
+          "historical_mastery": 50,
+          "consumed_for_promotion": 50,
+          "not_independent_pool": true
+        }
       },
       {
         "id": "SK009",
@@ -455,14 +462,14 @@
         "cooldown_group": "BR-SUP-05"
       },
       {
-        "mastery": 0,
+        "mastery": 5,
         "action": "main",
         "mana": 12,
         "sta": 0,
         "cd": 3,
         "damage_type": "magic",
         "penetration": 0,
-        "ready_at_elapsed_seconds": 534900,
+        "ready_at_elapsed_seconds": 552138,
         "learned_turn": 130,
         "learning_method": "ordinary",
         "damage_source": "Compatible equipped spell focus, exact equipment multipliers by elemental tag.",
@@ -489,14 +496,14 @@
         "cooldown_group": "BR-HOA-01"
       },
       {
-        "mastery": 0,
+        "mastery": 5,
         "action": "main",
         "mana": 12,
         "sta": 0,
         "cd": 3,
         "damage_type": "magic",
         "penetration": 0,
-        "ready_at_elapsed_seconds": 534900,
+        "ready_at_elapsed_seconds": 552798,
         "learned_turn": 130,
         "learning_method": "ordinary",
         "damage_source": "Compatible equipped spell focus, exact equipment multipliers by elemental tag.",
@@ -555,6 +562,43 @@
         "lineage_version": 1,
         "lineage_status": "current",
         "cooldown_group": "BR-PAS-01"
+      },
+      {
+        "id": "SK018",
+        "name": "Phong Trảm",
+        "rank": "Common II",
+        "mastery": 0,
+        "threshold": 50,
+        "action": "main",
+        "mana": 9,
+        "sta": 0,
+        "cd": 2,
+        "ready_at_elapsed_seconds": 550152,
+        "learned_turn": 132,
+        "learning_method": "verified_lineage_promotion",
+        "formula_id": "FORM017",
+        "range_base_m": 15,
+        "damage_type": "magic",
+        "damage_multiplier": 1.45,
+        "damage_source": "Compatible equipped spell focus; otherwise documented unfocused source if legal. Use current source damage; applicable direct spell modifier. No double scaling.",
+        "penetration": 0,
+        "target": "single",
+        "elements": [
+          "Phong"
+        ],
+        "primary_element": "Phong",
+        "branch_id": "BR-PHO-01",
+        "tree_school": "Phong",
+        "lineage_version": 2,
+        "lineage_status": "current",
+        "cooldown_group": "BR-PHO-01",
+        "mastery_accounting": {
+          "inherited_historical_mastery": 50,
+          "consumed_for_promotion": 50,
+          "current_rank_mastery": 0
+        },
+        "predecessor_skill_id": "SK008",
+        "contract": "Single-target Phong offensive spell with source x1.45; 9MP, CD2, base15m plus applicable +4m staff range. No extra status or AoE. Same branch cooldown with SK008."
       }
     ],
     "artifact_id": "ART001",
@@ -576,7 +620,7 @@
     "accuracy_bonus_from_alloc": 5,
     "evasion_bonus_from_alloc": 0,
     "currency": "Gold",
-    "local_location": "L05",
+    "local_location": "L02",
     "milestones": {
       "pending": [],
       "completed": [
@@ -796,7 +840,8 @@
           "SK001",
           "SK006",
           "SK008",
-          "SK010"
+          "SK010",
+          "SK018"
         ],
         "conditions": "Only if already learned spell can legally be cast without focus; no staff damage or range modifier."
       }
@@ -815,7 +860,7 @@
           "id": "CB-PHO",
           "name": "Phong",
           "skill_ids": [
-            "SK008"
+            "SK018"
           ],
           "contextual_alternative_ids": [
             "SK011"
@@ -958,21 +1003,48 @@
           "id": "BR-PHO-01",
           "school": "Phong",
           "role": "Tấn công đơn",
-          "name": "Lưỡi Gió",
-          "active_skill_id": "SK008",
-          "active_formula_id": "FORM004",
+          "name": "Phong Trảm",
+          "active_skill_id": "SK018",
+          "active_formula_id": "FORM017",
           "version_skill_ids": [
+            "SK008",
+            "SK018"
+          ],
+          "archived_skill_ids": [
             "SK008"
           ],
-          "archived_skill_ids": [],
-          "shared_ready_at_elapsed_seconds": 475008,
+          "shared_ready_at_elapsed_seconds": 550152,
           "progression": {
-            "rank": "Common I",
-            "mastery": 25,
-            "threshold": 50
+            "rank": "Common II",
+            "mastery": 0,
+            "threshold": 50,
+            "lifetime_mastery": 50,
+            "mastery_spent": 50
           },
           "origin": "ordinary",
-          "status": "learned"
+          "status": "learned",
+          "last_evolution_turn": 132,
+          "evolutions": [
+            {
+              "turn": 132,
+              "from": "SK008",
+              "to": "SK018",
+              "from_rank": "Common I",
+              "to_rank": "Common II",
+              "source_item": "IT101",
+              "mastery_before": 50,
+              "mastery_spent": 50,
+              "mastery_after": 0,
+              "evidence_ids": [
+                "MASTERY-T132-001",
+                "MASTERY-T132-002",
+                "MASTERY-T132-003",
+                "MASTERY-T132-004",
+                "MASTERY-T132-005"
+              ],
+              "shared_ready_at_elapsed_seconds": 550152
+            }
+          ]
         },
         {
           "id": "BR-PHO-02",
@@ -1005,10 +1077,10 @@
             "SK006"
           ],
           "archived_skill_ids": [],
-          "shared_ready_at_elapsed_seconds": 466554,
+          "shared_ready_at_elapsed_seconds": 551472,
           "progression": {
             "rank": "Common I",
-            "mastery": 20,
+            "mastery": 30,
             "threshold": 50
           },
           "origin": "existing",
@@ -1065,10 +1137,10 @@
             "SK015"
           ],
           "archived_skill_ids": [],
-          "shared_ready_at_elapsed_seconds": 534900,
+          "shared_ready_at_elapsed_seconds": 552138,
           "progression": {
             "rank": "Common II",
-            "mastery": 0,
+            "mastery": 5,
             "threshold": 50
           },
           "origin": "ordinary",
@@ -1085,10 +1157,10 @@
             "SK016"
           ],
           "archived_skill_ids": [],
-          "shared_ready_at_elapsed_seconds": 534900,
+          "shared_ready_at_elapsed_seconds": 552798,
           "progression": {
             "rank": "Rare I",
-            "mastery": 0,
+            "mastery": 5,
             "threshold": 90
           },
           "origin": "ordinary",
@@ -1313,7 +1385,7 @@
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T132 Day7 15:05, Lv5 Nguyên Tố Sư HP190/235 MP153/195 STA135/135 EXP50/400 Gold392, base INT20 effective26 WIL base5 effective10, DEF13 MR13 move6, elemental pen25%; Ma Điển Kiến Tạo stage3, Tứ Nguyên Cộng Hưởng passive ready. Choose new quests, travel, return water station, or recover. v20 skill tree organized: elemental schools and distinct functional lineages; no mechanical changes. Future same-lineage successors share cooldown; actual current spell choices all retained.",
+    "pending_choice": "T133: Day7 17:45 Larkwood L02; Lv5 HP190/235 MP73/195 STA135/135 EXP50/400 Gold232. Phong Trảm Common II current, Lưỡi Gió archived same lineage, Băng Tiễn30/50 Hỏa Cầu5/50 Lôi Tiễn5/90; other skills unchanged. Rest, quest or travel.",
     "discovered_regions": [
       "R02"
     ],
@@ -1331,7 +1403,7 @@
       "SP57",
       "SP58"
     ],
-    "local_location": "L05",
+    "local_location": "L02",
     "discovered_local_areas": [
       "L01",
       "L02",
@@ -1515,7 +1587,7 @@
       "CRE009"
     ],
     "position": {
-      "description": "Larkwood, safe workspace near shops"
+      "description": "Larkwood guild training courtyard"
     },
     "phase": "exploration",
     "library_access": {
@@ -3496,6 +3568,67 @@
         "source_quote": "MQ129-100",
         "seller": "NPC007",
         "purchase_price_per_unit": 180
+      },
+      {
+        "id": "IT101",
+        "name": "Phong Thuật — Phong Trảm",
+        "rank": "Common II",
+        "qty": 1,
+        "kind": "manual",
+        "owner": "PC001",
+        "source_id": "MQ132-101",
+        "source_quote": "MQ132-101",
+        "seller": "NPC006",
+        "acquired_turn": 132,
+        "purchase_price_per_unit": 95,
+        "contract": {
+          "type": "same_lineage_rank_instruction",
+          "branch_id": "BR-PHO-01",
+          "prerequisites": {
+            "current_skill_id": "SK008",
+            "rank": "Common I",
+            "mastery_required": 50
+          },
+          "successor_contract": {
+            "name": "Phong Trảm",
+            "rank": "Common II",
+            "mana": 9,
+            "cd": 2,
+            "range_base_m": 15,
+            "damage_multiplier": 1.45,
+            "target": "single",
+            "elements": [
+              "Phong"
+            ],
+            "primary_element": "Phong",
+            "effects": "No automatic additional status, piercing or AoE; +4m single-target staff range applies."
+          },
+          "progression_transfer": "One threshold of 50 mastery is spent on Common I -> II promotion; retain all historical mastery receipts and lifetime50 in branch, Common II progress starts0/50. No duplicate pools or additional rank-up MP/time beyond study/practice."
+        },
+        "equipped": false
+      },
+      {
+        "id": "IT102",
+        "name": "Băng Thuật Thực Chiến",
+        "rank": "Common I",
+        "qty": 1,
+        "kind": "manual",
+        "owner": "PC001",
+        "source_id": "MQ132-102",
+        "source_quote": "MQ132-102",
+        "seller": "NPC006",
+        "acquired_turn": 132,
+        "purchase_price_per_unit": 65,
+        "contract": {
+          "type": "practical_training_manual",
+          "branch_ids": [
+            "BR-BAN-01",
+            "BR-BAN-02",
+            "BR-BAN-03"
+          ],
+          "scope": "Distinct practical timing, slowing and distance-control exercises; no automatic mastery, stat buff, rank or new executable formula."
+        },
+        "equipped": false
       }
     ],
     "organizations": [],
@@ -3668,6 +3801,14 @@
         },
         {
           "item_id": "IT100",
+          "qty": 1
+        },
+        {
+          "item_id": "IT101",
+          "qty": 1
+        },
+        {
+          "item_id": "IT102",
           "qty": 1
         }
       ]
@@ -4543,7 +4684,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 905,
+    "last_processed_minute": 1065,
     "active_regions": [
       "R02"
     ],
@@ -5626,6 +5767,28 @@
           }
         ],
         "balance_after": 392
+      },
+      {
+        "id": "LEDGER-T132-001",
+        "turn": 132,
+        "currency": "Gold",
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC006",
+        "amount": 95,
+        "item_id": "IT101",
+        "balance_after": 297
+      },
+      {
+        "id": "LEDGER-T132-002",
+        "turn": 132,
+        "currency": "Gold",
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC006",
+        "amount": 65,
+        "item_id": "IT102",
+        "balance_after": 232
       }
     ],
     "market_quotes": [
@@ -6720,6 +6883,69 @@
         "quoted_at_elapsed_seconds": 524100,
         "expiry_elapsed_seconds": null,
         "status": "quoted"
+      },
+      {
+        "id": "MQ132-101",
+        "seller": "NPC006",
+        "name": "Phong Thuật — Phong Trảm",
+        "kind": "manual",
+        "rank": "Common II",
+        "location": "L03",
+        "unit_price": 95,
+        "currency": "Gold",
+        "stock": 0,
+        "contract": {
+          "type": "same_lineage_rank_instruction",
+          "branch_id": "BR-PHO-01",
+          "prerequisites": {
+            "current_skill_id": "SK008",
+            "rank": "Common I",
+            "mastery_required": 50
+          },
+          "successor_contract": {
+            "name": "Phong Trảm",
+            "rank": "Common II",
+            "mana": 9,
+            "cd": 2,
+            "range_base_m": 15,
+            "damage_multiplier": 1.45,
+            "target": "single",
+            "elements": [
+              "Phong"
+            ],
+            "primary_element": "Phong",
+            "effects": "No automatic additional status, piercing or AoE; +4m single-target staff range applies."
+          },
+          "progression_transfer": "One threshold of 50 mastery is spent on Common I -> II promotion; retain all historical mastery receipts and lifetime50 in branch, Common II progress starts0/50. No duplicate pools or additional rank-up MP/time beyond study/practice."
+        },
+        "quoted_at_elapsed_seconds": 543900,
+        "expiry_elapsed_seconds": null,
+        "status": "purchased",
+        "purchased_turn": 132
+      },
+      {
+        "id": "MQ132-102",
+        "seller": "NPC006",
+        "name": "Băng Thuật Thực Chiến",
+        "kind": "manual",
+        "rank": "Common I",
+        "location": "L03",
+        "unit_price": 65,
+        "currency": "Gold",
+        "stock": 0,
+        "contract": {
+          "type": "practical_training_manual",
+          "branch_ids": [
+            "BR-BAN-01",
+            "BR-BAN-02",
+            "BR-BAN-03"
+          ],
+          "scope": "Distinct practical timing, slowing and distance-control exercises; no automatic mastery, stat buff, rank or new executable formula."
+        },
+        "quoted_at_elapsed_seconds": 543900,
+        "expiry_elapsed_seconds": null,
+        "status": "purchased",
+        "purchased_turn": 132
       }
     ],
     "production_jobs": [],
@@ -7880,6 +8106,165 @@
       "evidence_ids": [
         "NOTE021"
       ]
+    },
+    {
+      "id": "PRJ011",
+      "name": "Phong Trảm — luyện tập và tiến hóa cùng nhánh",
+      "artifact_id": "ART001",
+      "status": "completed",
+      "started_turn": 132,
+      "completed_turn": 132,
+      "stage": 1,
+      "stage_count": 1,
+      "inputs": [
+        "IT101",
+        "IT102",
+        "FORM004"
+      ],
+      "formula_id": "FORM017",
+      "source_skill_id": "SK018",
+      "learned_turn": 132,
+      "test": {
+        "elapsed_minutes": 140,
+        "mana": 80,
+        "success": true,
+        "meaningful_training_exercises": [
+          {
+            "exercise_id": "T132-EX01",
+            "skill_id": "SK008",
+            "checks": [
+              "One target at legal range19m, open sight"
+            ],
+            "source": 55,
+            "raw": 159,
+            "mastery_after": 30,
+            "receipt_id": "MASTERY-T132-001",
+            "draw_index": 62
+          },
+          {
+            "exercise_id": "T132-EX02",
+            "skill_id": "SK008",
+            "checks": [
+              "Rail target exposed in legal range when cast, no active dodge"
+            ],
+            "source": 57,
+            "raw": 165,
+            "mastery_after": 35,
+            "receipt_id": "MASTERY-T132-002",
+            "draw_index": 63
+          },
+          {
+            "exercise_id": "T132-EX03",
+            "skill_id": "SK008",
+            "checks": [
+              "Line of sight through open gap; target visible, no partial-cover contest"
+            ],
+            "source": 53,
+            "raw": 153,
+            "mastery_after": 40,
+            "receipt_id": "MASTERY-T132-003",
+            "draw_index": 64
+          },
+          {
+            "exercise_id": "T132-EX04",
+            "skill_id": "SK008",
+            "checks": [
+              "Move4m within effective6m, then hit legal target avoiding complete obstruction"
+            ],
+            "source": 53,
+            "raw": 153,
+            "mastery_after": 45,
+            "receipt_id": "MASTERY-T132-004",
+            "draw_index": 65
+          },
+          {
+            "exercise_id": "T132-EX05",
+            "skill_id": "SK008",
+            "checks": [
+              "Single-target aim selects one warded target, no damage to adjacent markers"
+            ],
+            "source": 58,
+            "raw": 167,
+            "mastery_after": 50,
+            "receipt_id": "MASTERY-T132-005",
+            "draw_index": 66
+          },
+          {
+            "exercise_id": "T132-EX06",
+            "skill_id": "SK006",
+            "checks": [
+              "Training mechanism registers contracted -3m movement for2 rounds, not an added freeze"
+            ],
+            "source": 56,
+            "raw": 149,
+            "mastery_after": 25,
+            "receipt_id": "MASTERY-T132-006",
+            "draw_index": 67
+          },
+          {
+            "exercise_id": "T132-EX07",
+            "skill_id": "SK006",
+            "checks": [
+              "Separate exercise with mobile practice dummy, legal cast and 6m retreat, measure spacing; no actual threat"
+            ],
+            "source": 50,
+            "raw": 133,
+            "mastery_after": 30,
+            "receipt_id": "MASTERY-T132-007",
+            "draw_index": 68
+          },
+          {
+            "exercise_id": "T132-EX08",
+            "skill_id": "SK015",
+            "checks": [
+              "Two warded targets inside2m radius of visible point within12m, excluded markers outside radius"
+            ],
+            "source": 54,
+            "raw": 162,
+            "mastery_after": 5,
+            "receipt_id": "MASTERY-T132-008",
+            "draw_index": 69
+          },
+          {
+            "exercise_id": "T132-EX09",
+            "skill_id": "SK016",
+            "checks": [
+              "Single warded target19m, clear sight; no stun or chaining"
+            ],
+            "source": 56,
+            "raw": 187,
+            "mastery_after": 5,
+            "receipt_id": "MASTERY-T132-009",
+            "draw_index": 70
+          }
+        ]
+      },
+      "output_contract": {
+        "name": "Phong Trảm",
+        "rank": "Common II",
+        "mana": 9,
+        "cd": 2,
+        "range_base_m": 15,
+        "damage_multiplier": 1.45,
+        "target": "single",
+        "elements": [
+          "Phong"
+        ],
+        "primary_element": "Phong",
+        "effects": "No automatic additional status, piercing or AoE; +4m single-target staff range applies."
+      },
+      "evidence_ids": [
+        "MASTERY-T132-001",
+        "MASTERY-T132-002",
+        "MASTERY-T132-003",
+        "MASTERY-T132-004",
+        "MASTERY-T132-005",
+        "MASTERY-T132-006",
+        "MASTERY-T132-007",
+        "MASTERY-T132-008",
+        "MASTERY-T132-009"
+      ],
+      "result": "Wind mastery25+25=50; promotion to Common II same action; prior 50 spent, history preserved. Ice20->30; Hỏa/Lôi0->5."
     }
   ],
   "receipts": {
@@ -9219,6 +9604,34 @@
           "IT005"
         ],
         "verified": true
+      },
+      {
+        "id": "PAY-T132-001",
+        "turn": 132,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC006",
+        "currency": "Gold",
+        "amount": 95,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT101"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T132-002",
+        "turn": 132,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC006",
+        "currency": "Gold",
+        "amount": 65,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT102"
+        ],
+        "verified": true
       }
     ],
     "transfers": [
@@ -10378,6 +10791,38 @@
           }
         ],
         "verified": true
+      },
+      {
+        "id": "TRANSFER-T132-001",
+        "turn": 132,
+        "actor": "PC001",
+        "source": "NPC006",
+        "destination": "INV001",
+        "source_owner": "NPC006",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT101",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T132-002",
+        "turn": 132,
+        "actor": "PC001",
+        "source": "NPC006",
+        "destination": "INV001",
+        "source_owner": "NPC006",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT102",
+            "qty": 1
+          }
+        ],
+        "verified": true
       }
     ],
     "skill_mastery": [
@@ -10652,17 +11097,125 @@
         "delta": 5,
         "reason": "distinct effective application",
         "verified": true
+      },
+      {
+        "id": "MASTERY-T132-001",
+        "turn": 132,
+        "actor": "PC001",
+        "skill_id": "SK008",
+        "branch_id": "BR-PHO-01",
+        "delta": 5,
+        "exercise_id": "T132-EX01",
+        "reason": "Distinct successful supervised practical application: Long-range precision at 19m; no repetition farming",
+        "mastery_after": 30,
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T132-002",
+        "turn": 132,
+        "actor": "PC001",
+        "skill_id": "SK008",
+        "branch_id": "BR-PHO-01",
+        "delta": 5,
+        "exercise_id": "T132-EX02",
+        "reason": "Distinct successful supervised practical application: Timing a moving training target; no repetition farming",
+        "mastery_after": 35,
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T132-003",
+        "turn": 132,
+        "actor": "PC001",
+        "skill_id": "SK008",
+        "branch_id": "BR-PHO-01",
+        "delta": 5,
+        "exercise_id": "T132-EX03",
+        "reason": "Distinct successful supervised practical application: Clear path through narrow opening; no repetition farming",
+        "mastery_after": 40,
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T132-004",
+        "turn": 132,
+        "actor": "PC001",
+        "skill_id": "SK008",
+        "branch_id": "BR-PHO-01",
+        "delta": 5,
+        "exercise_id": "T132-EX04",
+        "reason": "Distinct successful supervised practical application: Reposition and cast from a different angle; no repetition farming",
+        "mastery_after": 45,
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T132-005",
+        "turn": 132,
+        "actor": "PC001",
+        "skill_id": "SK008",
+        "branch_id": "BR-PHO-01",
+        "delta": 5,
+        "exercise_id": "T132-EX05",
+        "reason": "Distinct successful supervised practical application: Selective target amid adjacent markers; no repetition farming",
+        "mastery_after": 50,
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T132-006",
+        "turn": 132,
+        "actor": "PC001",
+        "skill_id": "SK006",
+        "branch_id": "BR-BAN-01",
+        "delta": 5,
+        "exercise_id": "T132-EX06",
+        "reason": "Distinct successful supervised practical application: Apply Băng slowing to mobile rune target; no repetition farming",
+        "mastery_after": 25,
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T132-007",
+        "turn": 132,
+        "actor": "PC001",
+        "skill_id": "SK006",
+        "branch_id": "BR-BAN-01",
+        "delta": 5,
+        "exercise_id": "T132-EX07",
+        "reason": "Distinct successful supervised practical application: Use slow to preserve distance while retreating; no repetition farming",
+        "mastery_after": 30,
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T132-008",
+        "turn": 132,
+        "actor": "PC001",
+        "skill_id": "SK015",
+        "branch_id": "BR-HOA-01",
+        "delta": 5,
+        "exercise_id": "T132-EX08",
+        "reason": "Distinct successful supervised practical application: Place Hỏa Cầu blast safely; no repetition farming",
+        "mastery_after": 5,
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T132-009",
+        "turn": 132,
+        "actor": "PC001",
+        "skill_id": "SK016",
+        "branch_id": "BR-LOI-01",
+        "delta": 5,
+        "exercise_id": "T132-EX09",
+        "reason": "Distinct successful supervised practical application: Long-range Lôi Tiễn targeting; no repetition farming",
+        "mastery_after": 5,
+        "verified": true
       }
     ]
   },
   "rng": {
     "algorithm": "xorshift32",
-    "seed": 3268900625,
-    "draw_index": 61
+    "seed": 3012094554,
+    "draw_index": 70
   },
   "journal": {
-    "last_event_id": "ASTER-T131",
-    "last_durable_turn": 131,
+    "last_event_id": "ASTER-T132",
+    "last_durable_turn": 132,
     "checkpoint_interval": 30,
     "last_archived_turn": 120,
     "next_periodic_checkpoint": 150,
@@ -10733,7 +11286,9 @@
           "optimized": false,
           "branch_id": "BR-PHO-01",
           "lineage_version": 1,
-          "lineage_status": "current"
+          "lineage_status": "archived",
+          "archived_turn": 132,
+          "successor_formula_id": "FORM017"
         },
         {
           "id": "FORM005",
@@ -10873,6 +11428,20 @@
           "branch_id": "BR-PAS-01",
           "lineage_version": 1,
           "lineage_status": "current"
+        },
+        {
+          "id": "FORM017",
+          "name": "Phong Trảm",
+          "source_skill_id": "SK018",
+          "status": "understood",
+          "research_basis": "IT101 / supervised practical mastery promotion T132",
+          "learned_turn": 132,
+          "accessible_from_turn": 132,
+          "optimized": false,
+          "branch_id": "BR-PHO-01",
+          "lineage_version": 2,
+          "lineage_status": "current",
+          "predecessor_formula_id": "FORM004"
         }
       ],
       "active_optimization": "FORM010",
@@ -10917,6 +11486,10 @@
         },
         {
           "id": "PRJ010",
+          "status": "completed"
+        },
+        {
+          "id": "PRJ011",
           "status": "completed"
         }
       ],
@@ -11151,6 +11724,20 @@
           "name": "Lôi Tiễn",
           "status": "studied_ordinary",
           "acquired_turn": 129
+        },
+        {
+          "item_id": "IT101",
+          "formula_id": "FORM017",
+          "name": "Phong Thuật — Phong Trảm",
+          "status": "studied_and_applied",
+          "acquired_turn": 132
+        },
+        {
+          "item_id": "IT102",
+          "name": "Băng Thuật Thực Chiến",
+          "type": "practical_manual",
+          "status": "studied_and_applied",
+          "acquired_turn": 132
         }
       ],
       "research_notes": [
@@ -11463,6 +12050,16 @@
             "Independent element memory, one-tag-per-cast registration, missing-element release and lockout verified within chosen research"
           ],
           "limitations": "No separate combat proc yet; no mastery granted from development."
+        },
+        {
+          "id": "NOTE022",
+          "turn": 132,
+          "name": "Phong Trảm và thực hành nguyên tố",
+          "type": "verified_lineage_promotion",
+          "findings": [
+            "Nine distinct supervised exercises, no repeat farming; wind threshold met and compatible manual supports same-lineage advancement."
+          ],
+          "limitations": "No hostile combat or proc; no new independent branch, free stats or training-derived XP."
         }
       ],
       "stage_name_vi": "Kiến Tạo",

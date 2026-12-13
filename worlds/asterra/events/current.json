@@ -510,6 +510,293 @@
           }
         }
       ]
+    },
+    {
+      "id": "ASTER-T132",
+      "turn": 132,
+      "action": "Buy two training manuals, practice nine distinct exercises and promote Phong lineage",
+      "elapsed_minutes": 160,
+      "elapsed_seconds": 9600,
+      "changes": [
+        "Books IT101/102 purchased160G; Gold232; nine casts80MP ->73; Phong Trảm replaces Lưỡi Gió default, Băng Tiễn mastery30, Hỏa Cầu5, Lôi Tiễn5; HP/STA/XP unchanged, no new branch."
+      ],
+      "receipts": [
+        "PAY-T132-001",
+        "TRANSFER-T132-001",
+        "LEDGER-T132-001",
+        "PAY-T132-002",
+        "TRANSFER-T132-002",
+        "LEDGER-T132-002",
+        "MASTERY-T132-001",
+        "MASTERY-T132-002",
+        "MASTERY-T132-003",
+        "MASTERY-T132-004",
+        "MASTERY-T132-005",
+        "MASTERY-T132-006",
+        "MASTERY-T132-007",
+        "MASTERY-T132-008",
+        "MASTERY-T132-009"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 62,
+          "seed_before": 3268900625,
+          "raw": 2862440555,
+          "seed_after": 2862440555,
+          "sides": 9,
+          "result": 6,
+          "purpose": "T132-EX01 Lưỡi Gió supervised training source50–58"
+        },
+        {
+          "draw_index": 63,
+          "seed_before": 2862440555,
+          "raw": 3566233411,
+          "seed_after": 3566233411,
+          "sides": 9,
+          "result": 8,
+          "purpose": "T132-EX02 Lưỡi Gió supervised training source50–58"
+        },
+        {
+          "draw_index": 64,
+          "seed_before": 3566233411,
+          "raw": 3614770335,
+          "seed_after": 3614770335,
+          "sides": 9,
+          "result": 4,
+          "purpose": "T132-EX03 Lưỡi Gió supervised training source50–58"
+        },
+        {
+          "draw_index": 65,
+          "seed_before": 3614770335,
+          "raw": 2336043756,
+          "seed_after": 2336043756,
+          "sides": 9,
+          "result": 4,
+          "purpose": "T132-EX04 Lưỡi Gió supervised training source50–58"
+        },
+        {
+          "draw_index": 66,
+          "seed_before": 2336043756,
+          "raw": 2171875292,
+          "seed_after": 2171875292,
+          "sides": 9,
+          "result": 9,
+          "purpose": "T132-EX05 Lưỡi Gió supervised training source50–58"
+        },
+        {
+          "draw_index": 67,
+          "seed_before": 2171875292,
+          "raw": 2507808507,
+          "seed_after": 2507808507,
+          "sides": 9,
+          "result": 7,
+          "purpose": "T132-EX06 Băng Tiễn supervised training source50–58"
+        },
+        {
+          "draw_index": 68,
+          "seed_before": 2507808507,
+          "raw": 34054281,
+          "seed_after": 34054281,
+          "sides": 9,
+          "result": 1,
+          "purpose": "T132-EX07 Băng Tiễn supervised training source50–58"
+        },
+        {
+          "draw_index": 69,
+          "seed_before": 34054281,
+          "raw": 885623746,
+          "seed_after": 885623746,
+          "sides": 9,
+          "result": 5,
+          "purpose": "T132-EX08 Hỏa Cầu supervised training source50–58"
+        },
+        {
+          "draw_index": 70,
+          "seed_before": 885623746,
+          "raw": 3012094554,
+          "seed_after": 3012094554,
+          "sides": 9,
+          "result": 7,
+          "purpose": "T132-EX09 Lôi Tiễn supervised training source50–58"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Mua sách và luyện skill"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T132-S01",
+          "elapsed_seconds": 1200,
+          "action": "Purchase two relevant training manuals",
+          "changes": [
+            "IT10195G and IT10265G; Gold392->232. Books retained, no instant mastery."
+          ],
+          "receipt_ids": [
+            "PAY-T132-001",
+            "TRANSFER-T132-001",
+            "LEDGER-T132-001",
+            "PAY-T132-002",
+            "TRANSFER-T132-002",
+            "LEDGER-T132-002"
+          ]
+        },
+        {
+          "id": "ASTER-T132-S02",
+          "elapsed_seconds": 2400,
+          "action": "Study manuals and establish advancement contract",
+          "changes": [
+            "Phong Trảm Common II successor contract defined before training: x1.45,9MP,CD2,single base15m+4m staff, no extra status. Fifty mastery spent once on promotion, past evidence retained. Băng manual prepares practical exercises, no instant buffs or progress. Free supervised guild training ground access established by GM for this session."
+          ]
+        },
+        {
+          "id": "ASTER-T132-S03",
+          "elapsed_seconds": 660,
+          "action": "Long-range precision at 19m",
+          "changes": [
+            "One target at legal range19m, open sight",
+            "Lưỡi Gió: 8MP, source55, pre-defense raw159; training ward absorbs full output; +5 mastery ->30/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-001"
+          ],
+          "rng_draw_indices": [
+            62
+          ]
+        },
+        {
+          "id": "ASTER-T132-S04",
+          "elapsed_seconds": 660,
+          "action": "Timing a moving training target",
+          "changes": [
+            "Rail target exposed in legal range when cast, no active dodge",
+            "Lưỡi Gió: 8MP, source57, pre-defense raw165; training ward absorbs full output; +5 mastery ->35/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-002"
+          ],
+          "rng_draw_indices": [
+            63
+          ]
+        },
+        {
+          "id": "ASTER-T132-S05",
+          "elapsed_seconds": 660,
+          "action": "Clear path through narrow opening",
+          "changes": [
+            "Line of sight through open gap; target visible, no partial-cover contest",
+            "Lưỡi Gió: 8MP, source53, pre-defense raw153; training ward absorbs full output; +5 mastery ->40/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-003"
+          ],
+          "rng_draw_indices": [
+            64
+          ]
+        },
+        {
+          "id": "ASTER-T132-S06",
+          "elapsed_seconds": 660,
+          "action": "Reposition and cast from a different angle",
+          "changes": [
+            "Move4m within effective6m, then hit legal target avoiding complete obstruction",
+            "Lưỡi Gió: 8MP, source53, pre-defense raw153; training ward absorbs full output; +5 mastery ->45/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-004"
+          ],
+          "rng_draw_indices": [
+            65
+          ]
+        },
+        {
+          "id": "ASTER-T132-S07",
+          "elapsed_seconds": 660,
+          "action": "Selective target amid adjacent markers",
+          "changes": [
+            "Single-target aim selects one warded target, no damage to adjacent markers",
+            "Lưỡi Gió: 8MP, source58, pre-defense raw167; training ward absorbs full output; +5 mastery ->50/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-005"
+          ],
+          "rng_draw_indices": [
+            66
+          ]
+        },
+        {
+          "id": "ASTER-T132-S08",
+          "elapsed_seconds": 660,
+          "action": "Apply Băng slowing to mobile rune target",
+          "changes": [
+            "Training mechanism registers contracted -3m movement for2 rounds, not an added freeze",
+            "Băng Tiễn: 8MP, source56, pre-defense raw149; training ward absorbs full output; +5 mastery ->25/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-006"
+          ],
+          "rng_draw_indices": [
+            67
+          ]
+        },
+        {
+          "id": "ASTER-T132-S09",
+          "elapsed_seconds": 660,
+          "action": "Use slow to preserve distance while retreating",
+          "changes": [
+            "Separate exercise with mobile practice dummy, legal cast and 6m retreat, measure spacing; no actual threat",
+            "Băng Tiễn: 8MP, source50, pre-defense raw133; training ward absorbs full output; +5 mastery ->30/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-007"
+          ],
+          "rng_draw_indices": [
+            68
+          ]
+        },
+        {
+          "id": "ASTER-T132-S10",
+          "elapsed_seconds": 660,
+          "action": "Place Hỏa Cầu blast safely",
+          "changes": [
+            "Two warded targets inside2m radius of visible point within12m, excluded markers outside radius",
+            "Hỏa Cầu: 12MP, source54, pre-defense raw162; training ward absorbs full output; +5 mastery ->5/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-008"
+          ],
+          "rng_draw_indices": [
+            69
+          ]
+        },
+        {
+          "id": "ASTER-T132-S11",
+          "elapsed_seconds": 720,
+          "action": "Long-range Lôi Tiễn targeting",
+          "changes": [
+            "Single warded target19m, clear sight; no stun or chaining",
+            "Lôi Tiễn: 12MP, source56, pre-defense raw187; training ward absorbs full output; +5 mastery ->5/90. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-009"
+          ],
+          "rng_draw_indices": [
+            70
+          ]
+        },
+        {
+          "id": "ASTER-T132-S12",
+          "elapsed_seconds": 0,
+          "action": "Automatic Phong lineage promotion",
+          "changes": [
+            "SK008 Lưỡi Gió Common I reaches50/50 -> SK018 Phong Trảm Common II, mastery0/50 after consuming one documented threshold; 50 historical preserved. 9MP, CD2, base15+4m, raw161–187. Old form remains executable by exact command, same branch cooldown. No additional cost or test."
+          ]
+        }
+      ],
+      "pending": "T133: Day7 17:45 Larkwood L02; Lv5 HP190/235 MP73/195 STA135/135 EXP50/400 Gold232. Phong Trảm Common II current, Lưỡi Gió archived same lineage, Băng Tiễn30/50 Hỏa Cầu5/50 Lôi Tiễn5/90; other skills unchanged. Rest, quest or travel.",
+      "adjudications": [
+        "GM selected two relevant books costing160G from new established local stock; no specific book selection provided. Price and successor contract established before training. Practice ground is a supervised safe session with warded targets; separate 9 meaningful tasks not repeated dummy hits. Each uses actual MP, legal cast geometry, source roll, no free experience or hostile-combat resonance. One Common I mastery threshold consumed at rank promotion; previous evidence retained, no duplicate pool."
+      ]
     }
   ]
 }

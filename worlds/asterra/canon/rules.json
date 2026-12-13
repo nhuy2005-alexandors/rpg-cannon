@@ -1120,7 +1120,9 @@
       "source_item": "IT040",
       "source_skill_id": "SK008",
       "branch_id": "BR-PHO-01",
-      "tree_school": "Phong"
+      "tree_school": "Phong",
+      "lineage_status": "archived",
+      "successor_formula_id": "FORM017"
     },
     {
       "id": "FORM005",
@@ -1363,6 +1365,47 @@
       "status": "learned",
       "branch_id": "BR-LOI-01",
       "tree_school": "Lôi"
+    },
+    {
+      "id": "FORM017",
+      "name": "Phong Trảm",
+      "rank": "Common II",
+      "mastery": 0,
+      "threshold": 50,
+      "action": "main",
+      "mana": 9,
+      "sta": 0,
+      "cd": 2,
+      "ready_at_elapsed_seconds": 550152,
+      "learned_turn": 132,
+      "learning_method": "verified_lineage_promotion",
+      "formula_id": "FORM017",
+      "range_base_m": 15,
+      "damage_type": "magic",
+      "damage_multiplier": 1.45,
+      "damage_source": "Compatible equipped spell focus; otherwise documented unfocused source if legal. Use current source damage; applicable direct spell modifier. No double scaling.",
+      "penetration": 0,
+      "target": "single",
+      "elements": [
+        "Phong"
+      ],
+      "primary_element": "Phong",
+      "branch_id": "BR-PHO-01",
+      "tree_school": "Phong",
+      "lineage_version": 2,
+      "lineage_status": "current",
+      "cooldown_group": "BR-PHO-01",
+      "mastery_accounting": {
+        "inherited_historical_mastery": 50,
+        "consumed_for_promotion": 50,
+        "current_rank_mastery": 0
+      },
+      "predecessor_skill_id": "SK008",
+      "contract": "Single-target Phong offensive spell with source x1.45; 9MP, CD2, base15m plus applicable +4m staff range. No extra status or AoE. Same branch cooldown with SK008.",
+      "source_skill_id": "SK018",
+      "status": "learned",
+      "learning": "T132 same-lineage promotion",
+      "predecessor_formula_id": "FORM004"
     }
   ],
   "research": {
@@ -1612,7 +1655,7 @@
           "id": "CB-PHO",
           "name": "Phong",
           "skill_ids": [
-            "SK008"
+            "SK018"
           ],
           "contextual_alternative_ids": [
             "SK011"
