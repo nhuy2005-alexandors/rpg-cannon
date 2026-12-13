@@ -1,30 +1,30 @@
 {
   "snapshot_version": "WORLD-T975",
-  "last_completed_turn": 1055,
-  "next_turn": 1056,
-  "as_of": "2026-12-13",
-  "location": "Lò Varn",
+  "last_completed_turn": 1075,
+  "next_turn": 1076,
+  "as_of": "T1075",
+  "location": "red hill pass approaching Hắc Sa Trạm",
   "player": {
     "name": "Vô Danh",
     "class": "Huyết Ma Thần Sứ",
-    "level": 17,
-    "exp": 1080,
-    "exp_next": 1500,
+    "level": 18,
+    "exp": 590,
+    "exp_next": 1600,
     "unallocated_points": 0,
     "attributes": {
       "STR_base": 65,
       "STR_effective": 71,
       "VIT": 34,
-      "DEF_total": 206,
+      "DEF_total": 208,
       "post_T375_physical_attack_bonus": 3,
-      "HuyetNha_effective_ATK_min": 243,
-      "HuyetNha_effective_ATK_max": 273,
+      "HuyetNha_effective_ATK_min": 250,
+      "HuyetNha_effective_ATK_max": 280,
       "DEF_status": "T790 armor+18 T793 gloves+3 boots+3",
-      "MR_total": 214,
+      "MR_total": 216,
       "MR_source": "T790 armor+28 T793 gloves+3 boots+4",
-      "level_V2_natural_ATK_bonus": 14,
-      "level_V2_natural_DEF_bonus": 14,
-      "level_V2_natural_MR_bonus": 14,
+      "level_V2_natural_ATK_bonus": 16,
+      "level_V2_natural_DEF_bonus": 16,
+      "level_V2_natural_MR_bonus": 16,
       "move_m": 5,
       "magic_ATK_reference_T875": [
         92,
@@ -32,29 +32,30 @@
       ],
       "magic_ATK_reference_T915": "HISTORICAL_SUPERSEDED_T919",
       "ATK": [
-        243,
-        273
+        250,
+        280
       ],
-      "attack_model": "UNIFIED_ATK_T919"
+      "attack_model": "UNIFIED_ATK_T919",
+      "direct_ATK_allocation_T1075": 5
     },
     "resources": {
       "HP": {
-        "current": 1080,
-        "max": 1080
+        "current": 1095,
+        "max": 1095
       },
       "STA": {
-        "current": 370,
-        "max": 370
+        "current": 375,
+        "max": 375
       },
       "BLOOD": {
-        "current": 325,
-        "max": 325
+        "current": 330,
+        "max": 330
       },
       "MANA": {
-        "current": 325,
-        "max": 325
+        "current": 330,
+        "max": 330
       },
-      "souls": 3308
+      "souls": 3106
     },
     "passives": {
       "HapHuyet": {
@@ -800,7 +801,9 @@
           "trial_STA": 10,
           "approved_contract": "T488 owner selected upgrade trial"
         },
-        "cooldown_remaining": 0
+        "cooldown_remaining": 0,
+        "active": false,
+        "status": "RETIRED_T1062"
       },
       "NgamBanOnDinh": {
         "name": "Ngắm Bắn Ổn Định",
@@ -826,7 +829,9 @@
         "verified_training": "T164 foundation 2/3; T165 first failed 2/5 bow and 3/5 crossbow then corrected and passed 4/5 EACH at ~12m after short repositioning",
         "last_upgraded_turn": 169,
         "verification": "Maela T169 separate 8/10 legal hits with bow and 8/10 with Liên Nỏ after unpredictable <=3m steps, full stops and valid reload, following coached technical practice; not guaranteed.",
-        "nonstacking": "Lv2 replaces Lv1 not additive; does not double-apply same penalty with Phối Hợp Kiếm–Nỏ (which addresses distinct switch-only penalty)."
+        "nonstacking": "Lv2 replaces Lv1 not additive; does not double-apply same penalty with Phối Hợp Kiếm–Nỏ (which addresses distinct switch-only penalty).",
+        "active": false,
+        "status": "RETIRED_T1062"
       },
       "PhoiHopKiemNo": {
         "name": "Phối Hợp Kiếm–Nỏ",
@@ -847,7 +852,9 @@
         ],
         "stacking_guard": "Separately Ngắm Bắn Ổn Định Lv2 addresses only actual movement-specific hit penalty up to15pp after <=3m move, full stop and valid aimed shot. Never apply both to a single penalty.",
         "verified_training": "T170 Maela's six multibeat loaded/unloaded crossbow sequences: 1 pass loaded, 2 fail premature trigger on unloaded (no shot), 3 pass loaded, 4 pass properly reloaded, 5 pass loaded, 6 pass properly reloaded; 5/6 meets >=5/6 threshold.",
-        "last_upgraded_turn": 170
+        "last_upgraded_turn": 170,
+        "active": false,
+        "status": "RETIRED_T1062"
       },
       "NhanQuanHiepChien": {
         "name": "Nhãn Quan Hiệp Chiến",
@@ -867,7 +874,9 @@
           "no_stacking_with_player_sword_crossbow_penalty_passives"
         ],
         "source": "canon/skills/nhan-quan-hiep-chien-T244.md",
-        "note": "Situational intelligence from visible/audible teammate cues only; no numerical global combat bonus."
+        "note": "Situational intelligence from visible/audible teammate cues only; no numerical global combat bonus.",
+        "active": false,
+        "status": "RETIRED_T1062"
       },
       "MaMachHapNap": {
         "name": "Ma Mạch Hấp Nạp",
@@ -896,7 +905,9 @@
         "MANA_per_combat_turn": 3,
         "MANA_cap_per_entity": 9,
         "subtract_from_remaining_corpse_MANA": true,
-        "cooldown_remaining": 0
+        "cooldown_remaining": 0,
+        "active": false,
+        "status": "RETIRED_T1062"
       },
       "MaKhangCuongThe": {
         "name": "Ma Kháng Cường Thể",
@@ -13395,6 +13406,63 @@
         ],
         "not_additive": "custody references existing inventory; no new quantities or consumption",
         "authority": "inspection and research only; Legendary consumption/body upgrade not authorized"
+      }
+    },
+    "current_T1075": {
+      "expedition": {
+        "HP_pots": 25,
+        "STA_pots": 25,
+        "crystals": 19,
+        "ration_total": "UNKNOWN",
+        "ration_delta": "T1057 +100 transfer, T1074 -8, other travel debit unsettled"
+      },
+      "Varn_rations_last_booked": 629,
+      "protected_old_VuongHach": 0,
+      "loot_T1069": {
+        "settled_souls": 234,
+        "damaged_armor": 8,
+        "damaged_construct_bodies": 2,
+        "unappraised_core_assemblies": 2,
+        "location": "expedition/Xưởng custody, not Varn"
+      },
+      "staged_Xuong": {
+        "owner": "Vô Danh under lawful loot terms",
+        "location": "Xưởng Vực Sâu",
+        "delivered_Varn": false,
+        "Legendary_Goliath_core": 1,
+        "Epic_controller": 1,
+        "Epic_movement_station": 1,
+        "Epic_hydraulics": 4,
+        "Epic_plates": 12,
+        "Rare_assist_cores": 6,
+        "Rare_joints": 16,
+        "damaged_body_net": 1,
+        "iron": 180,
+        "refined_mana": 120,
+        "ore": 480,
+        "Epic_alloy": 24,
+        "Epic_cores": 3,
+        "Rare_cores": 18,
+        "crystals": 160,
+        "Rare_armor": 12,
+        "Rare_crossbows": 8,
+        "mixed_ammo": 600,
+        "documents": [
+          "transport ledger",
+          "orders",
+          "technical files",
+          "finance ledger",
+          "route map"
+        ],
+        "souls_T1074_paid_once": 464
+      },
+      "transport_order": {
+        "wagons_requested": 8,
+        "owned_horses": 8,
+        "logistics_requested": 2,
+        "receipt_departure_load_arrival": "NOT VERIFIED",
+        "merchant_wagons_owned": 0,
+        "fees": "UNKNOWN"
       }
     }
   },
@@ -53050,5 +53118,685 @@
     "ledger": "Council report T1055 GM adjudication (not engine output); 144 ore new, Nexus reserved spent once, wage60 first week, no automatic future output or revenue. Ration unsettled. Old historical aliases not additive."
   },
   "current_authority_T1055": "Use T1055 overlays npc_current_T1055 inventory.current_T1055 military_T1055 scene_state_T1055 research_T1055 territorial_governance_T1055 gm_rules_T1055 active_quests.edric_offers_T1055 vela_ferries_T1055 base_storage.joint_fund_T1055 HuyetLo_T1055, plus player top-level. T1055 complete/T1056 pending. Historical aliases not additive. Narrative, not engine execution.",
-  "pending_action_T1056": "1 Alder100 muster Varn; 2 assign military/owned constructs; 3 heal Brann and prepare supplies; 4 approve Nexus field pilot; 5 plan/scout Xưởng Vực Sâu; 6 review research proposals"
+  "pending_action_T1056": "1 Alder100 muster Varn; 2 assign military/owned constructs; 3 heal Brann and prepare supplies; 4 approve Nexus field pilot; 5 plan/scout Xưởng Vực Sâu; 6 review research proposals",
+  "current_authority_T1075": {
+    "last_completed_turn": 1075,
+    "next_turn": 1076,
+    "base_commit": "18f1134acc697cdc5173bce08d9e92f73c956a7a",
+    "authority": "T1075 overlay takes precedence over all older current/historical aliases. Unchanged contracts inherit T1055 and earlier accepted canon. Do not replay or double-count.",
+    "player": {
+      "level": 18,
+      "exp": 590,
+      "exp_next": 1600,
+      "points": 0,
+      "STR": 71,
+      "VIT": 34,
+      "ATK": [
+        250,
+        280
+      ],
+      "DEF": 208,
+      "MR": 216,
+      "move": 5,
+      "HP": [
+        1095,
+        1095
+      ],
+      "STA": [
+        375,
+        375
+      ],
+      "BLOOD": [
+        330,
+        330
+      ],
+      "MANA": [
+        330,
+        330
+      ],
+      "souls": 3106,
+      "all_CDs_ready": true
+    },
+    "skill_changes": {
+      "retired": [
+        "Huyết Lưu Nhị Liên",
+        "Phá Giáp",
+        "Huyết Trảm",
+        "Thiết Cốt Trảm",
+        "Hấp Huyết",
+        "Ma Mạch Hấp Nạp",
+        "Ngắm Bắn Ổn Định",
+        "Phối Hợp Kiếm–Nỏ",
+        "Nhãn Quan Hiệp Chiến",
+        "Huyết Mạch Nghịch Chuyển",
+        "Ma Lực Hồi Phục",
+        "Ma Lực Dẫn Truyền"
+      ],
+      "active_combat": [
+        "Thiên Lôi Bạo",
+        "Huyết Ma Thiên Trảm",
+        "Siêu Tải",
+        "Cường Thể",
+        "Hộ Giới",
+        "Huyết Ma Bộ",
+        "Quân Trận",
+        "Gạt Kiếm"
+      ],
+      "active_passives": [
+        "Huyết Ma Thần Mạch II",
+        "Huyết Ma Linh Thuẫn I",
+        "Cổ Long Thể I",
+        "Ma Kháng Cường Thể I",
+        "U Minh Thống Linh Pháp I"
+      ],
+      "utility": "Cảm Tri",
+      "equipment_effects_retained": true,
+      "lightning": {
+        "name": "Thiên Lôi Bạo",
+        "rarity": "Legendary",
+        "level": 1,
+        "mastery": [
+          7,
+          150
+        ],
+        "primary": 3,
+        "secondary": 1.8,
+        "MRpen": 0.45,
+        "range": 23,
+        "radius": 6,
+        "cost": {
+          "B": 22,
+          "M": 22,
+          "STA": 18
+        },
+        "CD": 5,
+        "FF": true,
+        "roof_blocked": true,
+        "burn": false,
+        "replaces": "Bạo Hỏa Lôi II"
+      },
+      "ThienTram_mastery": [
+        185,
+        205
+      ],
+      "SieuTai_mastery": [
+        45,
+        205
+      ]
+    },
+    "allies": {
+      "King": {
+        "level": 21,
+        "HP": [
+          3350,
+          3350
+        ],
+        "MANA": [
+          600,
+          600
+        ],
+        "EXP": [
+          840,
+          1900
+        ],
+        "ATK_powered": [
+          317,
+          373
+        ],
+        "ATK_unpowered": [
+          305,
+          355
+        ],
+        "DEF": 260,
+        "MR": 210,
+        "CP": [
+          24,
+          60
+        ],
+        "move": 6,
+        "Atlas": [
+          140,
+          200
+        ],
+        "body": "II",
+        "weapon": "Colossus",
+        "Vương_Kiếm": {
+          "mult": 2.35,
+          "AP": 0.25,
+          "range": 4,
+          "M": 20,
+          "CD": 3
+        },
+        "Vạn_Hồn_Xung": {
+          "mult": 2.3,
+          "MRpen": 0.2,
+          "cone": 90,
+          "range": 15,
+          "M": 45,
+          "CD": 4,
+          "FF": true
+        },
+        "radial_VanHonChan": "REMOVED",
+        "BatDietVuongGiap": {
+          "shield": 450,
+          "M": 50,
+          "duration": 3,
+          "CD": 6,
+          "knockback_resist": 0.5,
+          "nonstack_Atlas": true
+        },
+        "TaiSinh": {
+          "heal": 502,
+          "M": 60,
+          "once_per_encounter": true
+        }
+      },
+      "Brann": {
+        "level": 17,
+        "HP": [
+          820,
+          820
+        ],
+        "MANA": [
+          150,
+          150
+        ],
+        "EXP": [
+          1495,
+          1500
+        ],
+        "ATK": [
+          171,
+          196
+        ],
+        "DEF": 148,
+        "MR": 126
+      },
+      "Maela": {
+        "level": 16,
+        "HP": [
+          305,
+          305
+        ],
+        "MANA": [
+          115,
+          115
+        ],
+        "EXP": [
+          1080,
+          1400
+        ],
+        "ATK": [
+          193,
+          228
+        ],
+        "DEF": 44,
+        "MR": 40,
+        "arrows": [
+          26,
+          8,
+          30
+        ],
+        "reserve": {
+          "normal": 30,
+          "AP40": 10
+        }
+      },
+      "Orren": {
+        "location": "Xưởng Vực Sâu",
+        "role": "research and custody",
+        "wage": "60/week; last paid T1055, accrued next unknown"
+      },
+      "constructs": {
+        "owned_combat": 13,
+        "field": 8,
+        "guard_Nhal": 3,
+        "guard_DienRongCo": 2,
+        "field_HP": "last full",
+        "magic_MANA": [
+          180,
+          180
+        ],
+        "other_six_MANA": "last full before fight; exact debit not settled",
+        "logistics_owned": 4
+      }
+    },
+    "scene": {
+      "location": "red hill pass approaching Hắc Sa Trạm",
+      "distance_from_Xuong_km": 36,
+      "direction": "NE",
+      "enemy": "military escort convoy, marks match ledger",
+      "distance_m": 110,
+      "enemy_count": "UNKNOWN",
+      "combat_active": false,
+      "main": 100,
+      "rear": 13,
+      "no_deaths": true,
+      "orders": "standing total attack auto legal skills when explicitly engaged; no auto player action before choice; protect cores"
+    },
+    "military": {
+      "Alder_attached": 100,
+      "paid_by": "Alder",
+      "main": {
+        "heavy": 32,
+        "archers": 32,
+        "mages": 20,
+        "engineers": 4
+      },
+      "rear": {
+        "heavy": 8,
+        "engineers": 4
+      },
+      "main_own": 12,
+      "rear_Orren": 1,
+      "heavy_HP_max": 620,
+      "heavy_DEF": 120,
+      "HP_after_treatment": "UNKNOWN, no deaths",
+      "ammo_and_mage_MANA": "unsettled",
+      "King_commands": "own constructs only",
+      "Brann": "heavy",
+      "Maela": "archers",
+      "Alder_officer": "mages/engineers"
+    },
+    "quests": {
+      "SS": {
+        "progress": [
+          4,
+          4
+        ],
+        "status": "field complete, Edric acceptance pending"
+      },
+      "SSS": {
+        "progress": [
+          3,
+          5
+        ],
+        "remaining": [
+          "ultimate sponsor",
+          "report acceptance"
+        ]
+      },
+      "advance_paid": 1800,
+      "combined_remaining_unpaid": 4200
+    },
+    "inventory": {
+      "expedition": {
+        "HP_pots": 25,
+        "STA_pots": 25,
+        "crystals": 19,
+        "ration_total": "UNKNOWN",
+        "ration_delta": "T1057 +100 transfer, T1074 -8, other travel debit unsettled"
+      },
+      "Varn_rations_last_booked": 629,
+      "protected_old_VuongHach": 0,
+      "loot_T1069": {
+        "settled_souls": 234,
+        "damaged_armor": 8,
+        "damaged_construct_bodies": 2,
+        "unappraised_core_assemblies": 2,
+        "location": "expedition/Xưởng custody, not Varn"
+      },
+      "staged_Xuong": {
+        "owner": "Vô Danh under lawful loot terms",
+        "location": "Xưởng Vực Sâu",
+        "delivered_Varn": false,
+        "Legendary_Goliath_core": 1,
+        "Epic_controller": 1,
+        "Epic_movement_station": 1,
+        "Epic_hydraulics": 4,
+        "Epic_plates": 12,
+        "Rare_assist_cores": 6,
+        "Rare_joints": 16,
+        "damaged_body_net": 1,
+        "iron": 180,
+        "refined_mana": 120,
+        "ore": 480,
+        "Epic_alloy": 24,
+        "Epic_cores": 3,
+        "Rare_cores": 18,
+        "crystals": 160,
+        "Rare_armor": 12,
+        "Rare_crossbows": 8,
+        "mixed_ammo": 600,
+        "documents": [
+          "transport ledger",
+          "orders",
+          "technical files",
+          "finance ledger",
+          "route map"
+        ],
+        "souls_T1074_paid_once": 464
+      },
+      "transport_order": {
+        "wagons_requested": 8,
+        "owned_horses": 8,
+        "logistics_requested": 2,
+        "receipt_departure_load_arrival": "NOT VERIFIED",
+        "merchant_wagons_owned": 0,
+        "fees": "UNKNOWN"
+      }
+    },
+    "economy": {
+      "territories": [
+        "Krag",
+        "Vương lăng Nhal",
+        "Điện Rồng Cổ",
+        "Lò Varn",
+        "Cổng Rook"
+      ],
+      "joint_available_last_booked": 1682,
+      "reserved_500_refinery_craft": "consumed T1060",
+      "trạm_ngã_ba": "reserved500 Souls20 iron, not built",
+      "Saren_trade": {
+        "ore": 96,
+        "iron": 20,
+        "gross": 312,
+        "transport": 30,
+        "received_T1062": true,
+        "profit": "not settled"
+      },
+      "autonomous_growth": "authorized over elapsed game time; no invented post-T1062 output; no personal funds or Legendary/territorial expansion without approval",
+      "Nexus": "Varn–Krag short coded signal only, no voice",
+      "mining_last": {
+        "ore_at_mine": 74,
+        "MANA": 75,
+        "as_of": 1061,
+        "recharge": "not confirmed"
+      },
+      "bodyII_materials": {
+        "old_core": 1,
+        "Epic_metal": 8,
+        "iron": 24,
+        "refined_mana": 20,
+        "personal_souls": 400,
+        "source_material_buckets": "not settled"
+      },
+      "refinery_craft_materials": {
+        "Rare": 2,
+        "iron": 14,
+        "refined_mana": 10,
+        "raw_mana": 20,
+        "source_buckets": "not settled"
+      },
+      "production": {
+        "ore_hauled": 288,
+        "ore_to_iron": 48,
+        "iron_produced": 24,
+        "components": 4,
+        "components_inputs": "unknown"
+      }
+    },
+    "research": {
+      "Goliath": "intact core removed; Orren studies at Xưởng; Malrik receives on arrival; no consumption or unlock",
+      "compatibility": "unverified Body II/Atlas",
+      "Varn_research_custody": "T1055 unchanged except distinct older protected core consumed"
+    },
+    "gm_rules": [
+      "User controls Vô Danh, GM world/NPC, third-person Vietnamese, numbered menu.",
+      "Do not default all encounters to outside-range siege approach; aggregate uneventful movement and legal enemy reactions; stop meaningful decision. No teleport.",
+      "Actual hits only, range/LOS/FF, valid actions/CD/resources, tactical map when combat. Immediate eligible EXP, Souls on unique loot only, army-only kills no rewards.",
+      "Unified ATK, no new weapon resource, Atlas armor energy separate, no radial King skill.",
+      "Do not assume historical aliases additive. No new territories/outposts. No fabricated NPC location, trade delivery, economy output, or resource debit.",
+      "Keep historical accepted final HUD despite intermediate arithmetic flaws; current state and explicitly disclosed unknowns authoritative."
+    ],
+    "source": "events/1056-1075.md",
+    "next_menu": [
+      "Observe convoy markings and escort composition",
+      "Maela scout via Lumen",
+      "Intercept and demand surrender/inspection",
+      "Set short-range ambush on military convoy",
+      "Follow convoy to Hắc Sa Trạm",
+      "Split scouts to inspect alternative route",
+      "Review convoy orders and identify intermediary"
+    ]
+  },
+  "pending_action_T1076": {
+    "status": "PENDING",
+    "options": [
+      "Observe convoy markings and escort composition",
+      "Maela scout via Lumen",
+      "Intercept and demand surrender/inspection",
+      "Set short-range ambush on military convoy",
+      "Follow convoy to Hắc Sa Trạm",
+      "Split scouts to inspect alternative route",
+      "Review convoy orders and identify intermediary"
+    ]
+  },
+  "scene_state_T1075": {
+    "location": "red hill pass approaching Hắc Sa Trạm",
+    "distance_from_Xuong_km": 36,
+    "direction": "NE",
+    "enemy": "military escort convoy, marks match ledger",
+    "distance_m": 110,
+    "enemy_count": "UNKNOWN",
+    "combat_active": false,
+    "main": 100,
+    "rear": 13,
+    "no_deaths": true,
+    "orders": "standing total attack auto legal skills when explicitly engaged; no auto player action before choice; protect cores"
+  },
+  "military_T1075": {
+    "Alder_attached": 100,
+    "paid_by": "Alder",
+    "main": {
+      "heavy": 32,
+      "archers": 32,
+      "mages": 20,
+      "engineers": 4
+    },
+    "rear": {
+      "heavy": 8,
+      "engineers": 4
+    },
+    "main_own": 12,
+    "rear_Orren": 1,
+    "heavy_HP_max": 620,
+    "heavy_DEF": 120,
+    "HP_after_treatment": "UNKNOWN, no deaths",
+    "ammo_and_mage_MANA": "unsettled",
+    "King_commands": "own constructs only",
+    "Brann": "heavy",
+    "Maela": "archers",
+    "Alder_officer": "mages/engineers"
+  },
+  "npc_current_T1075": {
+    "King": {
+      "level": 21,
+      "HP": [
+        3350,
+        3350
+      ],
+      "MANA": [
+        600,
+        600
+      ],
+      "EXP": [
+        840,
+        1900
+      ],
+      "ATK_powered": [
+        317,
+        373
+      ],
+      "ATK_unpowered": [
+        305,
+        355
+      ],
+      "DEF": 260,
+      "MR": 210,
+      "CP": [
+        24,
+        60
+      ],
+      "move": 6,
+      "Atlas": [
+        140,
+        200
+      ],
+      "body": "II",
+      "weapon": "Colossus",
+      "Vương_Kiếm": {
+        "mult": 2.35,
+        "AP": 0.25,
+        "range": 4,
+        "M": 20,
+        "CD": 3
+      },
+      "Vạn_Hồn_Xung": {
+        "mult": 2.3,
+        "MRpen": 0.2,
+        "cone": 90,
+        "range": 15,
+        "M": 45,
+        "CD": 4,
+        "FF": true
+      },
+      "radial_VanHonChan": "REMOVED",
+      "BatDietVuongGiap": {
+        "shield": 450,
+        "M": 50,
+        "duration": 3,
+        "CD": 6,
+        "knockback_resist": 0.5,
+        "nonstack_Atlas": true
+      },
+      "TaiSinh": {
+        "heal": 502,
+        "M": 60,
+        "once_per_encounter": true
+      }
+    },
+    "Brann": {
+      "level": 17,
+      "HP": [
+        820,
+        820
+      ],
+      "MANA": [
+        150,
+        150
+      ],
+      "EXP": [
+        1495,
+        1500
+      ],
+      "ATK": [
+        171,
+        196
+      ],
+      "DEF": 148,
+      "MR": 126
+    },
+    "Maela": {
+      "level": 16,
+      "HP": [
+        305,
+        305
+      ],
+      "MANA": [
+        115,
+        115
+      ],
+      "EXP": [
+        1080,
+        1400
+      ],
+      "ATK": [
+        193,
+        228
+      ],
+      "DEF": 44,
+      "MR": 40,
+      "arrows": [
+        26,
+        8,
+        30
+      ],
+      "reserve": {
+        "normal": 30,
+        "AP40": 10
+      }
+    },
+    "Orren": {
+      "location": "Xưởng Vực Sâu",
+      "role": "research and custody",
+      "wage": "60/week; last paid T1055, accrued next unknown"
+    },
+    "constructs": {
+      "owned_combat": 13,
+      "field": 8,
+      "guard_Nhal": 3,
+      "guard_DienRongCo": 2,
+      "field_HP": "last full",
+      "magic_MANA": [
+        180,
+        180
+      ],
+      "other_six_MANA": "last full before fight; exact debit not settled",
+      "logistics_owned": 4
+    }
+  },
+  "research_T1075": {
+    "Goliath": "intact core removed; Orren studies at Xưởng; Malrik receives on arrival; no consumption or unlock",
+    "compatibility": "unverified Body II/Atlas",
+    "Varn_research_custody": "T1055 unchanged except distinct older protected core consumed"
+  },
+  "territorial_governance_T1075": {
+    "territories": [
+      "Krag",
+      "Vương lăng Nhal",
+      "Điện Rồng Cổ",
+      "Lò Varn",
+      "Cổng Rook"
+    ],
+    "joint_available_last_booked": 1682,
+    "reserved_500_refinery_craft": "consumed T1060",
+    "trạm_ngã_ba": "reserved500 Souls20 iron, not built",
+    "Saren_trade": {
+      "ore": 96,
+      "iron": 20,
+      "gross": 312,
+      "transport": 30,
+      "received_T1062": true,
+      "profit": "not settled"
+    },
+    "autonomous_growth": "authorized over elapsed game time; no invented post-T1062 output; no personal funds or Legendary/territorial expansion without approval",
+    "Nexus": "Varn–Krag short coded signal only, no voice",
+    "mining_last": {
+      "ore_at_mine": 74,
+      "MANA": 75,
+      "as_of": 1061,
+      "recharge": "not confirmed"
+    },
+    "bodyII_materials": {
+      "old_core": 1,
+      "Epic_metal": 8,
+      "iron": 24,
+      "refined_mana": 20,
+      "personal_souls": 400,
+      "source_material_buckets": "not settled"
+    },
+    "refinery_craft_materials": {
+      "Rare": 2,
+      "iron": 14,
+      "refined_mana": 10,
+      "raw_mana": 20,
+      "source_buckets": "not settled"
+    },
+    "production": {
+      "ore_hauled": 288,
+      "ore_to_iron": 48,
+      "iron_produced": 24,
+      "components": 4,
+      "components_inputs": "unknown"
+    }
+  },
+  "gm_rules_T1075": [
+    "User controls Vô Danh, GM world/NPC, third-person Vietnamese, numbered menu.",
+    "Do not default all encounters to outside-range siege approach; aggregate uneventful movement and legal enemy reactions; stop meaningful decision. No teleport.",
+    "Actual hits only, range/LOS/FF, valid actions/CD/resources, tactical map when combat. Immediate eligible EXP, Souls on unique loot only, army-only kills no rewards.",
+    "Unified ATK, no new weapon resource, Atlas armor energy separate, no radial King skill.",
+    "Do not assume historical aliases additive. No new territories/outposts. No fabricated NPC location, trade delivery, economy output, or resource debit.",
+    "Keep historical accepted final HUD despite intermediate arithmetic flaws; current state and explicitly disclosed unknowns authoritative."
+  ]
 }
