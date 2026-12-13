@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "combat": {
     "turn_seconds": 6,
     "action_economy": {
@@ -9,8 +9,8 @@
       "minor": 1
     },
     "movement": "default 5m; dash main action doubles move; terrain and size apply",
-    "initiative": "roll d20+AGI for each encounter, stable order; one action per legal slot; group NPCs only if same tactical context",
-    "hit": "d20 + accuracy vs 10 + target evasion + cover; natural 1 miss, 20 hit; no auto crit multiplier without contract",
+    "initiative": "New encounters from T009: deterministic AGI descending (documented initiative modifiers apply); missing AGI defaults to 0. Ties: initiating side first, then stable entity ID. Keep existing encounter order until its end; no new initiative roll or retroactive change.",
+    "hit": "From T009: deterministic, no d20 hit test, no natural 1/20 automatic miss/hit. An attack hits by default when a legal target is in range, attack path/line of sight is valid, and no successful explicit defense intervenes. Resolve physical interception and actual movement out of range/line of sight first. Ordinary passive evasion or being a low-tier creature does not create a random miss chance. Partial cover or a legal, explicitly declared dodge may contest an otherwise valid attack; use documented cover rating or active defense rating, not an invented post-outcome roll. Accuracy >= applicable defense rating means hit (ties favor attacker); lower accuracy means the cover or dodge defeats the attack. Active dodge uses documented evasion bonus plus applicable explicit skill bonuses; partial cover rating is established from observable geometry before commitment; combine only genuinely applicable ratings. No default free dodge: reaction/skill/action cost and capability must be legal and established. A block or shield uses its explicit contract, not an automatic evasion roll. DEF/MR still mitigate damage as before.",
     "damage": "max(0,floor(ATK_roll*multiplier)-floor(defense*(1-penetration))); physical DEF, magical MR; AP clamped 0..0.8; actual HP loss min(current HP, damage after shields); no damage on miss",
     "resources": "HP, STA, MANA; optional profession resources only once unlocked; no negative values; no free resource recovery",
     "cooldown": "cast at turn t with CD n -> available at t+n; never decrement twice",
@@ -19,7 +19,8 @@
     "death": "0HP incapacitated; death if lethal follow-up or failed stabilization; no resurrection without defined rule",
     "xp": "only direct or material contribution; one receipt per entity per actor; no XP for army kills not materially contributed",
     "loot": "once per unique source; no automatic drops from sapient peaceful NPCs; ownership, salvage rights and remaining parts explicit",
-    "rng": "seeded public xorshift32 stream; record seed_before, draw index, raw draw and result; no redraw after outcome. If not mechanically rolled, label deterministic GM ruling."
+    "rng": "Seeded public xorshift32 stream; record seed_before, draw index, raw draw and result; no redraw after outcome. RNG is reserved for damage ranges, explicitly contracted chance effects (including crit only when unlocked) and loot chances, not baseline hit or initiative. Do not roll ATK on an invalid or successfully defended attack. No random new effects without an explicit contract. Label deterministic GM rulings.",
+    "accuracy": "Base accuracy 0 plus documented attribute, gear and skill modifiers. SK004 Tập Trung Thi Triển retains +3 accuracy for the next offensive spell in the same turn, now against an applicable deterministic dodge or partial-cover rating; does not ignore full obstruction or range, grant guaranteed criticals or increase damage. No effect on an already undefended attack; all costs, action slots and cooldowns unchanged."
   },
   "progression": {
     "starting_level": 1,
@@ -348,5 +349,13 @@
       ],
       "policy": "acquired formula sources do not count as understood archive formulas; a formula becomes castable only after research and explicit learning record; one active project at a time"
     }
-  }
+  },
+  "revision_history": [
+    {
+      "id": "ASTER-D005",
+      "version": 5,
+      "effective_turn": 9,
+      "decision": "Player approved removing attack-hit dice and retaining randomness only for damage ranges, loot and explicitly probabilistic effects. Deterministic defense/initiative and accuracy conversion implemented by GM; prior outcomes and established initiative retained. No gameplay time or RNG consumed by design change."
+    }
+  ]
 }

@@ -139,6 +139,160 @@
         "travel to Silverbrook"
       ],
       "pending": "T005: choose how to approach visible Brook Slime CRE001 and Mana-fed Slime CRE003, collect Silverleaf, formally observe mana absorption, or inspect eastern footbridge. Combat not started."
+    },
+    {
+      "id": "ASTER-T005",
+      "turn": 5,
+      "action": "approach Brook Slime; defer collecting Silverleaf until after hunt",
+      "elapsed_minutes": 1,
+      "elapsed_seconds": 60,
+      "changes": [
+        "approach CRE001 to 10m",
+        "no combat or costs",
+        "queue Silverleaf collection, not yet performed"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "3 hunt Brook Slime",
+        "4 collect Silverleaf"
+      ],
+      "pending": "T006 choose attack method",
+      "adjudications": [
+        "GM established 10m range and one minute travel, exact coordinates unspecified"
+      ]
+    },
+    {
+      "id": "ASTER-T006",
+      "turn": 6,
+      "action": "Tập Trung Thi Triển + Ma Lực Xung",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "start combat order PC001 22 then CRE001 17",
+        "MANA80->68",
+        "hit roll15+3=18 vs10; ATK14; floor(14*1.3*1.15)-5=15 damage",
+        "CRE001 HP35->20; flees5m, distance10->15m",
+        "SK001 and SK004 mastery +5 each; ready turns8 and9"
+      ],
+      "receipts": [
+        "MASTERY-T006-001",
+        "MASTERY-T006-002"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 1,
+          "seed_before": 246813579,
+          "raw": 1411754216,
+          "seed_after": 1411754216,
+          "sides": 20,
+          "result": 17,
+          "purpose": "PC initiative"
+        },
+        {
+          "draw_index": 2,
+          "seed_before": 1411754216,
+          "raw": 3324237556,
+          "seed_after": 3324237556,
+          "sides": 20,
+          "result": 17,
+          "purpose": "CRE001 initiative"
+        },
+        {
+          "draw_index": 3,
+          "seed_before": 3324237556,
+          "raw": 593238474,
+          "seed_after": 593238474,
+          "sides": 20,
+          "result": 15,
+          "purpose": "spell hit under rules v4"
+        },
+        {
+          "draw_index": 4,
+          "seed_before": 593238474,
+          "raw": 2898540280,
+          "seed_after": 2898540280,
+          "sides": 6,
+          "result": 5,
+          "purpose": "ATK range 10..15",
+          "atk_result": 14
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Tập Trung Thi Triển + Ma Lực Xung"
+      ],
+      "pending": "T007 choose pursuit or abandon",
+      "adjudications": [
+        "missing creature AGI/evasion default0; CRE001 flees rather than attacks; move5m"
+      ]
+    },
+    {
+      "id": "ASTER-T007",
+      "turn": 7,
+      "action": "dash after Slime",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "PC moves10m, CRE001 flees5m, distance15->10m",
+        "no STA cost specified by v4"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Chạy nước rút đuổi theo Slime"
+      ],
+      "pending": "T008 choose action"
+    },
+    {
+      "id": "ASTER-T008",
+      "turn": 8,
+      "action": "move5m + Aether Sense + Ma Lực Xung",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "distance10->5m before attack",
+        "MANA68->57",
+        "Aether Sense detects CRE001 and ambient stream mana; other sources unclear",
+        "v4 hit roll6 vs10 misses; no damage roll",
+        "CRE001 flees5m, distance5->10m, still visible",
+        "SK003 mastery +5; SK001 mastery +1; both ready T010"
+      ],
+      "receipts": [
+        "MASTERY-T008-001",
+        "MASTERY-T008-002"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 5,
+          "seed_before": 2898540280,
+          "raw": 1769954645,
+          "seed_after": 1769954645,
+          "sides": 20,
+          "result": 6,
+          "purpose": "spell hit under rules v4"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Di chuyển 5m + Aether Sense + Ma Lực Xung"
+      ],
+      "pending": "T009: choose next combat action; Brook Slime CRE001 fleeing at 10m, visible, HP20/35. Ma Lực Xung and Aether Sense available T010. Tập Trung Thi Triển available T009. Silverleaf collection deferred. Rules v5 effective now, no hit dice.",
+      "design_decisions": [
+        {
+          "id": "ASTER-D005",
+          "scope": "combat rules amendment, not gameplay",
+          "decision": "Player approved removing attack-hit dice and retaining randomness only for damage ranges, loot and explicitly probabilistic effects. Deterministic defense/initiative and accuracy conversion implemented by GM; prior outcomes and established initiative retained. No gameplay time or RNG consumed by design change.",
+          "source": "user accepted proposal to remove attack-hit dice: ok",
+          "elapsed_minutes": 0,
+          "effective_turn": 9
+        }
+      ],
+      "adjudications": [
+        "no formal Q003 observation; no loot, kill or quest progression; no retroactive reroll"
+      ]
     }
   ]
 }

@@ -1,14 +1,16 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 4,
-  "next_turn": 5,
-  "phase": "exploration",
+  "last_completed_turn": 8,
+  "next_turn": 9,
+  "phase": "combat",
   "clock": {
     "year": 312,
     "day": 1,
-    "minute_of_day": 560,
-    "total_elapsed_minutes": 80
+    "minute_of_day": 561,
+    "total_elapsed_minutes": 81,
+    "second_of_minute": 18,
+    "total_elapsed_seconds": 4878
   },
   "player": {
     "id": "PC001",
@@ -33,7 +35,7 @@
         "max": 150
       },
       "MANA": {
-        "current": 80,
+        "current": 57,
         "max": 80
       },
       "STA": {
@@ -70,13 +72,13 @@
         "id": "SK001",
         "name": "Ma Lực Xung",
         "rank": "Common I",
-        "mastery": 0,
+        "mastery": 6,
         "threshold": 50,
         "action": "main",
         "mana": 8,
         "sta": 0,
         "cd": 2,
-        "ready_turn": 1,
+        "ready_turn": 10,
         "range_base_m": 12,
         "damage_type": "magic",
         "atk_multiplier": 1.3,
@@ -105,12 +107,12 @@
         "id": "SK003",
         "name": "Aether Sense",
         "rank": "Rare I",
-        "mastery": 0,
+        "mastery": 5,
         "threshold": 90,
         "action": "minor",
         "mana": 3,
         "cd": 2,
-        "ready_turn": 1,
+        "ready_turn": 10,
         "radius_m": 15,
         "contract": "detect energetic sources, relative direction and intensity, traces; obstacles, masking and interference limit detection; not exact enemy stats or thoughts"
       },
@@ -118,13 +120,13 @@
         "id": "SK004",
         "name": "Tập Trung Thi Triển",
         "rank": "Common I",
-        "mastery": 0,
+        "mastery": 5,
         "threshold": 50,
         "action": "minor",
         "mana": 4,
         "cd": 3,
-        "ready_turn": 1,
-        "contract": "+3 accuracy to next offensive spell within same turn; expires at end of turn; no damage bonus"
+        "ready_turn": 9,
+        "contract": "+3 accuracy to next offensive spell within same turn; expires at end of turn; from T009, accuracy contests legal deterministic dodge/partial cover per rules v5; no damage bonus"
       },
       {
         "id": "SK005",
@@ -154,8 +156,45 @@
   },
   "scene": {
     "location": "S02",
-    "combat": null,
-    "pending_choice": "T005: choose how to approach visible Brook Slime CRE001 and Mana-fed Slime CRE003, collect Silverleaf, formally observe mana absorption, or inspect eastern footbridge. Combat not started.",
+    "combat": {
+      "id": "COMBAT-T006-001",
+      "started_turn": 6,
+      "initiative_order": [
+        "PC001",
+        "CRE001"
+      ],
+      "initiative": [
+        {
+          "entity_id": "PC001",
+          "total": 22,
+          "agi": 5,
+          "roll": 17
+        },
+        {
+          "entity_id": "CRE001",
+          "total": 17,
+          "agi": 0,
+          "roll": 17
+        }
+      ],
+      "participants": [
+        "PC001",
+        "CRE001"
+      ],
+      "distance_m": 10,
+      "los": true,
+      "cover_rating": 0,
+      "player_position": "north bank pursuit route; 10m from CRE001",
+      "target_position": "toward reeds along bank",
+      "next_actor": "PC001",
+      "pending_queued_action": {
+        "action": "collect Silverleaf",
+        "quest_id": "Q002",
+        "when": "after hunt, subject to player choice"
+      },
+      "notes": "Relative distance only; prior diagrams illustrative. Established fleeing move 5m; no counterattack yet. Initiative from v4 retained."
+    },
+    "pending_choice": "T009: choose next combat action; Brook Slime CRE001 fleeing at 10m, visible, HP20/35. Ma Lực Xung and Aether Sense available T010. Tập Trung Thi Triển available T009. Silverleaf collection deferred. Rules v5 effective now, no hit dice.",
     "discovered_regions": [
       "R02"
     ],
@@ -302,13 +341,13 @@
         "variant": "Brook",
         "level": 2,
         "location": "L10",
-        "position": "north bank near the public footpath",
+        "position": "north bank along the pursuit route toward reeds; 10m from PC001, still visible",
         "allegiance": null,
-        "disposition": "neutral",
-        "intent": "feeding on wet moss",
+        "disposition": "fleeing after player attack",
+        "intent": "escape toward reeds",
         "status": "alive",
         "hp": {
-          "current": 35,
+          "current": 20,
           "max": 35
         },
         "atk": [
@@ -947,7 +986,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 560,
+    "last_processed_minute": 561,
     "active_regions": [
       "R02"
     ],
@@ -1004,16 +1043,49 @@
       }
     ],
     "transfers": [],
-    "skill_mastery": []
+    "skill_mastery": [
+      {
+        "id": "MASTERY-T006-001",
+        "turn": 6,
+        "actor": "PC001",
+        "skill_id": "SK001",
+        "delta": 5,
+        "reason": "effective offensive spell"
+      },
+      {
+        "id": "MASTERY-T006-002",
+        "turn": 6,
+        "actor": "PC001",
+        "skill_id": "SK004",
+        "delta": 5,
+        "reason": "effective focus in successful spell"
+      },
+      {
+        "id": "MASTERY-T008-001",
+        "turn": 8,
+        "actor": "PC001",
+        "skill_id": "SK003",
+        "delta": 5,
+        "reason": "meaningful energy sensing"
+      },
+      {
+        "id": "MASTERY-T008-002",
+        "turn": 8,
+        "actor": "PC001",
+        "skill_id": "SK001",
+        "delta": 1,
+        "reason": "meaningful failed spell under v4"
+      }
+    ]
   },
   "rng": {
     "algorithm": "xorshift32",
-    "seed": 246813579,
-    "draw_index": 0
+    "seed": 1769954645,
+    "draw_index": 5
   },
   "journal": {
-    "last_event_id": "ASTER-T004",
-    "last_durable_turn": 4,
+    "last_event_id": "ASTER-T008",
+    "last_durable_turn": 8,
     "checkpoint_interval": 20
   },
   "pending_questions": [],
