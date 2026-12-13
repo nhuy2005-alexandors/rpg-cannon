@@ -1,5 +1,5 @@
 {
-  "version": 14,
+  "version": 15,
   "combat": {
     "action_economy": {
       "move": 1,
@@ -23,7 +23,7 @@
     "round_seconds": 6,
     "action_economy_scope": "The move/main/minor/reaction limits apply per participant per 6-second combat round, not per numbered campaign turn. Reactions require a legal trigger. Run initiative and NPC actions for each round, including rounds inside a single campaign turn; a declared multi-round chain may continue only as long as its preconditions and authorization remain valid.",
     "spell_mana_cost": "From v10, follow progression.combined_attribute_traits.stacking.mana for eligible learned spells and artifact optimization. Preflight the actual cost before action; no extra discount on research or nonspell skills.",
-    "skill_potency": "Use progression.skill_effect_scaling and each skill's explicit coefficient; no fixed player primary potency, no double counting attributes or offensive bonuses on utility."
+    "skill_potency": "Use progression.skill_effect_scaling v15 and explicit skill contract; proportional for appropriate potency, stepped/fixed/qualitative utility when appropriate. No blanket scaling requirement, no double counting or offensive bonuses on utility."
   },
   "progression": {
     "starting_level": 1,
@@ -664,8 +664,8 @@
       }
     },
     "skill_effect_scaling": {
-      "effective_turn": 60,
-      "policy": "Primary numerical potency of skills follows documented relevant attributes or weapon/source damage, not a permanently fixed amount. Formula and coefficient must be established before learning/use. Attack skills use v11 damage source and multiplier, do not apply same attribute twice except existing explicit milestone modifier. Attribute-derived effects use effective applicable attribute, integer floor of value*percent/100 unless an explicitly recorded alternative formula. Skill rank/mastery upgrade may alter documented coefficients, not grant invented effects. Fixed costs, targeting, duration, cooldown, range and secondary conditions remain independent unless explicitly scaled. Qualitative perception, analysis, travel and utility conditions do not require arbitrary numerical damage or scaling. Consumable amounts and historical creature native damage ranges are not player skill potency and remain as contracted. No offensive damage passive or staff multiplier on healing, shields or other nondamage effects unless explicitly stated.",
+      "effective_turn": 92,
+      "policy": "Use skill-specific documented contracts. Damage uses v11 source/weapon scaling and multiplier; healing, shield capacity and created-object durability normally scale from relevant attribute or documented source. Non-damage utility and support may be fixed, stepped, continuous when justified, or qualitative. Never require arbitrary scaling for every numerical support effect. Choose and document mode, relevant attribute, coefficient or base/step/increment and unit before learning/use. No double counting, no offensive multipliers on non-damage effects unless explicitly stated. Costs, range, duration, CD, secondary effects and action economy independent unless explicit. Rank/mastery improvements alter only explicitly contracted properties. Existing outcomes preserved.",
       "current_contracts": [
         {
           "skill_id": "SK007",
@@ -704,13 +704,15 @@
           "formula_id": "FORM007",
           "effect": "light radius",
           "scaling": {
-            "source": "attribute",
+            "source": "attribute_steps",
             "attribute": "INT",
-            "percent": 80,
+            "base": 6,
+            "step_attribute_points": 10,
+            "increment": 2,
             "rounding": "floor",
             "unit": "m"
           },
-          "status": "unlearned"
+          "status": "learned T090, SK012"
         },
         {
           "formula_id": "FORM009",
@@ -723,10 +725,76 @@
             "unit": "kg"
           },
           "status": "unlearned"
+        },
+        {
+          "skill_id": "SK011",
+          "effect": "physical projectile shield",
+          "scaling": {
+            "source": "attribute",
+            "attribute": "INT",
+            "percent": 350,
+            "rounding": "floor",
+            "unit": "damage_absorbed"
+          }
+        },
+        {
+          "skill_id": "SK003",
+          "effect": "detection radius",
+          "mode": "fixed",
+          "value": 15,
+          "unit": "m"
+        },
+        {
+          "skill_id": "SK006",
+          "effect": "slow",
+          "mode": "fixed",
+          "value": 2,
+          "unit": "m",
+          "duration_rounds": 2
+        },
+        {
+          "proposal_id": "HYP091-01",
+          "effect": "movement bonus",
+          "scaling": {
+            "source": "attribute_steps",
+            "attribute": "INT",
+            "base": 2,
+            "step_attribute_points": 10,
+            "increment": 1,
+            "rounding": "floor",
+            "unit": "m"
+          },
+          "status": "unverified"
+        },
+        {
+          "proposal_id": "HYP091-02",
+          "effect": "durability",
+          "scaling": {
+            "source": "attribute",
+            "attribute": "INT",
+            "percent": 300,
+            "rounding": "floor",
+            "unit": "durability"
+          },
+          "status": "unverified"
+        },
+        {
+          "proposal_id": "HYP091-03",
+          "effect": "light radius",
+          "mode": "fixed",
+          "value": 10,
+          "unit": "m",
+          "status": "unverified"
         }
       ],
       "shield_snapshot": "Evaluate at cast time, store remaining shield capacity, no recalculation of existing shield when attributes change; cap damage absorbed by remaining amount; cannot stack same spell. No existing shield active at T059.",
-      "migration": "At INT10 the prior heal20, shield25, focus accuracy3 and proposed light8m/mass5kg remain identical. Previous outcomes through T059 remain unchanged, including T047 healing at INT5. No retroactive refund or recalculation."
+      "migration": "At current INT10 all established and proposed T091 numerical values unchanged. Earlier outcomes immutable. Quang Cầu radius changes growth method prospectively; earlier v13 percentages are historical. D015 effective T092.",
+      "modes": {
+        "proportional": "floor(effective attribute*percent/100); for damage use v11 source and multiplier",
+        "stepped": "base + increment*floor(effective attribute/step_attribute_points), all parameters set per skill; effective attribute may include equipment. Does not grant permanent attribute breakthrough, allocations or new skill.",
+        "fixed": "Documented constant, no growth from attribute alone.",
+        "qualitative": "Only documented contextual capability, no artificial numeric potency."
+      }
     }
   },
   "economy": {
@@ -1098,19 +1166,29 @@
       "id": "FORM007",
       "name": "Quang Cầu",
       "rank": "Common I",
-      "mana": 3,
-      "duration_minutes": 15,
-      "price": 10,
-      "status": "offered",
-      "learning": "not yet contracted",
+      "mana": 4,
+      "duration_minutes": 60,
+      "price": 25,
+      "status": "learned_T090_automatically_accessible",
+      "learning": {
+        "minutes": 30,
+        "mana": 4
+      },
       "light_radius_scaling": {
-        "source": "attribute",
+        "source": "attribute_steps",
         "attribute": "INT",
-        "percent": 80,
+        "base": 6,
+        "step_attribute_points": 10,
+        "increment": 2,
         "rounding": "floor",
         "unit": "m"
       },
-      "notes": "Illustrative radius8m at INT10; light intensity/duration not otherwise altered; unlearned."
+      "notes": "Latest T090 learning contract supersedes earlier unlearned offer. Follows caster; no damage; current INT10 radius8m. v15 stepped growth effective T092.",
+      "cd": 2,
+      "action": "main",
+      "target": "self",
+      "source_item": "IT061",
+      "source_skill_id": "SK012"
     },
     {
       "id": "FORM008",
@@ -1142,7 +1220,47 @@
         "rounding": "floor",
         "unit": "kg"
       },
-      "notes": "Illustrative5kg at INT10; target range5m unchanged; unlearned."
+      "notes": "Illustrative5kg at INT10; target range5m unchanged; unlearned. Unlearned; may retain direct mass scaling if appropriate, no obligation to scale all support spells under v15."
+    },
+    {
+      "id": "FORM010",
+      "name": "Khiên Gió",
+      "rank": "Common II",
+      "mana": 10,
+      "effective_mana": 9,
+      "cd": 4,
+      "duration_rounds": 3,
+      "target": "self",
+      "action": "main",
+      "shield_scaling": {
+        "source": "attribute",
+        "attribute": "INT",
+        "percent": 350,
+        "rounding": "floor",
+        "unit": "damage_absorbed"
+      },
+      "status": "learned_T064_optimized_T089",
+      "source_skill_id": "SK011",
+      "contract": "Physical ranged projectile hits only, not melee or magic; absorbs after DEF/reductions; takes priority over SK009 on eligible hits; same spell recast replaces, no stacking; expires after 3 rounds including cast or depletion."
+    },
+    {
+      "id": "FORM011",
+      "name": "Lưỡi Băng",
+      "rank": "Common II",
+      "mana": 12,
+      "cd": 3,
+      "range_base_m": 15,
+      "width_m": 1,
+      "damage_type": "magic",
+      "damage_multiplier": 1.2,
+      "action": "main",
+      "target": "line",
+      "staff_range_bonus": false,
+      "friendly_fire": true,
+      "on_hit": "movement reduced2m for2 combat rounds including cast; no stacking, refresh duration, immunity if applicable",
+      "status": "learned_T091_automatically_accessible",
+      "source_skill_id": "SK013",
+      "contract": "Legal visible line15m long and1m wide, actual obstacles matter; one shared source damage roll, resolve each target's defense and reductions independently; friendly fire; no single-target range bonus; prior PRJ005 test credited, no extra cost."
     }
   ],
   "research": {
@@ -1246,6 +1364,14 @@
       "effective_turn": 60,
       "decision": "The Ma Điển automatically has access to every magical formula genuinely understood by its owner; no storage action, storage slots, capacity limit, fee, mana or time. Learned spells are automatically registered as accessible; the list is an informational index, not a second progression system. Verified experimental but unlearned formulas remain available as research evidence, not executable spells. Mere possession, observation or analysis does not confer understanding or learning. Ordinary learning, actual research, optimization, fusion, modification and creation retain their prerequisites and contracts. Only concurrent research and active optimization slots are limited (stage2: two each). Evolution extends genuine magical intervention capabilities, not formula storage. No new evolution, spell, active optimization or resource gain from this revision. FORM004 Lưỡi Gió and FORM005 Ma Lực Hộ Thuẫn already learned T059 now automatically accessible. FORM006 Băng Xung verified but unlearned remains research only. Preserve existing recast restrictions, optimization contracts and all historical evolution receipts. No time, RNG or resources.",
       "source": "User approved proposal to remove formula storage limits and separate recording action: ok.",
+      "elapsed_minutes": 0
+    },
+    {
+      "id": "ASTER-D015",
+      "version": 15,
+      "effective_turn": 92,
+      "decision": "Refine v13 blanket potency scaling. Damage, healing, shield capacity and created-object durability normally use explicit source/attribute scaling. Utility/support can use fixed amounts, stepped attribute bonuses, continuous scaling only if justified, or qualitative contracts; not every utility needs growth. For stepped scaling define base, increment, relevant effective attribute and threshold before commitment; use base + increment*floor(effective attribute/step). These skill thresholds are separate from permanent attribute breakthroughs; gear can affect effective attribute for skill effects only. Preserve existing direct scaling for established healing/shield/focus and damage. Quang Cầu radius revised prospectively to6+2*floor(INT/10)m. Cảm Nhận Ma Lực stays fixed15m, slow stays fixed2m/2 rounds. Unverified Phong Bộ proposal becomes +2+floor(INT/10)m; Băng Tường durability retains INT300%, dimensions fixed3x2m; Quang Ấn proposed fixed10m radius. All current INT10 effects unchanged. No resource/time/RNG changes, no new learned ability or automatic evolution, no change to costs, durations, cooldowns or ranges absent explicit skill contract.",
+      "source": "User: có skill tạo đồ bền, dmg thì scale ok nhưng không phải mấy skill bổ trợ nào cũng scale có thể tự tăng một mức nào đó theo atr",
       "elapsed_minutes": 0
     }
   ],

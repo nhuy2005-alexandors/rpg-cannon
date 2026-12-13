@@ -1,16 +1,16 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 90,
-  "next_turn": 91,
+  "last_completed_turn": 91,
+  "next_turn": 92,
   "phase": "exploration",
   "clock": {
     "year": 312,
     "day": 5,
-    "minute_of_day": 865,
+    "minute_of_day": 895,
     "second_of_minute": 0,
-    "total_elapsed_seconds": 368700,
-    "total_elapsed_minutes": 6145
+    "total_elapsed_seconds": 370500,
+    "total_elapsed_minutes": 6175
   },
   "player": {
     "id": "PC001",
@@ -307,13 +307,41 @@
         "learning_method": "ordinary",
         "formula_id": "FORM007",
         "light_radius_scaling": {
-          "source": "attribute",
+          "source": "attribute_steps",
           "attribute": "INT",
-          "percent": 80,
+          "base": 6,
+          "step_attribute_points": 10,
+          "increment": 2,
           "rounding": "floor",
           "unit": "m"
         },
-        "contract": "Create non-damaging light orb following caster, floor(effective INT*80/100)m radius, 60min duration, CD2 rounds; recast replaces own light orb. No offensive multiplier."
+        "contract": "Create non-damaging light orb following caster, radius 6m + 2m * floor(effective INT/10), duration60min, CD2 rounds; recast replaces own light orb. No offensive multiplier. Stepped utility scaling v15 from T092."
+      },
+      {
+        "id": "SK013",
+        "name": "Lưỡi Băng",
+        "rank": "Common II",
+        "mastery": 0,
+        "threshold": 50,
+        "action": "main",
+        "mana": 12,
+        "sta": 0,
+        "cd": 3,
+        "target": "line",
+        "range_base_m": 15,
+        "width_m": 1,
+        "damage_type": "magic",
+        "damage_multiplier": 1.2,
+        "damage_source": "Compatible equipped spell focus; otherwise documented unfocused source if legal",
+        "penetration": 0,
+        "staff_range_bonus": false,
+        "friendly_fire": true,
+        "on_hit": "movement reduced2m for2 combat rounds including cast; no stacking, refresh duration, immunity if applicable",
+        "ready_at_elapsed_seconds": 368700,
+        "learned_turn": 91,
+        "learning_method": "verified_fusion",
+        "formula_id": "FORM011",
+        "contract": "Legal visible line15m long and1m wide, actual obstacles matter; one shared source damage roll, resolve each target's defense and reductions independently; friendly fire; no single-target range bonus; prior PRJ005 test credited, no extra cost."
       }
     ],
     "artifact_id": "ART001",
@@ -487,7 +515,7 @@
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T091: Guild L02 day5 14:25. HP170/170 MANA100/125 STA125/125 EXP195/250 Gold114. Quang Cầu learned; Lưỡi Băng verified but unlearned, may finalize with no repeated research cost. Q009 active, meet L09 day6 08:00. Options finalize Lưỡi Băng; rest/prepare; buy supplies; optimize one additional formula; check artifact evolution; show profile. Ma Điển Dung Hợp 8 executable spells, research0/2 active; 1/2 optimization slots occupied by Khiên Gió. No combat.",
+    "pending_choice": "T092: day5 14:55; HP170/170 MANA100/125 STA125/125 XP195/250 Gold114; 13 skills, 9 learned magic formulas. Q009 active, meet South Gate day6 08:00. Choose research Phong Bộ (90min16MP), Băng Tường (120min20MP), Quang Ấn (60min10MP), artifact evolution conditions, supplies, rest/escort or profile. v15 utility scaling flexible; no research committed. Research0/2 active, optimization1/2 occupied.",
     "discovered_regions": [
       "R02"
     ],
@@ -641,7 +669,7 @@
       "CRE006"
     ],
     "position": {
-      "description": "Hội Mạo Hiểm Larkwood; accepted escort with Lena."
+      "description": "Larkwood, guild/quiet study area; three fusion hypotheses reviewed."
     },
     "phase": "exploration",
     "library_access": {
@@ -2650,7 +2678,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 865,
+    "last_processed_minute": 895,
     "active_regions": [
       "R02"
     ],
@@ -4559,7 +4587,7 @@
       "evidence_ids": [
         "NOTE015"
       ],
-      "result": "Verified, not learned; no executable spell. Common II, line15m x1m, magic x1.2, 12MP, CD3, slow2m/2 rounds incl cast, nonstack refresh; one shared source roll, individual MR and reductions, friendly fire, no single-target range bonus.",
+      "result": "Verified T090; learned T091 as SK013, no additional cost.",
       "output_contract": {
         "rank": "Common II",
         "damage_type": "magic",
@@ -4572,7 +4600,9 @@
         "on_hit": "movement reduced2m for2 rounds including cast; nonstack refresh; immunity if applicable",
         "friendly_fire": true,
         "staff_range_bonus": false
-      }
+      },
+      "learned_turn": 91,
+      "source_skill_id": "SK013"
     }
   ],
   "receipts": {
@@ -6183,8 +6213,8 @@
     "draw_index": 48
   },
   "journal": {
-    "last_event_id": "ASTER-T090",
-    "last_durable_turn": 90,
+    "last_event_id": "ASTER-T091",
+    "last_durable_turn": 91,
     "checkpoint_interval": 30,
     "last_archived_turn": 90,
     "next_periodic_checkpoint": 120,
@@ -6294,6 +6324,17 @@
           "learned_turn": 90,
           "accessible_from_turn": 90,
           "access_reason": "automatic v14",
+          "optimized": false
+        },
+        {
+          "id": "FORM011",
+          "name": "Lưỡi Băng",
+          "source_skill_id": "SK013",
+          "status": "understood",
+          "research_basis": "PRJ005 / NOTE015",
+          "learned_turn": 91,
+          "accessible_from_turn": 91,
+          "access_reason": "automatic v14; no separate storage action",
           "optimized": false
         }
       ],
@@ -6648,6 +6689,110 @@
             "FORM004 + FORM002 verified; line15m x1m, x1.2, 12MP CD3, slow2m/2 rounds; raw62–78 with current gear"
           ],
           "limitations": "Unlearned; no executable formula, no automatic evolution."
+        },
+        {
+          "id": "NOTE016",
+          "turn": 91,
+          "name": "Hoàn thiện Lưỡi Băng",
+          "type": "learning_completion",
+          "findings": [
+            "Prior T090 90min16MP successful experiment credited; FORM011 learned as SK013."
+          ],
+          "limitations": "No additional time or mana, no active optimization or automatic evolution."
+        },
+        {
+          "id": "NOTE017",
+          "turn": 91,
+          "name": "Ba giả thuyết dung hợp",
+          "type": "fusion_hypotheses",
+          "findings": [
+            "Phong Bộ, Băng Tường, Quang Ấn proposed at T091"
+          ],
+          "proposals": [
+            {
+              "id": "HYP091-01",
+              "name": "Phong Bộ",
+              "inputs": [
+                "FORM004",
+                "FORM010"
+              ],
+              "status": "hypothesis_unverified",
+              "research": {
+                "minutes": 90,
+                "mana": 16
+              },
+              "output": {
+                "action": "minor",
+                "target": "self",
+                "mana": 6,
+                "cd": 3,
+                "duration_rounds": 1,
+                "movement_bonus_scaling": {
+                  "source": "attribute_steps",
+                  "attribute": "INT",
+                  "base": 2,
+                  "step_attribute_points": 10,
+                  "increment": 1,
+                  "rounding": "floor",
+                  "unit": "m"
+                },
+                "limits": "No additional main action, automatic dodge or same-spell stacking. Movement increase only in current round."
+              }
+            },
+            {
+              "id": "HYP091-02",
+              "name": "Băng Tường",
+              "inputs": [
+                "FORM006",
+                "FORM005"
+              ],
+              "status": "hypothesis_unverified",
+              "research": {
+                "minutes": 120,
+                "mana": 20
+              },
+              "output": {
+                "target": "visible_unoccupied_position",
+                "range_m": 8,
+                "width_m": 3,
+                "height_m": 2,
+                "duration_rounds": 3,
+                "mana": 14,
+                "cd": 4,
+                "durability_scaling": {
+                  "source": "attribute",
+                  "attribute": "INT",
+                  "percent": 300,
+                  "rounding": "floor",
+                  "unit": "durability"
+                },
+                "limits": "Destructible stationary obstacle, cannot occupy creature space; exact damage interception and barrier defense before actual experiment."
+              }
+            },
+            {
+              "id": "HYP091-03",
+              "name": "Quang Ấn",
+              "inputs": [
+                "FORM007",
+                "FORM005"
+              ],
+              "status": "hypothesis_unverified",
+              "research": {
+                "minutes": 60,
+                "mana": 10
+              },
+              "output": {
+                "target": "position",
+                "range_m": 10,
+                "light_radius_m": 10,
+                "duration_seconds": 7200,
+                "mana": 6,
+                "cd": 3,
+                "limits": "Stationary light only, no damage or shield; radius fixed unless a future explicitly researched upgrade changes it."
+              }
+            }
+          ],
+          "limitations": "Unverified; no research cost paid, no spells learned. Contracts updated forward by D015 from T092."
         }
       ],
       "stage_name_vi": "Dung Hợp",

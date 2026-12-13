@@ -69,6 +69,57 @@
       "adjudications": [
         "GM establishes Quang Cầu learning30min4MP, duration60min/CD2, old staff buyback90G, escort schedule and combined10min sale/10min guild visit; no RNG. Verified fusion remains unlearned until player finalizes."
       ]
+    },
+    {
+      "id": "ASTER-T091",
+      "turn": 91,
+      "action": "Learn verified Lưỡi Băng and review new fusion hypotheses",
+      "elapsed_minutes": 30,
+      "elapsed_seconds": 1800,
+      "changes": [
+        "SK013 Lưỡi Băng learned, FORM011 accessible, no additional cost; mastery0/50, nine executable learned spells.",
+        "Three unverified fusion hypotheses Phong Bộ, Băng Tường, Quang Ấn; 30min theory only, no mana or research slots consumed.",
+        "Out-of-game D015 rule clarification effective T092; flexible fixed/stepped/proportional utility growth; preserve INT10 values. No additional turn or time."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Hoàn thiện và học Lưỡi Băng",
+        "Đề xuất công thức dung hợp mới"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T091-S01",
+          "elapsed_seconds": 0,
+          "action": "Finalize verified Lưỡi Băng",
+          "changes": [
+            "SK013 learned; previous PRJ005 experiment credited."
+          ]
+        },
+        {
+          "id": "ASTER-T091-S02",
+          "elapsed_seconds": 1800,
+          "action": "Review three hypothetical fusions",
+          "changes": [
+            "NOTE017; no committed research; resources unchanged."
+          ]
+        }
+      ],
+      "adjudications": [
+        "D015 modifies growth mode forward without changing current potency. Exact step contracts fixed by GM as examples for these spells; hypothetical spells remain unlearned."
+      ],
+      "design_decisions": [
+        {
+          "id": "ASTER-D015",
+          "version": 15,
+          "effective_turn": 92,
+          "decision": "Refine v13 blanket potency scaling. Damage, healing, shield capacity and created-object durability normally use explicit source/attribute scaling. Utility/support can use fixed amounts, stepped attribute bonuses, continuous scaling only if justified, or qualitative contracts; not every utility needs growth. For stepped scaling define base, increment, relevant effective attribute and threshold before commitment; use base + increment*floor(effective attribute/step). These skill thresholds are separate from permanent attribute breakthroughs; gear can affect effective attribute for skill effects only. Preserve existing direct scaling for established healing/shield/focus and damage. Quang Cầu radius revised prospectively to6+2*floor(INT/10)m. Cảm Nhận Ma Lực stays fixed15m, slow stays fixed2m/2 rounds. Unverified Phong Bộ proposal becomes +2+floor(INT/10)m; Băng Tường durability retains INT300%, dimensions fixed3x2m; Quang Ấn proposed fixed10m radius. All current INT10 effects unchanged. No resource/time/RNG changes, no new learned ability or automatic evolution, no change to costs, durations, cooldowns or ranges absent explicit skill contract.",
+          "source": "User: có skill tạo đồ bền, dmg thì scale ok nhưng không phải mấy skill bổ trợ nào cũng scale có thể tự tăng một mức nào đó theo atr",
+          "elapsed_minutes": 0
+        }
+      ],
+      "pending": "T092: day5 14:55; HP170/170 MANA100/125 STA125/125 XP195/250 Gold114; 13 skills, 9 learned magic formulas. Q009 active, meet South Gate day6 08:00. Choose research Phong Bộ (90min16MP), Băng Tường (120min20MP), Quang Ấn (60min10MP), artifact evolution conditions, supplies, rest/escort or profile. v15 utility scaling flexible; no research committed. Research0/2 active, optimization1/2 occupied."
     }
   ]
 }
