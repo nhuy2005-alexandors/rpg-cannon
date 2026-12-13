@@ -43,10 +43,6 @@
         "max": 125
       }
     },
-    "atk": [
-      19,
-      24
-    ],
     "def": 5,
     "mr": 8,
     "move_m": 5,
@@ -80,11 +76,12 @@
         "cd": 2,
         "range_base_m": 12,
         "damage_type": "magic",
-        "atk_multiplier": 1.3,
         "penetration": 0,
         "target": "single",
-        "contract": "Roll shared ATK once; x1.3 skill and x1.25 equipped staff direct spell damage; range12+4m; deterministic hit; no separate physical/spell ATK.",
-        "ready_at_elapsed_seconds": 99018
+        "contract": "Roll derived compatible spell-focus damage once; x1.3 skill multiplier, applicable equipped focus modifier and INT magic damage passive. Use base range plus applicable focus range bonus, not a fixed bonus from an unequipped staff. Legal deterministic hit.",
+        "ready_at_elapsed_seconds": 99018,
+        "damage_multiplier": 1.3,
+        "damage_source": "compatible equipped spell focus; otherwise documented unfocused source if legal"
       },
       {
         "id": "SK002",
@@ -96,12 +93,14 @@
         "mana": 0,
         "sta": 6,
         "cd": 2,
-        "range_m": 2.5,
         "damage_type": "physical",
-        "atk_multiplier": 1.5,
         "penetration": 0,
         "target": "single",
-        "ready_at_elapsed_seconds": 99036
+        "ready_at_elapsed_seconds": 99036,
+        "damage_multiplier": 1.5,
+        "damage_source": "compatible equipped melee weapon",
+        "range_source": "equipped weapon melee_range_m",
+        "contract": "Use compatible equipped melee weapon's derived damage range with x1.5 multiplier; physical damage; requires melee reach. Both existing staves compatible. No independent STR additive bonus."
       },
       {
         "id": "SK003",
@@ -150,12 +149,13 @@
         "cd": 2,
         "range_base_m": 15,
         "damage_type": "magic",
-        "atk_multiplier": 1.2,
         "penetration": 0,
         "target": "single",
         "on_hit": "movement reduced 2m for 2 combat rounds, no stacking; immunity if contracted",
-        "contract": "equipped staff x1.25 direct damage and +4m single target range; shared ATK",
-        "ready_at_elapsed_seconds": 99030
+        "contract": "Roll derived compatible spell-focus damage once; x1.2 skill multiplier, applicable equipped focus modifier and INT magic damage passive. Use base range plus applicable focus range bonus, not a fixed bonus from an unequipped staff. Legal deterministic hit.",
+        "ready_at_elapsed_seconds": 99030,
+        "damage_multiplier": 1.2,
+        "damage_source": "compatible equipped spell focus; otherwise documented unfocused source if legal"
       },
       {
         "id": "SK007",
@@ -183,7 +183,7 @@
       "IT005"
     ],
     "status": "ready",
-    "stat_basis": "Base equipped ATK14–19 at Lv3, includes IT025 replacement and two earned level increments; T030 five STR points now add +5 to universal ATK from T051 only; stored atk19–24 already includes this bonus. Do not add twice. VIT allocation unchanged; current resource values not refilled.",
+    "stat_basis": "No character ATK from T051 v11. Damage derived from selected equipped compatible weapon, documented innate attack, or spell-specific source. Stored attributes and weapon contracts are authoritative; displayed damage range is derived, never stored as a separate player attack stat. STR allocations no longer add universal ATK; earned levels no longer add ATK. Prior allocation and level receipts remain valid.",
     "accuracy_bonus_from_alloc": 0,
     "evasion_bonus_from_alloc": 0,
     "currency": "Gold",
@@ -226,7 +226,6 @@
         "free_points_after": 0
       }
     ],
-    "atk_bonus_from_str_alloc": 5,
     "attribute_breakthroughs": {
       "effective_turn": 51,
       "active": {
@@ -234,7 +233,7 @@
           "threshold": 10,
           "passive": "Cường Lực",
           "effects": {
-            "physical_atk_damage_bonus_percent": 10
+            "physical_damage_bonus_percent": 10
           },
           "event_utility": "Physical leverage, lifting, forcing or holding objects, strength-gated gear; check actual weight, structural strength, tools and circumstances.",
           "unlocked_at_turn": 51,
@@ -276,12 +275,44 @@
     "trait_evolution": {
       "pending": [],
       "completed": []
+    },
+    "damage_model": {
+      "version": 11,
+      "policy_id": "ASTER-D011",
+      "status": "provisional",
+      "unarmed_normal_attack": {
+        "scaling_percent": {
+          "STR": 100
+        },
+        "bonus_damage_range": [
+          0,
+          2
+        ],
+        "damage_type": "physical",
+        "range_m": 1,
+        "eligible_action": "ordinary unarmed attack; does not grant a weapon skill"
+      },
+      "unfocused_spell_source": {
+        "scaling_percent": {
+          "INT": 100
+        },
+        "bonus_damage_range": [
+          0,
+          2
+        ],
+        "damage_type": "magic",
+        "eligible_skill_ids": [
+          "SK001",
+          "SK006"
+        ],
+        "conditions": "Only if already learned spell can legally be cast without focus; no staff damage or range modifier."
+      }
     }
   },
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T051: allocate5 free points or choose action. Shared ATK19–24, STR10 Cường Lực +10% physical damage, VIT10 Thể Chất Cường Kiện −5% physical after DEF; no combined traits (both stats13+ needed). Order Rune matrix35G/3 Lam Thạch/90min, recover mana, shop, return to cave, or ecology institute. Trait evolution examples not active quests.",
+    "pending_choice": "T051: allocate5 free points or choose action. No player ATK. Equipped IT025 Trượng Gỗ Rune INT100% + bonus14–19 = derived DMG19–24 at INT5; normal physical, qualifying spells magic x1.25 range+4m. STR10 Cường Lực +10% physical DMG; VIT10 Thể Chất Cường Kiện −5% physical after DEF. No paired traits. Rune matrix35G/3 Lam Thạch/90min; recover mana, shop, return cave or ecology institute. Provisional v11 weapon scaling.",
     "discovered_regions": [
       "R02"
     ],
@@ -530,10 +561,6 @@
           "current": 0,
           "max": 35
         },
-        "atk": [
-          8,
-          10
-        ],
         "def": 2,
         "mr": 5,
         "skills": [
@@ -567,7 +594,11 @@
           "status": "recovered",
           "core_drop": false,
           "remaining_recoverable_items": []
-        }
+        },
+        "natural_damage_range": [
+          8,
+          10
+        ]
       },
       {
         "id": "CRE002",
@@ -585,10 +616,6 @@
           "current": 0,
           "max": 35
         },
-        "atk": [
-          8,
-          10
-        ],
         "def": 2,
         "mr": 5,
         "skills": [
@@ -622,7 +649,11 @@
           "status": "recovered",
           "core_drop": true,
           "remaining_recoverable_items": []
-        }
+        },
+        "natural_damage_range": [
+          8,
+          10
+        ]
       },
       {
         "id": "CRE003",
@@ -640,10 +671,6 @@
           "current": 0,
           "max": 50
         },
-        "atk": [
-          10,
-          12
-        ],
         "def": 3,
         "mr": 9,
         "skills": [
@@ -677,7 +704,11 @@
           "status": "recovered",
           "core_drop": true,
           "remaining_recoverable_items": []
-        }
+        },
+        "natural_damage_range": [
+          10,
+          12
+        ]
       },
       {
         "id": "CRE004",
@@ -695,10 +726,6 @@
           "current": 0,
           "max": 35
         },
-        "atk": [
-          8,
-          10
-        ],
         "def": 2,
         "mr": 5,
         "skills": [
@@ -732,7 +759,11 @@
           "status": "recovered",
           "core_drop": false,
           "remaining_recoverable_items": []
-        }
+        },
+        "natural_damage_range": [
+          8,
+          10
+        ]
       },
       {
         "id": "CRE005",
@@ -750,10 +781,6 @@
           "current": 0,
           "max": 35
         },
-        "atk": [
-          8,
-          10
-        ],
         "def": 2,
         "mr": 5,
         "skills": [
@@ -787,7 +814,11 @@
           "status": "recovered",
           "core_drop": true,
           "remaining_recoverable_items": []
-        }
+        },
+        "natural_damage_range": [
+          8,
+          10
+        ]
       },
       {
         "id": "CRE006",
@@ -804,10 +835,6 @@
           "current": 0,
           "max": 110
         },
-        "atk": [
-          20,
-          25
-        ],
         "def": 7,
         "mr": 6,
         "agi": 5,
@@ -817,17 +844,17 @@
             "name": "Nanh Xé",
             "action": "main",
             "damage_type": "physical",
-            "atk_multiplier": 1.25,
             "cd": 2,
             "range_m": 2,
-            "ready_at_elapsed_seconds": 99036
+            "ready_at_elapsed_seconds": 99036,
+            "damage_multiplier": 1.25
           },
           {
             "name": "Đòn cắn thường",
             "action": "main",
             "damage_type": "physical",
-            "atk_multiplier": 1,
-            "range_m": 2
+            "range_m": 2,
+            "damage_multiplier": 1
           }
         ],
         "loot_source_id": "LOOT-CRE006",
@@ -853,7 +880,11 @@
           "receipt_id": "LOOT-T045-001",
           "status": "recovered",
           "remaining_recoverable_items": []
-        }
+        },
+        "natural_damage_range": [
+          20,
+          25
+        ]
       }
     ],
     "constructs": [],
@@ -867,13 +898,26 @@
         "owner": "PC001",
         "equipped": false,
         "contract": {
-          "included_total_atk": [
-            10,
-            15
-          ],
           "melee_range_m": 2.5,
           "direct_spell_multiplier": 1.15,
-          "single_target_spell_range_bonus_m": 3
+          "single_target_spell_range_bonus_m": 3,
+          "damage_model": "weapon_scaling_v11",
+          "scaling_percent": {
+            "INT": 100
+          },
+          "bonus_damage_range": [
+            12,
+            17
+          ],
+          "normal_damage_type": "physical",
+          "spell_focus": true,
+          "compatible_damage_skills": [
+            "SK001",
+            "SK002",
+            "SK006"
+          ],
+          "transition_receipt": "ASTER-D011",
+          "migration_note": "Transitional bonus range chosen once to match prior v10 effective weapon damage at PC001 INT5. Not recalculated after stat or level changes."
         }
       },
       {
@@ -1109,13 +1153,26 @@
         "purchase_price_per_unit": 150,
         "contract": {
           "replacement_of": "IT001",
-          "unified_atk_delta": [
-            2,
-            2
-          ],
           "direct_spell_multiplier": 1.25,
           "single_target_spell_range_bonus_m": 4,
-          "melee_range_m": 2.5
+          "melee_range_m": 2.5,
+          "damage_model": "weapon_scaling_v11",
+          "scaling_percent": {
+            "INT": 100
+          },
+          "bonus_damage_range": [
+            14,
+            19
+          ],
+          "normal_damage_type": "physical",
+          "spell_focus": true,
+          "compatible_damage_skills": [
+            "SK001",
+            "SK002",
+            "SK006"
+          ],
+          "transition_receipt": "ASTER-D011",
+          "migration_note": "Transitional bonus range chosen once to match prior v10 effective weapon damage at PC001 INT5. Not recalculated after stat or level changes."
         },
         "equipped": true
       },
@@ -2160,7 +2217,7 @@
           "single_target_spell_range_bonus_m": 4,
           "melee_range_m": 2.5
         },
-        "notes": "Replace starter staff; ATK13–18 with current build; no stacking staff bonuses",
+        "notes": "Replace starter staff; ATK13–18 with current build; no stacking staff bonuses [Historical pre-v11 quote; not a current damage contract. Use migrated item contract.]",
         "status": "sold_out"
       },
       {

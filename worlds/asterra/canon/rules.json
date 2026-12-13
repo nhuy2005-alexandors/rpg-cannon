@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "combat": {
     "action_economy": {
       "move": 1,
@@ -10,7 +10,7 @@
     "movement": "Base 5m unless documented otherwise. Effective move includes highest recorded AGI breakthrough movement bonus once, then terrain and active effects. Dash main action doubles applicable normal move. No extra action.",
     "initiative": "New encounters from T009: deterministic AGI descending (documented initiative modifiers apply); missing AGI defaults to 0. Ties: initiating side first, then stable entity ID. Keep existing encounter order until its end; no new initiative roll or retroactive change.",
     "hit": "From T009: deterministic, no d20 hit test, no natural 1/20 automatic miss/hit. An attack hits by default when a legal target is in range, attack path/line of sight is valid, and no successful explicit defense intervenes. Resolve physical interception and actual movement out of range/line of sight first. Ordinary passive evasion or being a low-tier creature does not create a random miss chance. Partial cover or a legal, explicitly declared dodge may contest an otherwise valid attack; use documented cover rating or active defense rating, not an invented post-outcome roll. Accuracy >= applicable defense rating means hit (ties favor attacker); lower accuracy means the cover or dodge defeats the attack. Active dodge uses documented evasion bonus plus applicable explicit skill bonuses; partial cover rating is established from observable geometry before commitment; combine only genuinely applicable ratings. No default free dodge: reaction/skill/action cost and capability must be legal and established. A block or shield uses its explicit contract, not an automatic evasion roll. DEF/MR still mitigate damage as before.",
-    "damage": "From T051 use shared ATK roll; applicable skill, equipment and highest documented STR (physical) or INT (magic) breakthrough multiplier. raw=max(0,floor(ATK_roll*skill_multiplier*applicable_equipment_multiplier*attribute_multiplier)-floor(defense*(1-penetration))). Physical DEF, magical MR; AP clamped0..0.8. Apply highest documented VIT reduction to post-DEF physical damage or WIL reduction to post-MR magical damage: damage=raw-floor(raw*reduction_percent/100). Then apply shields and cap actual HP loss to current HP. No extra ATK multiplier for fixed-value effects; no damage on miss. Prior outcomes unchanged. From v10, compute effective DEF including Toughness once before penetration; existing VIT reduction still applies to remaining physical damage. No change to stored ATK or stored DEF.",
+    "damage": "From T051 v11: choose a legal compatible weapon or documented source, compute its scaling-plus-bonus damage range per progression.weapon_scaling, and roll once on the legal damaging attack. For scaled damage, raw=max(0,floor(source_roll*skill_multiplier*applicable_equipment_multiplier*attribute_passive_multiplier)-floor(effective_defense*(1-penetration))). Use actual physical DEF (Toughness adds floor(stored DEF*bonus percent/100) once before penetration) or magic MR; AP clamped0..0.8. Apply matching VIT/WIL incoming reduction as raw-floor(raw*reduction_percent/100), then shields and actual HP-loss cap. Fixed-value effects keep own contracts; no implicit outgoing multipliers. Native creature ranges unchanged. No damage on miss; no separate character ATK, no extra STR/level modifier. All pre-v11 outcomes preserved.",
     "resources": "HP, STA, MANA; optional profession resources only once unlocked; no negative values; no free resource recovery",
     "cooldown": "From T024, skill CD n means n*6 seconds of actual simulated time after the action begins; ready_at_elapsed_seconds = action_start_elapsed_seconds + 6*n. Check the absolute clock at every substep. No separate campaign turns to wait, no progress from menu/rules talk, no duplicate decrement. Outside combat, ordinary elapsed travel, research, or safe waiting advances cooldown; inside combat, waiting uses actual legal rounds and NPC actions. A minor slot is still limited to one per round. Temporary effects described as same turn or N turns in pre-v6 skill contracts refer to the same mechanical combat round or N 6-second rounds respectively, never a whole multi-round campaign turn. Other explicit time units are unchanged.",
     "aoe": "list targets by geometry before roll, LOS, terrain, allies affected unless explicit exclusion",
@@ -18,7 +18,7 @@
     "death": "0HP incapacitated; death if lethal follow-up or failed stabilization; no resurrection without defined rule",
     "xp": "only direct or material contribution; one receipt per entity per actor; no XP for army kills not materially contributed",
     "loot": "once per unique source; no automatic drops from sapient peaceful NPCs; ownership, salvage rights and remaining parts explicit",
-    "rng": "Seeded public xorshift32 stream; record seed_before, draw index, raw draw and result; no redraw after outcome. RNG is reserved for damage ranges, explicitly contracted chance effects (including crit only when unlocked) and loot chances, not baseline hit or initiative. Do not roll ATK on an invalid or successfully defended attack. No random new effects without an explicit contract. Label deterministic GM rulings.",
+    "rng": "Seeded public xorshift32 stream; record seed_before, draw index, raw draw and result; no redraw after outcome. RNG is reserved for damage ranges, explicitly contracted chance effects (including crit only when unlocked) and loot chances, not baseline hit or initiative. Do not roll damage on an invalid or successfully defended attack. No random new effects without an explicit contract. Label deterministic GM rulings.",
     "accuracy": "Base accuracy 0 plus documented attribute, gear and skill modifiers. SK004 Tập Trung Thi Triển retains +3 accuracy for the next offensive spell in the same combat round, now against an applicable deterministic dodge or partial-cover rating; does not ignore full obstruction or range, grant guaranteed criticals or increase damage. No effect on an already undefended attack; all costs, action slots and cooldowns unchanged. From T051 add eligible Weapon Mastery physical accuracy once; no bonus to magic.",
     "round_seconds": 6,
     "action_economy_scope": "The move/main/minor/reaction limits apply per participant per 6-second combat round, not per numbered campaign turn. Reactions require a legal trigger. Run initiative and NPC actions for each round, including rounds inside a single campaign turn; a declared multi-round chain may continue only as long as its preconditions and authorization remain valid.",
@@ -31,19 +31,16 @@
       "free_points": 5,
       "maxHP": 10,
       "maxSTA": 5,
-      "maxMANA": 5,
-      "ATK_min": 1,
-      "ATK_max": 1
+      "maxMANA": 5
     },
     "no_auto_refill": true,
     "attributes": {
-      "STR": "Each allocated STR point adds +1 to both bounds of the single shared ATK range for all ATK-based attacks and spells; already included in player.atk; no separate melee or spell ATK.",
-      "VIT": "HP+10 STA+5",
-      "AGI": "evasion +1 per 3 points and initiative",
-      "INT": "MANA+5 per point; spell accuracy +1 per 3",
-      "WIL": "MR+1 per point"
+      "STR": "Strength governs STR-scaled attack sources and its own physical damage milestone passives and contextual event checks; no universal +1 damage or ATK per point.",
+      "VIT": "HP+10 STA+5 per allocated point; VIT-scaled sources and existing milestone passives.",
+      "AGI": "evasion +1 per 3 allocated points and initiative; AGI-scaled sources and existing milestone passives.",
+      "INT": "MANA+5 per allocated point, spell accuracy +1 per 3 allocated points, INT-scaled attack sources and existing magic milestone passives and contextual event checks.",
+      "WIL": "MR+1 per allocated point; WIL-scaled sources and existing milestone passives."
     },
-    "unified_ATK": true,
     "skill_mastery": "effective use +5 once per distinct meaningful application, failure +1 only meaningful; rank thresholds Common50 Rare90 Epic150 Legendary240; next-rank effect documented before upgrade",
     "rarity": [
       "Common",
@@ -84,7 +81,6 @@
       ],
       "higher_thresholds": "From level40, each multiple of10 opens a differentiated milestone opportunity (MS040, MS050, etc) defined before choice, no automatic reward."
     },
-    "atk_policy": "One stored shared ATK range; equipment, earned level increments and allocated STR included once. Skills apply their own damage multiplier and applicable equipment modifier; damage type selects DEF or MR. Fixed heal unchanged. Effective T051 only; historical outcomes preserved.",
     "attribute_breakthroughs": {
       "effective_turn": 51,
       "thresholds": [
@@ -94,7 +90,7 @@
         50
       ],
       "eligibility": "Permanent attributes, including initial base and permanent allocations; temporary buffs and temporary equipment modifiers do not count. Automatic milestone unlock on meeting threshold. Recompute current highest eligible tier when permanent attributes change. Lower-tier numerical effects replaced, not stacked. Lower-tier utility options remain available where relevant. No level milestone, mastery, species evolution, Origin formula, resource refill or separate active action granted. Future tiers above50 require explicit definition before use.",
-      "entity_scope": "PC001 uses this system from T051. New actors using a documented permanent attribute progression system may receive explicitly recorded tiers when created; do not infer tiers from creature level, ATK, DEF or MR, or retroactively add passives to already-instantiated entities.",
+      "entity_scope": "PC001 uses documented permanent attribute thresholds. New actors with permanent attribute progression may receive recorded tiers when created; do not infer tiers from creature level, native damage, DEF/MR, or retroactively add passives to already-instantiated entities.",
       "event_policy": "Set relevant attribute threshold, required trait/tier if applicable, fictional feasibility, costs, risk, evidence and alternative methods before player commitment. A relevant qualifying attribute can open a deterministic option or resolve a specified check; no universal success, automatic knowledge, mind-reading, guaranteed evasion or forced outcome. No RNG for baseline attribute qualification. Where outcome has explicitly contracted chance or risk, follow that contract. Non-milestone stat thresholds (e.g. AGI15) allowed if grounded. No new world event from example alone.",
       "tracks": {
         "STR": [
@@ -102,7 +98,7 @@
             "threshold": 10,
             "passive": "Cường Lực",
             "effects": {
-              "physical_atk_damage_bonus_percent": 10
+              "physical_damage_bonus_percent": 10
             },
             "event_utility": "Physical leverage, lifting, forcing or holding objects, strength-gated gear; check actual weight, structural strength, tools and circumstances."
           },
@@ -110,7 +106,7 @@
             "threshold": 20,
             "passive": "Super Strength I",
             "effects": {
-              "physical_atk_damage_bonus_percent": 20
+              "physical_damage_bonus_percent": 20
             },
             "event_utility": "Physical leverage, lifting, forcing or holding objects, strength-gated gear; check actual weight, structural strength, tools and circumstances."
           },
@@ -118,7 +114,7 @@
             "threshold": 30,
             "passive": "Super Strength II",
             "effects": {
-              "physical_atk_damage_bonus_percent": 30
+              "physical_damage_bonus_percent": 30
             },
             "event_utility": "Physical leverage, lifting, forcing or holding objects, strength-gated gear; check actual weight, structural strength, tools and circumstances."
           },
@@ -126,7 +122,7 @@
             "threshold": 50,
             "passive": "Titan Strength",
             "effects": {
-              "physical_atk_damage_bonus_percent": 50
+              "physical_damage_bonus_percent": 50
             },
             "event_utility": "Physical leverage, lifting, forcing or holding objects, strength-gated gear; check actual weight, structural strength, tools and circumstances."
           }
@@ -136,7 +132,7 @@
             "threshold": 10,
             "passive": "Thông Thái I",
             "effects": {
-              "magic_atk_damage_bonus_percent": 20
+              "magic_damage_bonus_percent": 20
             },
             "event_utility": "Reasoning, Rune or puzzle interpretation, recognizing formula errors, informed dialogue and alternative solutions with accessible evidence; not free spell learning or guaranteed comprehension."
           },
@@ -144,7 +140,7 @@
             "threshold": 20,
             "passive": "Thông Thái II",
             "effects": {
-              "magic_atk_damage_bonus_percent": 35
+              "magic_damage_bonus_percent": 35
             },
             "event_utility": "Reasoning, Rune or puzzle interpretation, recognizing formula errors, informed dialogue and alternative solutions with accessible evidence; not free spell learning or guaranteed comprehension."
           },
@@ -152,7 +148,7 @@
             "threshold": 30,
             "passive": "Đại Hiền Triết",
             "effects": {
-              "magic_atk_damage_bonus_percent": 50
+              "magic_damage_bonus_percent": 50
             },
             "event_utility": "Reasoning, Rune or puzzle interpretation, recognizing formula errors, informed dialogue and alternative solutions with accessible evidence; not free spell learning or guaranteed comprehension."
           },
@@ -160,7 +156,7 @@
             "threshold": 50,
             "passive": "Siêu Việt Trí Tuệ",
             "effects": {
-              "magic_atk_damage_bonus_percent": 75
+              "magic_damage_bonus_percent": 75
             },
             "event_utility": "Reasoning, Rune or puzzle interpretation, recognizing formula errors, informed dialogue and alternative solutions with accessible evidence; not free spell learning or guaranteed comprehension."
           }
@@ -268,7 +264,7 @@
           }
         ]
       },
-      "damage_resolution": "For ATK-based physical attacks, apply highest STR tier multiplier 1+bonus/100; for ATK-based magical attacks apply highest INT tier multiplier. Use the same stored ATK range for both, with skill and applicable gear multipliers. Floor once after all outgoing multipliers, then subtract applicable defense per existing penetration rule and clamp at zero. Incoming physical damage: subtract floor(post_DEF_damage * VIT_reduction_percent/100); incoming magic damage: subtract floor(post_MR_damage * WIL_reduction_percent/100). Use only matching documented tier, before shields and actual HP loss cap. No extra bonus for fixed-value healing or damage not based on ATK; no additional damage type or separate ATK. No change to hit rules.",
+      "damage_resolution": "From v11, use chosen weapon or other documented source damage roll. For source-scaled physical attacks apply highest STR tier 1+bonus/100; for source-scaled magic attacks apply highest INT tier 1+bonus/100. Skill and applicable gear multipliers remain. Floor after outgoing multipliers, then subtract penetrated DEF/MR, then existing VIT/WIL reduction (subtract floor), then shields/HP cap. No passive multiplier for fixed-value damage or healing unless explicitly contracted. No separate player ATK.",
       "move_resolution": "For combat, effective normal move = base move_m + highest AGI tier combat_move_bonus_m, then apply terrain and active effects. Dash doubles the applicable ordinary move using existing action economy. Store move_m as base to avoid double counting. No passive extra action or reaction.",
       "level_milestones": "Separate from MS005 etc. No automatic class or species evolution from attribute threshold.",
       "families": {
@@ -529,6 +525,142 @@
         }
       ],
       "policy": "Examples are design directions only, not active quests, discovered locations, guaranteed transformations, or promises of new buffs. At a genuine earned opportunity, define the required family/tier, evidence and prerequisites, actual trial, costs, risks, success/failure conditions, and resulting trait contract before the player chooses. Player choice required; record unique evolution ID and resulting numerical stacking/replacement policy before applying. No automatic progression from threshold or level alone; no duplicate benefits. Separate from class milestones, species evolution and Origin evolution."
+    },
+    "weapon_scaling": {
+      "effective_turn": 51,
+      "status": "provisional_trial",
+      "approval": "User temporarily approves the weapon-scaling design. Playable from T051; review balance after actual play and require a recorded forward-only amendment for changes. No automatic time or turn advancement.",
+      "source_weights": "A normal weapon or explicitly contracted attack source has scaling_percent keyed by STR, VIT, AGI, INT, WIL and/or BASE_DMG. All weights are nonnegative integer percentages summing exactly 100. Special exceptions must be explicitly designed and approved before use; no unspecified weights or free dual scaling.",
+      "formula": "For each endpoint, D = floor((sum(effective_attribute_value * corresponding_percent) + base_damage_endpoint * BASE_DMG_percent)/100) + bonus_damage_endpoint. Omit absent sources (weight zero). A nonzero BASE_DMG weight requires an independent, predeclared nonnegative fixed value or base_damage_range; it never refers to final damage, a removed character ATK, or a circular value. A fixed bonus is represented as [n,n]. All endpoints integers, nonnegative, min<=max. Effective attributes use permanent stats plus only explicitly applicable stat modifiers; milestone qualification remains permanent.",
+      "randomness": "Compute integer damage range endpoints first using current legal sources and all flat bonus terms. For each legal damaging action, roll one uniform integer between inclusive endpoints with existing xorshift32 stream (min + raw % (max-min+1)); fixed range requires no RNG. This is a range roll, not independent rolls for each weighted component. No extra roll for bonus, no draw on invalid or fully defended attack. Multi-target or multi-hit follows existing explicitly contracted roll scope.",
+      "bonus_policy": "Store weapon bonus_damage_range separately from scaling. Add only documented applicable flat bonuses from upgrades, Rune, gear and effects once at the damage-source stage; no blanket level bonus, no universal STR bonus. Quality, rarity, crafting or enhancement never implies unspecified additional damage. Set actual base/bonus/scaling/type/range/requirements/effects before offering a new weapon.",
+      "source_selection": "Ordinary armed attack uses the chosen equipped weapon's own damage source and normal damage type. A skill selects its documented compatible melee weapon, spell focus, innate source, or independent fixed/attribute-scaled damage contract; cannot borrow incompatible gear or stack two complete weapon damage ranges without explicit contract. Existing SK001 and SK006 may use compatible staff/focus; absent focus use PC001 documented unfocused INT+[0,2] only if legally castable. SK002 uses compatible melee weapon and its reach. Ordinary unarmed PC001 attack uses STR+[0,2], physical, range1m. Natural creature attacks keep their preexisting native damage range, not automatic player scaling. Legacy creature atk fields only as backward-compatible historical natural-damage input until migrated; no separate player ATK.",
+      "damage_type": "Scaling source is independent of damage type. Ordinary staff strike may scale INT but be physical, qualifying spells may scale INT and be magic. The actual skill/weapon contract chooses type, applicable passive and DEF/MR. Hybrid weapon weights do not automatically split damage types or grant two passive multipliers. For explicitly mixed-type future attacks, define separate components and their mitigation beforehand.",
+      "passive_policy": "Keep v9/v10 physical STR and magic INT damage multiplier by actual damage type for weapon/source-scaled attacks, highest tier only. Keep VIT/WIL incoming reductions, combined traits, mana discounts, mastery, all cooldowns and costs. Fixed-value damage/healing stays fixed unless a contract explicitly scales it. No added level damage.",
+      "examples": [
+        {
+          "name": "Sword",
+          "scaling_percent": {
+            "STR": 100
+          }
+        },
+        {
+          "name": "Dagger",
+          "scaling_percent": {
+            "AGI": 100
+          }
+        },
+        {
+          "name": "Spell staff",
+          "scaling_percent": {
+            "INT": 100
+          }
+        },
+        {
+          "name": "Holy staff",
+          "scaling_percent": {
+            "WIL": 100
+          }
+        },
+        {
+          "name": "War shield",
+          "scaling_percent": {
+            "VIT": 100
+          }
+        },
+        {
+          "name": "Hexblade",
+          "scaling_percent": {
+            "BASE_DMG": 50,
+            "INT": 50
+          },
+          "note": "BASE_DMG is independent intrinsic weapon damage; must be defined when instantiated."
+        },
+        {
+          "name": "Dual swords",
+          "scaling_percent": {
+            "STR": 50,
+            "AGI": 50
+          }
+        },
+        {
+          "name": "Magic sword",
+          "scaling_percent": {
+            "STR": 50,
+            "INT": 50
+          }
+        }
+      ],
+      "example_status": "Design templates only; no new owned item, merchant stock, quest or skill. Special weapon conditions and bonus ranges set at actual creation; earlier illustrative numbers do not bind world inventory.",
+      "migration": {
+        "id": "ASTER-D011",
+        "old_player_atk": [
+          19,
+          24
+        ],
+        "old_str_atk_bonus": 5,
+        "old_level_atk_increment": 1,
+        "weapon_contracts": [
+          {
+            "item_id": "IT001",
+            "old_contract": {
+              "included_total_atk": [
+                10,
+                15
+              ],
+              "melee_range_m": 2.5,
+              "direct_spell_multiplier": 1.15,
+              "single_target_spell_range_bonus_m": 3
+            },
+            "old_v10_range": [
+              17,
+              22
+            ],
+            "new_scaling": {
+              "INT": 100
+            },
+            "new_bonus_range": [
+              12,
+              17
+            ],
+            "baseline_int": 5,
+            "new_range": [
+              17,
+              22
+            ]
+          },
+          {
+            "item_id": "IT025",
+            "old_contract": {
+              "replacement_of": "IT001",
+              "unified_atk_delta": [
+                2,
+                2
+              ],
+              "direct_spell_multiplier": 1.25,
+              "single_target_spell_range_bonus_m": 4,
+              "melee_range_m": 2.5
+            },
+            "old_v10_range": [
+              19,
+              24
+            ],
+            "new_scaling": {
+              "INT": 100
+            },
+            "new_bonus_range": [
+              14,
+              19
+            ],
+            "baseline_int": 5,
+            "new_range": [
+              19,
+              24
+            ]
+          }
+        ],
+        "policy": "Freeze transition bonuses once using current INT5 to preserve both staff damage ranges; preserve staff multiplier, reach and spell range bonuses. Old STR and level investment are already reflected in migration bonus; do not add them again or dynamically compensate future builds. No refund or respec authorized; five unallocated points remain. Historical receipts/outcomes stay unchanged."
+      }
     }
   },
   "economy": {
@@ -552,7 +684,7 @@
         15,
         60
       ],
-      "ATK": [
+      "natural_damage_range": [
         3,
         12
       ]
@@ -568,7 +700,7 @@
         35,
         160
       ],
-      "ATK": [
+      "natural_damage_range": [
         8,
         32
       ]
@@ -584,7 +716,7 @@
         120,
         550
       ],
-      "ATK": [
+      "natural_damage_range": [
         25,
         90
       ]
@@ -600,7 +732,7 @@
         450,
         2200
       ],
-      "ATK": [
+      "natural_damage_range": [
         70,
         260
       ]
@@ -616,7 +748,7 @@
         1800,
         12000
       ],
-      "ATK": [
+      "natural_damage_range": [
         180,
         900
       ]
@@ -625,7 +757,7 @@
   "encounters": {
     "selection": "biome + time + local faction and ecology + player actions; no level scaling or mandatory combat",
     "variety": "every rolling 10 meaningful encounters target at least 4 encounter modes (combat, social, exploration, rescue, trade, environmental, research); no forced quota when fiction contradicts; do not repeat same species/faction/attack pattern without reason",
-    "spawn": "create stable entity ID, location, motive, disposition, HP/ATK/DEF/MR, skills, loot policy before resolving; once created stats fixed except actual changes",
+    "spawn": "create stable entity ID, location, motive, disposition, HP/native damage source or equipped weapon/DEF/MR, skills, loot policy before resolving; once created stats fixed except actual changes",
     "ecology": "track local pressure, migration, habitat and harvest; only named/instantiated entities and active region updates; no fabricated global populations",
     "sapience": "not an enemy by species; NPC autonomy, consent, trade and consequences",
     "choice_design": "When a scene supports multiple feasible approaches, offer meaningful branches based on single or combined permanent attributes, passive traits, actually learned spells, owned items, NPC relationships, knowledge and previous experiences. Ordinary alternatives remain available where feasible. Check requirements transparently, no universal success or compulsory combat; failure can lead to coherent consequences and alternate paths. Do not spawn illustrative examples or invent success conditions after a choice."
@@ -678,10 +810,6 @@
       "HP": 100,
       "STA": 80,
       "MANA": 40,
-      "ATK": [
-        12,
-        18
-      ],
       "DEF": 5,
       "MR": 5,
       "move": 5,
@@ -689,8 +817,8 @@
       "rations": 5,
       "free_points": 5
     },
-    "note": "origin and path starter kit/skills fixed in creation receipt before T001; species not automatic power bonuses; explicit user confirmation. Special lineage abilities and limitations must be proposed and accepted before play; no inherited high-tier monster stats. Baseline stays unchanged unless explicitly accepted.",
-    "player_specific_contract": "state/current.json player, artifacts and creation_receipt override generic baseline for this character; five VIT allocated once. Staff direct spell multiplier and range apply only to qualifying offensive spells, not sensing/analysis. Accuracy/evasion allocation bonuses based on points above starting attributes; base accuracy/evasion 0 unless contract specifies. Minor actions share one slot."
+    "note": "Origin and path starter kit/skills fixed in creation receipt before T001; species not automatic power bonuses; explicit player confirmation. Special lineage abilities and limitations proposed and accepted before play; no inherited high-tier monster stats. From v11 no baseline character ATK; define starting weapon or innate source contract before gameplay. Historical creation receipt preserved.",
+    "player_specific_contract": "state/current.json player, equipment contracts, artifacts and historical creation receipt describe this character. V11 weapon/source scaling overrides historical ATK fields. Five VIT and later five STR allocations remain. Staff direct spell multiplier and range apply only to qualifying offensive spells; not sensing/analysis. Accuracy/evasion allocation bonuses based on points above starting attributes. Base accuracy/evasion0 unless contract specifies. Minor actions share one slot."
   },
   "rewards": {
     "version": 1,
@@ -789,15 +917,13 @@
       "mana": 8,
       "cd": 2,
       "range_base_m": 15,
-      "staff_bonus_m": 4,
       "damage_type": "magic",
-      "atk_multiplier": 1.2,
-      "staff_damage_multiplier": 1.25,
-      "effective_multiplier": 1.5,
       "penetration": 0,
       "target": "single",
       "on_hit": "target movement reduced by 2m for 2 turns; no stacking; targets immune to slow ignore this effect",
-      "status": "learned T032, SK006; current staff modifier applies"
+      "status": "learned T032, SK006; current staff modifier applies",
+      "damage_multiplier": 1.2,
+      "damage_source": "Compatible equipped focus damage range; staff bonus and range derived from actual equipped focus; documented unfocused source if legally castable."
     },
     {
       "id": "FORM003",
@@ -874,6 +1000,15 @@
       "effective_turn": 51,
       "decision": "Player approved Life in Adventure-inspired extension: retain v9 single-attribute thresholds and values; add family aliases, eight combined traits at both permanent attributes13/20, contextual event alternatives, and event-driven trait evolution opportunities. GM operational definitions: highest-tier-only; Weapon Mastery accuracy+2/+4; Toughness floor DEF bonus10%/20% before penetration; Metamagic 10%/20% on eligible learned spells with multiplicative researched Origin optimization and one final ceiling; Stability +2/+4 for explicit control contests only. Other four combined traits unlock contextual options/research, not automatic skills or unspecified bonuses. Trait evolution examples remain uninstantiated until actual qualifying scenes and player choice. No current combined trait eligibility, no stat/resource/skill/point/time/RNG changes.",
       "source": "user: Duyệt cơ chế tham khảo Life in Adventure, cập nhật canon v10",
+      "elapsed_minutes": 0
+    },
+    {
+      "id": "ASTER-D011",
+      "version": 11,
+      "effective_turn": 51,
+      "status": "provisional_trial",
+      "decision": "User temporarily approves removing character ATK in favor of weapon-specific percentage scaling + flat bonus damage range. Ordinary scaling weights total100, use attributes and/or independent intrinsic BASE_DMG; damage type independent. Keep v9/v10 passives and skills; no automatic level damage or universal STR bonus. Migrate IT001 and IT025 to INT100%, bonus ranges12–17 and14–19, preserving old effective ranges17–22 and19–24 at INT5. Existing native creature ranges unchanged. GM operational choices: single inclusive range roll, independent BASE_DMG for Hexblade, compatible focus/weapon sources, unarmed STR+[0,2] and legal unfocused INT+[0,2] fallback, transitional bonus values, fixed future forward-only balancing. No refund/respec, stat allocation, resources, time, RNG, or actual gameplay change. Trial balance not yet tested.",
+      "source": "user: ok tạm duyệt (following approved design discussion of weapon attribute scaling and bonus)",
       "elapsed_minutes": 0
     }
   ],

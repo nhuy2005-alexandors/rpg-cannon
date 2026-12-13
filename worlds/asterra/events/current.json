@@ -1010,7 +1010,8 @@
         "IT035 iron pickaxe1 25G, IT036 torch1 4G; Gold245->216",
         "Rules v8 effective T051: shared ATK19–24, former melee-only modifier migrated once; 5 free points unchanged.",
         "Rules v9 effective T051: automatic STR10 Cường Lực +10% physical damage and VIT10 Thể Chất Cường Kiện 5% physical reduction. No other stats or resources changed; 5 free points remain.",
-        "Rules v10 effective T051: 8 combined traits with thresholds13/20 per paired attribute, none currently unlocked; v9 single passives unchanged; trait evolution opportunity system defined; no action/time/RNG or allocation."
+        "Rules v10 effective T051: 8 combined traits with thresholds13/20 per paired attribute, none currently unlocked; v9 single passives unchanged; trait evolution opportunity system defined; no action/time/RNG or allocation.",
+        "Rules v11 provisional effective T051: remove player.atk and atk_bonus_from_str_alloc; staff source ranges preserved at INT5 by migration; damage now weapon scaling+bonus. No level ATK increase; prior allocations unchanged; no gameplay/time/RNG change."
       ],
       "receipts": [
         "XP-T050-001",
@@ -1066,7 +1067,7 @@
           ]
         }
       ],
-      "pending": "T051: allocate5 free points or choose action. Shared ATK19–24, STR10 Cường Lực +10% physical damage, VIT10 Thể Chất Cường Kiện −5% physical after DEF; no combined traits (both stats13+ needed). Order Rune matrix35G/3 Lam Thạch/90min, recover mana, shop, return to cave, or ecology institute. Trait evolution examples not active quests.",
+      "pending": "T051: allocate5 free points or choose action. No player ATK. Equipped IT025 Trượng Gỗ Rune INT100% + bonus14–19 = derived DMG19–24 at INT5; normal physical, qualifying spells magic x1.25 range+4m. STR10 Cường Lực +10% physical DMG; VIT10 Thể Chất Cường Kiện −5% physical after DEF. No paired traits. Rune matrix35G/3 Lam Thạch/90min; recover mana, shop, return cave or ecology institute. Provisional v11 weapon scaling.",
       "adjudications": [
         "90min combined duration published; exact subdivisions not recorded. User now requests one unified ATK, effective T051, no time/action/RNG; preserve all prior combat."
       ],
@@ -1093,6 +1094,15 @@
           "effective_turn": 51,
           "decision": "Player approved Life in Adventure-inspired extension: retain v9 single-attribute thresholds and values; add family aliases, eight combined traits at both permanent attributes13/20, contextual event alternatives, and event-driven trait evolution opportunities. GM operational definitions: highest-tier-only; Weapon Mastery accuracy+2/+4; Toughness floor DEF bonus10%/20% before penetration; Metamagic 10%/20% on eligible learned spells with multiplicative researched Origin optimization and one final ceiling; Stability +2/+4 for explicit control contests only. Other four combined traits unlock contextual options/research, not automatic skills or unspecified bonuses. Trait evolution examples remain uninstantiated until actual qualifying scenes and player choice. No current combined trait eligibility, no stat/resource/skill/point/time/RNG changes.",
           "source": "user: Duyệt cơ chế tham khảo Life in Adventure, cập nhật canon v10",
+          "elapsed_minutes": 0
+        },
+        {
+          "id": "ASTER-D011",
+          "version": 11,
+          "effective_turn": 51,
+          "status": "provisional_trial",
+          "decision": "User temporarily approves removing character ATK in favor of weapon-specific percentage scaling + flat bonus damage range. Ordinary scaling weights total100, use attributes and/or independent intrinsic BASE_DMG; damage type independent. Keep v9/v10 passives and skills; no automatic level damage or universal STR bonus. Migrate IT001 and IT025 to INT100%, bonus ranges12–17 and14–19, preserving old effective ranges17–22 and19–24 at INT5. Existing native creature ranges unchanged. GM operational choices: single inclusive range roll, independent BASE_DMG for Hexblade, compatible focus/weapon sources, unarmed STR+[0,2] and legal unfocused INT+[0,2] fallback, transitional bonus values, fixed future forward-only balancing. No refund/respec, stat allocation, resources, time, RNG, or actual gameplay change. Trial balance not yet tested.",
+          "source": "user: ok tạm duyệt (following approved design discussion of weapon attribute scaling and bonus)",
           "elapsed_minutes": 0
         }
       ]
