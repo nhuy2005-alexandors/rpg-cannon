@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "combat": {
     "turn_seconds": 6,
     "action_economy": {
@@ -52,7 +52,7 @@
     "no_enemy_scaling": true
   },
   "economy": {
-    "currency": "Crown",
+    "currency": "Gold",
     "starting_cash": 80,
     "travel": "walking 25km/day normal road, slower rough terrain; rail/ship require available service and actual schedule",
     "rest": "safe rest 1h STA+20 MANA+10; HP requires medical treatment or 8h safe rest restores 20% max; consume supplies 1 ration/person/day",
@@ -210,5 +210,92 @@
     },
     "note": "origin and path starter kit/skills fixed in creation receipt before T001; species not automatic power bonuses; explicit user confirmation. Special lineage abilities and limitations must be proposed and accepted before play; no inherited high-tier monster stats. Baseline stays unchanged unless explicitly accepted.",
     "player_specific_contract": "state/current.json player, artifacts and creation_receipt override generic baseline for this character; five VIT allocated once. Staff direct spell multiplier and range apply only to qualifying offensive spells, not sensing/analysis. Accuracy/evasion allocation bonuses based on points above starting attributes; base accuracy/evasion 0 unless contract specifies. Minor actions share one slot."
+  },
+  "rewards": {
+    "version": 1,
+    "eligible_kills": "XP and Gold auto credited on eligible kill, one receipt per entity per actor; no duplicate credits; Gold is game reward, not necessarily physical coins from animal body. Quest payout separate upon verification.",
+    "bands": [
+      {
+        "level": [
+          1,
+          5
+        ],
+        "xp": [
+          10,
+          40
+        ],
+        "gold": [
+          5,
+          20
+        ]
+      },
+      {
+        "level": [
+          6,
+          10
+        ],
+        "xp": [
+          40,
+          100
+        ],
+        "gold": [
+          20,
+          60
+        ]
+      },
+      {
+        "level": [
+          11,
+          20
+        ],
+        "xp": [
+          100,
+          250
+        ],
+        "gold": [
+          60,
+          200
+        ]
+      },
+      {
+        "level": [
+          21,
+          35
+        ],
+        "xp": [
+          250,
+          600
+        ],
+        "gold": [
+          200,
+          500
+        ]
+      },
+      {
+        "level": [
+          36,
+          50
+        ],
+        "xp": [
+          600,
+          1500
+        ],
+        "gold": [
+          500,
+          1500
+        ]
+      },
+      {
+        "level": [
+          51,
+          null
+        ],
+        "xp": "entity-specific",
+        "gold": "entity-specific"
+      }
+    ],
+    "loot": "Materials, cores, equipment, fragments, Souls require recovery; no universal core or Soul; Soul only compatible entity or unlocked collection skill; no army-only reward without material contribution; define exact rewards per entity before resolution.",
+    "skill_fragment": "research evidence only, no automatic learning",
+    "currency_migration": "80 Crown ->80 Gold at T000 before T001, no change in purchasing power"
   }
 }

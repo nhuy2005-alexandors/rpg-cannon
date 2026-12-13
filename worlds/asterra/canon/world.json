@@ -14,7 +14,7 @@
   },
   "units": {
     "distance": "km overland; m tactical",
-    "currency": "Crown",
+    "currency": "Gold",
     "mass": "kg"
   },
   "premise": "Ancient machines and living mythic species coexist; an industrial age is expanding unevenly. Ruins, wild territories, cities and independent cultures have separate histories. Mythic creatures are not universally enemies.",
@@ -53,7 +53,8 @@
         "SP11",
         "SP12",
         "SP13",
-        "SP53"
+        "SP53",
+        "SP55"
       ],
       "hazards": [
         "territorial fauna",
@@ -665,5 +666,115 @@
       "R12"
     ],
     "policy": "Six major polities only at launch. Special race homelands, clan territories, independent cities, research stations and wilderness are not automatically sovereign nations. No race-exclusive citizenship. Local geography revealed and recorded; new major states require player design approval."
-  }
+  },
+  "local_areas": [
+    {
+      "id": "L01",
+      "name": "Quảng trường trung tâm",
+      "role": "market and social",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "publicly known",
+      "distance_from_south_gate_km": null
+    },
+    {
+      "id": "L02",
+      "name": "Hội Mạo Hiểm",
+      "role": "guild missions",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "publicly known",
+      "distance_from_south_gate_km": null
+    },
+    {
+      "id": "L03",
+      "name": "Thư viện Larkwood",
+      "role": "spell research",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "publicly known",
+      "distance_from_south_gate_km": null
+    },
+    {
+      "id": "L04",
+      "name": "Viện Sinh thái",
+      "role": "ecology research",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "publicly known",
+      "distance_from_south_gate_km": null
+    },
+    {
+      "id": "L05",
+      "name": "Chợ thương nhân",
+      "role": "trade",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "publicly known",
+      "distance_from_south_gate_km": null
+    },
+    {
+      "id": "L06",
+      "name": "Xưởng Rune",
+      "role": "magitech crafting",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "publicly known",
+      "distance_from_south_gate_km": null
+    },
+    {
+      "id": "L07",
+      "name": "Quán trọ Lá Sồi",
+      "role": "rest",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "publicly known",
+      "distance_from_south_gate_km": null
+    },
+    {
+      "id": "L08",
+      "name": "Điện Dược Sư",
+      "role": "healing and alchemy",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "publicly known",
+      "distance_from_south_gate_km": null
+    },
+    {
+      "id": "L09",
+      "name": "Cổng Nam",
+      "role": "access to wilderness",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "publicly known",
+      "distance_from_south_gate_km": null
+    },
+    {
+      "id": "L10",
+      "name": "Silverbrook",
+      "role": "low danger stream and herbs",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "publicly known",
+      "distance_from_south_gate_km": 2
+    },
+    {
+      "id": "L11",
+      "name": "Di tích Avelorn",
+      "role": "ruin; danger unknown",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "publicly known",
+      "distance_from_south_gate_km": null
+    },
+    {
+      "id": "L12",
+      "name": "Rừng Oldroot",
+      "role": "ancient forest; hazardous",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "publicly known",
+      "distance_from_south_gate_km": null
+    }
+  ]
 }

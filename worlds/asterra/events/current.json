@@ -44,8 +44,34 @@
           "scope": "starter build reconciliation",
           "decision": "Retain latest staff baseline, apply VIT once, restore Origin 3-slot earlier design and research-only fusion. No optimization initially. Retain original armor/clothing and utility starter kit. No gameplay advanced.",
           "elapsed_minutes": 0
+        },
+        {
+          "id": "ASTER-D004",
+          "scope": "reward and currency",
+          "decision": "User approved Gold/EXP auto eligible kill rewards, loot recovery, 1:1 Crown conversion; 80 Gold no economic change",
+          "elapsed_minutes": 0
         }
       ]
+    },
+    {
+      "id": "ASTER-T001",
+      "turn": 1,
+      "action": "meet NPCs at adventurers guild and accept first quest",
+      "elapsed_minutes": 15,
+      "changes": [
+        "move within S02 to L02",
+        "meet NPC002 NPC004 NPC005",
+        "accept Q001 without fee",
+        "record local areas and Slime species"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "approve Gold system",
+        "learn NPCs and accept first quest"
+      ],
+      "pending": "T002: choose travel to Silverbrook, research, equipment, or NPC conversation"
     }
   ]
 }

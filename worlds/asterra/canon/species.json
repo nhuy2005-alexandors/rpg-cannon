@@ -700,5 +700,18 @@
     "counterplay": "diplomacy",
     "harvest_or_trade": "craft/trade only",
     "stat_policy": "individual instance required; tier not fixed level; no automatic hostility"
+  },
+  {
+    "id": "SP55",
+    "name": "Slime",
+    "kind": "elemental_beast",
+    "region": "R02",
+    "tier": 1,
+    "habitat": "wet forest and stream banks",
+    "behavior": "feeds on organic matter and ambient mana; some colonies obstruct paths",
+    "signature": "gelatinous body, mana absorption in certain variants",
+    "counterplay": "physical damage, observe elemental susceptibility, avoid corrosion",
+    "harvest_or_trade": "gel and possible core, exact individual loot fixed before combat",
+    "stat_policy": "individual instance required; no automatic hostility"
   }
 ]

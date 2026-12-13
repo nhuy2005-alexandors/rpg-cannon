@@ -1,14 +1,14 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 0,
-  "next_turn": 1,
+  "last_completed_turn": 1,
+  "next_turn": 2,
   "phase": "exploration",
   "clock": {
     "year": 312,
     "day": 1,
-    "minute_of_day": 480,
-    "total_elapsed_minutes": 0
+    "minute_of_day": 495,
+    "total_elapsed_minutes": 15
   },
   "player": {
     "id": "PC001",
@@ -148,17 +148,38 @@
     "status": "ready",
     "stat_basis": "latest staff build base HP100 MANA80 STA90 ATK10–15 DEF5 MR8, plus five allocated VIT = HP+50 STA+25; equipment bonuses already included",
     "accuracy_bonus_from_alloc": 0,
-    "evasion_bonus_from_alloc": 0
+    "evasion_bonus_from_alloc": 0,
+    "currency": "Gold",
+    "local_location": "L02"
   },
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T001 unplayed; choose initial action in Larkwood",
+    "pending_choice": "T002: choose travel to Silverbrook, research, equipment, or NPC conversation",
     "discovered_regions": [
       "R02"
     ],
-    "discovered_npcs": [],
-    "discovered_species": []
+    "discovered_npcs": [
+      "NPC002",
+      "NPC004",
+      "NPC005"
+    ],
+    "discovered_species": [],
+    "local_location": "L02",
+    "discovered_local_areas": [
+      "L01",
+      "L02",
+      "L03",
+      "L04",
+      "L05",
+      "L06",
+      "L07",
+      "L08",
+      "L09",
+      "L10",
+      "L11",
+      "L12"
+    ]
   },
   "entities": {
     "npcs": [
@@ -182,7 +203,8 @@
         "motive": "protect wildlife corridor",
         "disposition": "neutral",
         "status": "alive",
-        "known": false
+        "known": true,
+        "local_location": "L02"
       },
       {
         "id": "NPC003",
@@ -194,6 +216,32 @@
         "disposition": "neutral",
         "status": "alive",
         "known": false
+      },
+      {
+        "id": "NPC004",
+        "name": "Lena Ashford",
+        "species": "Elf",
+        "location": "S02",
+        "local_location": "L02",
+        "faction": "F02",
+        "role": "adventurers guild receptionist",
+        "motive": "assign suitable contracts and verify rewards",
+        "disposition": "neutral-friendly",
+        "status": "alive",
+        "known": true
+      },
+      {
+        "id": "NPC005",
+        "name": "Bram Oakley",
+        "species": "Dwarf",
+        "location": "S02",
+        "local_location": "L02",
+        "faction": "F02",
+        "role": "adventurer guide",
+        "motive": "guide travelers and earn fees",
+        "disposition": "neutral",
+        "status": "alive",
+        "known": true
       }
     ],
     "creatures": [],
@@ -351,7 +399,42 @@
       ]
     }
   ],
-  "quests": [],
+  "quests": [
+    {
+      "id": "Q001",
+      "title": "Rắc rối tại Silverbrook",
+      "rank": "F",
+      "issuer": "Hội Mạo Hiểm",
+      "contact": "NPC004",
+      "status": "accepted",
+      "accepted_turn": 1,
+      "location": "L10",
+      "objectives": [
+        {
+          "id": "Q001-O1",
+          "type": "kill",
+          "species": "SP55",
+          "qualifier": "obstructing water route",
+          "current": 0,
+          "target": 5
+        },
+        {
+          "id": "Q001-O2",
+          "type": "deliver",
+          "item": "Slime core",
+          "current": 0,
+          "target": 2
+        }
+      ],
+      "reward": {
+        "gold": 60,
+        "xp": 40
+      },
+      "fee": 0,
+      "paid": false,
+      "notes": "Some slimes absorb simple magic, exact variants not yet encountered. Orla seeks samples but no separate quest accepted."
+    }
+  ],
   "contracts": [],
   "faction_relations": [
     {
@@ -411,7 +494,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 0,
+    "last_processed_minute": 15,
     "active_regions": [
       "R02"
     ],
@@ -439,8 +522,8 @@
     "draw_index": 0
   },
   "journal": {
-    "last_event_id": "ASTER-T000",
-    "last_durable_turn": 0,
+    "last_event_id": "ASTER-T001",
+    "last_durable_turn": 1,
     "checkpoint_interval": 20
   },
   "pending_questions": [],
