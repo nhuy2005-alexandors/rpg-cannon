@@ -1,5 +1,5 @@
 {
-  "version": 6,
+  "version": 7,
   "combat": {
     "action_economy": {
       "move": 1,
@@ -27,7 +27,7 @@
     "starting_level": 1,
     "exp_next_formula": "100 + 75*(level-1)",
     "per_level": {
-      "free_points": 3,
+      "free_points": 5,
       "maxHP": 10,
       "maxSTA": 5,
       "maxMANA": 5,
@@ -51,7 +51,38 @@
       "Legendary",
       "Mythic"
     ],
-    "no_enemy_scaling": true
+    "no_enemy_scaling": true,
+    "milestones": {
+      "effective_turn": 29,
+      "policy": "Trigger once when player first reaches threshold, including skipped thresholds. Open a recorded opportunity, choice, mentor, trial or discovery; no automatic class selection, rarity upgrade, extra numerical bonuses or evolution from level alone. Offer options grounded in build and achievements and require player choice, actual prerequisites, costs, time and tests; track pending/completed milestone IDs. Keep Unbound available. Species and Origin evolution use independent requirements. Future milestone rewards defined before commitment.",
+      "thresholds": [
+        {
+          "level": 5,
+          "id": "MS005",
+          "name": "Thức tỉnh con đường",
+          "opportunity": "class/path initiation, optional continued Unbound"
+        },
+        {
+          "level": 10,
+          "id": "MS010",
+          "name": "Thiên phú",
+          "opportunity": "choose a talent grounded in achievements and build"
+        },
+        {
+          "level": 20,
+          "id": "MS020",
+          "name": "Đột phá",
+          "opportunity": "trial toward progression or advancement of chosen path"
+        },
+        {
+          "level": 30,
+          "id": "MS030",
+          "name": "Chuyên hóa",
+          "opportunity": "specialization or higher path opportunity"
+        }
+      ],
+      "higher_thresholds": "From level40, each multiple of10 opens a differentiated milestone opportunity (MS040, MS050, etc) defined before choice, no automatic reward."
+    }
   },
   "economy": {
     "currency": "Gold",
@@ -342,7 +373,7 @@
       "formula_capacity": 3,
       "currently_understood": 1,
       "research_slots": 1,
-      "projects_active": 0,
+      "projects_active": 1,
       "acquired_sources": [
         "IT012",
         "IT013",
@@ -363,6 +394,14 @@
       "version": 6,
       "effective_turn": 24,
       "decision": "Player directed that one turn may contain an ordered legal action chain, without artificial turn splitting, and periodic GitHub updates every 30 turns. GM separates campaign turns from 6-second combat rounds and absolute cooldown time; preserve old numbering and all outcomes through T023. Next periodic checkpoint T030. No gameplay elapsed or RNG consumed by amendment."
+    },
+    {
+      "id": "ASTER-D007",
+      "version": 7,
+      "effective_turn": 29,
+      "decision": "User directs five free attribute points per level and special level milestones. GM defines Lv5/10/20/30 and every10 from40 opportunities; no forced selection or automatic species/artifact evolution. Reconcile earned Lv2 once: +2 free points, 3->5. Creation allocations unchanged; no points assigned; no game time or RNG consumed.",
+      "source": "user: 5 điểm mỗi cấp / với các mốc cấp nhất định thì có gì đó xảy ra / 2",
+      "elapsed_minutes": 0
     }
   ],
   "turn_structure": {

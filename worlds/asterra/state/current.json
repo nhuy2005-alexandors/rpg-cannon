@@ -1,16 +1,16 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 23,
-  "next_turn": 24,
+  "last_completed_turn": 29,
+  "next_turn": 30,
   "phase": "exploration",
   "clock": {
     "year": 312,
     "day": 1,
-    "minute_of_day": 580,
-    "total_elapsed_minutes": 100,
-    "second_of_minute": 12,
-    "total_elapsed_seconds": 6012
+    "minute_of_day": 714,
+    "total_elapsed_minutes": 234,
+    "second_of_minute": 48,
+    "total_elapsed_seconds": 14088
   },
   "player": {
     "id": "PC001",
@@ -18,9 +18,9 @@
     "species": "Aetherborn",
     "origin": "Wanderer",
     "path": "Unbound",
-    "level": 1,
-    "exp": 20,
-    "exp_next": 100,
+    "level": 2,
+    "exp": 65,
+    "exp_next": 175,
     "attributes": {
       "STR": 5,
       "VIT": 10,
@@ -28,29 +28,29 @@
       "INT": 5,
       "WIL": 5
     },
-    "free_points": 0,
+    "free_points": 5,
     "resources": {
       "HP": {
         "current": 150,
-        "max": 150
+        "max": 160
       },
       "MANA": {
-        "current": 47,
-        "max": 80
+        "current": 42,
+        "max": 85
       },
       "STA": {
-        "current": 103,
-        "max": 115
+        "current": 85,
+        "max": 120
       }
     },
     "atk": [
-      10,
-      15
+      11,
+      16
     ],
     "def": 5,
     "mr": 8,
     "move_m": 5,
-    "cash": 40,
+    "cash": 225,
     "location": "S02",
     "traits": [
       {
@@ -90,7 +90,7 @@
         "id": "SK002",
         "name": "Cường Kích",
         "rank": "Common I",
-        "mastery": 10,
+        "mastery": 25,
         "threshold": 50,
         "action": "main",
         "mana": 0,
@@ -101,7 +101,7 @@
         "atk_multiplier": 1.5,
         "penetration": 0,
         "target": "single",
-        "ready_at_elapsed_seconds": 6012
+        "ready_at_elapsed_seconds": 6258
       },
       {
         "id": "SK003",
@@ -136,7 +136,7 @@
         "cd": 3,
         "range_m": 10,
         "contract": "analyze clearly observed magical effect, energy type, stability, relative complexity; no automatic copying; staff range bonus does not apply to analysis",
-        "ready_at_elapsed_seconds": 6018
+        "ready_at_elapsed_seconds": 6366
       }
     ],
     "artifact_id": "ART001",
@@ -152,12 +152,28 @@
     "accuracy_bonus_from_alloc": 0,
     "evasion_bonus_from_alloc": 0,
     "currency": "Gold",
-    "local_location": "L10"
+    "local_location": "L05",
+    "milestones": {
+      "pending": [],
+      "completed": [],
+      "next_level": 5
+    },
+    "level_point_grants": [
+      {
+        "id": "LEVEL-PC001-002",
+        "level": 2,
+        "earned_turn": 28,
+        "original": 3,
+        "adjustment": 2,
+        "total": 5,
+        "amendment": "ASTER-D007"
+      }
+    ]
   },
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T024: CRE004 Brook Slime beneath east footbridge, neutral, 5m away, no combat. Choose attack, bridge inspection, or another legal action chain. SK005 Origin analysis has 6 simulated seconds remaining at the migration boundary; all other skills ready. One player-declared chain = one campaign turn, subject to legal rounds and decisions.",
+    "pending_choice": "T030: buy equipment/supplies from MQ029 quotes, allocate five free points, or choose another action; no purchase or allocation yet.",
     "discovered_regions": [
       "R02"
     ],
@@ -165,12 +181,14 @@
       "NPC002",
       "NPC004",
       "NPC005",
-      "NPC006"
+      "NPC006",
+      "NPC007",
+      "NPC008"
     ],
     "discovered_species": [
       "SP55"
     ],
-    "local_location": "L10",
+    "local_location": "L05",
     "discovered_local_areas": [
       "L01",
       "L02",
@@ -183,11 +201,11 @@
       "L09",
       "L10",
       "L11",
-      "L12"
+      "L12",
+      "L13",
+      "L14"
     ],
-    "visible_creatures": [
-      "CRE004"
-    ],
+    "visible_creatures": [],
     "features": [
       {
         "id": "FEAT001",
@@ -206,8 +224,8 @@
         "location": "L10",
         "visibility": "visible",
         "status": "damaged",
-        "cause": "unknown",
-        "notes": "A section of railing and one support are damaged; no inspection completed."
+        "cause": "probable log impact combined with foundation erosion",
+        "notes": "T027 observed lodged log, fractured grain, displaced support and scour at footing. No evidence Slime directly caused damage. Await report. Q004 report verified T028; no repair performed."
       },
       {
         "id": "FEAT003",
@@ -227,21 +245,43 @@
         "available_estimate": 0,
         "status": "harvested",
         "notes": "Two mature plants discovered and harvested T013"
+      },
+      {
+        "id": "FEAT005",
+        "name": "Suối Ngọc",
+        "type": "discovered_location",
+        "location": "L13",
+        "visibility": "discovered",
+        "notes": "Clear spring with blue motes; potential mana research; no sampling."
+      },
+      {
+        "id": "FEAT006",
+        "name": "Mạch khoáng chưa xác định",
+        "type": "resource_deposit",
+        "location": "survey trail beyond L10; precise position relative to spring unspecified",
+        "visibility": "discovered",
+        "notes": "Blue crystals in rock fissures; untested, no harvest."
+      },
+      {
+        "id": "FEAT007",
+        "name": "Lối mòn hướng Oldroot",
+        "type": "trail",
+        "location": "L14",
+        "visibility": "discovered",
+        "notes": "Large hoofprints unidentified; deeper hazardous area not entered."
       }
     ],
     "discovered_creatures": [
       "CRE001",
       "CRE002",
       "CRE003",
-      "CRE004"
+      "CRE004",
+      "CRE005"
     ],
     "position": {
-      "description": "east-bank approach at damaged footbridge, CRE004 visible below; 5m relative range",
-      "target_id": "CRE004",
-      "distance_m": 5,
-      "los": true,
-      "cover_rating": 0
-    }
+      "description": "Larkwood merchant market; Doran Birch and Neris Vale stalls"
+    },
+    "phase": "exploration"
   },
   "entities": {
     "npcs": [
@@ -314,6 +354,32 @@
         "faction": "F02",
         "role": "librarian and magic lecturer",
         "motive": "preserve public magical knowledge and teach safe fundamentals",
+        "disposition": "neutral-friendly",
+        "status": "alive",
+        "known": true
+      },
+      {
+        "id": "NPC007",
+        "name": "Doran Birch",
+        "species": "Dwarf",
+        "location": "S02",
+        "local_location": "L05",
+        "faction": "F02",
+        "role": "equipment merchant",
+        "motive": "sell reliable gear to travelers",
+        "disposition": "neutral-friendly",
+        "status": "alive",
+        "known": true
+      },
+      {
+        "id": "NPC008",
+        "name": "Neris Vale",
+        "species": "Elf",
+        "location": "S02",
+        "local_location": "L05",
+        "faction": "F02",
+        "role": "alchemy and arcane supplies merchant",
+        "motive": "sell measured, dependable supplies",
         "disposition": "neutral-friendly",
         "status": "alive",
         "known": true
@@ -437,13 +503,13 @@
         "variant": "Mana-fed",
         "level": 3,
         "location": "L10",
-        "position": "shallow pool east of the path",
+        "position": "last pursuit location at Silverbrook",
         "allegiance": null,
-        "disposition": "neutral",
-        "intent": "absorbing ambient mana from the stream",
-        "status": "alive",
+        "disposition": "none",
+        "intent": "none",
+        "status": "dead",
         "hp": {
-          "current": 50,
+          "current": 0,
           "max": 50
         },
         "atk": [
@@ -475,7 +541,15 @@
         "xp_reward": 10,
         "gold_reward": 5,
         "quest_eligible": true,
-        "notes": "No combat initiated. Rewards only on eligible player contribution; unique loot source."
+        "notes": "Killed and unique loot recovered by PC001.",
+        "loot_resolution": {
+          "turn": 26,
+          "source_id": "LOOT-CRE003",
+          "receipt_id": "LOOT-T026-001",
+          "status": "recovered",
+          "core_drop": true,
+          "remaining_recoverable_items": []
+        }
       },
       {
         "id": "CRE004",
@@ -484,13 +558,13 @@
         "variant": "Brook",
         "level": 2,
         "location": "L10",
-        "position": "beneath the eastern footbridge",
+        "position": "last pursuit location at Silverbrook",
         "allegiance": null,
-        "disposition": "neutral",
-        "intent": "feeding on mineral deposits",
-        "status": "alive",
+        "disposition": "none",
+        "intent": "none",
+        "status": "dead",
         "hp": {
-          "current": 35,
+          "current": 0,
           "max": 35
         },
         "atk": [
@@ -522,7 +596,15 @@
         "xp_reward": 10,
         "gold_reward": 5,
         "quest_eligible": true,
-        "notes": "No combat initiated. Rewards only on eligible player contribution; unique loot source."
+        "notes": "Killed and unique loot recovered by PC001.",
+        "loot_resolution": {
+          "turn": 24,
+          "source_id": "LOOT-CRE004",
+          "receipt_id": "LOOT-T024-001",
+          "status": "recovered",
+          "core_drop": false,
+          "remaining_recoverable_items": []
+        }
       },
       {
         "id": "CRE005",
@@ -531,13 +613,13 @@
         "variant": "Brook",
         "level": 2,
         "location": "L10",
-        "position": "south bank behind low reeds",
+        "position": "last pursuit location at Silverbrook",
         "allegiance": null,
-        "disposition": "neutral",
-        "intent": "feeding on wet moss",
-        "status": "alive",
+        "disposition": "none",
+        "intent": "none",
+        "status": "dead",
         "hp": {
-          "current": 35,
+          "current": 0,
           "max": 35
         },
         "atk": [
@@ -569,7 +651,15 @@
         "xp_reward": 10,
         "gold_reward": 5,
         "quest_eligible": true,
-        "notes": "No combat initiated. Rewards only on eligible player contribution; unique loot source."
+        "notes": "Killed and unique loot recovered by PC001.",
+        "loot_resolution": {
+          "turn": 25,
+          "source_id": "LOOT-CRE005",
+          "receipt_id": "LOOT-T025-001",
+          "status": "recovered",
+          "core_drop": true,
+          "remaining_recoverable_items": []
+        }
       }
     ],
     "constructs": [],
@@ -712,7 +802,7 @@
         "kind": "material",
         "rank": "Common",
         "qty": 1,
-        "owner": "PC001",
+        "owner": "NPC002",
         "source_id": "LOOT-CRE001",
         "acquired_turn": 11
       },
@@ -722,7 +812,7 @@
         "kind": "material",
         "rank": "Common",
         "qty": 1,
-        "owner": "PC001",
+        "owner": "NPC002",
         "source_id": "LOOT-CRE002",
         "acquired_turn": 18
       },
@@ -732,7 +822,7 @@
         "kind": "material",
         "rank": "Common",
         "qty": 1,
-        "owner": "PC001",
+        "owner": "Hội Mạo Hiểm",
         "source_id": "LOOT-CRE002",
         "acquired_turn": 18
       },
@@ -742,7 +832,7 @@
         "kind": "herb",
         "rank": "Common",
         "qty": 6,
-        "owner": "PC001",
+        "owner": "Điện Dược Sư",
         "source_id": "FEAT001",
         "acquired_turn": 12
       },
@@ -752,9 +842,64 @@
         "kind": "herb",
         "rank": "Common",
         "qty": 2,
-        "owner": "PC001",
+        "owner": "Điện Dược Sư",
         "source_id": "FEAT004",
         "acquired_turn": 13
+      },
+      {
+        "id": "IT020",
+        "name": "Slime gel sample",
+        "kind": "material",
+        "rank": "Common",
+        "qty": 1,
+        "owner": "NPC002",
+        "source_id": "LOOT-CRE004",
+        "acquired_turn": 24,
+        "variant": "Brook"
+      },
+      {
+        "id": "IT021",
+        "name": "Slime gel sample",
+        "kind": "material",
+        "rank": "Common",
+        "qty": 1,
+        "owner": "PC001",
+        "source_id": "LOOT-CRE005",
+        "acquired_turn": 25,
+        "variant": "Brook"
+      },
+      {
+        "id": "IT022",
+        "name": "Slime Core",
+        "kind": "material",
+        "rank": "Common",
+        "qty": 1,
+        "owner": "Hội Mạo Hiểm",
+        "source_id": "LOOT-CRE005",
+        "acquired_turn": 25,
+        "variant": "Brook"
+      },
+      {
+        "id": "IT023",
+        "name": "Slime gel sample",
+        "kind": "material",
+        "rank": "Common",
+        "qty": 1,
+        "owner": "PC001",
+        "source_id": "LOOT-CRE003",
+        "acquired_turn": 26,
+        "variant": "Mana-fed"
+      },
+      {
+        "id": "IT024",
+        "name": "Slime Core",
+        "kind": "material",
+        "rank": "Common",
+        "qty": 1,
+        "owner": "PC001",
+        "source_id": "LOOT-CRE003",
+        "acquired_turn": 26,
+        "variant": "Mana-fed"
       }
     ],
     "organizations": [],
@@ -822,6 +967,52 @@
           "qty": 1
         },
         {
+          "item_id": "IT021",
+          "qty": 1
+        },
+        {
+          "item_id": "IT023",
+          "qty": 1
+        },
+        {
+          "item_id": "IT024",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "INV002",
+      "owner": "Hội Mạo Hiểm",
+      "stacks": [
+        {
+          "item_id": "IT019",
+          "qty": 1
+        },
+        {
+          "item_id": "IT022",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "INV003",
+      "owner": "Điện Dược Sư",
+      "stacks": [
+        {
+          "item_id": "IT016",
+          "qty": 6
+        },
+        {
+          "item_id": "IT017",
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "INV004",
+      "owner": "NPC002",
+      "stacks": [
+        {
           "item_id": "IT015",
           "qty": 1
         },
@@ -830,16 +1021,8 @@
           "qty": 1
         },
         {
-          "item_id": "IT019",
+          "item_id": "IT020",
           "qty": 1
-        },
-        {
-          "item_id": "IT016",
-          "qty": 6
-        },
-        {
-          "item_id": "IT017",
-          "qty": 2
         }
       ]
     }
@@ -851,7 +1034,7 @@
       "rank": "F",
       "issuer": "Hội Mạo Hiểm",
       "contact": "NPC004",
-      "status": "accepted",
+      "status": "completed",
       "accepted_turn": 1,
       "location": "L10",
       "objectives": [
@@ -860,14 +1043,14 @@
           "type": "kill",
           "species": "SP55",
           "qualifier": "obstructing water route",
-          "current": 2,
+          "current": 5,
           "target": 5
         },
         {
           "id": "Q001-O2",
           "type": "deliver",
           "item": "Slime core",
-          "current": 0,
+          "current": 2,
           "target": 2,
           "held": 1
         }
@@ -877,8 +1060,19 @@
         "xp": 40
       },
       "fee": 0,
-      "paid": false,
-      "notes": "Some slimes absorb simple magic, exact variants not yet encountered. Orla seeks samples but no separate quest accepted."
+      "paid": true,
+      "notes": "Some slimes absorb simple magic, exact variants not yet encountered. Orla seeks samples but no separate quest accepted.",
+      "completed_turn": 28,
+      "turn_in_ready": false,
+      "reward_receipts": [
+        "XP-T028-001",
+        "PAY-T028-001",
+        "LEDGER-T028-001"
+      ],
+      "delivered_item_ids": [
+        "IT019",
+        "IT022"
+      ]
     },
     {
       "id": "Q002",
@@ -886,7 +1080,7 @@
       "rank": "F",
       "issuer": "Điện Dược Sư",
       "contact": "NPC004",
-      "status": "accepted",
+      "status": "completed",
       "accepted_turn": 3,
       "location": "L10",
       "objectives": [
@@ -903,8 +1097,18 @@
         "xp": 20
       },
       "fee": 0,
-      "paid": false,
-      "turn_in_ready": true
+      "paid": true,
+      "turn_in_ready": false,
+      "completed_turn": 28,
+      "reward_receipts": [
+        "XP-T028-002",
+        "PAY-T028-002",
+        "LEDGER-T028-002"
+      ],
+      "delivered_item_ids": [
+        "IT016",
+        "IT017"
+      ]
     },
     {
       "id": "Q003",
@@ -912,7 +1116,7 @@
       "rank": "F",
       "issuer": "Orla Moss",
       "contact": "NPC002",
-      "status": "accepted",
+      "status": "completed",
       "accepted_turn": 3,
       "location": "L10",
       "objectives": [
@@ -920,8 +1124,9 @@
           "id": "Q003-O1",
           "type": "gather",
           "item": "Slime gel sample",
-          "current": 2,
-          "target": 3
+          "current": 5,
+          "target": 3,
+          "delivered": 3
         },
         {
           "id": "Q003-O2",
@@ -937,7 +1142,19 @@
         "xp": 30
       },
       "fee": 0,
-      "paid": false
+      "paid": true,
+      "completed_turn": 28,
+      "turn_in_ready": false,
+      "reward_receipts": [
+        "XP-T028-003",
+        "PAY-T028-003",
+        "LEDGER-T028-003"
+      ],
+      "delivered_item_ids": [
+        "IT015",
+        "IT018",
+        "IT020"
+      ]
     },
     {
       "id": "Q004",
@@ -945,7 +1162,7 @@
       "rank": "F",
       "issuer": "Hội thương nhân Larkwood",
       "contact": null,
-      "status": "accepted",
+      "status": "completed",
       "accepted_turn": 3,
       "location": "L10",
       "objectives": [
@@ -953,14 +1170,14 @@
           "id": "Q004-O1",
           "type": "investigate",
           "target": "eastern bridge at Silverbrook",
-          "current": 0,
+          "current": 1,
           "target_count": 1
         },
         {
           "id": "Q004-O2",
           "type": "report",
           "target": "cause of bridge damage",
-          "current": 0,
+          "current": 1,
           "target_count": 1
         }
       ],
@@ -969,7 +1186,15 @@
         "xp": 25
       },
       "fee": 0,
-      "paid": false
+      "paid": true,
+      "completed_turn": 28,
+      "turn_in_ready": false,
+      "reward_receipts": [
+        "XP-T028-004",
+        "PAY-T028-004",
+        "LEDGER-T028-004"
+      ],
+      "delivered_item_ids": []
     },
     {
       "id": "Q005",
@@ -1060,7 +1285,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 580,
+    "last_processed_minute": 714,
     "active_regions": [
       "R02"
     ],
@@ -1112,12 +1337,271 @@
         "currency": "Gold",
         "amount": 5,
         "balance_after": 40
+      },
+      {
+        "id": "LEDGER-T024-001",
+        "turn": 24,
+        "type": "kill_reward",
+        "source_entity": "CRE004",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 5,
+        "balance_after": 45
+      },
+      {
+        "id": "LEDGER-T025-001",
+        "turn": 25,
+        "type": "kill_reward",
+        "source_entity": "CRE005",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 5,
+        "balance_after": 50
+      },
+      {
+        "id": "LEDGER-T026-001",
+        "turn": 26,
+        "type": "kill_reward",
+        "source_entity": "CRE003",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 5,
+        "balance_after": 55
+      },
+      {
+        "id": "LEDGER-T028-001",
+        "turn": 28,
+        "type": "quest_reward",
+        "source_quest": "Q001",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 60,
+        "balance_after": 115
+      },
+      {
+        "id": "LEDGER-T028-002",
+        "turn": 28,
+        "type": "quest_reward",
+        "source_quest": "Q002",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 35,
+        "balance_after": 150
+      },
+      {
+        "id": "LEDGER-T028-003",
+        "turn": 28,
+        "type": "quest_reward",
+        "source_quest": "Q003",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 45,
+        "balance_after": 195
+      },
+      {
+        "id": "LEDGER-T028-004",
+        "turn": 28,
+        "type": "quest_reward",
+        "source_quest": "Q004",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 30,
+        "balance_after": 225
       }
     ],
-    "market_quotes": [],
+    "market_quotes": [
+      {
+        "id": "MQ029-01",
+        "seller": "NPC007",
+        "location": "L05",
+        "name": "Trượng Gỗ Rune",
+        "kind": "weapon",
+        "rank": "Rare I",
+        "unit_price": 150,
+        "currency": "Gold",
+        "stock": 1,
+        "quoted_at_elapsed_seconds": 14088,
+        "expiry_elapsed_seconds": 17688,
+        "contract": {
+          "replacement_of": "IT001",
+          "unified_atk_delta": [
+            2,
+            2
+          ],
+          "direct_spell_multiplier": 1.25,
+          "single_target_spell_range_bonus_m": 4,
+          "melee_range_m": 2.5
+        },
+        "notes": "Replace starter staff; ATK13–18 with current build; no stacking staff bonuses",
+        "status": "open"
+      },
+      {
+        "id": "MQ029-02",
+        "seller": "NPC007",
+        "location": "L05",
+        "name": "Giáp da gia cố",
+        "kind": "armor",
+        "rank": "Common II",
+        "unit_price": 85,
+        "currency": "Gold",
+        "stock": 1,
+        "quoted_at_elapsed_seconds": 14088,
+        "expiry_elapsed_seconds": 17688,
+        "contract": {
+          "replacement_of": "IT003",
+          "def_delta": 3
+        },
+        "notes": "DEF5->8; replaces current armor",
+        "status": "open"
+      },
+      {
+        "id": "MQ029-03",
+        "seller": "NPC007",
+        "location": "L05",
+        "name": "Áo choàng Rune",
+        "kind": "clothing",
+        "rank": "Common II",
+        "unit_price": 90,
+        "currency": "Gold",
+        "stock": 1,
+        "quoted_at_elapsed_seconds": 14088,
+        "expiry_elapsed_seconds": 17688,
+        "contract": {
+          "replacement_of": "IT004",
+          "mr_delta": 2,
+          "max_mana_delta": 10
+        },
+        "notes": "MR8->10, max MANA85->95; no refill",
+        "status": "open"
+      },
+      {
+        "id": "MQ029-04",
+        "seller": "NPC008",
+        "location": "L05",
+        "name": "Nhẫn Tích Ma",
+        "kind": "accessory",
+        "rank": "Common I",
+        "unit_price": 60,
+        "currency": "Gold",
+        "stock": 1,
+        "quoted_at_elapsed_seconds": 14088,
+        "expiry_elapsed_seconds": 17688,
+        "contract": {
+          "slot": "ring",
+          "max_mana_delta": 10
+        },
+        "notes": "One ring slot currently empty; max MANA85->95; no refill",
+        "status": "open"
+      },
+      {
+        "id": "MQ029-05",
+        "seller": "NPC008",
+        "location": "L05",
+        "name": "Thuốc hồi HP",
+        "kind": "consumable",
+        "rank": "Common",
+        "unit_price": 12,
+        "currency": "Gold",
+        "stock": 6,
+        "quoted_at_elapsed_seconds": 14088,
+        "expiry_elapsed_seconds": 17688,
+        "contract": {
+          "restore_hp": 30
+        },
+        "notes": "+30 HP, capped at max",
+        "status": "open"
+      },
+      {
+        "id": "MQ029-06",
+        "seller": "NPC008",
+        "location": "L05",
+        "name": "Thuốc hồi MANA",
+        "kind": "consumable",
+        "rank": "Common",
+        "unit_price": 18,
+        "currency": "Gold",
+        "stock": 5,
+        "quoted_at_elapsed_seconds": 14088,
+        "expiry_elapsed_seconds": 17688,
+        "contract": {
+          "restore_mana": 20
+        },
+        "notes": "+20 MANA, capped at max",
+        "status": "open"
+      },
+      {
+        "id": "MQ029-07",
+        "seller": "NPC008",
+        "location": "L05",
+        "name": "Khẩu phần",
+        "kind": "consumable",
+        "rank": "Common",
+        "unit_price": 4,
+        "currency": "Gold",
+        "stock": 10,
+        "quoted_at_elapsed_seconds": 14088,
+        "expiry_elapsed_seconds": 17688,
+        "contract": {},
+        "notes": "One day ration per unit",
+        "status": "open"
+      },
+      {
+        "id": "MQ029-08",
+        "seller": "NPC007",
+        "location": "L05",
+        "name": "Túi hành trang gia cố",
+        "kind": "utility",
+        "rank": "Common I",
+        "unit_price": 35,
+        "currency": "Gold",
+        "stock": 1,
+        "quoted_at_elapsed_seconds": 14088,
+        "expiry_elapsed_seconds": 17688,
+        "contract": {
+          "replacement_of": "IT010",
+          "effect": "protect fragile samples against ordinary travel impacts; no quantified capacity increase"
+        },
+        "notes": "Replaces starter bag; no automatic stat increase",
+        "status": "open"
+      }
+    ],
     "production_jobs": []
   },
-  "research": [],
+  "research": [
+    {
+      "id": "PRJ001",
+      "name": "Hấp Thụ Ma Lực",
+      "artifact_id": "ART001",
+      "status": "active",
+      "started_turn": 27,
+      "stage": 1,
+      "stage_count": 3,
+      "completed_stages": [
+        "analyze absorption principle"
+      ],
+      "evidence_ids": [
+        "NOTE001",
+        "NOTE002",
+        "NOTE003"
+      ],
+      "hypothesis": "reproduce gel-mediated ambient mana uptake using Energy Resonance; outside combat only; final efficiency unknown",
+      "next_stage": {
+        "name": "conduct mana transmission experiment",
+        "consumables": [
+          {
+            "name": "Slime gel sample",
+            "variant": "Brook",
+            "qty": 1
+          }
+        ],
+        "mana": 5,
+        "elapsed_minutes": 30,
+        "location_requirement": "mana-rich environment such as Silverbrook"
+      },
+      "final_stage": "verify and finalize formula; cost and efficacy not yet established",
+      "no_executable_formula": true
+    }
+  ],
   "receipts": {
     "xp": [
       {
@@ -1134,6 +1618,62 @@
         "actor": "PC001",
         "source_entity": "CRE002",
         "amount": 10,
+        "verified": true
+      },
+      {
+        "id": "XP-T024-001",
+        "turn": 24,
+        "actor": "PC001",
+        "source_entity": "CRE004",
+        "amount": 10,
+        "verified": true
+      },
+      {
+        "id": "XP-T025-001",
+        "turn": 25,
+        "actor": "PC001",
+        "source_entity": "CRE005",
+        "amount": 10,
+        "verified": true
+      },
+      {
+        "id": "XP-T026-001",
+        "turn": 26,
+        "actor": "PC001",
+        "source_entity": "CRE003",
+        "amount": 10,
+        "verified": true
+      },
+      {
+        "id": "XP-T028-001",
+        "turn": 28,
+        "actor": "PC001",
+        "source_quest": "Q001",
+        "amount": 40,
+        "verified": true
+      },
+      {
+        "id": "XP-T028-002",
+        "turn": 28,
+        "actor": "PC001",
+        "source_quest": "Q002",
+        "amount": 20,
+        "verified": true
+      },
+      {
+        "id": "XP-T028-003",
+        "turn": 28,
+        "actor": "PC001",
+        "source_quest": "Q003",
+        "amount": 30,
+        "verified": true
+      },
+      {
+        "id": "XP-T028-004",
+        "turn": 28,
+        "actor": "PC001",
+        "source_quest": "Q004",
+        "amount": 25,
         "verified": true
       }
     ],
@@ -1175,6 +1715,65 @@
         ],
         "core_roll": 12,
         "verified": true
+      },
+      {
+        "id": "LOOT-T024-001",
+        "turn": 24,
+        "actor": "PC001",
+        "source_entity": "CRE004",
+        "source_id": "LOOT-CRE004",
+        "source": "LOOT-CRE004",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT020",
+            "qty": 1
+          }
+        ],
+        "core_roll": 73,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T025-001",
+        "turn": 25,
+        "actor": "PC001",
+        "source_entity": "CRE005",
+        "source_id": "LOOT-CRE005",
+        "source": "LOOT-CRE005",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT021",
+            "qty": 1
+          },
+          {
+            "item_id": "IT022",
+            "qty": 1
+          }
+        ],
+        "core_roll": 26,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T026-001",
+        "turn": 26,
+        "actor": "PC001",
+        "source_entity": "CRE003",
+        "source_id": "LOOT-CRE003",
+        "source": "LOOT-CRE003",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT023",
+            "qty": 1
+          },
+          {
+            "item_id": "IT024",
+            "qty": 1
+          }
+        ],
+        "core_roll": 13,
+        "verified": true
       }
     ],
     "payments": [
@@ -1210,6 +1809,76 @@
         "currency": "Gold",
         "purpose": "eligible kill reward",
         "verified": true
+      },
+      {
+        "id": "PAY-T024-001",
+        "turn": 24,
+        "actor": "PC001",
+        "source_entity": "CRE004",
+        "amount": 5,
+        "currency": "Gold",
+        "purpose": "eligible kill reward",
+        "verified": true
+      },
+      {
+        "id": "PAY-T025-001",
+        "turn": 25,
+        "actor": "PC001",
+        "source_entity": "CRE005",
+        "amount": 5,
+        "currency": "Gold",
+        "purpose": "eligible kill reward",
+        "verified": true
+      },
+      {
+        "id": "PAY-T026-001",
+        "turn": 26,
+        "actor": "PC001",
+        "source_entity": "CRE003",
+        "amount": 5,
+        "currency": "Gold",
+        "purpose": "eligible kill reward",
+        "verified": true
+      },
+      {
+        "id": "PAY-T028-001",
+        "turn": 28,
+        "actor": "PC001",
+        "source_quest": "Q001",
+        "amount": 60,
+        "currency": "Gold",
+        "purpose": "verified quest reward",
+        "verified": true
+      },
+      {
+        "id": "PAY-T028-002",
+        "turn": 28,
+        "actor": "PC001",
+        "source_quest": "Q002",
+        "amount": 35,
+        "currency": "Gold",
+        "purpose": "verified quest reward",
+        "verified": true
+      },
+      {
+        "id": "PAY-T028-003",
+        "turn": 28,
+        "actor": "PC001",
+        "source_quest": "Q003",
+        "amount": 45,
+        "currency": "Gold",
+        "purpose": "verified quest reward",
+        "verified": true
+      },
+      {
+        "id": "PAY-T028-004",
+        "turn": 28,
+        "actor": "PC001",
+        "source_quest": "Q004",
+        "amount": 30,
+        "currency": "Gold",
+        "purpose": "verified quest reward",
+        "verified": true
       }
     ],
     "transfers": [
@@ -1237,6 +1906,64 @@
           {
             "item_id": "IT017",
             "qty": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T028-001",
+        "turn": 28,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "INV002",
+        "items": [
+          {
+            "item_id": "IT019",
+            "qty": 1
+          },
+          {
+            "item_id": "IT022",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T028-002",
+        "turn": 28,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "INV003",
+        "items": [
+          {
+            "item_id": "IT016",
+            "qty": 6
+          },
+          {
+            "item_id": "IT017",
+            "qty": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T028-003",
+        "turn": 28,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "INV004",
+        "items": [
+          {
+            "item_id": "IT015",
+            "qty": 1
+          },
+          {
+            "item_id": "IT018",
+            "qty": 1
+          },
+          {
+            "item_id": "IT020",
+            "qty": 1
           }
         ],
         "verified": true
@@ -1290,17 +2017,41 @@
         "skill_id": "SK002",
         "delta": 5,
         "reason": "effective Cường Kích vs new target CRE002"
+      },
+      {
+        "id": "MASTERY-T024-001",
+        "turn": 24,
+        "actor": "PC001",
+        "skill_id": "SK002",
+        "delta": 5,
+        "reason": "effective Cường Kích vs CRE004"
+      },
+      {
+        "id": "MASTERY-T025-001",
+        "turn": 25,
+        "actor": "PC001",
+        "skill_id": "SK002",
+        "delta": 5,
+        "reason": "effective Cường Kích vs CRE005"
+      },
+      {
+        "id": "MASTERY-T026-001",
+        "turn": 26,
+        "actor": "PC001",
+        "skill_id": "SK002",
+        "delta": 5,
+        "reason": "effective Cường Kích vs CRE003"
       }
     ]
   },
   "rng": {
     "algorithm": "xorshift32",
-    "seed": 3741798711,
-    "draw_index": 11
+    "seed": 412137112,
+    "draw_index": 27
   },
   "journal": {
-    "last_event_id": "ASTER-T023",
-    "last_durable_turn": 23,
+    "last_event_id": "ASTER-T029",
+    "last_durable_turn": 29,
     "checkpoint_interval": 30,
     "last_archived_turn": 20,
     "next_periodic_checkpoint": 30,
@@ -1336,7 +2087,12 @@
       "active_optimization": null,
       "optimization_slots": 1,
       "research_slots": 1,
-      "projects": [],
+      "projects": [
+        {
+          "id": "PRJ001",
+          "status": "active"
+        }
+      ],
       "capabilities": {
         "analysis": "SK005",
         "archive": "store up to 3 understood formulas; research notes not executable formulas",
@@ -1404,6 +2160,18 @@
             "potential research reagent"
           ],
           "limitations": "Direct absorption safety and usable energy capacity unknown; item intact"
+        },
+        {
+          "id": "NOTE003",
+          "turn": 27,
+          "source_item": "IT024",
+          "name": "Mana-fed Slime Core absorption principle",
+          "type": "research_evidence",
+          "findings": [
+            "gel acts as transmission medium into mana-storing core",
+            "potential compatibility with Energy Resonance"
+          ],
+          "limitations": "hypothesis only; no direct absorption or formula learned"
         }
       ]
     }

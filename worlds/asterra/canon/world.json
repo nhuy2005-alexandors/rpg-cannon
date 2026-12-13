@@ -775,6 +775,26 @@
       "parent_settlement": "S02",
       "status": "publicly known",
       "distance_from_south_gate_km": null
+    },
+    {
+      "id": "L13",
+      "name": "Suối Ngọc",
+      "role": "clear spring; possible mana research",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "discovered by PC001",
+      "distance_from_south_gate_km": null,
+      "discovered_turn": 28
+    },
+    {
+      "id": "L14",
+      "name": "Lối mòn hướng Oldroot",
+      "role": "approach trail toward L12; large unidentified hoofprints",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "discovered by PC001, deeper trail unexplored",
+      "distance_from_south_gate_km": null,
+      "discovered_turn": 28
     }
   ]
 }
