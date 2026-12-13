@@ -3,19 +3,160 @@
   "schema_version": 1,
   "last_completed_turn": 0,
   "next_turn": 1,
-  "phase": "character_creation",
+  "phase": "exploration",
   "clock": {
     "year": 312,
     "day": 1,
     "minute_of_day": 480,
     "total_elapsed_minutes": 0
   },
-  "player": null,
+  "player": {
+    "id": "PC001",
+    "name": "Vô Danh",
+    "species": "Aetherborn",
+    "origin": "Wanderer",
+    "path": "Unbound",
+    "level": 1,
+    "exp": 0,
+    "exp_next": 100,
+    "attributes": {
+      "STR": 5,
+      "VIT": 10,
+      "AGI": 5,
+      "INT": 5,
+      "WIL": 5
+    },
+    "free_points": 0,
+    "resources": {
+      "HP": {
+        "current": 150,
+        "max": 150
+      },
+      "MANA": {
+        "current": 80,
+        "max": 80
+      },
+      "STA": {
+        "current": 115,
+        "max": 115
+      }
+    },
+    "atk": [
+      10,
+      15
+    ],
+    "def": 5,
+    "mr": 8,
+    "move_m": 5,
+    "cash": 80,
+    "location": "S02",
+    "traits": [
+      {
+        "name": "Linh Hồn Vô Định",
+        "contract": "no innate school lock; learning still requires prerequisites"
+      },
+      {
+        "name": "Cộng Hưởng Năng Lượng",
+        "rank": "Rare I",
+        "contract": "safe rest MANA +11/hour instead of +10; direct contact gives rough compatibility only"
+      },
+      {
+        "name": "Thể Tiến Hóa",
+        "contract": "research, compatible materials and ritual required; no immediate stat or absorption bonus"
+      }
+    ],
+    "skills": [
+      {
+        "id": "SK001",
+        "name": "Ma Lực Xung",
+        "rank": "Common I",
+        "mastery": 0,
+        "threshold": 50,
+        "action": "main",
+        "mana": 8,
+        "sta": 0,
+        "cd": 2,
+        "ready_turn": 1,
+        "range_base_m": 12,
+        "damage_type": "magic",
+        "atk_multiplier": 1.3,
+        "penetration": 0,
+        "target": "single",
+        "contract": "staff grants x1.15 raw direct spell damage and +3m single-target spell range; roll hit and ATK once"
+      },
+      {
+        "id": "SK002",
+        "name": "Cường Kích",
+        "rank": "Common I",
+        "mastery": 0,
+        "threshold": 50,
+        "action": "main",
+        "mana": 0,
+        "sta": 6,
+        "cd": 2,
+        "ready_turn": 1,
+        "range_m": 2.5,
+        "damage_type": "physical",
+        "atk_multiplier": 1.5,
+        "penetration": 0,
+        "target": "single"
+      },
+      {
+        "id": "SK003",
+        "name": "Aether Sense",
+        "rank": "Rare I",
+        "mastery": 0,
+        "threshold": 90,
+        "action": "minor",
+        "mana": 3,
+        "cd": 2,
+        "ready_turn": 1,
+        "radius_m": 15,
+        "contract": "detect energetic sources, relative direction and intensity, traces; obstacles, masking and interference limit detection; not exact enemy stats or thoughts"
+      },
+      {
+        "id": "SK004",
+        "name": "Tập Trung Thi Triển",
+        "rank": "Common I",
+        "mastery": 0,
+        "threshold": 50,
+        "action": "minor",
+        "mana": 4,
+        "cd": 3,
+        "ready_turn": 1,
+        "contract": "+3 accuracy to next offensive spell within same turn; expires at end of turn; no damage bonus"
+      },
+      {
+        "id": "SK005",
+        "name": "Origin: Phân Tích",
+        "action": "minor",
+        "mana": 5,
+        "cd": 3,
+        "ready_turn": 1,
+        "range_m": 10,
+        "contract": "analyze clearly observed magical effect, energy type, stability, relative complexity; no automatic copying; staff range bonus does not apply to analysis"
+      }
+    ],
+    "artifact_id": "ART001",
+    "equipped_item_ids": [
+      "IT001",
+      "IT002",
+      "IT003",
+      "IT004",
+      "IT005"
+    ],
+    "status": "ready",
+    "stat_basis": "latest staff build base HP100 MANA80 STA90 ATK10–15 DEF5 MR8, plus five allocated VIT = HP+50 STA+25; equipment bonuses already included",
+    "accuracy_bonus_from_alloc": 0,
+    "evasion_bonus_from_alloc": 0
+  },
   "scene": {
-    "location": null,
+    "location": "S02",
     "combat": null,
-    "pending_choice": "choose name, race, origin, path, starting location; confirm starter build before T001",
-    "discovered_regions": [],
+    "pending_choice": "T001 unplayed; choose initial action in Larkwood",
+    "discovered_regions": [
+      "R02"
+    ],
     "discovered_npcs": [],
     "discovered_species": []
   },
@@ -57,11 +198,159 @@
     ],
     "creatures": [],
     "constructs": [],
-    "items": [],
+    "items": [
+      {
+        "id": "IT001",
+        "name": "Trượng Du Hành",
+        "kind": "weapon",
+        "rank": "Common I",
+        "qty": 1,
+        "owner": "PC001",
+        "equipped": true,
+        "contract": {
+          "included_total_atk": [
+            10,
+            15
+          ],
+          "melee_range_m": 2.5,
+          "direct_spell_multiplier": 1.15,
+          "single_target_spell_range_bonus_m": 3
+        }
+      },
+      {
+        "id": "IT002",
+        "name": "Origin — Ma Điển Vô Hạn",
+        "kind": "artifact",
+        "rank": "Unique Artifact",
+        "qty": 1,
+        "owner": "PC001",
+        "equipped": true,
+        "artifact_id": "ART001"
+      },
+      {
+        "id": "IT003",
+        "name": "Giáp da lữ hành",
+        "kind": "armor",
+        "qty": 1,
+        "owner": "PC001",
+        "equipped": true
+      },
+      {
+        "id": "IT004",
+        "name": "Áo choàng",
+        "kind": "clothing",
+        "qty": 1,
+        "owner": "PC001",
+        "equipped": true
+      },
+      {
+        "id": "IT005",
+        "name": "Ủng da",
+        "kind": "clothing",
+        "qty": 1,
+        "owner": "PC001",
+        "equipped": true
+      },
+      {
+        "id": "IT006",
+        "name": "Khẩu phần",
+        "kind": "consumable",
+        "qty": 5,
+        "owner": "PC001"
+      },
+      {
+        "id": "IT007",
+        "name": "Thuốc hồi HP",
+        "kind": "consumable",
+        "qty": 2,
+        "owner": "PC001",
+        "restore_hp": 30
+      },
+      {
+        "id": "IT008",
+        "name": "Thuốc hồi MANA",
+        "kind": "consumable",
+        "qty": 1,
+        "owner": "PC001",
+        "restore_mana": 20
+      },
+      {
+        "id": "IT009",
+        "name": "Bình nước",
+        "kind": "utility",
+        "qty": 1,
+        "owner": "PC001"
+      },
+      {
+        "id": "IT010",
+        "name": "Túi hành trang",
+        "kind": "utility",
+        "qty": 1,
+        "owner": "PC001"
+      },
+      {
+        "id": "IT011",
+        "name": "Dao sinh tồn",
+        "kind": "utility",
+        "qty": 1,
+        "owner": "PC001"
+      }
+    ],
     "organizations": [],
     "settlements": []
   },
-  "inventories": [],
+  "inventories": [
+    {
+      "id": "INV001",
+      "owner": "PC001",
+      "stacks": [
+        {
+          "item_id": "IT001",
+          "qty": 1
+        },
+        {
+          "item_id": "IT002",
+          "qty": 1
+        },
+        {
+          "item_id": "IT003",
+          "qty": 1
+        },
+        {
+          "item_id": "IT004",
+          "qty": 1
+        },
+        {
+          "item_id": "IT005",
+          "qty": 1
+        },
+        {
+          "item_id": "IT006",
+          "qty": 5
+        },
+        {
+          "item_id": "IT007",
+          "qty": 2
+        },
+        {
+          "item_id": "IT008",
+          "qty": 1
+        },
+        {
+          "item_id": "IT009",
+          "qty": 1
+        },
+        {
+          "item_id": "IT010",
+          "qty": 1
+        },
+        {
+          "item_id": "IT011",
+          "qty": 1
+        }
+      ]
+    }
+  ],
   "quests": [],
   "contracts": [],
   "faction_relations": [
@@ -123,7 +412,9 @@
   ],
   "world_pulses": {
     "last_processed_minute": 0,
-    "active_regions": [],
+    "active_regions": [
+      "R02"
+    ],
     "scheduled": [],
     "completed_ids": [],
     "regional_pressure": []
@@ -152,13 +443,80 @@
     "last_durable_turn": 0,
     "checkpoint_interval": 20
   },
-  "pending_questions": [
-    "character creation choices"
-  ],
+  "pending_questions": [],
   "old_world_imports": [],
   "design_gate": {
     "geography": "APPROVED",
     "gameplay_blocked": false,
-    "character_creation_pending": true
+    "character_creation_pending": false
+  },
+  "artifacts": [
+    {
+      "id": "ART001",
+      "item_id": "IT002",
+      "owner": "PC001",
+      "name": "Origin — Ma Điển Vô Hạn",
+      "stage": 1,
+      "stage_name": "Archive",
+      "status": "dormant_bonded",
+      "capacity": 3,
+      "formulas": [
+        {
+          "id": "FORM001",
+          "name": "Ma Lực Xung",
+          "source_skill_id": "SK001",
+          "status": "understood",
+          "research_basis": "starter spell; known by creation",
+          "optimized": false
+        }
+      ],
+      "active_optimization": null,
+      "optimization_slots": 1,
+      "research_slots": 1,
+      "projects": [],
+      "capabilities": {
+        "analysis": "SK005",
+        "archive": "store up to 3 understood formulas; research notes not executable formulas",
+        "optimization": "one fully researched and optimized formula at a time; ceil(0.9*base MANA), minimum1; no discount until research done",
+        "fusion": "research two compatible understood formulas; document inputs, hypothesis, costs, tests, output contract before use; no automatic rarity increase",
+        "creation": "future open-ended; formula may exceed current casting capacity",
+        "recast": "main action; understood archived executable formula only; actual formula cost and target limits; shared artifact recast CD4 plus respect source cooldown; no extra attack or free duplication"
+      },
+      "evolution": {
+        "hard_cap": null,
+        "stages": [
+          "Archive",
+          "Synthesis",
+          "Architect",
+          "Dominion",
+          "Genesis"
+        ],
+        "policy": "Future stages not unlocked; new functions require research and explicit recorded material/time/compatibility conditions. No automatic advancement or free copying."
+      }
+    }
+  ],
+  "creation_receipt": {
+    "id": "ASTER-C001",
+    "status": "confirmed",
+    "player_id": "PC001",
+    "turn": 0,
+    "allocation": {
+      "VIT": 5
+    },
+    "artifact": "ART001",
+    "starter_item_ids": [
+      "IT001",
+      "IT002",
+      "IT003",
+      "IT004",
+      "IT005",
+      "IT006",
+      "IT007",
+      "IT008",
+      "IT009",
+      "IT010",
+      "IT011"
+    ],
+    "notes": "User chose Origin + staff and accepted minor actions, then allocated 5 VIT. GM finalizes creation without advancing T001; restores earlier offered 3 archive slots rather than later inconsistent 1; initial spell understood, no optimization or fusion completed."
   }
 }

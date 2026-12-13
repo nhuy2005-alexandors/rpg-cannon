@@ -4,14 +4,27 @@
     {
       "id": "ASTER-T000",
       "turn": 0,
-      "action": "bootstrap independent campaign; no gameplay yet",
+      "action": "bootstrap and finalize character creation; no gameplay yet",
       "elapsed_minutes": 0,
-      "changes": [],
-      "receipts": [],
+      "changes": [
+        "player instantiated",
+        "VIT+5",
+        "starter equipment and artifact granted",
+        "Origin archive 1/3, no completed research",
+        "location S02"
+      ],
+      "receipts": [
+        "ASTER-C001"
+      ],
       "rng_draws": [],
-      "status": "initialized",
-      "player_decisions": [],
-      "pending": "character creation",
+      "status": "character_ready",
+      "player_decisions": [
+        "Vô Danh, custom Aetherborn, Wanderer, Unbound, S02",
+        "Origin + staff",
+        "minor actions accepted",
+        "5 VIT"
+      ],
+      "pending": "T001 initial action in Larkwood",
       "design_decisions": [
         {
           "id": "ASTER-D001",
@@ -24,6 +37,12 @@
           "id": "ASTER-D002",
           "scope": "geography and species expansion",
           "decision": "User accepted revised map and asked to create character. Six major polities, 12 zones, 54 species, special domains. GM assigned local hubs and route estimates. T001 unplayed.",
+          "elapsed_minutes": 0
+        },
+        {
+          "id": "ASTER-D003",
+          "scope": "starter build reconciliation",
+          "decision": "Retain latest staff baseline, apply VIT once, restore Origin 3-slot earlier design and research-only fusion. No optimization initially. Retain original armor/clothing and utility starter kit. No gameplay advanced.",
           "elapsed_minutes": 0
         }
       ]
