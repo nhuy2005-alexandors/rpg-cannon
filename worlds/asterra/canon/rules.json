@@ -1196,7 +1196,7 @@
       "source_skill_id": "SK012"
     },
     {
-      "id": "SK015",
+      "id": "FORM008",
       "name": "Hỏa Cầu",
       "rank": "Common II",
       "mana": 12,
@@ -1225,7 +1225,8 @@
       "target": "area",
       "staff_range_bonus": false,
       "friendly_fire": true,
-      "contract": "One shared source roll for all targets in radius2m around legal visible point within12m, allies included. Can ignite flammable material when appropriate; no automatic burn."
+      "contract": "One shared source roll for all targets in radius2m around legal visible point within12m, allies included. Can ignite flammable material when appropriate; no automatic burn.",
+      "source_skill_id": "SK015"
     },
     {
       "id": "FORM009",
