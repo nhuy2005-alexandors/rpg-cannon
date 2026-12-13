@@ -1,0 +1,1306 @@
+{
+  "world_id": "asterra",
+  "events": [
+    {
+      "id": "ASTER-T061",
+      "turn": 61,
+      "action": "Rest four hours and accept Avelorn survey",
+      "elapsed_minutes": 245,
+      "elapsed_seconds": 14700,
+      "changes": [
+        "MANA81->125 at +11/hour; free rest.",
+        "Outer survey, reward100G70XP; Q009 remains available"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Rest four hours and accept Avelorn survey"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T061-S01",
+          "elapsed_seconds": 14400,
+          "action": "Safe guild rest",
+          "changes": [
+            "MANA81->125 at +11/hour; free rest."
+          ]
+        },
+        {
+          "id": "ASTER-T061-S02",
+          "elapsed_seconds": 300,
+          "action": "Accept Q008",
+          "changes": [
+            "Outer survey, reward100G70XP; Q009 remains available"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T062",
+      "turn": 62,
+      "action": "Consult guild, supplies and fusion theory",
+      "elapsed_minutes": 45,
+      "elapsed_seconds": 2700,
+      "changes": [
+        "Quotes recorded; two hypotheses only; no spend."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Consult guild, supplies and fusion theory"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T062-S01",
+          "elapsed_seconds": 2700,
+          "action": "Ask Lena, view supplies, theory at Oak Leaf inn",
+          "changes": [
+            "Quotes recorded; two hypotheses only; no spend."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T063",
+      "turn": 63,
+      "action": "Research Khiên Gió",
+      "elapsed_minutes": 90,
+      "elapsed_seconds": 5400,
+      "changes": [
+        "MANA125->109; test succeeds; optimization offers 60min5MP each, no optimization selected."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Research Khiên Gió"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T063-S01",
+          "elapsed_seconds": 5400,
+          "action": "Test Khiên Gió",
+          "changes": [
+            "MANA125->109; test succeeds; optimization offers 60min5MP each, no optimization selected."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T064",
+      "turn": 64,
+      "action": "Learn Khiên Gió, rest and travel to Avelorn",
+      "elapsed_minutes": 720,
+      "elapsed_seconds": 43200,
+      "changes": [
+        "SK011 learned, 7 accessible spells.",
+        "MANA109->125; ration7->6, depart day4 08:00",
+        "Arrive day4 09:15"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Learn Khiên Gió, rest and travel to Avelorn"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T064-S01",
+          "elapsed_seconds": 0,
+          "action": "Finalize verified Khiên Gió",
+          "changes": [
+            "SK011 learned, 7 accessible spells."
+          ]
+        },
+        {
+          "id": "ASTER-T064-S02",
+          "elapsed_seconds": 38700,
+          "action": "Overnight rest, ration and morning departure",
+          "changes": [
+            "MANA109->125; ration7->6, depart day4 08:00"
+          ]
+        },
+        {
+          "id": "ASTER-T064-S03",
+          "elapsed_seconds": 4500,
+          "action": "Travel to Avelorn",
+          "changes": [
+            "Arrive day4 09:15"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T065",
+      "turn": 65,
+      "action": "Survey Avelorn and sense mana",
+      "elapsed_minutes": 40,
+      "elapsed_seconds": 2400,
+      "changes": [
+        "MANA125->122; Q008 ready; blue stele pulse approx20s, conduit energy below, broken circle5m, small animal footprints west, blocked side path."
+      ],
+      "receipts": [
+        "MASTERY-T065-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Survey Avelorn and sense mana"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T065-S01",
+          "elapsed_seconds": 2400,
+          "action": "Survey outer ruins",
+          "changes": [
+            "MANA125->122; Q008 ready; blue stele pulse approx20s, conduit energy below, broken circle5m, small animal footprints west, blocked side path."
+          ],
+          "receipt_ids": [
+            "MASTERY-T065-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T066",
+      "turn": 66,
+      "action": "Descend into ruins",
+      "elapsed_minutes": 3,
+      "elapsed_seconds": 180,
+      "changes": [
+        "Approximately 30 stairs into first underground chamber18x16m, faint conduit light."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Descend into ruins"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T066-S01",
+          "elapsed_seconds": 180,
+          "action": "Descend stairs",
+          "changes": [
+            "Approximately 30 stairs into first underground chamber18x16m, faint conduit light."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T067",
+      "turn": 67,
+      "action": "Analyze and survey first chamber",
+      "elapsed_minutes": 6,
+      "elapsed_seconds": 360,
+      "changes": [
+        "MANA122->117; low unstable crystal feeds walls/west machinery, bronze gear jammed by bent metal bar; rusty tools/rotten cabinet unsearched; north sliding stone door, nearby lever two sigils one green one dark."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Analyze and survey first chamber"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T067-S01",
+          "elapsed_seconds": 360,
+          "action": "Analyze pedestal, light torch and inspect machinery",
+          "changes": [
+            "MANA122->117; low unstable crystal feeds walls/west machinery, bronze gear jammed by bent metal bar; rusty tools/rotten cabinet unsearched; north sliding stone door, nearby lever two sigils one green one dark."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T068",
+      "turn": 68,
+      "action": "Inspect stone door",
+      "elapsed_minutes": 2,
+      "elapsed_seconds": 120,
+      "changes": [
+        "Stone door2.8x2.2x0.3m; internal lock; durability240 MR12; prior 2/3/1 chain explicitly deferred, no lever/repair/search."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Inspect stone door"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T068-S01",
+          "elapsed_seconds": 120,
+          "action": "Inspect north door",
+          "changes": [
+            "Stone door2.8x2.2x0.3m; internal lock; durability240 MR12; prior 2/3/1 chain explicitly deferred, no lever/repair/search."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T069",
+      "turn": 69,
+      "action": "Attack stone door",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "MANA117->109; source28, damage42, door198/240."
+      ],
+      "receipts": [
+        "MASTERY-T069-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 37,
+          "seed_before": 1968454973,
+          "raw": 2895080644,
+          "seed_after": 2895080644,
+          "sides": 6,
+          "result": 5,
+          "purpose": "SK001 damage source vs stone door"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Attack stone door"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T069-S01",
+          "elapsed_seconds": 6,
+          "action": "Cast Ma Lực Xung, move back5m",
+          "changes": [
+            "MANA117->109; source28, damage42, door198/240."
+          ],
+          "receipt_ids": [
+            "MASTERY-T069-001"
+          ],
+          "rng_draw_indices": [
+            37
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T070",
+      "turn": 70,
+      "action": "Cast Lưỡi Gió and Ma Lực Xung until door breaks",
+      "elapsed_minutes": 0.8,
+      "elapsed_seconds": 48,
+      "changes": [
+        "Source29; damage44, actual44; door154/240; MANA101.",
+        "Source28; damage42, actual42; door112/240; MANA93.",
+        "Source26; damage38, actual38; door74/240; MANA85.",
+        "Source27; damage40, actual40; door34/240; MANA77.",
+        "Source27; damage40, actual34; door0/240; MANA69."
+      ],
+      "receipts": [
+        "MASTERY-T070-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 38,
+          "seed_before": 2895080644,
+          "raw": 1676559791,
+          "seed_after": 1676559791,
+          "sides": 6,
+          "result": 6,
+          "purpose": "SK008 damage source vs stone door"
+        },
+        {
+          "draw_index": 39,
+          "seed_before": 1676559791,
+          "raw": 3223711810,
+          "seed_after": 3223711810,
+          "sides": 6,
+          "result": 5,
+          "purpose": "SK001 damage source vs stone door"
+        },
+        {
+          "draw_index": 40,
+          "seed_before": 3223711810,
+          "raw": 3147589076,
+          "seed_after": 3147589076,
+          "sides": 6,
+          "result": 3,
+          "purpose": "SK001 damage source vs stone door"
+        },
+        {
+          "draw_index": 41,
+          "seed_before": 3147589076,
+          "raw": 3556325031,
+          "seed_after": 3556325031,
+          "sides": 6,
+          "result": 4,
+          "purpose": "SK001 damage source vs stone door"
+        },
+        {
+          "draw_index": 42,
+          "seed_before": 3556325031,
+          "raw": 1352149521,
+          "seed_after": 1352149521,
+          "sides": 6,
+          "result": 4,
+          "purpose": "SK001 damage source vs stone door"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Cast Lưỡi Gió and Ma Lực Xung until door breaks"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T070-S01",
+          "elapsed_seconds": 6,
+          "action": "SK008",
+          "changes": [
+            "Source29; damage44, actual44; door154/240; MANA101."
+          ],
+          "receipt_ids": [
+            "MASTERY-T070-001"
+          ],
+          "rng_draw_indices": [
+            38
+          ]
+        },
+        {
+          "id": "ASTER-T070-S02",
+          "elapsed_seconds": 12,
+          "action": "SK001",
+          "changes": [
+            "Source28; damage42, actual42; door112/240; MANA93."
+          ],
+          "rng_draw_indices": [
+            39
+          ]
+        },
+        {
+          "id": "ASTER-T070-S03",
+          "elapsed_seconds": 12,
+          "action": "SK001",
+          "changes": [
+            "Source26; damage38, actual38; door74/240; MANA85."
+          ],
+          "rng_draw_indices": [
+            40
+          ]
+        },
+        {
+          "id": "ASTER-T070-S04",
+          "elapsed_seconds": 12,
+          "action": "SK001",
+          "changes": [
+            "Source27; damage40, actual40; door34/240; MANA77."
+          ],
+          "rng_draw_indices": [
+            41
+          ]
+        },
+        {
+          "id": "ASTER-T070-S05",
+          "elapsed_seconds": 6,
+          "action": "SK001",
+          "changes": [
+            "Source27; damage40, actual34; door0/240; MANA69."
+          ],
+          "rng_draw_indices": [
+            42
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T071",
+      "turn": 71,
+      "action": "Scout second chamber",
+      "elapsed_minutes": 4.1,
+      "elapsed_seconds": 246,
+      "changes": [
+        "MANA69->66; found shelf materials (not acquired); sentinel2.5m warns at4m distance, position near rear pedestal; room wider."
+      ],
+      "receipts": [
+        "MASTERY-T071-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Scout second chamber"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T071-S01",
+          "elapsed_seconds": 246,
+          "action": "Sense, survey shelves and approach rear pedestal",
+          "changes": [
+            "MANA69->66; found shelf materials (not acquired); sentinel2.5m warns at4m distance, position near rear pedestal; room wider."
+          ],
+          "receipt_ids": [
+            "MASTERY-T071-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T072",
+      "turn": 72,
+      "action": "Engage ancient construct",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Round1: MANA66->56; source30, DEF8, reduction5%, post-reduction21; shield25->4; HP170; shield2 rounds left."
+      ],
+      "receipts": [
+        "MASTERY-T072-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 43,
+          "seed_before": 1352149521,
+          "raw": 4003348348,
+          "seed_after": 4003348348,
+          "sides": 7,
+          "result": 7,
+          "purpose": "construct physical normal attack"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Engage ancient construct"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T072-S01",
+          "elapsed_seconds": 6,
+          "action": "Create shield, advance2m, construct attacks",
+          "changes": [
+            "Round1: MANA66->56; source30, DEF8, reduction5%, post-reduction21; shield25->4; HP170; shield2 rounds left."
+          ],
+          "receipt_ids": [
+            "MASTERY-T072-001"
+          ],
+          "rng_draw_indices": [
+            43
+          ],
+          "combat_round": 1
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T073",
+      "turn": 73,
+      "action": "Analyze and attack construct",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Round2 MANA56->43; source24, damage36; construct HP144, gap3m after move4m; shield4 remains1 round."
+      ],
+      "receipts": [
+        "MASTERY-T073-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 44,
+          "seed_before": 4003348348,
+          "raw": 121951044,
+          "seed_after": 121951044,
+          "sides": 6,
+          "result": 1,
+          "purpose": "Ma Lực Xung vs construct"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Analyze and attack construct"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T073-S01",
+          "elapsed_seconds": 6,
+          "action": "Analyze, move back5m, Ma Lực Xung",
+          "changes": [
+            "Round2 MANA56->43; source24, damage36; construct HP144, gap3m after move4m; shield4 remains1 round."
+          ],
+          "receipt_ids": [
+            "MASTERY-T073-001"
+          ],
+          "rng_draw_indices": [
+            44
+          ],
+          "combat_round": 2
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T074",
+      "turn": 74,
+      "action": "Wind attack on construct",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Round3 MANA43->35; source28, damage44, HP100; gap4m; shield expires."
+      ],
+      "receipts": [
+        "MASTERY-T074-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 45,
+          "seed_before": 121951044,
+          "raw": 951035794,
+          "seed_after": 951035794,
+          "sides": 6,
+          "result": 5,
+          "purpose": "Lưỡi Gió vs construct"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Wind attack on construct"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T074-S01",
+          "elapsed_seconds": 6,
+          "action": "Move back5m, Lưỡi Gió",
+          "changes": [
+            "Round3 MANA43->35; source28, damage44, HP100; gap4m; shield expires."
+          ],
+          "receipt_ids": [
+            "MASTERY-T074-001"
+          ],
+          "rng_draw_indices": [
+            45
+          ],
+          "combat_round": 3
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T075",
+      "turn": 75,
+      "action": "Ice arrow on construct",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Round4 MANA35->27; source28, damage40, HP60; slow2m, construct moves2m, gap7m; slow rounds4-5."
+      ],
+      "receipts": [
+        "MASTERY-T075-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 46,
+          "seed_before": 951035794,
+          "raw": 1206761020,
+          "seed_after": 1206761020,
+          "sides": 6,
+          "result": 5,
+          "purpose": "Băng Tiễn vs construct"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Ice arrow on construct"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T075-S01",
+          "elapsed_seconds": 6,
+          "action": "Move back5m, Băng Tiễn",
+          "changes": [
+            "Round4 MANA35->27; source28, damage40, HP60; slow2m, construct moves2m, gap7m; slow rounds4-5."
+          ],
+          "receipt_ids": [
+            "MASTERY-T075-001"
+          ],
+          "rng_draw_indices": [
+            46
+          ],
+          "combat_round": 4
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T076",
+      "turn": 76,
+      "action": "Wind attack while construct slowed",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Round5 MANA27->19; source27, damage42; construct HP18/180, moves2m, gap10m; slow expires."
+      ],
+      "receipts": [],
+      "rng_draws": [
+        {
+          "draw_index": 47,
+          "seed_before": 1206761020,
+          "raw": 3563297673,
+          "seed_after": 3563297673,
+          "sides": 6,
+          "result": 4,
+          "purpose": "Lưỡi Gió vs construct"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Wind attack while construct slowed"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T076-S01",
+          "elapsed_seconds": 6,
+          "action": "Move back5m, Lưỡi Gió",
+          "changes": [
+            "Round5 MANA27->19; source27, damage42; construct HP18/180, moves2m, gap10m; slow expires."
+          ],
+          "rng_draw_indices": [
+            47
+          ],
+          "combat_round": 5
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Băng Xung slow -2m for2 rounds including cast, refresh nonstack; show enemy HP every combat. No extra repeated mastery."
+      ]
+    },
+    {
+      "id": "ASTER-T077",
+      "turn": 77,
+      "action": "Defeat ancient construct",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Round6 MANA19->11; source26, damage40, actual18; HP0/180; +65XP (125/250), +30G (129); no enemy turn."
+      ],
+      "receipts": [
+        "XP-T077-001",
+        "PAY-T077-001",
+        "LEDGER-T077-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 48,
+          "seed_before": 3563297673,
+          "raw": 1162864640,
+          "seed_after": 1162864640,
+          "sides": 6,
+          "result": 3,
+          "purpose": "Ma Lực Xung vs construct"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Defeat ancient construct"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T077-S01",
+          "elapsed_seconds": 6,
+          "action": "Ma Lực Xung disables construct",
+          "changes": [
+            "Round6 MANA19->11; source26, damage40, actual18; HP0/180; +65XP (125/250), +30G (129); no enemy turn."
+          ],
+          "receipt_ids": [
+            "XP-T077-001",
+            "PAY-T077-001",
+            "LEDGER-T077-001"
+          ],
+          "rng_draw_indices": [
+            48
+          ],
+          "combat_round": 6
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Reward Gold corrected in same turn after player asked; no duplicate reward. Nonliving disabled, not a living corpse."
+      ]
+    },
+    {
+      "id": "ASTER-T078",
+      "turn": 78,
+      "action": "Salvage and inspect rear pedestal",
+      "elapsed_minutes": 10,
+      "elapsed_seconds": 600,
+      "changes": [
+        "Acquire IT041-047 exactly; rear pedestal transparent crystal five sigils four lit one dark; separate from construct core."
+      ],
+      "receipts": [
+        "TRANSFER-T078-001",
+        "LOOT-T078-001",
+        "TRANSFER-T078-002",
+        "LOOT-T078-002"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Salvage and inspect rear pedestal"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T078-S01",
+          "elapsed_seconds": 600,
+          "action": "Salvage construct and shelves, inspect pedestal",
+          "changes": [
+            "Acquire IT041-047 exactly; rear pedestal transparent crystal five sigils four lit one dark; separate from construct core."
+          ],
+          "receipt_ids": [
+            "TRANSFER-T078-001",
+            "LOOT-T078-001",
+            "TRANSFER-T078-002",
+            "LOOT-T078-002"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T079",
+      "turn": 79,
+      "action": "Analyze information crystal and open compartment",
+      "elapsed_minutes": 10,
+      "elapsed_seconds": 600,
+      "changes": [
+        "MANA11->6; IT048-050 discovered not acquired; deeper hallway visible."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Analyze information crystal and open compartment"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T079-S01",
+          "elapsed_seconds": 600,
+          "action": "Analyze crystal, open compartment, read partial plate",
+          "changes": [
+            "MANA11->6; IT048-050 discovered not acquired; deeper hallway visible."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T080",
+      "turn": 80,
+      "action": "Collect, drink, rest and explore laboratory",
+      "elapsed_minutes": 495.2,
+      "elapsed_seconds": 29712,
+      "changes": [
+        "IT048-050 acquired; current currency unaffected; MANA6->46, potions2->0.",
+        "8h safe rest, MANA46->125; no new day/ration or encounter.",
+        "Laboratory discovered: worktables, collapsed floor with cloudy green liquid, cabinet and large tank; remaining torch approx13min12s. Exact split not previously given."
+      ],
+      "receipts": [
+        "TRANSFER-T080-001",
+        "LOOT-T080-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Collect, drink, rest and explore laboratory"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T080-S01",
+          "elapsed_seconds": 0,
+          "action": "Collect compartment and drink two mana potions",
+          "changes": [
+            "IT048-050 acquired; current currency unaffected; MANA6->46, potions2->0."
+          ],
+          "receipt_ids": [
+            "TRANSFER-T080-001",
+            "LOOT-T080-001"
+          ]
+        },
+        {
+          "id": "ASTER-T080-S02",
+          "elapsed_seconds": 28800,
+          "action": "Rest safely above ground, torch off",
+          "changes": [
+            "8h safe rest, MANA46->125; no new day/ration or encounter."
+          ]
+        },
+        {
+          "id": "ASTER-T080-S03",
+          "elapsed_seconds": 912,
+          "action": "Combined return route, torch handling and descend to laboratory",
+          "changes": [
+            "Laboratory discovered: worktables, collapsed floor with cloudy green liquid, cabinet and large tank; remaining torch approx13min12s. Exact split not previously given."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T081",
+      "turn": 81,
+      "action": "Search tables, cabinet and tank",
+      "elapsed_minutes": 8,
+      "elapsed_seconds": 480,
+      "changes": [
+        "IT051-054 discovered not collected; cabinet three drawers, bronze lock; tank2m with cloudy green liquid, pipe below and intact valve. No contact, no operation."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Search tables, cabinet and tank"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T081-S01",
+          "elapsed_seconds": 480,
+          "action": "Search tables, inspect metal cabinet and tank",
+          "changes": [
+            "IT051-054 discovered not collected; cabinet three drawers, bronze lock; tank2m with cloudy green liquid, pipe below and intact valve. No contact, no operation."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Supersedes aborted T081 return-to-Elias draft at explicit user correction; never executed. Choices 2/3/5 of T080."
+      ]
+    },
+    {
+      "id": "ASTER-T082",
+      "turn": 82,
+      "action": "Collect table loot and unlock cabinet",
+      "elapsed_minutes": 3,
+      "elapsed_seconds": 180,
+      "changes": [
+        "IT051-054 acquired; key matches, cabinet open; IT055-057 found uncollected; light crystal glows in open metal box."
+      ],
+      "receipts": [
+        "TRANSFER-T082-001",
+        "LOOT-T082-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Collect table loot and unlock cabinet"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T082-S01",
+          "elapsed_seconds": 180,
+          "action": "Collect tables and unlock cabinet with IT050",
+          "changes": [
+            "IT051-054 acquired; key matches, cabinet open; IT055-057 found uncollected; light crystal glows in open metal box."
+          ],
+          "receipt_ids": [
+            "TRANSFER-T082-001",
+            "LOOT-T082-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T083",
+      "turn": 83,
+      "action": "Collect cabinet and leave Avelorn",
+      "elapsed_minutes": 85,
+      "elapsed_seconds": 5100,
+      "changes": [
+        "IT055-057 acquired; extinguish torch approx2min remaining; use light crystal6m, return safely; no encounter."
+      ],
+      "receipts": [
+        "TRANSFER-T083-001",
+        "LOOT-T083-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Collect cabinet and leave Avelorn"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T083-S01",
+          "elapsed_seconds": 5100,
+          "action": "Collect cabinet and return to Larkwood",
+          "changes": [
+            "IT055-057 acquired; extinguish torch approx2min remaining; use light crystal6m, return safely; no encounter."
+          ],
+          "receipt_ids": [
+            "TRANSFER-T083-001",
+            "LOOT-T083-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Combined85min; no exact torch-off timestamp beyond approximately 2 minutes remaining."
+      ]
+    },
+    {
+      "id": "ASTER-T084",
+      "turn": 84,
+      "action": "Rest, report Q008, translate and appraise",
+      "elapsed_minutes": 792.2,
+      "elapsed_seconds": 47532,
+      "changes": [
+        "Free rest; ration6->5; day5. Full HP/MANA/STA.",
+        "Gold129->229, XP125->195; task complete.",
+        "Translation knowledge retained, originals returned.",
+        "Day4 20:22:48 to day5 09:35:00 total47532s, including60min translation; appraisal17 types, no sale."
+      ],
+      "receipts": [
+        "XP-T084-001",
+        "PAY-T084-001",
+        "LEDGER-T084-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Rest, report Q008, translate and appraise"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T084-S01",
+          "elapsed_seconds": 0,
+          "action": "Overnight Oak Leaf rest and daily ration",
+          "changes": [
+            "Free rest; ration6->5; day5. Full HP/MANA/STA."
+          ]
+        },
+        {
+          "id": "ASTER-T084-S02",
+          "elapsed_seconds": 0,
+          "action": "Report Q008",
+          "changes": [
+            "Gold129->229, XP125->195; task complete."
+          ],
+          "receipt_ids": [
+            "XP-T084-001",
+            "PAY-T084-001",
+            "LEDGER-T084-001"
+          ]
+        },
+        {
+          "id": "ASTER-T084-S03",
+          "elapsed_seconds": 3600,
+          "action": "Elias translates three documents",
+          "changes": [
+            "Translation knowledge retained, originals returned."
+          ]
+        },
+        {
+          "id": "ASTER-T084-S04",
+          "elapsed_seconds": 43932,
+          "action": "Combined overnight, report travel and appraisal (remaining time)",
+          "changes": [
+            "Day4 20:22:48 to day5 09:35:00 total47532s, including60min translation; appraisal17 types, no sale."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Minute-only displayed end normalized to 09:35:00; combined rest/travel/appraisal duration retained rather than invent exact substep timestamps."
+      ]
+    },
+    {
+      "id": "ASTER-T085",
+      "turn": 85,
+      "action": "Sell all 17 loot types",
+      "elapsed_minutes": 20,
+      "elapsed_seconds": 1200,
+      "changes": [
+        "17 types, 34 units, +516G; Gold745; all IT041-057 transferred to merchant. Translated knowledge retained."
+      ],
+      "receipts": [
+        "TRANSFER-T085-001",
+        "PAY-T085-001",
+        "LEDGER-T085-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Sell all 17 loot types"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T085-S01",
+          "elapsed_seconds": 1200,
+          "action": "Sell all requested loot",
+          "changes": [
+            "17 types, 34 units, +516G; Gold745; all IT041-057 transferred to merchant. Translated knowledge retained."
+          ],
+          "receipt_ids": [
+            "TRANSFER-T085-001",
+            "PAY-T085-001",
+            "LEDGER-T085-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Count corrected: T085 table's 34 units is correct; T086 caption 33 was wrong. Total516G unchanged."
+      ]
+    },
+    {
+      "id": "ASTER-T086",
+      "turn": 86,
+      "action": "Browse rare magical equipment",
+      "elapsed_minutes": 30,
+      "elapsed_seconds": 1800,
+      "changes": [
+        "Eight quotes, 1 each; no purchase. Temporary item attribute bonuses affect potency, not permanent milestones or allocated stat grants."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Browse rare magical equipment"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T086-S01",
+          "elapsed_seconds": 1800,
+          "action": "View rare equipment and rings",
+          "changes": [
+            "Eight quotes, 1 each; no purchase. Temporary item attribute bonuses affect potency, not permanent milestones or allocated stat grants."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T087",
+      "turn": 87,
+      "action": "Buy and equip Nhẫn Chiến Pháp and Trượng Thạch Anh",
+      "elapsed_minutes": 5,
+      "elapsed_seconds": 300,
+      "changes": [
+        "Gold745->85, old staff stored; new source28–35, direct spell x1.35, ring x1.15, no heal/shield amplification."
+      ],
+      "receipts": [
+        "PAY-T087-001",
+        "LEDGER-T087-001",
+        "TRANSFER-T087-001",
+        "PAY-T087-002",
+        "LEDGER-T087-002",
+        "TRANSFER-T087-002"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Buy and equip Nhẫn Chiến Pháp and Trượng Thạch Anh"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T087-S01",
+          "elapsed_seconds": 300,
+          "action": "Purchase and equip ring and staff",
+          "changes": [
+            "Gold745->85, old staff stored; new source28–35, direct spell x1.35, ring x1.15, no heal/shield amplification."
+          ],
+          "receipt_ids": [
+            "PAY-T087-001",
+            "LEDGER-T087-001",
+            "TRANSFER-T087-001",
+            "PAY-T087-002",
+            "LEDGER-T087-002",
+            "TRANSFER-T087-002"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T088",
+      "turn": 88,
+      "action": "Browse supplies and research options",
+      "elapsed_minutes": 30,
+      "elapsed_seconds": 1800,
+      "changes": [
+        "Quotes and Lôi Tiễn offered only. Lưỡi Băng hypothesis unchanged. Optimization each60min5MP, ceil90% base cost. No purchase or research."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Browse supplies and research options"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T088-S01",
+          "elapsed_seconds": 1800,
+          "action": "Browse supplies, advanced spells, fusion and optimization",
+          "changes": [
+            "Quotes and Lôi Tiễn offered only. Lưỡi Băng hypothesis unchanged. Optimization each60min5MP, ceil90% base cost. No purchase or research."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Latest displayed quotes used; earlier prices not guaranteed. No unseen UI choices treated as purchases in this turn."
+      ]
+    },
+    {
+      "id": "ASTER-T089",
+      "turn": 89,
+      "action": "Buy supplies and optimize Khiên Gió",
+      "elapsed_minutes": 65,
+      "elapsed_seconds": 3900,
+      "changes": [
+        "Gold85->24; 2 mana pots, formula unlearned.",
+        "MANA125->120; effective cost9; no other spell changes."
+      ],
+      "receipts": [
+        "PAY-T089-001",
+        "LEDGER-T089-001",
+        "TRANSFER-T089-001",
+        "PAY-T089-002",
+        "LEDGER-T089-002",
+        "TRANSFER-T089-002"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Buy supplies and optimize Khiên Gió"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T089-S01",
+          "elapsed_seconds": 300,
+          "action": "Buy two mana potions and Quang Cầu formula",
+          "changes": [
+            "Gold85->24; 2 mana pots, formula unlearned."
+          ],
+          "receipt_ids": [
+            "PAY-T089-001",
+            "LEDGER-T089-001",
+            "TRANSFER-T089-001",
+            "PAY-T089-002",
+            "LEDGER-T089-002",
+            "TRANSFER-T089-002"
+          ]
+        },
+        {
+          "id": "ASTER-T089-S02",
+          "elapsed_seconds": 3600,
+          "action": "Optimize Khiên Gió",
+          "changes": [
+            "MANA125->120; effective cost9; no other spell changes."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Prior response recorded these specific purchases and optimization as selected, although UI selection state not directly available in chat. Subsequent player continued from published state; preserve it, not infer additional selections. Correct active optimization availability to1/2 under v14."
+      ]
+    },
+    {
+      "id": "ASTER-T090",
+      "turn": 90,
+      "action": "Learn Quang Cầu, research Lưỡi Băng, sell staff and accept escort",
+      "elapsed_minutes": 140,
+      "elapsed_seconds": 8400,
+      "changes": [
+        "4MP; MANA120->116; SK012 learned, no cast active; 8 accessible learned formulas.",
+        "MANA116->100; test success; verified unlearned.",
+        "Gold24->114; IT025 no longer owned.",
+        "Meet at South Gate day6 08:00; Q009 active0/1; reward85G60XP. No payment."
+      ],
+      "receipts": [
+        "TRANSFER-T090-001",
+        "PAY-T090-001",
+        "LEDGER-T090-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Học Quang Cầu",
+        "Nghiên cứu dung hợp Lưỡi Băng",
+        "Bán Trượng Gỗ Rune cũ",
+        "Đến Hội Mạo Hiểm nhận nhiệm vụ"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T090-S01",
+          "elapsed_seconds": 1800,
+          "action": "Learn Quang Cầu",
+          "changes": [
+            "4MP; MANA120->116; SK012 learned, no cast active; 8 accessible learned formulas."
+          ]
+        },
+        {
+          "id": "ASTER-T090-S02",
+          "elapsed_seconds": 5400,
+          "action": "Research Lưỡi Băng",
+          "changes": [
+            "MANA116->100; test success; verified unlearned."
+          ]
+        },
+        {
+          "id": "ASTER-T090-S03",
+          "elapsed_seconds": 600,
+          "action": "Sell old Trượng Gỗ Rune",
+          "changes": [
+            "Gold24->114; IT025 no longer owned."
+          ],
+          "receipt_ids": [
+            "TRANSFER-T090-001",
+            "PAY-T090-001",
+            "LEDGER-T090-001"
+          ]
+        },
+        {
+          "id": "ASTER-T090-S04",
+          "elapsed_seconds": 600,
+          "action": "Accept Q009 with Lena",
+          "changes": [
+            "Meet at South Gate day6 08:00; Q009 active0/1; reward85G60XP. No payment."
+          ]
+        }
+      ],
+      "pending": "T091: Guild L02 day5 14:25. HP170/170 MANA100/125 STA125/125 EXP195/250 Gold114. Quang Cầu learned; Lưỡi Băng verified but unlearned, may finalize with no repeated research cost. Q009 active, meet L09 day6 08:00. Options finalize Lưỡi Băng; rest/prepare; buy supplies; optimize one additional formula; check artifact evolution; show profile. Ma Điển Dung Hợp 8 executable spells, research0/2 active; 1/2 optimization slots occupied by Khiên Gió. No combat.",
+      "adjudications": [
+        "GM establishes Quang Cầu learning30min4MP, duration60min/CD2, old staff buyback90G, escort schedule and combined10min sale/10min guild visit; no RNG. Verified fusion remains unlearned until player finalizes."
+      ]
+    }
+  ]
+}

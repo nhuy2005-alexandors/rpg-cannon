@@ -2,44 +2,73 @@
   "world_id": "asterra",
   "events": [
     {
-      "id": "ASTER-T060",
-      "turn": 60,
-      "action": "Finish and learn Băng Xung, then visit adventurers guild and view available quests",
-      "elapsed_minutes": 10,
-      "elapsed_seconds": 600,
+      "id": "ASTER-T090",
+      "turn": 90,
+      "action": "Learn Quang Cầu, research Lưỡi Băng, sell staff and accept escort",
+      "elapsed_minutes": 140,
+      "elapsed_seconds": 8400,
       "changes": [
-        "SK010 Băng Xung learned; FORM006 automatically accessible; no additional learning fee, MANA or time; 10 skills, 6 accessible spell formulas",
-        "Travel from L03 to L02 and review Q008/Q009; both still available and not accepted; all resources unchanged"
+        "4MP; MANA120->116; SK012 learned, no cast active; 8 accessible learned formulas.",
+        "MANA116->100; test success; verified unlearned.",
+        "Gold24->114; IT025 no longer owned.",
+        "Meet at South Gate day6 08:00; Q009 active0/1; reward85G60XP. No payment."
       ],
-      "receipts": [],
+      "receipts": [
+        "TRANSFER-T090-001",
+        "PAY-T090-001",
+        "LEDGER-T090-001"
+      ],
       "rng_draws": [],
       "status": "complete",
       "player_decisions": [
-        "Hoàn thiện và học Băng Xung",
-        "Đến Hội Mạo Hiểm xem nhiệm vụ"
+        "Học Quang Cầu",
+        "Nghiên cứu dung hợp Lưỡi Băng",
+        "Bán Trượng Gỗ Rune cũ",
+        "Đến Hội Mạo Hiểm nhận nhiệm vụ"
       ],
       "substeps": [
         {
-          "id": "ASTER-T060-S01",
-          "elapsed_seconds": 0,
-          "action": "Finalize verified Băng Xung as learned skill",
+          "id": "ASTER-T090-S01",
+          "elapsed_seconds": 1800,
+          "action": "Learn Quang Cầu",
           "changes": [
-            "Credit successful T058 experiment90min16MANA; no additional spend or repeat test. SK010 learned Common II, mastery0/50; FORM006 accessible, no archive action."
+            "4MP; MANA120->116; SK012 learned, no cast active; 8 accessible learned formulas."
           ]
         },
         {
-          "id": "ASTER-T060-S02",
-          "elapsed_seconds": 600,
-          "action": "Walk to guild and consult Lena",
+          "id": "ASTER-T090-S02",
+          "elapsed_seconds": 5400,
+          "action": "Research Lưỡi Băng",
           "changes": [
-            "L03->L02; Q008 and Q009 shown; neither accepted; 10 minutes combined"
+            "MANA116->100; test success; verified unlearned."
+          ]
+        },
+        {
+          "id": "ASTER-T090-S03",
+          "elapsed_seconds": 600,
+          "action": "Sell old Trượng Gỗ Rune",
+          "changes": [
+            "Gold24->114; IT025 no longer owned."
+          ],
+          "receipt_ids": [
+            "TRANSFER-T090-001",
+            "PAY-T090-001",
+            "LEDGER-T090-001"
+          ]
+        },
+        {
+          "id": "ASTER-T090-S04",
+          "elapsed_seconds": 600,
+          "action": "Accept Q009 with Lena",
+          "changes": [
+            "Meet at South Gate day6 08:00; Q009 active0/1; reward85G60XP. No payment."
           ]
         }
       ],
+      "pending": "T091: Guild L02 day5 14:25. HP170/170 MANA100/125 STA125/125 EXP195/250 Gold114. Quang Cầu learned; Lưỡi Băng verified but unlearned, may finalize with no repeated research cost. Q009 active, meet L09 day6 08:00. Options finalize Lưỡi Băng; rest/prepare; buy supplies; optimize one additional formula; check artifact evolution; show profile. Ma Điển Dung Hợp 8 executable spells, research0/2 active; 1/2 optimization slots occupied by Khiên Gió. No combat.",
       "adjudications": [
-        "GM credits previously paid successful T058 practice as sufficient; no unannounced extra learning cost. Rank Common II based on area spell complexity, not automatic fusion rarity increase; mastery0/50. One source roll per area cast, individual defenses; no alteration to published spell coefficients, duration or range. Combined travel/board reading10min GM estimate. No new quests created or accepted."
-      ],
-      "pending": "T061: at Hội Mạo Hiểm Larkwood L02, 14:55 day3. Q008 Bí ẩn di tích Avelorn E 100G70XP outer survey; Q009 Hộ tống người thu hái E 85G60XP; both available not accepted. Choose accept one/both if compatible (check escort scheduling before commitment), ask details, go cave, rest, explore, profile. SK010 Băng Xung learned; Ma Điển Dung Hợp unlimited accessible formulas6, active research0/2 optimization0/2. HP170/170 MANA81/125 STA125/125 Gold99. No combat."
+        "GM establishes Quang Cầu learning30min4MP, duration60min/CD2, old staff buyback90G, escort schedule and combined10min sale/10min guild visit; no RNG. Verified fusion remains unlearned until player finalizes."
+      ]
     }
   ]
 }
