@@ -1422,7 +1422,8 @@
         "ART001 stage1->2; Lưu Trữ->Dung Hợp; capacity3->6, research slots1->2, optimization slots1->2; no cost; no new stored formula",
         "SK008 learned, mastery0/50; MANA99->91; ordinary learning, no archive slot",
         "SK009 learned, mastery0/50; MANA91->81; ordinary learning, no archive slot",
-        "Rules v13 effective T060: derived skill potency; Vietnamese labels; no gameplay effect at current INT10, no time or resource cost."
+        "Rules v13 effective T060: derived skill potency; Vietnamese labels; no gameplay effect at current INT10, no time or resource cost.",
+        "Rules v14 effective T060: remove separate formula storage and its limit; all five learned spell formulas accessible, no new skill. Concurrent research and optimization retain 2 slots each. No extra action, time, cost or RNG."
       ],
       "receipts": [],
       "rng_draws": [],
@@ -1459,7 +1460,7 @@
       "adjudications": [
         "User requested Vietnamese labels and renamed Phong Nhận to Lưỡi Gió. New spell cooldowns and shield semantics published T059. Evolution no extra time or resource cost."
       ],
-      "pending": "T060: finish/learn Băng Xung (must define learning contract before commitment), archive Lưỡi Gió and shield if chosen, visit guild, return cave, explore or show profile. Ma Điển Dung Hợp 3/6; PRJ001 suspended; 0/2 active research; Băng Xung verified not learned. HP170/170 MANA81/125 STA125/125 Gold99; no combat. Skill potency v13: heal INT200%, shield INT250%, focus accuracy INT30%; current INT10.",
+      "pending": "T060: finish/learn Băng Xung (define learning contract before commitment), visit guild, return cave, explore, study a specific magic project, or show profile. Ma Điển Dung Hợp, unlimited automatic access to understood magic; 5 learned spell formulas accessible; PRJ001 suspended; 0/2 active research, 0/2 active optimization; Băng Xung verified but unlearned. HP170/170 MANA81/125 STA125/125 Gold99; no combat. Skill potency v13 preserved.",
       "design_decisions": [
         {
           "id": "ASTER-D013",
@@ -1467,6 +1468,14 @@
           "effective_turn": 60,
           "decision": "User requests skill potency scaled by attributes instead of fixed values. Set Trị Liệu INT200%, Ma Lực Hộ Thuẫn INT250%, Tập Trung Thi Triển INT30% accuracy, proposed unlearned Quang Cầu INT80% light radius and Niệm Động INT50% mass; retain weapon/source-scaled attack multipliers and independent costs, durations, ranges, cooldowns, conditions. GM chooses coefficients to preserve current INT10 values and avoid retroactive changes. Vietnamese presentation from T059 and rename Phong Nhận->Lưỡi Gió recorded. No new action, time, mana or RNG.",
           "source": "user: skill scale theo chỉ số nhe đừng có giá trị cụ thể; T059 user requests Vietnamese and renamed spell",
+          "elapsed_minutes": 0
+        },
+        {
+          "id": "ASTER-D014",
+          "version": 14,
+          "effective_turn": 60,
+          "decision": "The Ma Điển automatically has access to every magical formula genuinely understood by its owner; no storage action, storage slots, capacity limit, fee, mana or time. Learned spells are automatically registered as accessible; the list is an informational index, not a second progression system. Verified experimental but unlearned formulas remain available as research evidence, not executable spells. Mere possession, observation or analysis does not confer understanding or learning. Ordinary learning, actual research, optimization, fusion, modification and creation retain their prerequisites and contracts. Only concurrent research and active optimization slots are limited (stage2: two each). Evolution extends genuine magical intervention capabilities, not formula storage. No new evolution, spell, active optimization or resource gain from this revision. FORM004 Lưỡi Gió and FORM005 Ma Lực Hộ Thuẫn already learned T059 now automatically accessible. FORM006 Băng Xung verified but unlearned remains research only. Preserve existing recast restrictions, optimization contracts and all historical evolution receipts. No time, RNG or resources.",
+          "source": "User approved proposal to remove formula storage limits and separate recording action: ok.",
           "elapsed_minutes": 0
         }
       ]

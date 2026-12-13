@@ -405,7 +405,7 @@
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T060: finish/learn Băng Xung (must define learning contract before commitment), archive Lưỡi Gió and shield if chosen, visit guild, return cave, explore or show profile. Ma Điển Dung Hợp 3/6; PRJ001 suspended; 0/2 active research; Băng Xung verified not learned. HP170/170 MANA81/125 STA125/125 Gold99; no combat. Skill potency v13: heal INT200%, shield INT250%, focus accuracy INT30%; current INT10.",
+    "pending_choice": "T060: finish/learn Băng Xung (define learning contract before commitment), visit guild, return cave, explore, study a specific magic project, or show profile. Ma Điển Dung Hợp, unlimited automatic access to understood magic; 5 learned spell formulas accessible; PRJ001 suspended; 0/2 active research, 0/2 active optimization; Băng Xung verified but unlearned. HP170/170 MANA81/125 STA125/125 Gold99; no combat. Skill potency v13 preserved.",
     "discovered_regions": [
       "R02"
     ],
@@ -2945,8 +2945,7 @@
       "next_stage": {
         "name": "verify safe conversion to usable mana",
         "requirements": [
-          "compatible material or verified mechanism with absorption property",
-          "free Archive formula slot before executable storage"
+          "compatible material or verified mechanism with absorption property"
         ],
         "cost": "not yet established; no further spend without defined contract",
         "previous_theory_attempt": {
@@ -2980,7 +2979,7 @@
         "material_cost": 0,
         "min_INT": 10
       },
-      "result": "verified experimental formula, not yet executable learned skill or archive entry",
+      "result": "Verified experimental formula available as research evidence; not yet learned or executable.",
       "evidence_ids": [
         "NOTE007"
       ]
@@ -4001,7 +4000,7 @@
       "stage": 2,
       "stage_name": "Synthesis",
       "status": "evolved_bonded",
-      "capacity": 6,
+      "capacity": null,
       "formulas": [
         {
           "id": "FORM001",
@@ -4028,6 +4027,28 @@
           "research_basis": "IT013",
           "learned_turn": 32,
           "optimized": false
+        },
+        {
+          "id": "FORM004",
+          "name": "Lưỡi Gió",
+          "source_skill_id": "SK008",
+          "status": "understood",
+          "research_basis": "IT040",
+          "learned_turn": 59,
+          "accessible_from_turn": 60,
+          "access_reason": "automatic v14; no separate action",
+          "optimized": false
+        },
+        {
+          "id": "FORM005",
+          "name": "Ma Lực Hộ Thuẫn",
+          "source_skill_id": "SK009",
+          "status": "understood",
+          "research_basis": "IT039",
+          "learned_turn": 59,
+          "accessible_from_turn": 60,
+          "access_reason": "automatic v14; no separate action",
+          "optimized": false
         }
       ],
       "active_optimization": null,
@@ -4045,11 +4066,11 @@
       ],
       "capabilities": {
         "analysis": "SK005",
-        "archive": "Store up to 6 understood explicitly archived formulas; current3; independent of learned skills; verified research notes are not executable.",
-        "optimization": "Up to two independently fully researched and optimized archived formulas; existing ceil(0.9*base MANA), minimum1 and v10 Metamagic interaction; currently zero active. No duplicate discount.",
-        "fusion": "Expanded compatible formula research; establish input, hypothesis, cost, testing and output contract before use; no free learning or rarity gain.",
+        "archive": "Unlimited automatic access to all genuinely understood magical formulas of the owner; formula index not a storage system. Verified unlearned research stays non-executable.",
+        "optimization": "Up to two independently fully researched and optimized accessible understood formulas; existing ceil(0.9*base MANA), minimum1 and v10 Metamagic interaction; currently zero active. No duplicate discount.",
+        "fusion": "Expanded research using compatible understood formulas automatically accessible to Ma Điển; establish input, hypothesis, cost, testing and output contract before use; no free learning or rarity gain.",
         "creation": "Future open-ended; stage3 capabilities not automatically unlocked.",
-        "recast": "main action; understood archived executable formula only; actual formula cost and target limits; shared artifact recast CD4 (24 simulated seconds from activation) plus respect source cooldown; no extra attack or free duplication"
+        "recast": "Main action; accessible understood executable learned formula only; actual formula cost and target limits; shared artifact recast CD4 (24 simulated seconds from activation) plus respect source cooldown; no extra attack or free duplication."
       },
       "evolution": {
         "hard_cap": null,
@@ -4060,13 +4081,13 @@
           "Dominion",
           "Genesis"
         ],
-        "policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, capacity handling, and outputs must be established before player commitment. Do not force every acquired magical item into a project.",
+        "policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, concurrent project limits, and outputs must be established before player commitment. Do not force every acquired magical item into a project. Evolution advances magical intervention capabilities, never storage capacity.",
         "next_stage_requirements": {
           "stage": 3,
           "name": "Architect",
           "name_vi": "Kiến Tạo",
           "status": "undiscovered_requirements",
-          "policy": "Must be grounded in meaningful demonstrated development; no automatic test, shopping list or advancement."
+          "policy": "Must be grounded in meaningful demonstrated development; no automatic test, shopping list or advancement. No formula storage unlock; define genuine new capability before commitment."
         },
         "previous_proposal": {
           "superseded_turn": 52,
@@ -4280,7 +4301,8 @@
         }
       ],
       "stage_name_vi": "Dung Hợp",
-      "active_optimizations": []
+      "active_optimizations": [],
+      "formula_access_policy": "all_understood_unlimited_automatic"
     }
   ],
   "creation_receipt": {

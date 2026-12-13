@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "combat": {
     "action_economy": {
       "move": 1,
@@ -1033,7 +1033,7 @@
         "mana": 8,
         "min_INT": 10
       },
-      "status": "learned_T059_not_archived",
+      "status": "learned_T059_automatically_accessible_v14",
       "source_item": "IT040",
       "source_skill_id": "SK008"
     },
@@ -1053,7 +1053,7 @@
         "mana": 10,
         "min_INT": 10
       },
-      "status": "learned_T059_not_archived",
+      "status": "learned_T059_automatically_accessible_v14",
       "limits": "Absorbs post-defense and applicable reductions; no stacking with same spell, expires after duration or depleted.",
       "source_item": "IT039",
       "source_skill_id": "SK009",
@@ -1137,8 +1137,8 @@
   ],
   "research": {
     "origin": {
-      "formula_capacity": 6,
-      "currently_understood": 3,
+      "formula_capacity": null,
+      "currently_understood": 5,
       "research_slots": 2,
       "projects_active": 0,
       "acquired_sources": [
@@ -1148,14 +1148,16 @@
         "IT039",
         "IT040"
       ],
-      "policy": "Ordinary spells may be learned through study/practice without Origin; archive capacity only limits explicitly archived formulas. Stage2 has two active research and two optimization slots. Archived executable formulas must be understood and explicitly recorded; no automatic skill gain from a verified experimental note.",
+      "policy": "The Ma Điển automatically has access to every magical formula genuinely understood by its owner; no storage action, storage slots, capacity limit, fee, mana or time. Learned spells are automatically registered as accessible; the list is an informational index, not a second progression system. Verified experimental but unlearned formulas remain available as research evidence, not executable spells. Mere possession, observation or analysis does not confer understanding or learning. Ordinary learning, actual research, optimization, fusion, modification and creation retain their prerequisites and contracts. Only concurrent research and active optimization slots are limited (stage2: two each). Evolution extends genuine magical intervention capabilities, not formula storage. No new evolution, spell, active optimization or resource gain from this revision.",
       "identification_policy": "Ordinary known loot/materials automatically show known name, rank and ordinary use. Unknown materials may be identified by ordinary observation, existing knowledge or NPC. Origin analysis is for hidden properties and magical mechanisms, not a mandatory per-item tax.",
-      "evolution_policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, capacity handling, and outputs must be established before player commitment. Do not force every acquired magical item into a project."
+      "evolution_policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, concurrent project limits, and outputs must be established before player commitment. Do not force every acquired magical item into a project. Evolution advances magical intervention capabilities, never storage capacity.",
+      "formula_access_policy": "all_understood_unlimited_automatic",
+      "optimization_slots": 2
     },
     "world_first_item_policy": {
       "effective_turn": 52,
       "principle": "World-first item design. Items exist for their intrinsic properties, ecology, culture, professions, economy and ordinary uses, not to create progression for PC001. Some may support actual player needs; others may be traded, used by other actors, mundane, unsuitable, or of negligible value. No forced synergy, tailored drop, upgrade, fusion, absorption, or artifact/species compatibility merely because the player obtained an item. Ordinary item descriptions should be concise, with no compulsory upgrade suggestion or analysis. Require a concrete causal mechanism and relevant established contract before proposing use in a specific project. Preserve actual findings and past costs, do not invent new hidden benefits or automatic uses.",
-      "artifact_policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, capacity handling, and outputs must be established before player commitment. Do not force every acquired magical item into a project."
+      "artifact_policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, concurrent project limits, and outputs must be established before player commitment. Do not force every acquired magical item into a project. Evolution advances magical intervention capabilities, never storage capacity."
     }
   },
   "revision_history": [
@@ -1226,6 +1228,14 @@
       "effective_turn": 60,
       "decision": "User requests skill potency scaled by attributes instead of fixed values. Set Trị Liệu INT200%, Ma Lực Hộ Thuẫn INT250%, Tập Trung Thi Triển INT30% accuracy, proposed unlearned Quang Cầu INT80% light radius and Niệm Động INT50% mass; retain weapon/source-scaled attack multipliers and independent costs, durations, ranges, cooldowns, conditions. GM chooses coefficients to preserve current INT10 values and avoid retroactive changes. Vietnamese presentation from T059 and rename Phong Nhận->Lưỡi Gió recorded. No new action, time, mana or RNG.",
       "source": "user: skill scale theo chỉ số nhe đừng có giá trị cụ thể; T059 user requests Vietnamese and renamed spell",
+      "elapsed_minutes": 0
+    },
+    {
+      "id": "ASTER-D014",
+      "version": 14,
+      "effective_turn": 60,
+      "decision": "The Ma Điển automatically has access to every magical formula genuinely understood by its owner; no storage action, storage slots, capacity limit, fee, mana or time. Learned spells are automatically registered as accessible; the list is an informational index, not a second progression system. Verified experimental but unlearned formulas remain available as research evidence, not executable spells. Mere possession, observation or analysis does not confer understanding or learning. Ordinary learning, actual research, optimization, fusion, modification and creation retain their prerequisites and contracts. Only concurrent research and active optimization slots are limited (stage2: two each). Evolution extends genuine magical intervention capabilities, not formula storage. No new evolution, spell, active optimization or resource gain from this revision. FORM004 Lưỡi Gió and FORM005 Ma Lực Hộ Thuẫn already learned T059 now automatically accessible. FORM006 Băng Xung verified but unlearned remains research only. Preserve existing recast restrictions, optimization contracts and all historical evolution receipts. No time, RNG or resources.",
+      "source": "User approved proposal to remove formula storage limits and separate recording action: ok.",
       "elapsed_minutes": 0
     }
   ],
