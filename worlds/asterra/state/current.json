@@ -83,7 +83,12 @@
         "damage_multiplier": 1.3,
         "damage_source": "compatible equipped spell focus; otherwise documented unfocused source if legal",
         "elements": [],
-        "primary_element": null
+        "primary_element": null,
+        "branch_id": "BR-MAN-01",
+        "tree_school": "Ma lực thuần",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-MAN-01"
       },
       {
         "id": "SK002",
@@ -102,7 +107,12 @@
         "damage_multiplier": 1.5,
         "damage_source": "compatible equipped melee weapon",
         "range_source": "equipped weapon melee_range_m",
-        "contract": "Use compatible equipped melee weapon's derived damage range with x1.5 multiplier; physical damage; requires melee reach. Both existing staves compatible. No independent STR additive bonus."
+        "contract": "Use compatible equipped melee weapon's derived damage range with x1.5 multiplier; physical damage; requires melee reach. Both existing staves compatible. No independent STR additive bonus.",
+        "branch_id": "BR-PHY-01",
+        "tree_school": "Cận chiến",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-PHY-01"
       },
       {
         "id": "SK003",
@@ -115,7 +125,12 @@
         "cd": 2,
         "radius_m": 15,
         "contract": "detect energetic sources, relative direction and intensity, traces; obstacles, masking and interference limit detection; not exact enemy stats or thoughts",
-        "ready_at_elapsed_seconds": 473766
+        "ready_at_elapsed_seconds": 473766,
+        "branch_id": "BR-SUP-02",
+        "tree_school": "Bổ trợ",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-SUP-02"
       },
       {
         "id": "SK004",
@@ -134,7 +149,12 @@
           "percent": 30,
           "rounding": "floor",
           "unit": "spell_accuracy"
-        }
+        },
+        "branch_id": "BR-SUP-03",
+        "tree_school": "Bổ trợ",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-SUP-03"
       },
       {
         "id": "SK005",
@@ -144,7 +164,12 @@
         "cd": 3,
         "range_m": 10,
         "contract": "analyze clearly observed magical effect, energy type, stability, relative complexity; no automatic copying; staff range bonus does not apply to analysis",
-        "ready_at_elapsed_seconds": 475620
+        "ready_at_elapsed_seconds": 475620,
+        "branch_id": "BR-ART-01",
+        "tree_school": "Ma Điển",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-ART-01"
       },
       {
         "id": "SK006",
@@ -168,7 +193,12 @@
         "elements": [
           "Băng"
         ],
-        "primary_element": "Băng"
+        "primary_element": "Băng",
+        "branch_id": "BR-BAN-01",
+        "tree_school": "Băng",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-BAN-01"
       },
       {
         "id": "SK007",
@@ -191,7 +221,12 @@
           "rounding": "floor",
           "unit": "HP"
         },
-        "contract": "Restore floor(effective INT*200/100) HP, capped at missing HP; no revival; no offensive spell damage or staff multiplier. Cost and range unchanged."
+        "contract": "Restore floor(effective INT*200/100) HP, capped at missing HP; no revival; no offensive spell damage or staff multiplier. Cost and range unchanged.",
+        "branch_id": "BR-SUP-01",
+        "tree_school": "Bổ trợ",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-SUP-01"
       },
       {
         "id": "SK008",
@@ -216,7 +251,12 @@
         "elements": [
           "Phong"
         ],
-        "primary_element": "Phong"
+        "primary_element": "Phong",
+        "branch_id": "BR-PHO-01",
+        "tree_school": "Phong",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-PHO-01"
       },
       {
         "id": "SK009",
@@ -243,7 +283,12 @@
           "rounding": "floor",
           "unit": "damage_absorbed"
         },
-        "contract": "Initial shield strength floor(effective INT*250/100); absorbs damage after defense and passive reductions, expires after3 combat rounds or depletion. Same spell does not stack; a legal recast replaces old layer. No offensive spell damage or staff multiplier."
+        "contract": "Initial shield strength floor(effective INT*250/100); absorbs damage after defense and passive reductions, expires after3 combat rounds or depletion. Same spell does not stack; a legal recast replaces old layer. No offensive spell damage or staff multiplier.",
+        "branch_id": "BR-MAN-02",
+        "tree_school": "Ma lực thuần",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-MAN-02"
       },
       {
         "id": "SK010",
@@ -273,7 +318,12 @@
         "elements": [
           "Băng"
         ],
-        "primary_element": "Băng"
+        "primary_element": "Băng",
+        "branch_id": "BR-BAN-03",
+        "tree_school": "Băng",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-BAN-03"
       },
       {
         "id": "SK011",
@@ -301,7 +351,12 @@
         },
         "contract": "Physical ranged projectile hits only, not melee or magic; absorbs after DEF/reductions; takes priority over SK009 on eligible hits; same spell recast replaces, no stacking; expires after 3 rounds including cast or depletion.",
         "base_mana": 10,
-        "optimization_percent": 10
+        "optimization_percent": 10,
+        "branch_id": "BR-PHO-02",
+        "tree_school": "Phong",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-PHO-02"
       },
       {
         "id": "SK012",
@@ -329,7 +384,12 @@
           "rounding": "floor",
           "unit": "m"
         },
-        "contract": "Create non-damaging light orb following caster, radius 6m + 2m * floor(effective INT/10), duration60min, CD2 rounds; recast replaces own light orb. No offensive multiplier. Stepped utility scaling v15 from T092."
+        "contract": "Create non-damaging light orb following caster, radius 6m + 2m * floor(effective INT/10), duration60min, CD2 rounds; recast replaces own light orb. No offensive multiplier. Stepped utility scaling v15 from T092.",
+        "branch_id": "BR-SUP-04",
+        "tree_school": "Bổ trợ",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-SUP-04"
       },
       {
         "id": "SK013",
@@ -361,7 +421,12 @@
         "elements": [
           "Băng"
         ],
-        "primary_element": "Băng"
+        "primary_element": "Băng",
+        "branch_id": "BR-BAN-02",
+        "tree_school": "Băng",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-BAN-02"
       },
       {
         "id": "SK014",
@@ -382,7 +447,12 @@
         "light_radius_m": 10,
         "duration_seconds": 7200,
         "staff_bonus": false,
-        "contract": "Stationary non-damaging light at legal visible location within10m; fixed radius10m, duration120min; no shield or offensive multiplier."
+        "contract": "Stationary non-damaging light at legal visible location within10m; fixed radius10m, duration120min; no shield or offensive multiplier.",
+        "branch_id": "BR-SUP-05",
+        "tree_school": "Bổ trợ",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-SUP-05"
       },
       {
         "mastery": 0,
@@ -411,7 +481,12 @@
         "damage_multiplier": 1.35,
         "staff_range_bonus": false,
         "friendly_fire": true,
-        "contract": "One shared source roll for all targets in radius2m around legal visible point within12m, allies included. Can ignite flammable material when appropriate; no automatic burn."
+        "contract": "One shared source roll for all targets in radius2m around legal visible point within12m, allies included. Can ignite flammable material when appropriate; no automatic burn.",
+        "branch_id": "BR-HOA-01",
+        "tree_school": "Hỏa",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-HOA-01"
       },
       {
         "mastery": 0,
@@ -437,7 +512,12 @@
         "range_base_m": 15,
         "target": "single",
         "damage_multiplier": 1.5,
-        "contract": "Single legal target, staff range bonus applies. No automatic stun or chaining."
+        "contract": "Single legal target, staff range bonus applies. No automatic stun or chaining.",
+        "branch_id": "BR-LOI-01",
+        "tree_school": "Lôi",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-LOI-01"
       },
       {
         "id": "SK017",
@@ -469,7 +549,12 @@
         "tracking": {
           "encounter_id": null,
           "accumulated": []
-        }
+        },
+        "branch_id": "BR-PAS-01",
+        "tree_school": "Nội tại",
+        "lineage_version": 1,
+        "lineage_status": "current",
+        "cooldown_group": "BR-PAS-01"
       }
     ],
     "artifact_id": "ART001",
@@ -723,61 +808,64 @@
       "basis": "Avelorn and predator hunt accomplishments; no further exam for current D offers"
     },
     "combat_toolkit": {
-      "effective_turn": 104,
-      "mode": "contextual_role_grouping",
+      "effective_turn": 132,
+      "mode": "elemental_school_functional_lineage",
       "groups": [
         {
-          "id": "CB01",
-          "name": "Tấn công chủ lực",
-          "default_skill_id": "SK008",
-          "alternative_skill_ids": [
-            "SK001"
+          "id": "CB-PHO",
+          "name": "Phong",
+          "skill_ids": [
+            "SK008"
           ],
-          "policy": "Use Lưỡi Gió as usual single-target option; Ma Lực Xung remains legal fallback and research basis, not a duplicated menu row unless specifically pertinent."
+          "contextual_alternative_ids": [
+            "SK011"
+          ],
+          "policy": "Lưỡi Gió offense; projectile-specific defense shown only if pertinent"
         },
         {
-          "id": "CB02",
-          "name": "Băng Thuật",
+          "id": "CB-BAN",
+          "name": "Băng",
           "skill_ids": [
             "SK006",
             "SK013",
             "SK010"
           ],
-          "policy": "Select displayed legal ice technique by actual target geometry: single, line, area. Never cast automatically; each retains its source ID, mana, mastery and cooldown."
+          "policy": "Select legal single/line/area role from actual geometry; independent cooldowns and no automatic cast"
         },
         {
-          "id": "CB03",
-          "name": "Hộ Thuẫn",
-          "default_skill_id": "SK009",
-          "alternative_skill_ids": [
-            "SK011"
-          ],
-          "policy": "General shield default; projectile-only Khiên Gió shown for applicable ranged physical threat."
-        },
-        {
-          "id": "CB04",
-          "name": "Trị Liệu",
-          "skill_ids": [
-            "SK007"
-          ],
-          "policy": "Show when PC or legal ally needs recovery."
-        },
-        {
-          "id": "CB05",
-          "name": "Hỏa — diện rộng",
+          "id": "CB-HOA",
+          "name": "Hỏa",
           "skill_ids": [
             "SK015"
           ]
         },
         {
-          "id": "CB06",
-          "name": "Lôi — dồn sát thương",
+          "id": "CB-LOI",
+          "name": "Lôi",
           "skill_ids": [
             "SK016"
           ]
+        },
+        {
+          "id": "CB-DEF",
+          "name": "Hộ Thuẫn",
+          "default_skill_id": "SK009",
+          "alternative_skill_ids": [
+            "SK011"
+          ],
+          "policy": "General shield or projectile-specific defense based on threat, no duplicated menu entries"
+        },
+        {
+          "id": "CB-HEAL",
+          "name": "Trị Liệu",
+          "skill_ids": [
+            "SK007"
+          ],
+          "policy": "Show when recovery useful"
         }
       ],
       "contextual_skill_ids": [
+        "SK001",
         "SK002",
         "SK003",
         "SK004",
@@ -789,7 +877,8 @@
       "free_command_access": true,
       "passive_skill_ids": [
         "SK017"
-      ]
+      ],
+      "policy_ref": "ASTER-D020"
     },
     "path_contract": {
       "milestone_id": "MS005",
@@ -860,12 +949,371 @@
       "elemental_penetration_percent": 25,
       "elemental_damage_multiplier": 1.1,
       "safe_rest_mana_per_hour": 15
+    },
+    "skill_tree": {
+      "version": 20,
+      "effective_turn": 132,
+      "branches": [
+        {
+          "id": "BR-PHO-01",
+          "school": "Phong",
+          "role": "Tấn công đơn",
+          "name": "Lưỡi Gió",
+          "active_skill_id": "SK008",
+          "active_formula_id": "FORM004",
+          "version_skill_ids": [
+            "SK008"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 475008,
+          "progression": {
+            "rank": "Common I",
+            "mastery": 25,
+            "threshold": 50
+          },
+          "origin": "ordinary",
+          "status": "learned"
+        },
+        {
+          "id": "BR-PHO-02",
+          "school": "Phong",
+          "role": "Phòng ngự đạn vật lý",
+          "name": "Khiên Gió",
+          "active_skill_id": "SK011",
+          "active_formula_id": "FORM010",
+          "version_skill_ids": [
+            "SK011"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 220500,
+          "progression": {
+            "rank": "Common II",
+            "mastery": 0,
+            "threshold": 50
+          },
+          "origin": "verified_fusion",
+          "status": "learned"
+        },
+        {
+          "id": "BR-BAN-01",
+          "school": "Băng",
+          "role": "Đơn mục tiêu",
+          "name": "Băng Tiễn",
+          "active_skill_id": "SK006",
+          "active_formula_id": "FORM002",
+          "version_skill_ids": [
+            "SK006"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 466554,
+          "progression": {
+            "rank": "Common I",
+            "mastery": 20,
+            "threshold": 50
+          },
+          "origin": "existing",
+          "status": "learned"
+        },
+        {
+          "id": "BR-BAN-02",
+          "school": "Băng",
+          "role": "Đường thẳng",
+          "name": "Lưỡi Băng",
+          "active_skill_id": "SK013",
+          "active_formula_id": "FORM011",
+          "version_skill_ids": [
+            "SK013"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 368700,
+          "progression": {
+            "rank": "Common II",
+            "mastery": 0,
+            "threshold": 50
+          },
+          "origin": "verified_fusion",
+          "status": "learned"
+        },
+        {
+          "id": "BR-BAN-03",
+          "school": "Băng",
+          "role": "Diện rộng",
+          "name": "Băng Xung",
+          "active_skill_id": "SK010",
+          "active_formula_id": "FORM006",
+          "version_skill_ids": [
+            "SK010"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 197100,
+          "progression": {
+            "rank": "Common II",
+            "mastery": 0,
+            "threshold": 50
+          },
+          "origin": "verified_fusion",
+          "status": "learned"
+        },
+        {
+          "id": "BR-HOA-01",
+          "school": "Hỏa",
+          "role": "Bộc phá diện rộng",
+          "name": "Hỏa Cầu",
+          "active_skill_id": "SK015",
+          "active_formula_id": "FORM008",
+          "version_skill_ids": [
+            "SK015"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 534900,
+          "progression": {
+            "rank": "Common II",
+            "mastery": 0,
+            "threshold": 50
+          },
+          "origin": "ordinary",
+          "status": "learned"
+        },
+        {
+          "id": "BR-LOI-01",
+          "school": "Lôi",
+          "role": "Xuyên phá đơn mục tiêu",
+          "name": "Lôi Tiễn",
+          "active_skill_id": "SK016",
+          "active_formula_id": "FORM012",
+          "version_skill_ids": [
+            "SK016"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 534900,
+          "progression": {
+            "rank": "Rare I",
+            "mastery": 0,
+            "threshold": 90
+          },
+          "origin": "ordinary",
+          "status": "learned"
+        },
+        {
+          "id": "BR-MAN-01",
+          "school": "Ma lực thuần",
+          "role": "Tấn công đơn",
+          "name": "Ma Lực Xung",
+          "active_skill_id": "SK001",
+          "active_formula_id": "FORM001",
+          "version_skill_ids": [
+            "SK001"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 466560,
+          "progression": {
+            "rank": "Common I",
+            "mastery": 31,
+            "threshold": 50
+          },
+          "origin": "existing",
+          "status": "learned"
+        },
+        {
+          "id": "BR-MAN-02",
+          "school": "Ma lực thuần",
+          "role": "Hộ thuẫn tổng quát",
+          "name": "Ma Lực Hộ Thuẫn",
+          "active_skill_id": "SK009",
+          "active_formula_id": "FORM005",
+          "version_skill_ids": [
+            "SK009"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 267084,
+          "progression": {
+            "rank": "Common II",
+            "mastery": 5,
+            "threshold": 50
+          },
+          "origin": "ordinary",
+          "status": "learned"
+        },
+        {
+          "id": "BR-SUP-01",
+          "school": "Bổ trợ",
+          "role": "Hồi phục",
+          "name": "Trị Liệu",
+          "active_skill_id": "SK007",
+          "active_formula_id": "FORM003",
+          "version_skill_ids": [
+            "SK007"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 109674,
+          "progression": {
+            "rank": "Common I",
+            "mastery": 5,
+            "threshold": 50
+          },
+          "origin": "existing",
+          "status": "learned"
+        },
+        {
+          "id": "BR-SUP-02",
+          "school": "Bổ trợ",
+          "role": "Cảm nhận ma lực",
+          "name": "Cảm Nhận Ma Lực",
+          "active_skill_id": "SK003",
+          "active_formula_id": null,
+          "version_skill_ids": [
+            "SK003"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 473766,
+          "progression": {
+            "rank": "Rare I",
+            "mastery": 35,
+            "threshold": 90
+          },
+          "origin": "existing",
+          "status": "learned"
+        },
+        {
+          "id": "BR-SUP-03",
+          "school": "Bổ trợ",
+          "role": "Tập trung thi triển",
+          "name": "Tập Trung Thi Triển",
+          "active_skill_id": "SK004",
+          "active_formula_id": null,
+          "version_skill_ids": [
+            "SK004"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 6012,
+          "progression": {
+            "rank": "Common I",
+            "mastery": 5,
+            "threshold": 50
+          },
+          "origin": "existing",
+          "status": "learned"
+        },
+        {
+          "id": "BR-SUP-04",
+          "school": "Bổ trợ",
+          "role": "Chiếu sáng di động",
+          "name": "Quang Cầu",
+          "active_skill_id": "SK012",
+          "active_formula_id": "FORM007",
+          "version_skill_ids": [
+            "SK012"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 475794,
+          "progression": {
+            "rank": "Common I",
+            "mastery": 0,
+            "threshold": 50
+          },
+          "origin": "ordinary",
+          "status": "learned"
+        },
+        {
+          "id": "BR-SUP-05",
+          "school": "Bổ trợ",
+          "role": "Chiếu sáng cố định",
+          "name": "Quang Ấn",
+          "active_skill_id": "SK014",
+          "active_formula_id": "FORM013",
+          "version_skill_ids": [
+            "SK014"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 375900,
+          "progression": {
+            "rank": "Common II",
+            "mastery": 0,
+            "threshold": 50
+          },
+          "origin": "verified_fusion",
+          "status": "learned"
+        },
+        {
+          "id": "BR-ART-01",
+          "school": "Ma Điển",
+          "role": "Phân tích",
+          "name": "Ma Điển: Phân Tích",
+          "active_skill_id": "SK005",
+          "active_formula_id": null,
+          "version_skill_ids": [
+            "SK005"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 475620,
+          "progression": {
+            "rank": null,
+            "mastery": null,
+            "threshold": null
+          },
+          "origin": "artifact_capability",
+          "status": "learned"
+        },
+        {
+          "id": "BR-PHY-01",
+          "school": "Cận chiến",
+          "role": "Cường kích",
+          "name": "Cường Kích",
+          "active_skill_id": "SK002",
+          "active_formula_id": null,
+          "version_skill_ids": [
+            "SK002"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 99036,
+          "progression": {
+            "rank": "Common I",
+            "mastery": 30,
+            "threshold": 50
+          },
+          "origin": "existing",
+          "status": "learned"
+        },
+        {
+          "id": "BR-PAS-01",
+          "school": "Nội tại",
+          "role": "Cộng hưởng nguyên tố",
+          "name": "Tứ Nguyên Cộng Hưởng",
+          "active_skill_id": "SK017",
+          "active_formula_id": "FORM016",
+          "version_skill_ids": [
+            "SK017"
+          ],
+          "archived_skill_ids": [],
+          "shared_ready_at_elapsed_seconds": 543900,
+          "progression": {
+            "rank": "Rare I",
+            "mastery": 0,
+            "threshold": 90
+          },
+          "origin": "verified_original_structure",
+          "status": "learned"
+        }
+      ],
+      "school_order": [
+        "Phong",
+        "Băng",
+        "Hỏa",
+        "Lôi",
+        "Ma lực thuần",
+        "Bổ trợ",
+        "Ma Điển",
+        "Cận chiến",
+        "Nội tại"
+      ],
+      "pending_evolutions": [],
+      "policy_ref": "ASTER-D020"
     }
   },
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T132 Day7 15:05, Lv5 Nguyên Tố Sư HP190/235 MP153/195 STA135/135 EXP50/400 Gold392, base INT20 effective26 WIL base5 effective10, DEF13 MR13 move6, elemental pen25%; Ma Điển Kiến Tạo stage3, Tứ Nguyên Cộng Hưởng passive ready. Choose new quests, travel, return water station, or recover.",
+    "pending_choice": "T132 Day7 15:05, Lv5 Nguyên Tố Sư HP190/235 MP153/195 STA135/135 EXP50/400 Gold392, base INT20 effective26 WIL base5 effective10, DEF13 MR13 move6, elemental pen25%; Ma Điển Kiến Tạo stage3, Tứ Nguyên Cộng Hưởng passive ready. Choose new quests, travel, return water station, or recover. v20 skill tree organized: elemental schools and distinct functional lineages; no mechanical changes. Future same-lineage successors share cooldown; actual current spell choices all retained.",
     "discovered_regions": [
       "R02"
     ],
@@ -10244,7 +10692,10 @@
           "source_skill_id": "SK001",
           "status": "understood",
           "research_basis": "starter spell; known by creation",
-          "optimized": false
+          "optimized": false,
+          "branch_id": "BR-MAN-01",
+          "lineage_version": 1,
+          "lineage_status": "current"
         },
         {
           "id": "FORM002",
@@ -10253,7 +10704,10 @@
           "status": "understood",
           "research_basis": "IT012",
           "learned_turn": 32,
-          "optimized": false
+          "optimized": false,
+          "branch_id": "BR-BAN-01",
+          "lineage_version": 1,
+          "lineage_status": "current"
         },
         {
           "id": "FORM003",
@@ -10262,7 +10716,10 @@
           "status": "understood",
           "research_basis": "IT013",
           "learned_turn": 32,
-          "optimized": false
+          "optimized": false,
+          "branch_id": "BR-SUP-01",
+          "lineage_version": 1,
+          "lineage_status": "current"
         },
         {
           "id": "FORM004",
@@ -10273,7 +10730,10 @@
           "learned_turn": 59,
           "accessible_from_turn": 60,
           "access_reason": "automatic v14; no separate action",
-          "optimized": false
+          "optimized": false,
+          "branch_id": "BR-PHO-01",
+          "lineage_version": 1,
+          "lineage_status": "current"
         },
         {
           "id": "FORM005",
@@ -10284,7 +10744,10 @@
           "learned_turn": 59,
           "accessible_from_turn": 60,
           "access_reason": "automatic v14; no separate action",
-          "optimized": false
+          "optimized": false,
+          "branch_id": "BR-MAN-02",
+          "lineage_version": 1,
+          "lineage_status": "current"
         },
         {
           "id": "FORM006",
@@ -10295,7 +10758,10 @@
           "learned_turn": 60,
           "accessible_from_turn": 60,
           "access_reason": "automatic v14; no separate action",
-          "optimized": false
+          "optimized": false,
+          "branch_id": "BR-BAN-03",
+          "lineage_version": 1,
+          "lineage_status": "current"
         },
         {
           "id": "FORM010",
@@ -10313,7 +10779,10 @@
             "effective_mana": 9,
             "discount_percent": 10,
             "project_id": "PRJ004"
-          }
+          },
+          "branch_id": "BR-PHO-02",
+          "lineage_version": 1,
+          "lineage_status": "current"
         },
         {
           "id": "FORM007",
@@ -10324,7 +10793,10 @@
           "learned_turn": 90,
           "accessible_from_turn": 90,
           "access_reason": "automatic v14",
-          "optimized": false
+          "optimized": false,
+          "branch_id": "BR-SUP-04",
+          "lineage_version": 1,
+          "lineage_status": "current"
         },
         {
           "id": "FORM011",
@@ -10342,7 +10814,10 @@
             "effective_mana": 11,
             "discount_percent": 10,
             "project_id": "PRJ007"
-          }
+          },
+          "branch_id": "BR-BAN-02",
+          "lineage_version": 1,
+          "lineage_status": "current"
         },
         {
           "id": "FORM013",
@@ -10353,7 +10828,10 @@
           "learned_turn": 93,
           "accessible_from_turn": 93,
           "access_reason": "automatic v14",
-          "optimized": false
+          "optimized": false,
+          "branch_id": "BR-SUP-05",
+          "lineage_version": 1,
+          "lineage_status": "current"
         },
         {
           "id": "FORM008",
@@ -10363,7 +10841,10 @@
           "research_basis": "IT098",
           "learned_turn": 130,
           "accessible_from_turn": 130,
-          "optimized": false
+          "optimized": false,
+          "branch_id": "BR-HOA-01",
+          "lineage_version": 1,
+          "lineage_status": "current"
         },
         {
           "id": "FORM012",
@@ -10373,7 +10854,10 @@
           "research_basis": "IT099",
           "learned_turn": 130,
           "accessible_from_turn": 130,
-          "optimized": false
+          "optimized": false,
+          "branch_id": "BR-LOI-01",
+          "lineage_version": 1,
+          "lineage_status": "current"
         },
         {
           "id": "FORM016",
@@ -10385,7 +10869,10 @@
           "accessible_from_turn": 131,
           "optimized": false,
           "passive": true,
-          "executable_as_active": false
+          "executable_as_active": false,
+          "branch_id": "BR-PAS-01",
+          "lineage_version": 1,
+          "lineage_status": "current"
         }
       ],
       "active_optimization": "FORM010",
@@ -10435,11 +10922,11 @@
       ],
       "capabilities": {
         "analysis": "SK005",
-        "archive": "Unlimited automatic access to all genuinely understood magical formulas of the owner; formula index not a storage system. Verified unlearned research stays non-executable.",
+        "archive": "Unlimited automatic access to all genuinely understood magical formulas of the owner; formula index not a storage system. Verified unlearned research stays non-executable. v20: preserve executable lower forms and research provenance after branch evolution; one branch cooldown for true same-lineage versions.",
         "optimization": "Optional one research project per eligible formula, applied immediately on success. Up to two active optimized formulas; shared formula cost policy and Metamagic stacking preserved.",
-        "fusion": "A chosen research project includes verification and learning in one action on success; compatible genuinely understood formulas; establish inputs, effects, cost, time, and prerequisites. No separate repeat learning, no automatic rarity. Complex or incomplete research only when actual obstacles justify it.",
-        "creation": "Independent original spell design and component-level modification using established magical principles. Each project requires defined effects/cost/time; no free stats, extra actions or auto learning from mere proposals.",
-        "recast": "Main action; accessible understood executable learned formula only; actual formula cost and target limits; shared artifact recast CD4 (24 simulated seconds from activation) plus respect source cooldown; no extra attack or free duplication. Passive formulas are not active recast attacks; only actual contracted triggers apply."
+        "fusion": "A chosen research project includes verification and learning in one action on success; compatible genuinely understood formulas; establish inputs, effects, cost, time, and prerequisites. No separate repeat learning, no automatic rarity. Complex or incomplete research only when actual obstacles justify it. v20: choose same-lineage successor/meaningful variant versus independent new hybrid branch by actual role, not rarity; do not delete components.",
+        "creation": "Independent original spell design and component-level modification using established magical principles. Each project requires defined effects/cost/time; no free stats, extra actions or auto learning from mere proposals. v20: branch-aware independent design; no extra redundant skill row for same-function upgrade.",
+        "recast": "Main action; accessible understood executable learned formula only; actual formula cost and target limits; shared artifact recast CD4 (24 simulated seconds from activation) plus respect source cooldown; no extra attack or free duplication. Passive formulas are not active recast attacks; only actual contracted triggers apply. v20: old versions respect shared lineage cooldown as well as actual formula cost, source cooldown and artifact cooldown."
       },
       "evolution": {
         "hard_cap": null,
