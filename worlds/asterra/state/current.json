@@ -1,0 +1,147 @@
+{
+  "world_id": "asterra",
+  "schema_version": 1,
+  "last_completed_turn": 0,
+  "next_turn": 1,
+  "phase": "character_creation",
+  "clock": {
+    "year": 312,
+    "day": 1,
+    "minute_of_day": 480,
+    "total_elapsed_minutes": 0
+  },
+  "player": null,
+  "scene": {
+    "location": null,
+    "combat": null,
+    "pending_choice": "create character and pick starting settlement",
+    "discovered_regions": [],
+    "discovered_npcs": [],
+    "discovered_species": []
+  },
+  "entities": {
+    "npcs": [
+      {
+        "id": "NPC001",
+        "name": "Mira Fen",
+        "location": "S01",
+        "faction": "F01",
+        "role": "salvage broker",
+        "motive": "recover cargo without losing crew",
+        "disposition": "neutral",
+        "status": "alive",
+        "known": false
+      },
+      {
+        "id": "NPC002",
+        "name": "Orla Moss",
+        "location": "S02",
+        "faction": "F02",
+        "role": "field ecologist, dryad",
+        "motive": "protect wildlife corridor",
+        "disposition": "neutral",
+        "status": "alive",
+        "known": false
+      },
+      {
+        "id": "NPC003",
+        "name": "Joren Vale",
+        "location": "S08",
+        "faction": "F03",
+        "role": "workshop foreman",
+        "motive": "restore a broken production line",
+        "disposition": "neutral",
+        "status": "alive",
+        "known": false
+      }
+    ],
+    "creatures": [],
+    "constructs": [],
+    "items": [],
+    "organizations": [],
+    "settlements": []
+  },
+  "inventories": [],
+  "quests": [],
+  "contracts": [],
+  "faction_relations": [
+    {
+      "faction_id": "F01",
+      "player_reputation": 0,
+      "known": false
+    },
+    {
+      "faction_id": "F02",
+      "player_reputation": 0,
+      "known": false
+    },
+    {
+      "faction_id": "F03",
+      "player_reputation": 0,
+      "known": false
+    },
+    {
+      "faction_id": "F04",
+      "player_reputation": 0,
+      "known": false
+    },
+    {
+      "faction_id": "F05",
+      "player_reputation": 0,
+      "known": false
+    },
+    {
+      "faction_id": "F06",
+      "player_reputation": 0,
+      "known": false
+    },
+    {
+      "faction_id": "F07",
+      "player_reputation": 0,
+      "known": false
+    },
+    {
+      "faction_id": "F08",
+      "player_reputation": 0,
+      "known": false
+    },
+    {
+      "faction_id": "F09",
+      "player_reputation": 0,
+      "known": false
+    }
+  ],
+  "world_pulses": {
+    "last_processed_minute": 0,
+    "active_regions": [],
+    "scheduled": [],
+    "completed_ids": [],
+    "regional_pressure": []
+  },
+  "economy": {
+    "accounts": [],
+    "ledger": [],
+    "market_quotes": [],
+    "production_jobs": []
+  },
+  "research": [],
+  "receipts": {
+    "xp": [],
+    "loot": [],
+    "payments": [],
+    "transfers": [],
+    "skill_mastery": []
+  },
+  "rng": {
+    "algorithm": "xorshift32",
+    "seed": 246813579,
+    "draw_index": 0
+  },
+  "journal": {
+    "last_event_id": "ASTER-T000",
+    "last_durable_turn": 0,
+    "checkpoint_interval": 20
+  },
+  "pending_questions": [],
+  "old_world_imports": []
+}

@@ -1,0 +1,17 @@
+{
+  "world_id": "asterra",
+  "events": [
+    {
+      "id": "ASTER-T000",
+      "turn": 0,
+      "action": "bootstrap independent campaign; no gameplay yet",
+      "elapsed_minutes": 0,
+      "changes": [],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "initialized",
+      "player_decisions": [],
+      "pending": "character creation"
+    }
+  ]
+}

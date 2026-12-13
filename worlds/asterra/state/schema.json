@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Asterra current state v1",
+  "type": "object",
+  "required": [
+    "world_id",
+    "schema_version",
+    "last_completed_turn",
+    "next_turn",
+    "phase",
+    "clock",
+    "player",
+    "scene",
+    "entities",
+    "inventories",
+    "quests",
+    "contracts",
+    "faction_relations",
+    "world_pulses",
+    "economy",
+    "research",
+    "receipts",
+    "rng",
+    "journal",
+    "pending_questions",
+    "old_world_imports"
+  ],
+  "properties": {
+    "world_id": {
+      "const": "asterra"
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "last_completed_turn": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "next_turn": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "phase": {
+      "enum": [
+        "character_creation",
+        "exploration",
+        "combat",
+        "downtime"
+      ]
+    },
+    "clock": {
+      "type": "object",
+      "required": [
+        "year",
+        "day",
+        "minute_of_day",
+        "total_elapsed_minutes"
+      ],
+      "properties": {
+        "year": {
+          "type": "integer"
+        },
+        "day": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "minute_of_day": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1439
+        },
+        "total_elapsed_minutes": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "player": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "entities": {
+      "type": "object",
+      "required": [
+        "npcs",
+        "creatures",
+        "constructs",
+        "items",
+        "organizations",
+        "settlements"
+      ]
+    },
+    "old_world_imports": {
+      "type": "array",
+      "maxItems": 0
+    }
+  }
+}

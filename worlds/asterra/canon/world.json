@@ -1,0 +1,395 @@
+{
+  "world_id": "asterra",
+  "version": 1,
+  "name": "Asterra",
+  "genre": [
+    "magitech",
+    "science fantasy",
+    "mythic ecology"
+  ],
+  "calendar": {
+    "epoch": "Year 312, day 1, 08:00",
+    "hours_per_day": 24,
+    "minutes_per_hour": 60
+  },
+  "units": {
+    "distance": "km overland; m tactical",
+    "currency": "Crown",
+    "mass": "kg"
+  },
+  "premise": "Ancient machines and living mythic species coexist; an industrial age is expanding unevenly. Ruins, wild territories, cities and independent cultures have separate histories. Mythic creatures are not universally enemies.",
+  "regions": [
+    {
+      "id": "R01",
+      "name": "Brine Coast",
+      "biome": "coast, marsh, islands",
+      "hub": "S01",
+      "species": [
+        "SP01",
+        "SP02",
+        "SP03",
+        "SP04",
+        "SP05",
+        "SP06"
+      ],
+      "hazards": [
+        "tides",
+        "salt corrosion",
+        "storm"
+      ]
+    },
+    {
+      "id": "R02",
+      "name": "Elderwood",
+      "biome": "temperate forest, deep groves",
+      "hub": "S02",
+      "species": [
+        "SP07",
+        "SP08",
+        "SP09",
+        "SP10",
+        "SP11",
+        "SP12",
+        "SP13"
+      ],
+      "hazards": [
+        "territorial fauna",
+        "seasonal migration"
+      ]
+    },
+    {
+      "id": "R03",
+      "name": "Cinder Range",
+      "biome": "volcano, high mountains",
+      "hub": "S03",
+      "species": [
+        "SP14",
+        "SP15",
+        "SP16",
+        "SP17",
+        "SP18"
+      ],
+      "hazards": [
+        "heat",
+        "rockfall",
+        "thin air"
+      ]
+    },
+    {
+      "id": "R04",
+      "name": "Glasssteppe",
+      "biome": "dry grassland, desert",
+      "hub": "S04",
+      "species": [
+        "SP19",
+        "SP20",
+        "SP21",
+        "SP22",
+        "SP23"
+      ],
+      "hazards": [
+        "drought",
+        "sandstorms"
+      ]
+    },
+    {
+      "id": "R05",
+      "name": "Frostmere",
+      "biome": "tundra, glacier, cold lakes",
+      "hub": "S05",
+      "species": [
+        "SP24",
+        "SP25",
+        "SP26",
+        "SP27"
+      ],
+      "hazards": [
+        "cold",
+        "whiteout"
+      ]
+    },
+    {
+      "id": "R06",
+      "name": "Underreach",
+      "biome": "caverns, abandoned infrastructure",
+      "hub": "S06",
+      "species": [
+        "SP28",
+        "SP29",
+        "SP30",
+        "SP31"
+      ],
+      "hazards": [
+        "collapse",
+        "darkness",
+        "residual power"
+      ]
+    },
+    {
+      "id": "R07",
+      "name": "Skybreak",
+      "biome": "high plateaus, floating rock islands",
+      "hub": "S07",
+      "species": [
+        "SP32",
+        "SP33",
+        "SP34",
+        "SP35"
+      ],
+      "hazards": [
+        "wind",
+        "altitude",
+        "unstable lifts"
+      ]
+    },
+    {
+      "id": "R08",
+      "name": "Iron Basin",
+      "biome": "river valley, industrial ruins",
+      "hub": "S08",
+      "species": [
+        "SP36",
+        "SP37",
+        "SP38",
+        "SP39",
+        "SP40"
+      ],
+      "hazards": [
+        "pollution",
+        "machine failures",
+        "faction conflict"
+      ]
+    }
+  ],
+  "settlements": [
+    {
+      "id": "S01",
+      "name": "Saltbridge",
+      "region": "R01",
+      "role": "harbor and salvage market",
+      "faction": "F01"
+    },
+    {
+      "id": "S02",
+      "name": "Larkwood",
+      "region": "R02",
+      "role": "forest trade and ecological research",
+      "faction": "F02"
+    },
+    {
+      "id": "S03",
+      "name": "Emberhold",
+      "region": "R03",
+      "role": "mining and metalworking",
+      "faction": "F03"
+    },
+    {
+      "id": "S04",
+      "name": "Mirage Wells",
+      "region": "R04",
+      "role": "caravan and water market",
+      "faction": "F04"
+    },
+    {
+      "id": "S05",
+      "name": "Northlight",
+      "region": "R05",
+      "role": "cold-weather expedition station",
+      "faction": "F05"
+    },
+    {
+      "id": "S06",
+      "name": "Deepgate",
+      "region": "R06",
+      "role": "subterranean research and transit",
+      "faction": "F06"
+    },
+    {
+      "id": "S07",
+      "name": "Windharbor",
+      "region": "R07",
+      "role": "airship port and observatory",
+      "faction": "F07"
+    },
+    {
+      "id": "S08",
+      "name": "Rivetfall",
+      "region": "R08",
+      "role": "manufacturing and engineering guilds",
+      "faction": "F03"
+    }
+  ],
+  "routes": [
+    {
+      "id": "RT01",
+      "from": "S01",
+      "to": "S02",
+      "km": 72,
+      "mode": "road",
+      "status": "mapped; local availability must be checked"
+    },
+    {
+      "id": "RT02",
+      "from": "S01",
+      "to": "S08",
+      "km": 110,
+      "mode": "road",
+      "status": "mapped; local availability must be checked"
+    },
+    {
+      "id": "RT03",
+      "from": "S02",
+      "to": "S03",
+      "km": 145,
+      "mode": "mountain road",
+      "status": "mapped; local availability must be checked"
+    },
+    {
+      "id": "RT04",
+      "from": "S02",
+      "to": "S05",
+      "km": 210,
+      "mode": "road",
+      "status": "mapped; local availability must be checked"
+    },
+    {
+      "id": "RT05",
+      "from": "S03",
+      "to": "S08",
+      "km": 90,
+      "mode": "rail",
+      "status": "mapped; local availability must be checked"
+    },
+    {
+      "id": "RT06",
+      "from": "S03",
+      "to": "S06",
+      "km": 38,
+      "mode": "tunnel",
+      "status": "mapped; local availability must be checked"
+    },
+    {
+      "id": "RT07",
+      "from": "S08",
+      "to": "S06",
+      "km": 65,
+      "mode": "tunnel",
+      "status": "mapped; local availability must be checked"
+    },
+    {
+      "id": "RT08",
+      "from": "S08",
+      "to": "S04",
+      "km": 180,
+      "mode": "caravan road",
+      "status": "mapped; local availability must be checked"
+    },
+    {
+      "id": "RT09",
+      "from": "S04",
+      "to": "S07",
+      "km": 150,
+      "mode": "road/lift",
+      "status": "mapped; local availability must be checked"
+    },
+    {
+      "id": "RT10",
+      "from": "S05",
+      "to": "S07",
+      "km": 190,
+      "mode": "mountain road",
+      "status": "mapped; local availability must be checked"
+    },
+    {
+      "id": "RT11",
+      "from": "S07",
+      "to": "S08",
+      "km": 105,
+      "mode": "air route",
+      "status": "mapped; local availability must be checked"
+    }
+  ],
+  "factions": [
+    {
+      "id": "F01",
+      "name": "Tideglass Compact",
+      "type": "merchant republic",
+      "goal": "protect maritime commerce",
+      "conflict": "salvage claims versus marine sanctuaries"
+    },
+    {
+      "id": "F02",
+      "name": "Verdant Accord",
+      "type": "mixed-species forest alliance",
+      "goal": "maintain habitat corridors and trade",
+      "conflict": "logging and industrial expansion"
+    },
+    {
+      "id": "F03",
+      "name": "Rivet Assembly",
+      "type": "industrial guild federation",
+      "goal": "reliable machinery and access to ores",
+      "conflict": "labor disputes and resource ownership"
+    },
+    {
+      "id": "F04",
+      "name": "Seven Wells",
+      "type": "caravan confederacy",
+      "goal": "water security and transport",
+      "conflict": "competing tolls and drought"
+    },
+    {
+      "id": "F05",
+      "name": "Aurora Wardens",
+      "type": "frontier network",
+      "goal": "protect settlements and migration routes",
+      "conflict": "supply shortages"
+    },
+    {
+      "id": "F06",
+      "name": "Lantern Collegium",
+      "type": "research institution",
+      "goal": "catalog ancient systems and contain anomalies",
+      "conflict": "research ethics and dangerous discoveries"
+    },
+    {
+      "id": "F07",
+      "name": "Cloudline League",
+      "type": "aviation and courier alliance",
+      "goal": "maintain safe routes and exchange",
+      "conflict": "airspace and nesting grounds"
+    },
+    {
+      "id": "F08",
+      "name": "Free Kin Councils",
+      "type": "independent sapient communities",
+      "goal": "self-determination and reciprocal agreements",
+      "conflict": "discrimination and land claims"
+    },
+    {
+      "id": "F09",
+      "name": "Grey Ledger",
+      "type": "private security and credit network",
+      "goal": "profit through contracts",
+      "conflict": "debt enforcement and rival guilds"
+    }
+  ],
+  "starting_options": [
+    {
+      "id": "START1",
+      "settlement": "S01",
+      "premise": "Salvage contract at flooded ruins"
+    },
+    {
+      "id": "START2",
+      "settlement": "S02",
+      "premise": "Research expedition and forest trade"
+    },
+    {
+      "id": "START3",
+      "settlement": "S08",
+      "premise": "Workshop apprenticeship and industrial salvage"
+    }
+  ],
+  "discovery_policy": "Only public map and discovered records shown in player view. No claim of omniscient player knowledge. All offscreen events use bounded GM simulation."
+}
