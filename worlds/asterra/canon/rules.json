@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "combat": {
     "action_economy": {
       "move": 1,
@@ -10,7 +10,7 @@
     "movement": "Base 5m unless documented otherwise. Effective move includes highest recorded AGI breakthrough movement bonus once, then terrain and active effects. Dash main action doubles applicable normal move. No extra action.",
     "initiative": "New encounters from T009: deterministic AGI descending (documented initiative modifiers apply); missing AGI defaults to 0. Ties: initiating side first, then stable entity ID. Keep existing encounter order until its end; no new initiative roll or retroactive change.",
     "hit": "From T009: deterministic, no d20 hit test, no natural 1/20 automatic miss/hit. An attack hits by default when a legal target is in range, attack path/line of sight is valid, and no successful explicit defense intervenes. Resolve physical interception and actual movement out of range/line of sight first. Ordinary passive evasion or being a low-tier creature does not create a random miss chance. Partial cover or a legal, explicitly declared dodge may contest an otherwise valid attack; use documented cover rating or active defense rating, not an invented post-outcome roll. Accuracy >= applicable defense rating means hit (ties favor attacker); lower accuracy means the cover or dodge defeats the attack. Active dodge uses documented evasion bonus plus applicable explicit skill bonuses; partial cover rating is established from observable geometry before commitment; combine only genuinely applicable ratings. No default free dodge: reaction/skill/action cost and capability must be legal and established. A block or shield uses its explicit contract, not an automatic evasion roll. DEF/MR still mitigate damage as before.",
-    "damage": "From T051 use shared ATK roll; applicable skill, equipment and highest documented STR (physical) or INT (magic) breakthrough multiplier. raw=max(0,floor(ATK_roll*skill_multiplier*applicable_equipment_multiplier*attribute_multiplier)-floor(defense*(1-penetration))). Physical DEF, magical MR; AP clamped0..0.8. Apply highest documented VIT reduction to post-DEF physical damage or WIL reduction to post-MR magical damage: damage=raw-floor(raw*reduction_percent/100). Then apply shields and cap actual HP loss to current HP. No extra ATK multiplier for fixed-value effects; no damage on miss. Prior outcomes unchanged.",
+    "damage": "From T051 use shared ATK roll; applicable skill, equipment and highest documented STR (physical) or INT (magic) breakthrough multiplier. raw=max(0,floor(ATK_roll*skill_multiplier*applicable_equipment_multiplier*attribute_multiplier)-floor(defense*(1-penetration))). Physical DEF, magical MR; AP clamped0..0.8. Apply highest documented VIT reduction to post-DEF physical damage or WIL reduction to post-MR magical damage: damage=raw-floor(raw*reduction_percent/100). Then apply shields and cap actual HP loss to current HP. No extra ATK multiplier for fixed-value effects; no damage on miss. Prior outcomes unchanged. From v10, compute effective DEF including Toughness once before penetration; existing VIT reduction still applies to remaining physical damage. No change to stored ATK or stored DEF.",
     "resources": "HP, STA, MANA; optional profession resources only once unlocked; no negative values; no free resource recovery",
     "cooldown": "From T024, skill CD n means n*6 seconds of actual simulated time after the action begins; ready_at_elapsed_seconds = action_start_elapsed_seconds + 6*n. Check the absolute clock at every substep. No separate campaign turns to wait, no progress from menu/rules talk, no duplicate decrement. Outside combat, ordinary elapsed travel, research, or safe waiting advances cooldown; inside combat, waiting uses actual legal rounds and NPC actions. A minor slot is still limited to one per round. Temporary effects described as same turn or N turns in pre-v6 skill contracts refer to the same mechanical combat round or N 6-second rounds respectively, never a whole multi-round campaign turn. Other explicit time units are unchanged.",
     "aoe": "list targets by geometry before roll, LOS, terrain, allies affected unless explicit exclusion",
@@ -19,9 +19,10 @@
     "xp": "only direct or material contribution; one receipt per entity per actor; no XP for army kills not materially contributed",
     "loot": "once per unique source; no automatic drops from sapient peaceful NPCs; ownership, salvage rights and remaining parts explicit",
     "rng": "Seeded public xorshift32 stream; record seed_before, draw index, raw draw and result; no redraw after outcome. RNG is reserved for damage ranges, explicitly contracted chance effects (including crit only when unlocked) and loot chances, not baseline hit or initiative. Do not roll ATK on an invalid or successfully defended attack. No random new effects without an explicit contract. Label deterministic GM rulings.",
-    "accuracy": "Base accuracy 0 plus documented attribute, gear and skill modifiers. SK004 Tập Trung Thi Triển retains +3 accuracy for the next offensive spell in the same combat round, now against an applicable deterministic dodge or partial-cover rating; does not ignore full obstruction or range, grant guaranteed criticals or increase damage. No effect on an already undefended attack; all costs, action slots and cooldowns unchanged.",
+    "accuracy": "Base accuracy 0 plus documented attribute, gear and skill modifiers. SK004 Tập Trung Thi Triển retains +3 accuracy for the next offensive spell in the same combat round, now against an applicable deterministic dodge or partial-cover rating; does not ignore full obstruction or range, grant guaranteed criticals or increase damage. No effect on an already undefended attack; all costs, action slots and cooldowns unchanged. From T051 add eligible Weapon Mastery physical accuracy once; no bonus to magic.",
     "round_seconds": 6,
-    "action_economy_scope": "The move/main/minor/reaction limits apply per participant per 6-second combat round, not per numbered campaign turn. Reactions require a legal trigger. Run initiative and NPC actions for each round, including rounds inside a single campaign turn; a declared multi-round chain may continue only as long as its preconditions and authorization remain valid."
+    "action_economy_scope": "The move/main/minor/reaction limits apply per participant per 6-second combat round, not per numbered campaign turn. Reactions require a legal trigger. Run initiative and NPC actions for each round, including rounds inside a single campaign turn; a declared multi-round chain may continue only as long as its preconditions and authorization remain valid.",
+    "spell_mana_cost": "From v10, follow progression.combined_attribute_traits.stacking.mana for eligible learned spells and artifact optimization. Preflight the actual cost before action; no extra discount on research or nonspell skills."
   },
   "progression": {
     "starting_level": 1,
@@ -269,7 +270,265 @@
       },
       "damage_resolution": "For ATK-based physical attacks, apply highest STR tier multiplier 1+bonus/100; for ATK-based magical attacks apply highest INT tier multiplier. Use the same stored ATK range for both, with skill and applicable gear multipliers. Floor once after all outgoing multipliers, then subtract applicable defense per existing penetration rule and clamp at zero. Incoming physical damage: subtract floor(post_DEF_damage * VIT_reduction_percent/100); incoming magic damage: subtract floor(post_MR_damage * WIL_reduction_percent/100). Use only matching documented tier, before shields and actual HP loss cap. No extra bonus for fixed-value healing or damage not based on ATK; no additional damage type or separate ATK. No change to hit rules.",
       "move_resolution": "For combat, effective normal move = base move_m + highest AGI tier combat_move_bonus_m, then apply terrain and active effects. Dash doubles the applicable ordinary move using existing action economy. Store move_m as base to avoid double counting. No passive extra action or reaction.",
-      "level_milestones": "Separate from MS005 etc. No automatic class or species evolution from attribute threshold."
+      "level_milestones": "Separate from MS005 etc. No automatic class or species evolution from attribute threshold.",
+      "families": {
+        "STR": "Super Strength",
+        "AGI": "Acrobatic",
+        "INT": "Spellcasting",
+        "VIT": "Fortitude",
+        "WIL": "Foresight"
+      },
+      "family_policy": "Family names group existing v9 single-attribute tiers; retain all v9 passive names, values and thresholds. Family names are not extra passives and do not confer duplicate effects."
+    },
+    "combined_attribute_traits": {
+      "effective_turn": 51,
+      "thresholds": [
+        13,
+        20
+      ],
+      "traits": [
+        {
+          "id": "CB001",
+          "name": "Weapon Mastery",
+          "attributes": [
+            "STR",
+            "AGI"
+          ],
+          "tiers": [
+            {
+              "rank": 1,
+              "required_each": 13,
+              "effects": {
+                "physical_accuracy_bonus": 2
+              }
+            },
+            {
+              "rank": 2,
+              "required_each": 20,
+              "effects": {
+                "physical_accuracy_bonus": 4
+              }
+            }
+          ],
+          "event_utility": "Advanced weapon-handling options and training opportunities; no free skill, hit roll or automatic critical."
+        },
+        {
+          "id": "CB002",
+          "name": "Toughness",
+          "attributes": [
+            "STR",
+            "VIT"
+          ],
+          "tiers": [
+            {
+              "rank": 1,
+              "required_each": 13,
+              "effects": {
+                "def_bonus_percent": 10
+              }
+            },
+            {
+              "rank": 2,
+              "required_each": 20,
+              "effects": {
+                "def_bonus_percent": 20
+              }
+            }
+          ],
+          "event_utility": "Resist impact and support heavy objects where feasible."
+        },
+        {
+          "id": "CB003",
+          "name": "Battle Mage",
+          "attributes": [
+            "STR",
+            "INT"
+          ],
+          "tiers": [
+            {
+              "rank": 1,
+              "required_each": 13,
+              "effects": {
+                "research_access": "basic hybrid weapon enchantment and martial magic"
+              }
+            },
+            {
+              "rank": 2,
+              "required_each": 20,
+              "effects": {
+                "research_access": "advanced hybrid weapon enchantment and martial magic"
+              }
+            }
+          ],
+          "event_utility": "Unlock eligible hybrid technique research; requires actual source, costs and learning."
+        },
+        {
+          "id": "CB004",
+          "name": "Metamagic",
+          "attributes": [
+            "INT",
+            "WIL"
+          ],
+          "tiers": [
+            {
+              "rank": 1,
+              "required_each": 13,
+              "effects": {
+                "spell_mana_discount_percent": 10
+              }
+            },
+            {
+              "rank": 2,
+              "required_each": 20,
+              "effects": {
+                "spell_mana_discount_percent": 20
+              }
+            }
+          ],
+          "event_utility": "Eligible research into spell modification; does not grant free new formulae."
+        },
+        {
+          "id": "CB005",
+          "name": "Survival",
+          "attributes": [
+            "AGI",
+            "WIL"
+          ],
+          "tiers": [
+            {
+              "rank": 1,
+              "required_each": 13,
+              "effects": {
+                "event_access": "basic survival and danger-navigation options"
+              }
+            },
+            {
+              "rank": 2,
+              "required_each": 20,
+              "effects": {
+                "event_access": "advanced survival and danger-navigation options"
+              }
+            }
+          ],
+          "event_utility": "Recognize credible signs of danger, choose routes or escape methods; no exact unseen information."
+        },
+        {
+          "id": "CB006",
+          "name": "Stability",
+          "attributes": [
+            "VIT",
+            "WIL"
+          ],
+          "tiers": [
+            {
+              "rank": 1,
+              "required_each": 13,
+              "effects": {
+                "control_resistance_bonus": 2
+              }
+            },
+            {
+              "rank": 2,
+              "required_each": 20,
+              "effects": {
+                "control_resistance_bonus": 4
+              }
+            }
+          ],
+          "event_utility": "Resist stagger, stun, control and casting disruption only when an explicit applicable resistance contest exists; no universal immunity."
+        },
+        {
+          "id": "CB007",
+          "name": "Quick Casting",
+          "attributes": [
+            "INT",
+            "AGI"
+          ],
+          "tiers": [
+            {
+              "rank": 1,
+              "required_each": 13,
+              "effects": {
+                "research_access": "basic mobile casting and cast-speed techniques"
+              }
+            },
+            {
+              "rank": 2,
+              "required_each": 20,
+              "effects": {
+                "research_access": "advanced mobile casting and cast-speed techniques"
+              }
+            }
+          ],
+          "event_utility": "Research eligibility only; no cooldown decrease, extra action or free reaction without learned contract."
+        },
+        {
+          "id": "CB008",
+          "name": "Arcane Body",
+          "attributes": [
+            "INT",
+            "VIT"
+          ],
+          "tiers": [
+            {
+              "rank": 1,
+              "required_each": 13,
+              "effects": {
+                "research_access": "basic adaptation to mana exposure"
+              }
+            },
+            {
+              "rank": 2,
+              "required_each": 20,
+              "effects": {
+                "research_access": "advanced adaptation to mana exposure"
+              }
+            }
+          ],
+          "event_utility": "Eligible research into physical mana adaptation; no automatic resource recovery, absorption, stat boost or species evolution."
+        }
+      ],
+      "eligibility": "Both named permanent attributes must independently meet the same tier threshold. Automatic unlock and recompute highest eligible tier after permanent attribute changes; use highest tier only per trait. Multiple distinct compatible traits may coexist. Temporary buffs do not count. No extra points or time for unlocking. No retroactive trait grants to existing NPCs or creatures without an explicit compatible attribute contract.",
+      "stacking": {
+        "accuracy": "Weapon Mastery adds its highest physical accuracy bonus to existing applicable accuracy modifiers only for physical attacks. Existing deterministic hit, cover and explicit dodge rules unchanged.",
+        "defense": "Effective DEF = stored DEF + floor(stored DEF * highest Toughness percent / 100). Apply once before existing penetration, then apply existing VIT post-defense reduction. Stored DEF remains unchanged; floor may yield no increase at low DEF.",
+        "mana": "Metamagic applies to learned executable spells with positive base MANA costs, including fixed-heal spells and eligible artifact recasts of those spells; excludes Origin: Phân Tích, Aether Sense, Tập Trung Thi Triển, research, rituals, learning, consumables, and other nonspell abilities. If a researched Origin optimization also applies to that formula, multiply the base cost by both remaining-cost factors (Metamagic 0.9 or 0.8; optimization 0.9), then ceil once, minimum1. Without Metamagic existing optimization rule unchanged. Never discount a cost twice, no free spell and no change to cooldowns.",
+        "control": "Stability adds +2/+4 to an applicable explicitly defined resistance rating for a control/disruption check only; opposing effect and threshold must be fixed before resolution. No new general save roll, no blanket immunity. If no applicable contest is contracted, it opens relevant resistance options rather than silently changing an effect.",
+        "other": "Battle Mage, Survival, Quick Casting and Arcane Body unlock eligibility for differentiated events/research at each tier only. No unspecified combat modifiers, automatic skills, action slots, resistance, cast time, or resource recovery."
+      },
+      "event_policy": "A combined trait can unlock a contextual option only when relevant to the concrete scene. Establish prerequisites, actual feasibility, costs, foreseeable risks, and outcome rules before commitment. Failure may open a coherent alternative branch; no mandatory combat, forced action or repeated analysis tax.",
+      "tracking": "Use player.combined_attribute_traits with policy_id, active map keyed by CB id, and unlocked records. Record each unlock once; do not award automatic XP, cash or mastery for qualifying."
+    },
+    "trait_evolution": {
+      "effective_turn": 51,
+      "examples": [
+        {
+          "source_family": "Super Strength",
+          "example_evolution": "Titan",
+          "example_trial": "Overcome a genuine giant's strength trial"
+        },
+        {
+          "source_family": "Spellcasting",
+          "example_evolution": "Magister",
+          "example_trial": "Resolve a complex magical phenomenon"
+        },
+        {
+          "source_family": "Foresight",
+          "example_evolution": "Sage",
+          "example_trial": "Overcome a spiritual trial"
+        },
+        {
+          "source_family": "Acrobatic",
+          "example_evolution": "Phantom",
+          "example_trial": "Overcome a special agility trial"
+        },
+        {
+          "source_family": "Fortitude",
+          "example_evolution": "Iron Body",
+          "example_trial": "Survive a meaningful endurance trial"
+        }
+      ],
+      "policy": "Examples are design directions only, not active quests, discovered locations, guaranteed transformations, or promises of new buffs. At a genuine earned opportunity, define the required family/tier, evidence and prerequisites, actual trial, costs, risks, success/failure conditions, and resulting trait contract before the player chooses. Player choice required; record unique evolution ID and resulting numerical stacking/replacement policy before applying. No automatic progression from threshold or level alone; no duplicate benefits. Separate from class milestones, species evolution and Origin evolution."
     }
   },
   "economy": {
@@ -368,7 +627,8 @@
     "variety": "every rolling 10 meaningful encounters target at least 4 encounter modes (combat, social, exploration, rescue, trade, environmental, research); no forced quota when fiction contradicts; do not repeat same species/faction/attack pattern without reason",
     "spawn": "create stable entity ID, location, motive, disposition, HP/ATK/DEF/MR, skills, loot policy before resolving; once created stats fixed except actual changes",
     "ecology": "track local pressure, migration, habitat and harvest; only named/instantiated entities and active region updates; no fabricated global populations",
-    "sapience": "not an enemy by species; NPC autonomy, consent, trade and consequences"
+    "sapience": "not an enemy by species; NPC autonomy, consent, trade and consequences",
+    "choice_design": "When a scene supports multiple feasible approaches, offer meaningful branches based on single or combined permanent attributes, passive traits, actually learned spells, owned items, NPC relationships, knowledge and previous experiences. Ordinary alternatives remain available where feasible. Check requirements transparently, no universal success or compulsory combat; failure can lead to coherent consequences and alternate paths. Do not spawn illustrative examples or invent success conditions after a choice."
   },
   "creation": {
     "choices": {
@@ -606,6 +866,14 @@
       "effective_turn": 51,
       "decision": "User asks for differentiated attribute threshold passives and event options while keeping one ATK. GM defines permanent thresholds10/20/30/50 for STR, INT, VIT, AGI, WIL, with only highest tier's numeric bonus applying. STR Cường Lực and VIT Thể Chất Cường Kiện activate immediately because both permanent attributes already10. No attribute allocations, no retroactive outcomes, no turn/time/RNG. All other existing per-point and level milestones unchanged. Explicit GM decisions: thresholds, bonus percentages, rounding, application order, utility check requirements and actor scope.",
       "source": "user: atk chung nhưng các chỉ số như STR, INT bổ sung thứ gì đó cho nhánh phép hoặc int ví dụ int giá trị X gain passive tăng dmg phép thông thái, dùng vượt qua các sự kiện nhất định,.. str giá trị X thì có superstreng,...",
+      "elapsed_minutes": 0
+    },
+    {
+      "id": "ASTER-D010",
+      "version": 10,
+      "effective_turn": 51,
+      "decision": "Player approved Life in Adventure-inspired extension: retain v9 single-attribute thresholds and values; add family aliases, eight combined traits at both permanent attributes13/20, contextual event alternatives, and event-driven trait evolution opportunities. GM operational definitions: highest-tier-only; Weapon Mastery accuracy+2/+4; Toughness floor DEF bonus10%/20% before penetration; Metamagic 10%/20% on eligible learned spells with multiplicative researched Origin optimization and one final ceiling; Stability +2/+4 for explicit control contests only. Other four combined traits unlock contextual options/research, not automatic skills or unspecified bonuses. Trait evolution examples remain uninstantiated until actual qualifying scenes and player choice. No current combined trait eligibility, no stat/resource/skill/point/time/RNG changes.",
+      "source": "user: Duyệt cơ chế tham khảo Life in Adventure, cập nhật canon v10",
       "elapsed_minutes": 0
     }
   ],

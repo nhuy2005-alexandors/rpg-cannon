@@ -1009,7 +1009,8 @@
         "Rune matrix quote35G+3 Lam Thạch,90min, no order",
         "IT035 iron pickaxe1 25G, IT036 torch1 4G; Gold245->216",
         "Rules v8 effective T051: shared ATK19–24, former melee-only modifier migrated once; 5 free points unchanged.",
-        "Rules v9 effective T051: automatic STR10 Cường Lực +10% physical damage and VIT10 Thể Chất Cường Kiện 5% physical reduction. No other stats or resources changed; 5 free points remain."
+        "Rules v9 effective T051: automatic STR10 Cường Lực +10% physical damage and VIT10 Thể Chất Cường Kiện 5% physical reduction. No other stats or resources changed; 5 free points remain.",
+        "Rules v10 effective T051: 8 combined traits with thresholds13/20 per paired attribute, none currently unlocked; v9 single passives unchanged; trait evolution opportunity system defined; no action/time/RNG or allocation."
       ],
       "receipts": [
         "XP-T050-001",
@@ -1065,7 +1066,7 @@
           ]
         }
       ],
-      "pending": "T051: allocate 5 free points or choose an available action. Shared ATK19–24, STR10 Cường Lực +10% physical ATK-based damage, VIT10 Thể Chất Cường Kiện 5% physical damage reduction after DEF. INT5/AGI5/WIL5 below first threshold. No points allocated. Order Rune matrix35G/3 Lam Thạch/90min, recover mana, shop, return to cave or visit ecology institute.",
+      "pending": "T051: allocate5 free points or choose action. Shared ATK19–24, STR10 Cường Lực +10% physical damage, VIT10 Thể Chất Cường Kiện −5% physical after DEF; no combined traits (both stats13+ needed). Order Rune matrix35G/3 Lam Thạch/90min, recover mana, shop, return to cave, or ecology institute. Trait evolution examples not active quests.",
       "adjudications": [
         "90min combined duration published; exact subdivisions not recorded. User now requests one unified ATK, effective T051, no time/action/RNG; preserve all prior combat."
       ],
@@ -1084,6 +1085,14 @@
           "effective_turn": 51,
           "decision": "User asks for differentiated attribute threshold passives and event options while keeping one ATK. GM defines permanent thresholds10/20/30/50 for STR, INT, VIT, AGI, WIL, with only highest tier's numeric bonus applying. STR Cường Lực and VIT Thể Chất Cường Kiện activate immediately because both permanent attributes already10. No attribute allocations, no retroactive outcomes, no turn/time/RNG. All other existing per-point and level milestones unchanged. Explicit GM decisions: thresholds, bonus percentages, rounding, application order, utility check requirements and actor scope.",
           "source": "user: atk chung nhưng các chỉ số như STR, INT bổ sung thứ gì đó cho nhánh phép hoặc int ví dụ int giá trị X gain passive tăng dmg phép thông thái, dùng vượt qua các sự kiện nhất định,.. str giá trị X thì có superstreng,...",
+          "elapsed_minutes": 0
+        },
+        {
+          "id": "ASTER-D010",
+          "version": 10,
+          "effective_turn": 51,
+          "decision": "Player approved Life in Adventure-inspired extension: retain v9 single-attribute thresholds and values; add family aliases, eight combined traits at both permanent attributes13/20, contextual event alternatives, and event-driven trait evolution opportunities. GM operational definitions: highest-tier-only; Weapon Mastery accuracy+2/+4; Toughness floor DEF bonus10%/20% before penetration; Metamagic 10%/20% on eligible learned spells with multiplicative researched Origin optimization and one final ceiling; Stability +2/+4 for explicit control contests only. Other four combined traits unlock contextual options/research, not automatic skills or unspecified bonuses. Trait evolution examples remain uninstantiated until actual qualifying scenes and player choice. No current combined trait eligibility, no stat/resource/skill/point/time/RNG changes.",
+          "source": "user: Duyệt cơ chế tham khảo Life in Adventure, cập nhật canon v10",
           "elapsed_minutes": 0
         }
       ]

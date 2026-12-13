@@ -266,12 +266,22 @@
           "turn": 51
         }
       ]
+    },
+    "combined_attribute_traits": {
+      "policy_id": "ASTER-D010",
+      "effective_turn": 51,
+      "active": {},
+      "unlocked": []
+    },
+    "trait_evolution": {
+      "pending": [],
+      "completed": []
     }
   },
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T051: allocate 5 free points or choose an available action. Shared ATK19–24, STR10 Cường Lực +10% physical ATK-based damage, VIT10 Thể Chất Cường Kiện 5% physical damage reduction after DEF. INT5/AGI5/WIL5 below first threshold. No points allocated. Order Rune matrix35G/3 Lam Thạch/90min, recover mana, shop, return to cave or visit ecology institute.",
+    "pending_choice": "T051: allocate5 free points or choose action. Shared ATK19–24, STR10 Cường Lực +10% physical damage, VIT10 Thể Chất Cường Kiện −5% physical after DEF; no combined traits (both stats13+ needed). Order Rune matrix35G/3 Lam Thạch/90min, recover mana, shop, return to cave, or ecology institute. Trait evolution examples not active quests.",
     "discovered_regions": [
       "R02"
     ],
