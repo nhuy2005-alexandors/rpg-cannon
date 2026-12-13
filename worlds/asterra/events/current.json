@@ -120,6 +120,152 @@
         }
       ],
       "pending": "T092: day5 14:55; HP170/170 MANA100/125 STA125/125 XP195/250 Gold114; 13 skills, 9 learned magic formulas. Q009 active, meet South Gate day6 08:00. Choose research Phong Bộ (90min16MP), Băng Tường (120min20MP), Quang Ấn (60min10MP), artifact evolution conditions, supplies, rest/escort or profile. v15 utility scaling flexible; no research committed. Research0/2 active, optimization1/2 occupied."
+    },
+    {
+      "id": "ASTER-T092",
+      "turn": 92,
+      "action": "Research Quang Ấn, review artifact evolution and supply shop",
+      "elapsed_minutes": 90,
+      "elapsed_seconds": 5400,
+      "changes": [
+        "MANA100->90; PRJ006 verified, FORM013 unlearned.",
+        "Stage3 proposed: demonstrated fusion and formula modification met; original structure independent of complete-formula fusion unmet. Reviewed supplies at unchanged prices; no purchase."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Nghiên cứu Quang Ấn",
+        "Xem điều kiện tiến hóa Ma Điển Vô Hạn",
+        "Mua vật phẩm tiêu hao"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T092-S01",
+          "elapsed_seconds": 3600,
+          "action": "Research Quang Ấn",
+          "changes": [
+            "MANA100->90; PRJ006 verified, FORM013 unlearned."
+          ]
+        },
+        {
+          "id": "ASTER-T092-S02",
+          "elapsed_seconds": 1800,
+          "action": "Review evolution and supplies",
+          "changes": [
+            "Stage3 proposed: demonstrated fusion and formula modification met; original structure independent of complete-formula fusion unmet. Reviewed supplies at unchanged prices; no purchase."
+          ]
+        }
+      ],
+      "adjudications": [
+        "GM establishes stage3 criteria and combined consultation/shop 30min; no automatic evolution."
+      ],
+      "pending": "T093: choose learn Quang Ấn, buy supplies, optimize, research, or prepare escort."
+    },
+    {
+      "id": "ASTER-T093",
+      "turn": 93,
+      "action": "Learn Quang Ấn, purchase supplies and review optimization",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "SK014 learned, 10 executable formula index; no extra cost.",
+        "IT062 mana potion1 (18G), IT063 HP potion1 (15G), IT064 rope15m1 (8G); Gold114->73; 3 HP and3 mana pots. No optimization yet."
+      ],
+      "receipts": [
+        "PAY-T093-001",
+        "LEDGER-T093-001",
+        "TRANSFER-T093-001",
+        "PAY-T093-002",
+        "LEDGER-T093-002",
+        "TRANSFER-T093-002",
+        "PAY-T093-003",
+        "LEDGER-T093-003",
+        "TRANSFER-T093-003"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Học Quang Ấn",
+        "Mua đồ đã chọn",
+        "Tối ưu hóa thêm một ma pháp (review)"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T093-S01",
+          "elapsed_seconds": 0,
+          "action": "Learn verified Quang Ấn",
+          "changes": [
+            "SK014 learned, 10 executable formula index; no extra cost."
+          ]
+        },
+        {
+          "id": "ASTER-T093-S02",
+          "elapsed_seconds": 900,
+          "action": "Purchase supplies and review optimization menu",
+          "changes": [
+            "IT062 mana potion1 (18G), IT063 HP potion1 (15G), IT064 rope15m1 (8G); Gold114->73; 3 HP and3 mana pots. No optimization yet."
+          ],
+          "receipt_ids": [
+            "PAY-T093-001",
+            "LEDGER-T093-001",
+            "TRANSFER-T093-001",
+            "PAY-T093-002",
+            "LEDGER-T093-002",
+            "TRANSFER-T093-002",
+            "PAY-T093-003",
+            "LEDGER-T093-003",
+            "TRANSFER-T093-003"
+          ]
+        }
+      ],
+      "adjudications": [
+        "Preserve published T093 purchase; exact former UI selections not available in saved transcript, do not infer any additional items. Combined travel/transaction/menu15min."
+      ],
+      "pending": "T094: choose optimization or other activity."
+    },
+    {
+      "id": "ASTER-T094",
+      "turn": 94,
+      "action": "Optimize Lưỡi Băng and streamline magic progression",
+      "elapsed_minutes": 60,
+      "elapsed_seconds": 3600,
+      "changes": [
+        "MANA90->85; SK013 base12MP effective11MP; FORM011 optimized PRJ007; both active slots filled.",
+        "Out-of-game D016: successful chosen research learns automatically; no redundant confirmation or evolution test; actual requirements preserved."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Tối ưu hóa Lưỡi Băng",
+        "Simplify repetitive gameplay"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T094-S01",
+          "elapsed_seconds": 3600,
+          "action": "Optimize Lưỡi Băng",
+          "changes": [
+            "MANA90->85; SK013 base12MP effective11MP; FORM011 optimized PRJ007; both active slots filled.",
+            "Out-of-game D016: successful chosen research learns automatically; no redundant confirmation or evolution test; actual requirements preserved."
+          ]
+        }
+      ],
+      "adjudications": [
+        "User selected Lưỡi Băng (confirmed UI state). No RNG. v16 design clarification costs no time or resources; prior T092/T093 learning history unchanged."
+      ],
+      "pending": "T095: Larkwood day5 17:40, HP170/170 MANA85/125 STA125/125 XP195/250 Gold73. 14 skills,10 learned spells; Khiên Gió9MP and Lưỡi Băng11MP optimized, both slots occupied. Q009 escort at South Gate day6 08:00. Options rest/escort, free exploration of town, research Phong Bộ or Băng Tường (one action success includes learning), pursue original spell as real development toward Kiến Tạo, profile. No compulsory evolution or research; stage3 not yet met. No combat.",
+      "design_decisions": [
+        {
+          "id": "ASTER-D016",
+          "version": 16,
+          "effective_turn": 95,
+          "decision": "Streamline gameplay. One player choice of an actual desired spell or research goal resolves learning, development, practical verification and mastery of the basic executable formula as one project when prerequisites are satisfied. Successful fusion or original-spell experiment immediately grants executable learned formula with no repeat confirmation, separate learn action or second costs; failure/partial result only for concrete obstacles or complex research contracted before spending. Mere observation/ownership, unchosen hypotheses and suspended incomplete research are not learning. Optional optimization is one project applied immediately; preserve actual optimization cost, formula access and active limits. Evolution uses earned real achievements, with requirements and unlock defined; automatically advances on fulfilling those requirements, no additional exam/ritual/confirmation, no repeated tasks for existing evidence. Stage3 still requires a genuinely original verified structure beyond complete-formula fusion; a chosen practical original spell project can simultaneously grant its spell and trigger evolution, no extra cost. Rank promotion occurs when mastery and any actual prerequisites are met, with next-rank contract documented before upgrade, no artificial retest. Menus favor world/exploration/combat/quests, concise research options when relevant; no repeat catalogue or mandatory extra menu turns. Maintain time, resources, meaningful mastery, action legality and RNG. Do not auto-spend on an unchosen project or retroactively change historical outcomes. No extra advancement or resources merely for this rule clarification.",
+          "source": "User: tối ưu hóa lưỡi băng / lối chơi gì phép tiến hóa rồi test, học, tối ưu rườm rà vậy / còn bị lặp",
+          "elapsed_minutes": 0
+        }
+      ]
     }
   ]
 }

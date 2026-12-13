@@ -1,16 +1,16 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 91,
-  "next_turn": 92,
+  "last_completed_turn": 94,
+  "next_turn": 95,
   "phase": "exploration",
   "clock": {
     "year": 312,
     "day": 5,
-    "minute_of_day": 895,
+    "minute_of_day": 1060,
     "second_of_minute": 0,
-    "total_elapsed_seconds": 370500,
-    "total_elapsed_minutes": 6175
+    "total_elapsed_seconds": 380400,
+    "total_elapsed_minutes": 6340
   },
   "player": {
     "id": "PC001",
@@ -35,7 +35,7 @@
         "max": 170
       },
       "MANA": {
-        "current": 100,
+        "current": 85,
         "max": 125
       },
       "STA": {
@@ -46,7 +46,7 @@
     "def": 8,
     "mr": 10,
     "move_m": 5,
-    "cash": 114,
+    "cash": 73,
     "location": "S02",
     "traits": [
       {
@@ -324,7 +324,7 @@
         "mastery": 0,
         "threshold": 50,
         "action": "main",
-        "mana": 12,
+        "mana": 11,
         "sta": 0,
         "cd": 3,
         "target": "line",
@@ -341,7 +341,30 @@
         "learned_turn": 91,
         "learning_method": "verified_fusion",
         "formula_id": "FORM011",
-        "contract": "Legal visible line15m long and1m wide, actual obstacles matter; one shared source damage roll, resolve each target's defense and reductions independently; friendly fire; no single-target range bonus; prior PRJ005 test credited, no extra cost."
+        "contract": "Legal visible line15m long and1m wide, actual obstacles matter; one shared source damage roll, resolve each target's defense and reductions independently; friendly fire; no single-target range bonus; prior PRJ005 test credited, no extra cost.",
+        "base_mana": 12,
+        "optimization_percent": 10
+      },
+      {
+        "id": "SK014",
+        "name": "Quang Ấn",
+        "mastery": 0,
+        "threshold": 50,
+        "sta": 0,
+        "ready_at_elapsed_seconds": 375900,
+        "learned_turn": 93,
+        "learning_method": "verified_fusion",
+        "formula_id": "FORM013",
+        "rank": "Common II",
+        "action": "main",
+        "mana": 6,
+        "cd": 3,
+        "target": "position",
+        "range_m": 10,
+        "light_radius_m": 10,
+        "duration_seconds": 7200,
+        "staff_bonus": false,
+        "contract": "Stationary non-damaging light at legal visible location within10m; fixed radius10m, duration120min; no shield or offensive multiplier."
       }
     ],
     "artifact_id": "ART001",
@@ -358,7 +381,7 @@
     "accuracy_bonus_from_alloc": 1,
     "evasion_bonus_from_alloc": 0,
     "currency": "Gold",
-    "local_location": "L02",
+    "local_location": "L05",
     "milestones": {
       "pending": [],
       "completed": [],
@@ -515,7 +538,7 @@
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T092: day5 14:55; HP170/170 MANA100/125 STA125/125 XP195/250 Gold114; 13 skills, 9 learned magic formulas. Q009 active, meet South Gate day6 08:00. Choose research Phong Bộ (90min16MP), Băng Tường (120min20MP), Quang Ấn (60min10MP), artifact evolution conditions, supplies, rest/escort or profile. v15 utility scaling flexible; no research committed. Research0/2 active, optimization1/2 occupied.",
+    "pending_choice": "T095: Larkwood day5 17:40, HP170/170 MANA85/125 STA125/125 XP195/250 Gold73. 14 skills,10 learned spells; Khiên Gió9MP and Lưỡi Băng11MP optimized, both slots occupied. Q009 escort at South Gate day6 08:00. Options rest/escort, free exploration of town, research Phong Bộ or Băng Tường (one action success includes learning), pursue original spell as real development toward Kiến Tạo, profile. No compulsory evolution or research; stage3 not yet met. No combat.",
     "discovered_regions": [
       "R02"
     ],
@@ -531,7 +554,7 @@
       "SP55",
       "SP56"
     ],
-    "local_location": "L02",
+    "local_location": "L05",
     "discovered_local_areas": [
       "L01",
       "L02",
@@ -669,7 +692,7 @@
       "CRE006"
     ],
     "position": {
-      "description": "Larkwood, guild/quiet study area; three fusion hypotheses reviewed."
+      "description": "Larkwood, near supply shop / quiet study location, after completing optimization; escort tomorrow."
     },
     "phase": "exploration",
     "library_access": {
@@ -1966,6 +1989,53 @@
         "formula_id": "FORM007",
         "usable": false,
         "contract": "retained learning source; learned T090"
+      },
+      {
+        "id": "IT062",
+        "name": "Thuốc hồi MANA",
+        "kind": "consumable",
+        "rank": "Common",
+        "qty": 1,
+        "owner": "PC001",
+        "acquired_turn": 93,
+        "purchase_price_per_unit": 18,
+        "seller": "NPC008",
+        "source_quote": "MQ088-01",
+        "contract": {
+          "restore_mana": 20
+        },
+        "restore_mana": 20
+      },
+      {
+        "id": "IT063",
+        "name": "Thuốc hồi HP",
+        "kind": "consumable",
+        "rank": "Common",
+        "qty": 1,
+        "owner": "PC001",
+        "acquired_turn": 93,
+        "purchase_price_per_unit": 15,
+        "seller": "NPC008",
+        "source_quote": "MQ088-02",
+        "contract": {
+          "restore_hp": 30
+        },
+        "restore_hp": 30
+      },
+      {
+        "id": "IT064",
+        "name": "Dây thừng 15m",
+        "kind": "utility",
+        "rank": "Common I",
+        "qty": 1,
+        "owner": "PC001",
+        "acquired_turn": 93,
+        "purchase_price_per_unit": 8,
+        "seller": "NPC008",
+        "source_quote": "MQ088-06",
+        "contract": {
+          "length_m": 15
+        }
       }
     ],
     "organizations": [],
@@ -2074,6 +2144,18 @@
         },
         {
           "item_id": "IT061",
+          "qty": 1
+        },
+        {
+          "item_id": "IT062",
+          "qty": 1
+        },
+        {
+          "item_id": "IT063",
+          "qty": 1
+        },
+        {
+          "item_id": "IT064",
           "qty": 1
         }
       ]
@@ -2678,7 +2760,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 895,
+    "last_processed_minute": 1060,
     "active_regions": [
       "R02"
     ],
@@ -3374,6 +3456,78 @@
           }
         ],
         "balance_after": 114
+      },
+      {
+        "id": "LEDGER-T093-001",
+        "turn": 93,
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "currency": "Gold",
+        "amount": 18,
+        "debit": {
+          "account_owner": "PC001",
+          "amount": 18
+        },
+        "credit": {
+          "account_owner": "NPC008",
+          "amount": 18
+        },
+        "items": [
+          {
+            "item_id": "IT062",
+            "qty": 1
+          }
+        ],
+        "balance_after": 96
+      },
+      {
+        "id": "LEDGER-T093-002",
+        "turn": 93,
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "currency": "Gold",
+        "amount": 15,
+        "debit": {
+          "account_owner": "PC001",
+          "amount": 15
+        },
+        "credit": {
+          "account_owner": "NPC008",
+          "amount": 15
+        },
+        "items": [
+          {
+            "item_id": "IT063",
+            "qty": 1
+          }
+        ],
+        "balance_after": 81
+      },
+      {
+        "id": "LEDGER-T093-003",
+        "turn": 93,
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "currency": "Gold",
+        "amount": 8,
+        "debit": {
+          "account_owner": "PC001",
+          "amount": 8
+        },
+        "credit": {
+          "account_owner": "NPC008",
+          "amount": 8
+        },
+        "items": [
+          {
+            "item_id": "IT064",
+            "qty": 1
+          }
+        ],
+        "balance_after": 73
       }
     ],
     "market_quotes": [
@@ -3926,7 +4080,7 @@
         "location": "L05",
         "unit_price": 18,
         "currency": "Gold",
-        "stock": 8,
+        "stock": 7,
         "contract": {
           "restore_mana": 20
         },
@@ -3943,7 +4097,7 @@
         "location": "L05",
         "unit_price": 15,
         "currency": "Gold",
-        "stock": 10,
+        "stock": 9,
         "contract": {
           "restore_hp": 30
         },
@@ -4013,7 +4167,7 @@
         "location": "L05",
         "unit_price": 8,
         "currency": "Gold",
-        "stock": 3,
+        "stock": 2,
         "contract": {
           "length_m": 15
         },
@@ -4603,6 +4757,65 @@
       },
       "learned_turn": 91,
       "source_skill_id": "SK013"
+    },
+    {
+      "id": "PRJ006",
+      "name": "Dung hợp Quang Ấn",
+      "artifact_id": "ART001",
+      "status": "completed",
+      "started_turn": 92,
+      "completed_turn": 92,
+      "stage": 1,
+      "stage_count": 1,
+      "inputs": [
+        "FORM007",
+        "FORM005"
+      ],
+      "formula_id": "FORM013",
+      "test": {
+        "elapsed_minutes": 60,
+        "mana": 10,
+        "success": true,
+        "material_cost": 0
+      },
+      "output_contract": {
+        "rank": "Common II",
+        "action": "main",
+        "mana": 6,
+        "cd": 3,
+        "target": "position",
+        "range_m": 10,
+        "light_radius_m": 10,
+        "duration_seconds": 7200,
+        "staff_bonus": false,
+        "contract": "Stationary non-damaging light at legal visible location within10m; fixed radius10m, duration120min; no shield or offensive multiplier."
+      },
+      "evidence_ids": [
+        "NOTE018"
+      ],
+      "result": "Verified T092; learned T093 without additional cost.",
+      "learned_turn": 93,
+      "source_skill_id": "SK014"
+    },
+    {
+      "id": "PRJ007",
+      "name": "Tối ưu hóa Lưỡi Băng",
+      "artifact_id": "ART001",
+      "status": "completed",
+      "started_turn": 94,
+      "completed_turn": 94,
+      "stage": 1,
+      "stage_count": 1,
+      "formula_id": "FORM011",
+      "test": {
+        "elapsed_minutes": 60,
+        "mana": 5,
+        "success": true
+      },
+      "result": "ceil(12*.9)=11 mana; second active optimization slot occupied.",
+      "evidence_ids": [
+        "NOTE020"
+      ]
     }
   ],
   "receipts": {
@@ -5400,6 +5613,48 @@
           "IT025"
         ],
         "verified": true
+      },
+      {
+        "id": "PAY-T093-001",
+        "turn": 93,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "currency": "Gold",
+        "amount": 18,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT062"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T093-002",
+        "turn": 93,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "currency": "Gold",
+        "amount": 15,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT063"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T093-003",
+        "turn": 93,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "currency": "Gold",
+        "amount": 8,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT064"
+        ],
+        "verified": true
       }
     ],
     "transfers": [
@@ -6002,6 +6257,51 @@
           }
         ],
         "verified": true
+      },
+      {
+        "id": "TRANSFER-T093-001",
+        "turn": 93,
+        "actor": "PC001",
+        "source": "NPC008",
+        "destination": "INV001",
+        "source_owner": "NPC008",
+        "items": [
+          {
+            "item_id": "IT062",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T093-002",
+        "turn": 93,
+        "actor": "PC001",
+        "source": "NPC008",
+        "destination": "INV001",
+        "source_owner": "NPC008",
+        "items": [
+          {
+            "item_id": "IT063",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T093-003",
+        "turn": 93,
+        "actor": "PC001",
+        "source": "NPC008",
+        "destination": "INV001",
+        "source_owner": "NPC008",
+        "items": [
+          {
+            "item_id": "IT064",
+            "qty": 1
+          }
+        ],
+        "verified": true
       }
     ],
     "skill_mastery": [
@@ -6213,8 +6513,8 @@
     "draw_index": 48
   },
   "journal": {
-    "last_event_id": "ASTER-T091",
-    "last_durable_turn": 91,
+    "last_event_id": "ASTER-T094",
+    "last_durable_turn": 94,
     "checkpoint_interval": 30,
     "last_archived_turn": 90,
     "next_periodic_checkpoint": 120,
@@ -6335,6 +6635,24 @@
           "learned_turn": 91,
           "accessible_from_turn": 91,
           "access_reason": "automatic v14; no separate storage action",
+          "optimized": true,
+          "optimization": {
+            "turn": 94,
+            "base_mana": 12,
+            "effective_mana": 11,
+            "discount_percent": 10,
+            "project_id": "PRJ007"
+          }
+        },
+        {
+          "id": "FORM013",
+          "name": "Quang Ấn",
+          "source_skill_id": "SK014",
+          "status": "understood",
+          "research_basis": "PRJ006 / NOTE018",
+          "learned_turn": 93,
+          "accessible_from_turn": 93,
+          "access_reason": "automatic v14",
           "optimized": false
         }
       ],
@@ -6361,14 +6679,22 @@
         {
           "id": "PRJ005",
           "status": "completed"
+        },
+        {
+          "id": "PRJ006",
+          "status": "completed"
+        },
+        {
+          "id": "PRJ007",
+          "status": "completed"
         }
       ],
       "capabilities": {
         "analysis": "SK005",
         "archive": "Unlimited automatic access to all genuinely understood magical formulas of the owner; formula index not a storage system. Verified unlearned research stays non-executable.",
-        "optimization": "Up to two independently fully researched and optimized accessible understood formulas; existing ceil(0.9*base MANA), minimum1 and v10 Metamagic interaction; currently zero active. No duplicate discount.",
-        "fusion": "Expanded research using compatible understood formulas automatically accessible to Ma Điển; establish input, hypothesis, cost, testing and output contract before use; no free learning or rarity gain.",
-        "creation": "Future open-ended; stage3 capabilities not automatically unlocked.",
+        "optimization": "Optional one research project per eligible formula, applied immediately on success. Up to two active optimized formulas; shared formula cost policy and Metamagic stacking preserved.",
+        "fusion": "A chosen research project includes verification and learning in one action on success; compatible genuinely understood formulas; establish inputs, effects, cost, time, and prerequisites. No separate repeat learning, no automatic rarity. Complex or incomplete research only when actual obstacles justify it.",
+        "creation": "Stage3 Kiến Tạo locked; one original structure research project may be undertaken at stage2 as qualification, using established principles. On success grant spell and automatic evolution if requirements met. No redundant test.",
         "recast": "Main action; accessible understood executable learned formula only; actual formula cost and target limits; shared artifact recast CD4 (24 simulated seconds from activation) plus respect source cooldown; no extra attack or free duplication."
       },
       "evolution": {
@@ -6380,13 +6706,43 @@
           "Dominion",
           "Genesis"
         ],
-        "policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, concurrent project limits, and outputs must be established before player commitment. Do not force every acquired magical item into a project. Evolution advances magical intervention capabilities, never storage capacity.",
+        "policy": "Advance automatically on established meaningful demonstrated requirements, using existing real research, combat, exploration or other relevant evidence. No arbitrary test, ritual, shopping list or duplicate action. Define actual requirements and unlocks beforehand; genuine original-spell experiment may count toward stage3 and learn spell in same action; no automatic evolution from merely discussing or repeating completed evidence.",
         "next_stage_requirements": {
           "stage": 3,
           "name": "Architect",
           "name_vi": "Kiến Tạo",
-          "status": "undiscovered_requirements",
-          "policy": "Must be grounded in meaningful demonstrated development; no automatic test, shopping list or advancement. No formula storage unlock; define genuine new capability before commitment."
+          "status": "researching",
+          "requirements": [
+            {
+              "id": "ARC-R01",
+              "name": "Demonstrated compatible fusion",
+              "met": true,
+              "evidence": [
+                "PRJ002",
+                "PRJ003",
+                "PRJ005",
+                "PRJ006"
+              ]
+            },
+            {
+              "id": "ARC-R02",
+              "name": "Demonstrated formula modification/optimization",
+              "met": true,
+              "evidence": [
+                "PRJ004",
+                "PRJ007"
+              ]
+            },
+            {
+              "id": "ARC-R03",
+              "name": "Independently construct and verify a new magical structure from understood principles rather than simply combine complete spells",
+              "met": false
+            }
+          ],
+          "proposed_unlocks": {
+            "creation": "Independent spell design and component-level formula modification, using established magical principles; actual costs/limits in each contract; no storage capacity unlock"
+          },
+          "policy": "Meaningful research toward a real desired capability qualifies as evidence; no separate evolution exam, repeated verification, learning step, ritual or shopping list. One chosen original spell project is permitted as an exploratory stage2 project; if successful and all requirements met, learn resulting executable formula and evolve in that same action at no extra cost. No current automatic advancement without evidence of ARC-R03."
         },
         "previous_proposal": {
           "superseded_turn": 52,
@@ -6776,7 +7132,7 @@
                 "FORM007",
                 "FORM005"
               ],
-              "status": "hypothesis_unverified",
+              "status": "learned",
               "research": {
                 "minutes": 60,
                 "mana": 10
@@ -6789,10 +7145,42 @@
                 "mana": 6,
                 "cd": 3,
                 "limits": "Stationary light only, no damage or shield; radius fixed unless a future explicitly researched upgrade changes it."
-              }
+              },
+              "project_id": "PRJ006"
             }
           ],
           "limitations": "Unverified; no research cost paid, no spells learned. Contracts updated forward by D015 from T092."
+        },
+        {
+          "id": "NOTE018",
+          "turn": 92,
+          "name": "Thử nghiệm Quang Ấn",
+          "type": "verified_fusion_experiment",
+          "findings": [
+            "FORM007 and FORM005 combined as fixed stationary light",
+            "Verified output 10m light, 10m placement,120min,6MP,CD3"
+          ],
+          "limitations": "No damage/shield; unlearned until T093 under then-current rule."
+        },
+        {
+          "id": "NOTE019",
+          "turn": 93,
+          "name": "Học Quang Ấn",
+          "type": "learning_completion",
+          "findings": [
+            "SK014 learned; previous experiment credited"
+          ],
+          "limitations": "No additional resource or learning time."
+        },
+        {
+          "id": "NOTE020",
+          "turn": 94,
+          "name": "Tối ưu hóa Lưỡi Băng",
+          "type": "verified_optimization",
+          "findings": [
+            "Base12MP to effective11MP; no change to damage or other parameters."
+          ],
+          "limitations": "Both optimization slots now occupied; no additional discount."
         }
       ],
       "stage_name_vi": "Dung Hợp",
@@ -6804,6 +7192,14 @@
           "discount_percent": 10,
           "base_mana": 10,
           "effective_mana": 9
+        },
+        {
+          "formula_id": "FORM011",
+          "source_skill_id": "SK013",
+          "optimized_turn": 94,
+          "discount_percent": 10,
+          "base_mana": 12,
+          "effective_mana": 11
         }
       ],
       "formula_access_policy": "all_understood_unlimited_automatic"

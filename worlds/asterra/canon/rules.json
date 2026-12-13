@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "combat": {
     "action_economy": {
       "move": 1,
@@ -42,7 +42,7 @@
       "INT": "MANA+5 per allocated point, spell accuracy +1 per 3 allocated points, INT-scaled attack sources and existing magic milestone passives and contextual event checks.",
       "WIL": "MR+1 per allocated point; WIL-scaled sources and existing milestone passives."
     },
-    "skill_mastery": "effective use +5 once per distinct meaningful application, failure +1 only meaningful; rank thresholds Common50 Rare90 Epic150 Legendary240; next-rank effect documented before upgrade",
+    "skill_mastery": "Effective use +5 once per distinct meaningful application, meaningful failure +1; rank thresholds Common50 Rare90 Epic150 Legendary240. When threshold and actual prerequisites met, promote in same action, with next-rank effect documented before promotion; no redundant test or forced additional study. No invented effect or automatic promotion without defined next-rank contract.",
     "rarity": [
       "Common",
       "Rare",
@@ -1258,15 +1258,37 @@
       "staff_range_bonus": false,
       "friendly_fire": true,
       "on_hit": "movement reduced2m for2 combat rounds including cast; no stacking, refresh duration, immunity if applicable",
-      "status": "learned_T091_automatically_accessible",
+      "status": "learned_T091_optimized_T094",
       "source_skill_id": "SK013",
-      "contract": "Legal visible line15m long and1m wide, actual obstacles matter; one shared source damage roll, resolve each target's defense and reductions independently; friendly fire; no single-target range bonus; prior PRJ005 test credited, no extra cost."
+      "contract": "Legal visible line15m long and1m wide, actual obstacles matter; one shared source damage roll, resolve each target's defense and reductions independently; friendly fire; no single-target range bonus; prior PRJ005 test credited, no extra cost.",
+      "effective_mana": 11
+    },
+    {
+      "id": "FORM013",
+      "name": "Quang Ấn",
+      "rank": "Common II",
+      "action": "main",
+      "mana": 6,
+      "cd": 3,
+      "target": "position",
+      "range_m": 10,
+      "light_radius_m": 10,
+      "duration_seconds": 7200,
+      "staff_bonus": false,
+      "contract": "Stationary non-damaging light at legal visible location within10m; fixed radius10m, duration120min; no shield or offensive multiplier.",
+      "source_skill_id": "SK014",
+      "status": "learned_T093_automatically_accessible",
+      "learning": {
+        "method": "verified fusion PRJ006 T092; learned T093 before streamlined v16",
+        "additional_mana": 0,
+        "additional_minutes": 0
+      }
     }
   ],
   "research": {
     "origin": {
       "formula_capacity": null,
-      "currently_understood": 6,
+      "currently_understood": 10,
       "research_slots": 2,
       "projects_active": 0,
       "acquired_sources": [
@@ -1274,18 +1296,28 @@
         "IT013",
         "IT014",
         "IT039",
-        "IT040"
+        "IT040",
+        "IT061"
       ],
-      "policy": "The Ma Điển automatically has access to every magical formula genuinely understood by its owner; no storage action, storage slots, capacity limit, fee, mana or time. Learned spells are automatically registered as accessible; the list is an informational index, not a second progression system. Verified experimental but unlearned formulas remain available as research evidence, not executable spells. Mere possession, observation or analysis does not confer understanding or learning. Ordinary learning, actual research, optimization, fusion, modification and creation retain their prerequisites and contracts. Only concurrent research and active optimization slots are limited (stage2: two each). Evolution extends genuine magical intervention capabilities, not formula storage. No new evolution, spell, active optimization or resource gain from this revision.",
+      "policy": "All genuinely understood formulas automatically accessible; no storage action or cap. Successful chosen fusion/original-spell research or ordinary learning immediately grants learned executable spell when prerequisites met, in the same resolved action, no duplicate learn/confirmation or spend. Unchosen hypotheses, partial/failed experiments and mere observation/possession remain non-executable. Active concurrent research and optimization limited as contracted; current stage2 two each. Evolution extends genuine magical intervention not storage.",
       "identification_policy": "Ordinary known loot/materials automatically show known name, rank and ordinary use. Unknown materials may be identified by ordinary observation, existing knowledge or NPC. Origin analysis is for hidden properties and magical mechanisms, not a mandatory per-item tax.",
-      "evolution_policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, concurrent project limits, and outputs must be established before player commitment. Do not force every acquired magical item into a project. Evolution advances magical intervention capabilities, never storage capacity.",
+      "evolution_policy": "Advance automatically on established meaningful demonstrated requirements, using existing real research, combat, exploration or other relevant evidence. No arbitrary test, ritual, shopping list or duplicate action. Define actual requirements and unlocks beforehand; genuine original-spell experiment may count toward stage3 and learn spell in same action; no automatic evolution from merely discussing or repeating completed evidence.",
       "formula_access_policy": "all_understood_unlimited_automatic",
-      "optimization_slots": 2
+      "optimization_slots": 2,
+      "workflow": {
+        "effective_turn": 95,
+        "ordinary_learning": "One chosen learning project with actual prerequisites/cost/time, immediately learn on success.",
+        "fusion_and_creation": "One chosen project includes development, verification and executable learning; no extra confirm or completion step. Define actual cost and effects before commitment, additional stages only for substantive complexity or concrete obstacle.",
+        "optimization": "Optional, one chosen project, apply immediately; active capacity unchanged.",
+        "artifact_evolution": "Use earned meaningful evidence, when documented requirements are all met automatically evolve in same action with no extra ceremony or payment.",
+        "interface": "Do not repeatedly offer the same learning/confirmation/optimization menu for completed projects; keep world-first choices; allow legal ordered chains."
+      },
+      "active_optimizations": 2
     },
     "world_first_item_policy": {
       "effective_turn": 52,
       "principle": "World-first item design. Items exist for their intrinsic properties, ecology, culture, professions, economy and ordinary uses, not to create progression for PC001. Some may support actual player needs; others may be traded, used by other actors, mundane, unsuitable, or of negligible value. No forced synergy, tailored drop, upgrade, fusion, absorption, or artifact/species compatibility merely because the player obtained an item. Ordinary item descriptions should be concise, with no compulsory upgrade suggestion or analysis. Require a concrete causal mechanism and relevant established contract before proposing use in a specific project. Preserve actual findings and past costs, do not invent new hidden benefits or automatic uses.",
-      "artifact_policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, concurrent project limits, and outputs must be established before player commitment. Do not force every acquired magical item into a project. Evolution advances magical intervention capabilities, never storage capacity."
+      "artifact_policy": "Advance automatically on established meaningful demonstrated requirements, using existing real research, combat, exploration or other relevant evidence. No arbitrary test, ritual, shopping list or duplicate action. Define actual requirements and unlocks beforehand; genuine original-spell experiment may count toward stage3 and learn spell in same action; no automatic evolution from merely discussing or repeating completed evidence."
     }
   },
   "revision_history": [
@@ -1372,6 +1404,14 @@
       "effective_turn": 92,
       "decision": "Refine v13 blanket potency scaling. Damage, healing, shield capacity and created-object durability normally use explicit source/attribute scaling. Utility/support can use fixed amounts, stepped attribute bonuses, continuous scaling only if justified, or qualitative contracts; not every utility needs growth. For stepped scaling define base, increment, relevant effective attribute and threshold before commitment; use base + increment*floor(effective attribute/step). These skill thresholds are separate from permanent attribute breakthroughs; gear can affect effective attribute for skill effects only. Preserve existing direct scaling for established healing/shield/focus and damage. Quang Cầu radius revised prospectively to6+2*floor(INT/10)m. Cảm Nhận Ma Lực stays fixed15m, slow stays fixed2m/2 rounds. Unverified Phong Bộ proposal becomes +2+floor(INT/10)m; Băng Tường durability retains INT300%, dimensions fixed3x2m; Quang Ấn proposed fixed10m radius. All current INT10 effects unchanged. No resource/time/RNG changes, no new learned ability or automatic evolution, no change to costs, durations, cooldowns or ranges absent explicit skill contract.",
       "source": "User: có skill tạo đồ bền, dmg thì scale ok nhưng không phải mấy skill bổ trợ nào cũng scale có thể tự tăng một mức nào đó theo atr",
+      "elapsed_minutes": 0
+    },
+    {
+      "id": "ASTER-D016",
+      "version": 16,
+      "effective_turn": 95,
+      "decision": "Streamline gameplay. One player choice of an actual desired spell or research goal resolves learning, development, practical verification and mastery of the basic executable formula as one project when prerequisites are satisfied. Successful fusion or original-spell experiment immediately grants executable learned formula with no repeat confirmation, separate learn action or second costs; failure/partial result only for concrete obstacles or complex research contracted before spending. Mere observation/ownership, unchosen hypotheses and suspended incomplete research are not learning. Optional optimization is one project applied immediately; preserve actual optimization cost, formula access and active limits. Evolution uses earned real achievements, with requirements and unlock defined; automatically advances on fulfilling those requirements, no additional exam/ritual/confirmation, no repeated tasks for existing evidence. Stage3 still requires a genuinely original verified structure beyond complete-formula fusion; a chosen practical original spell project can simultaneously grant its spell and trigger evolution, no extra cost. Rank promotion occurs when mastery and any actual prerequisites are met, with next-rank contract documented before upgrade, no artificial retest. Menus favor world/exploration/combat/quests, concise research options when relevant; no repeat catalogue or mandatory extra menu turns. Maintain time, resources, meaningful mastery, action legality and RNG. Do not auto-spend on an unchosen project or retroactively change historical outcomes. No extra advancement or resources merely for this rule clarification.",
+      "source": "User: tối ưu hóa lưỡi băng / lối chơi gì phép tiến hóa rồi test, học, tối ưu rườm rà vậy / còn bị lặp",
       "elapsed_minutes": 0
     }
   ],
