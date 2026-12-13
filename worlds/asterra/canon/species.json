@@ -726,5 +726,18 @@
     "counterplay": "maintain range or use terrain; no inherent magical immunity established",
     "harvest_or_trade": "hide and fangs; fixed per individual",
     "stat_policy": "individual instance required; no level scaling or automatic hostility"
+  },
+  {
+    "id": "SP57",
+    "name": "Lửng Hàm Đen",
+    "kind": "beast",
+    "region": "R02",
+    "tier": 1,
+    "habitat": "woodland and stream-side dens under tree roots; individual observed at Silverbrook",
+    "behavior": "Predation on livestock observed; not automatic hostility for every individual.",
+    "signature": "Low elongated dark-furred body, large claws",
+    "counterplay": "Use observed terrain and movement; no inherent magical immunity established.",
+    "harvest_or_trade": "Hide, claws, fangs and meat observed; quantities determined for each individual.",
+    "stat_policy": "Individual instance required; no enemy scaling or automatic hostility."
   }
 ]

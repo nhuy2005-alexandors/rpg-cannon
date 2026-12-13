@@ -266,6 +266,386 @@
           "elapsed_minutes": 0
         }
       ]
+    },
+    {
+      "id": "ASTER-T095",
+      "turn": 95,
+      "action": "Withdraw escort and seek new quests",
+      "elapsed_minutes": 875,
+      "elapsed_seconds": 52500,
+      "changes": [
+        "Q009 cancelled in advance; no penalty/payment; reassigned. MANA85->125, ration5->4. Day6 08:15. Q010–013 offered. No further quest accepted."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Nghỉ ngơi",
+        "Bỏ nhiệm vụ hộ tống",
+        "Tìm nhiệm vụ khác"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T095-S01",
+          "elapsed_seconds": 52500,
+          "action": "Withdraw escort, rest overnight and read new guild board",
+          "changes": [
+            "Q009 cancelled in advance; no penalty/payment; reassigned. MANA85->125, ration5->4. Day6 08:15. Q010–013 offered. No further quest accepted."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Combined elapsed time as narrated; exact split of overnight rest, cancellation and board review not established."
+      ]
+    },
+    {
+      "id": "ASTER-T096",
+      "turn": 96,
+      "action": "Accept predator hunt and depart",
+      "elapsed_minutes": 55,
+      "elapsed_seconds": 3300,
+      "changes": [
+        "Broken fence, two sheep missing over three days; farmer reports low elongated predator usually at dusk. Large claw prints and dried blood toward stream brush. No contact."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Nhận nhiệm vụ 02 và bắt đầu"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T096-S01",
+          "elapsed_seconds": 3300,
+          "action": "Accept Q011 and travel to Silverbrook farm",
+          "changes": [
+            "Broken fence, two sheep missing over three days; farmer reports low elongated predator usually at dusk. Large claw prints and dried blood toward stream brush. No contact."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T097",
+      "turn": 97,
+      "action": "Find predator den",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "Follow approx300m to den; sheep carcass, bones, Lửng Hàm Đen level6 HP155/155 at14m, not aware of PC; clear line."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Lần theo dấu chân và vệt máu",
+        "Khảo sát bụi cây"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T097-S01",
+          "elapsed_seconds": 900,
+          "action": "Track prints and search brush",
+          "changes": [
+            "Follow approx300m to den; sheep carcass, bones, Lửng Hàm Đen level6 HP155/155 at14m, not aware of PC; clear line."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Creature stats as publicly established in T097–T100; unobserved DEF/AGI/natural damage unspecified instead of fabricating exact values."
+      ]
+    },
+    {
+      "id": "ASTER-T098",
+      "turn": 98,
+      "action": "Ice arrow at 14m",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Source35, raw78, damage70; HP85/155; MANA125->117; mastery15/50; slow2m two rounds; predator moves4m, gap10m, no attack."
+      ],
+      "receipts": [
+        "MASTERY-T098-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 49,
+          "seed_before": 1162864640,
+          "raw": 2981703879,
+          "seed_after": 2981703879,
+          "sides": 8,
+          "result": 8,
+          "purpose": "Băng Tiễn source vs CRE008"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Băng Tiễn"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T098-S01",
+          "elapsed_seconds": 6,
+          "action": "Băng Tiễn, round1",
+          "changes": [
+            "Source35, raw78, damage70; HP85/155; MANA125->117; mastery15/50; slow2m two rounds; predator moves4m, gap10m, no attack."
+          ],
+          "receipt_ids": [
+            "MASTERY-T098-001"
+          ],
+          "rng_draw_indices": [
+            49
+          ],
+          "combat_round": 1
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T099",
+      "turn": 99,
+      "action": "Retreat and wind slash",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Source35, raw84, damage76; HP9/155; MANA117->109; mastery15/50; predator moves4m, gap11m; slow expires; no attack."
+      ],
+      "receipts": [
+        "MASTERY-T099-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 50,
+          "seed_before": 2981703879,
+          "raw": 1670576631,
+          "seed_after": 1670576631,
+          "sides": 8,
+          "result": 8,
+          "purpose": "Lưỡi Gió source vs CRE008"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Lùi 5m + Lưỡi Gió"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T099-S01",
+          "elapsed_seconds": 6,
+          "action": "Retreat5m and Lưỡi Gió, round2",
+          "changes": [
+            "Source35, raw84, damage76; HP9/155; MANA117->109; mastery15/50; predator moves4m, gap11m; slow expires; no attack."
+          ],
+          "receipt_ids": [
+            "MASTERY-T099-001"
+          ],
+          "rng_draw_indices": [
+            50
+          ],
+          "combat_round": 2
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T100",
+      "turn": 100,
+      "action": "Defeat predator and level up",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Source29, raw70, damage62, actual HP loss9; HP0/155 incapacitated; MANA109->101; mastery26/50; no enemy action. +75XP +35G; Lv4 EXP20/325; Gold108; max HP180 MANA130 STA130; +5 free points, no refill."
+      ],
+      "receipts": [
+        "MASTERY-T100-001",
+        "XP-T100-001",
+        "PAY-T100-001",
+        "LEDGER-T100-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 51,
+          "seed_before": 1670576631,
+          "raw": 2838295425,
+          "seed_after": 2838295425,
+          "sides": 8,
+          "result": 2,
+          "purpose": "Ma Lực Xung source vs CRE008"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Ma Lực Xung"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T100-S01",
+          "elapsed_seconds": 6,
+          "action": "Ma Lực Xung, round3",
+          "changes": [
+            "Source29, raw70, damage62, actual HP loss9; HP0/155 incapacitated; MANA109->101; mastery26/50; no enemy action. +75XP +35G; Lv4 EXP20/325; Gold108; max HP180 MANA130 STA130; +5 free points, no refill."
+          ],
+          "receipt_ids": [
+            "MASTERY-T100-001",
+            "XP-T100-001",
+            "PAY-T100-001",
+            "LEDGER-T100-001"
+          ],
+          "rng_draw_indices": [
+            51
+          ],
+          "combat_round": 3
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T101",
+      "turn": 101,
+      "action": "Finish predator and explore den",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "Predator dead, quest objective met; loot IT065–068 acquired; no repeat rewards. Den9m long, bones and rags, old leather pouch with17G and rusty knife uncollected; narrow cold-air rock fissure unexplored. No additional creature seen."
+      ],
+      "receipts": [
+        "LOOT-T101-001",
+        "TRANSFER-T101-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Kết liễu và thu thập chiến lợi phẩm",
+        "Khám phá hang ổ"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T101-S01",
+          "elapsed_seconds": 900,
+          "action": "Finish incapacitated predator, salvage and inspect den",
+          "changes": [
+            "Predator dead, quest objective met; loot IT065–068 acquired; no repeat rewards. Den9m long, bones and rags, old leather pouch with17G and rusty knife uncollected; narrow cold-air rock fissure unexplored. No additional creature seen."
+          ],
+          "receipt_ids": [
+            "LOOT-T101-001",
+            "TRANSFER-T101-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Loot fixed; combined15min; no additional RNG."
+      ]
+    },
+    {
+      "id": "ASTER-T102",
+      "turn": 102,
+      "action": "Collect pouch, turn in Q011, allocate INT",
+      "elapsed_minutes": 55,
+      "elapsed_seconds": 3300,
+      "changes": [
+        "Pouch17G and IT069 acquired. Q011 reward120G80XP, completed. Gold108->245, EXP20->100/325. Combined55min.",
+        "INT10->15; MANA max130->155, current101 unchanged; cumulative spell accuracy+1->+3, source33–40; no new permanent breakthrough or paired trait."
+      ],
+      "receipts": [
+        "LOOT-T102-001",
+        "TRANSFER-T102-001",
+        "LEDGER-T102-001",
+        "XP-T102-001",
+        "PAY-T102-001",
+        "LEDGER-T102-002"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Thu thập vàng và dao",
+        "Báo cáo nhiệm vụ",
+        "Phân bổ tất cả 5 điểm vào INT"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T102-S01",
+          "elapsed_seconds": 3300,
+          "action": "Collect pouch, return to guild and report",
+          "changes": [
+            "Pouch17G and IT069 acquired. Q011 reward120G80XP, completed. Gold108->245, EXP20->100/325. Combined55min."
+          ],
+          "receipt_ids": [
+            "LOOT-T102-001",
+            "TRANSFER-T102-001",
+            "LEDGER-T102-001",
+            "XP-T102-001",
+            "PAY-T102-001",
+            "LEDGER-T102-002"
+          ]
+        },
+        {
+          "id": "ASTER-T102-S02",
+          "elapsed_seconds": 0,
+          "action": "Allocate all five earned points to INT",
+          "changes": [
+            "INT10->15; MANA max130->155, current101 unchanged; cumulative spell accuracy+1->+3, source33–40; no new permanent breakthrough or paired trait."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T103",
+      "turn": 103,
+      "action": "Sell predator loot and unlock D-rank offers; refine combat toolkit",
+      "elapsed_minutes": 25,
+      "elapsed_seconds": 1500,
+      "changes": [
+        "IT065–069 sold 14 units total134G, Gold245->379; eligible for rank D quests; Q012/Q014/Q015 available not accepted."
+      ],
+      "receipts": [
+        "PAY-T103-001",
+        "TRANSFER-T103-001",
+        "LEDGER-T103-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Định giá và bán chiến lợi phẩm",
+        "Xem nhiệm vụ hạng D"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T103-S01",
+          "elapsed_seconds": 1500,
+          "action": "Sell loot and review D-rank board",
+          "changes": [
+            "IT065–069 sold 14 units total134G, Gold245->379; eligible for rank D quests; Q012/Q014/Q015 available not accepted."
+          ],
+          "receipt_ids": [
+            "PAY-T103-001",
+            "TRANSFER-T103-001",
+            "LEDGER-T103-001"
+          ]
+        }
+      ],
+      "pending": "T104: Day6 11:00:18 at Larkwood guild L02; Lv4 HP170/180 MANA101/155 STA125/130 EXP100/325 Gold379 INT15, STR10 VIT10 AGI5 WIL5, free0, DEF8 MR10 move5m spell accuracy+3. Fourteen learned skills, ten magic formulas, both optimization slots active. Q009 cancelled without penalty, Q011 completed and paid, Q010/Q012/Q013/Q014/Q015 available; D-rank eligible. Choose 1 accept/depart missing caravan Q012, 2 Nham Hùng Q014, 3 abandoned quarry Q015, 4 rest5h, 5 shop, 6 explore freely, 7 original magic design, 8 profile. v17 contextual combat grouping; no mechanical nerf. No combat.",
+      "adjudications": [
+        "Prices and board details as narrated. No purchases, new quest acceptance, time or RNG for subsequent design clarification."
+      ],
+      "design_decisions": [
+        {
+          "id": "ASTER-D017",
+          "version": 17,
+          "effective_turn": 104,
+          "decision": "Combat toolkit simplification: organize known combat skills into a small number of functional roles rather than displaying the full skill tree per turn. Four core combat role groups: Lưỡi Gió/default single attack with Ma Lực Xung fallback, Băng Thuật tactical single/line/area forms, Hộ Thuẫn general/projectile alternatives, Trị Liệu when useful. Cường Kích close-range fallback; minor sense/focus/analysis shown only when tactically meaningful; Quang Cầu/Quang Ấn mainly exploration light, still legal in combat when warranted. Offer normally 3–5 context-sensitive legal options with movement/terrain; not a mandatory cap. Do not hide an action needed for player intent or prevent free commands. This is grouping, not new skills or a mechanical merge: all individual formulas, mastery, rank, cooldowns, costs, optimizations, capabilities, and artifact unrestricted access remain intact; no shared CD, loadout slots, automatic casting, deletion or retroactive change. Future skill development prioritizes useful improvements or distinct modes of existing techniques rather than proliferating redundant names; a new independent ability only if meaningful new role/mechanic, and actual contract defined before research. v15 and v16 remain. No time/resource/RNG/turn change for revision.",
+          "source": "User: tinh chỉnh skill lại vô danh đang mang nguyên 1 cái skill tree đi đánh nhau",
+          "elapsed_minutes": 0
+        }
+      ]
     }
   ]
 }

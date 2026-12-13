@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "combat": {
     "action_economy": {
       "move": 1,
@@ -1310,7 +1310,8 @@
         "fusion_and_creation": "One chosen project includes development, verification and executable learning; no extra confirm or completion step. Define actual cost and effects before commitment, additional stages only for substantive complexity or concrete obstacle.",
         "optimization": "Optional, one chosen project, apply immediately; active capacity unchanged.",
         "artifact_evolution": "Use earned meaningful evidence, when documented requirements are all met automatically evolve in same action with no extra ceremony or payment.",
-        "interface": "Do not repeatedly offer the same learning/confirmation/optimization menu for completed projects; keep world-first choices; allow legal ordered chains."
+        "interface": "Do not repeatedly offer the same learning/confirmation/optimization menu for completed projects; keep world-first choices; allow legal ordered chains.",
+        "skill_growth": "Prioritize improvements and meaningful casting variations of existing magic rather than one extra standalone skill per fusion. A separate new skill requires distinct practical role/mechanic. Preserve v16 one-action successful learning; specify exact changes, mastery/rank/cooldown/cost relationship before commitment. No retroactive merge of existing spells."
       },
       "active_optimizations": 2
     },
@@ -1413,6 +1414,14 @@
       "decision": "Streamline gameplay. One player choice of an actual desired spell or research goal resolves learning, development, practical verification and mastery of the basic executable formula as one project when prerequisites are satisfied. Successful fusion or original-spell experiment immediately grants executable learned formula with no repeat confirmation, separate learn action or second costs; failure/partial result only for concrete obstacles or complex research contracted before spending. Mere observation/ownership, unchosen hypotheses and suspended incomplete research are not learning. Optional optimization is one project applied immediately; preserve actual optimization cost, formula access and active limits. Evolution uses earned real achievements, with requirements and unlock defined; automatically advances on fulfilling those requirements, no additional exam/ritual/confirmation, no repeated tasks for existing evidence. Stage3 still requires a genuinely original verified structure beyond complete-formula fusion; a chosen practical original spell project can simultaneously grant its spell and trigger evolution, no extra cost. Rank promotion occurs when mastery and any actual prerequisites are met, with next-rank contract documented before upgrade, no artificial retest. Menus favor world/exploration/combat/quests, concise research options when relevant; no repeat catalogue or mandatory extra menu turns. Maintain time, resources, meaningful mastery, action legality and RNG. Do not auto-spend on an unchosen project or retroactively change historical outcomes. No extra advancement or resources merely for this rule clarification.",
       "source": "User: tối ưu hóa lưỡi băng / lối chơi gì phép tiến hóa rồi test, học, tối ưu rườm rà vậy / còn bị lặp",
       "elapsed_minutes": 0
+    },
+    {
+      "id": "ASTER-D017",
+      "version": 17,
+      "effective_turn": 104,
+      "decision": "Combat toolkit simplification: organize known combat skills into a small number of functional roles rather than displaying the full skill tree per turn. Four core combat role groups: Lưỡi Gió/default single attack with Ma Lực Xung fallback, Băng Thuật tactical single/line/area forms, Hộ Thuẫn general/projectile alternatives, Trị Liệu when useful. Cường Kích close-range fallback; minor sense/focus/analysis shown only when tactically meaningful; Quang Cầu/Quang Ấn mainly exploration light, still legal in combat when warranted. Offer normally 3–5 context-sensitive legal options with movement/terrain; not a mandatory cap. Do not hide an action needed for player intent or prevent free commands. This is grouping, not new skills or a mechanical merge: all individual formulas, mastery, rank, cooldowns, costs, optimizations, capabilities, and artifact unrestricted access remain intact; no shared CD, loadout slots, automatic casting, deletion or retroactive change. Future skill development prioritizes useful improvements or distinct modes of existing techniques rather than proliferating redundant names; a new independent ability only if meaningful new role/mechanic, and actual contract defined before research. v15 and v16 remain. No time/resource/RNG/turn change for revision.",
+      "source": "User: tinh chỉnh skill lại vô danh đang mang nguyên 1 cái skill tree đi đánh nhau",
+      "elapsed_minutes": 0
     }
   ],
   "turn_structure": {
@@ -1477,6 +1486,60 @@
         "name": "Lưỡi Gió",
         "effective_turn": 59
       }
-    ]
+    ],
+    "combat_menu_policy": {
+      "effective_turn": 104,
+      "principle": "Compact contextual combat toolkit, normally 3–5 useful legal choices; not a hard limit, all learned actions still accessible. Group redundant options by role, show distinct geometry/conditions only as relevant. No new skill slots, shared cooldown, forced prep or automatic action. Include movement and terrain rather than a full catalogue. Free-text choices remain legal.",
+      "core_groups": [
+        {
+          "id": "CB01",
+          "name": "Tấn công chủ lực",
+          "default_skill_id": "SK008",
+          "alternative_skill_ids": [
+            "SK001"
+          ],
+          "policy": "Use Lưỡi Gió as usual single-target option; Ma Lực Xung remains legal fallback and research basis, not a duplicated menu row unless specifically pertinent."
+        },
+        {
+          "id": "CB02",
+          "name": "Băng Thuật",
+          "skill_ids": [
+            "SK006",
+            "SK013",
+            "SK010"
+          ],
+          "policy": "Select displayed legal ice technique by actual target geometry: single, line, area. Never cast automatically; each retains its source ID, mana, mastery and cooldown."
+        },
+        {
+          "id": "CB03",
+          "name": "Hộ Thuẫn",
+          "default_skill_id": "SK009",
+          "alternative_skill_ids": [
+            "SK011"
+          ],
+          "policy": "General shield default; projectile-only Khiên Gió shown for applicable ranged physical threat."
+        },
+        {
+          "id": "CB04",
+          "name": "Trị Liệu",
+          "skill_ids": [
+            "SK007"
+          ],
+          "policy": "Show when PC or legal ally needs recovery."
+        }
+      ],
+      "contextual_skills": {
+        "close_range": "SK002",
+        "minor": [
+          "SK003",
+          "SK004",
+          "SK005"
+        ],
+        "light": [
+          "SK012",
+          "SK014"
+        ]
+      }
+    }
   }
 }

@@ -1,16 +1,16 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 94,
-  "next_turn": 95,
+  "last_completed_turn": 103,
+  "next_turn": 104,
   "phase": "exploration",
   "clock": {
     "year": 312,
-    "day": 5,
-    "minute_of_day": 1060,
-    "second_of_minute": 0,
-    "total_elapsed_seconds": 380400,
-    "total_elapsed_minutes": 6340
+    "day": 6,
+    "minute_of_day": 660,
+    "second_of_minute": 18,
+    "total_elapsed_seconds": 442818,
+    "total_elapsed_minutes": 7380
   },
   "player": {
     "id": "PC001",
@@ -18,35 +18,35 @@
     "species": "Aetherborn",
     "origin": "Wanderer",
     "path": "Unbound",
-    "level": 3,
-    "exp": 195,
-    "exp_next": 250,
+    "level": 4,
+    "exp": 100,
+    "exp_next": 325,
     "attributes": {
       "STR": 10,
       "VIT": 10,
       "AGI": 5,
-      "INT": 10,
+      "INT": 15,
       "WIL": 5
     },
     "free_points": 0,
     "resources": {
       "HP": {
         "current": 170,
-        "max": 170
+        "max": 180
       },
       "MANA": {
-        "current": 85,
-        "max": 125
+        "current": 101,
+        "max": 155
       },
       "STA": {
         "current": 125,
-        "max": 125
+        "max": 130
       }
     },
     "def": 8,
     "mr": 10,
     "move_m": 5,
-    "cash": 73,
+    "cash": 379,
     "location": "S02",
     "traits": [
       {
@@ -68,7 +68,7 @@
         "id": "SK001",
         "name": "Ma Lực Xung",
         "rank": "Common I",
-        "mastery": 21,
+        "mastery": 26,
         "threshold": 50,
         "action": "main",
         "mana": 8,
@@ -79,7 +79,7 @@
         "penetration": 0,
         "target": "single",
         "contract": "Roll derived compatible spell-focus damage once; x1.3 skill multiplier, applicable equipped focus modifier and INT magic damage passive. Use base range plus applicable focus range bonus, not a fixed bonus from an unequipped staff. Legal deterministic hit.",
-        "ready_at_elapsed_seconds": 267102,
+        "ready_at_elapsed_seconds": 437124,
         "damage_multiplier": 1.3,
         "damage_source": "compatible equipped spell focus; otherwise documented unfocused source if legal"
       },
@@ -148,7 +148,7 @@
         "id": "SK006",
         "name": "Băng Tiễn",
         "rank": "Common I",
-        "mastery": 10,
+        "mastery": 15,
         "threshold": 50,
         "action": "main",
         "mana": 8,
@@ -160,7 +160,7 @@
         "target": "single",
         "on_hit": "movement reduced2m for2 combat rounds including cast, no stacking; refresh duration; immunity if contracted",
         "contract": "Roll derived compatible spell-focus damage once; x1.2 skill multiplier, applicable equipped focus modifier and INT magic damage passive. Use base range plus applicable focus range bonus, not a fixed bonus from an unequipped staff. Legal deterministic hit.",
-        "ready_at_elapsed_seconds": 267090,
+        "ready_at_elapsed_seconds": 437112,
         "damage_multiplier": 1.2,
         "damage_source": "compatible equipped spell focus; otherwise documented unfocused source if legal"
       },
@@ -191,13 +191,13 @@
         "id": "SK008",
         "name": "Lưỡi Gió",
         "rank": "Common I",
-        "mastery": 10,
+        "mastery": 15,
         "threshold": 50,
         "action": "main",
         "mana": 8,
         "sta": 0,
         "cd": 2,
-        "ready_at_elapsed_seconds": 267096,
+        "ready_at_elapsed_seconds": 437118,
         "learned_turn": 59,
         "learning_method": "ordinary",
         "formula_id": "FORM004",
@@ -378,10 +378,10 @@
     ],
     "status": "ready",
     "stat_basis": "No character ATK from T051 v11. Damage derived from selected equipped compatible weapon, documented innate attack, or spell-specific source. Stored attributes and weapon contracts are authoritative; displayed damage range is derived, never stored as a separate player attack stat. STR allocations no longer add universal ATK; earned levels no longer add ATK. Prior allocation and level receipts remain valid.",
-    "accuracy_bonus_from_alloc": 1,
+    "accuracy_bonus_from_alloc": 3,
     "evasion_bonus_from_alloc": 0,
     "currency": "Gold",
-    "local_location": "L05",
+    "local_location": "L02",
     "milestones": {
       "pending": [],
       "completed": [],
@@ -401,6 +401,12 @@
         "id": "LEVEL-PC001-003",
         "level": 3,
         "earned_turn": 50,
+        "total": 5
+      },
+      {
+        "id": "LEVEL-PC001-004",
+        "level": 4,
+        "earned_turn": 100,
         "total": 5
       }
     ],
@@ -422,6 +428,20 @@
       {
         "id": "ALLOC-T051-001",
         "turn": 51,
+        "points": {
+          "STR": 0,
+          "VIT": 0,
+          "AGI": 0,
+          "INT": 5,
+          "WIL": 0
+        },
+        "total": 5,
+        "free_points_before": 5,
+        "free_points_after": 0
+      },
+      {
+        "id": "ALLOC-T102-001",
+        "turn": 102,
         "points": {
           "STR": 0,
           "VIT": 0,
@@ -533,12 +553,70 @@
         ],
         "conditions": "Only if already learned spell can legally be cast without focus; no staff damage or range modifier."
       }
+    },
+    "guild_quest_access": {
+      "max_rank": "D",
+      "granted_turn": 103,
+      "contact": "NPC004",
+      "basis": "Avelorn and predator hunt accomplishments; no further exam for current D offers"
+    },
+    "combat_toolkit": {
+      "effective_turn": 104,
+      "mode": "contextual_role_grouping",
+      "groups": [
+        {
+          "id": "CB01",
+          "name": "Tấn công chủ lực",
+          "default_skill_id": "SK008",
+          "alternative_skill_ids": [
+            "SK001"
+          ],
+          "policy": "Use Lưỡi Gió as usual single-target option; Ma Lực Xung remains legal fallback and research basis, not a duplicated menu row unless specifically pertinent."
+        },
+        {
+          "id": "CB02",
+          "name": "Băng Thuật",
+          "skill_ids": [
+            "SK006",
+            "SK013",
+            "SK010"
+          ],
+          "policy": "Select displayed legal ice technique by actual target geometry: single, line, area. Never cast automatically; each retains its source ID, mana, mastery and cooldown."
+        },
+        {
+          "id": "CB03",
+          "name": "Hộ Thuẫn",
+          "default_skill_id": "SK009",
+          "alternative_skill_ids": [
+            "SK011"
+          ],
+          "policy": "General shield default; projectile-only Khiên Gió shown for applicable ranged physical threat."
+        },
+        {
+          "id": "CB04",
+          "name": "Trị Liệu",
+          "skill_ids": [
+            "SK007"
+          ],
+          "policy": "Show when PC or legal ally needs recovery."
+        }
+      ],
+      "contextual_skill_ids": [
+        "SK002",
+        "SK003",
+        "SK004",
+        "SK005",
+        "SK012",
+        "SK014"
+      ],
+      "mechanical_change": false,
+      "free_command_access": true
     }
   },
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T095: Larkwood day5 17:40, HP170/170 MANA85/125 STA125/125 XP195/250 Gold73. 14 skills,10 learned spells; Khiên Gió9MP and Lưỡi Băng11MP optimized, both slots occupied. Q009 escort at South Gate day6 08:00. Options rest/escort, free exploration of town, research Phong Bộ or Băng Tường (one action success includes learning), pursue original spell as real development toward Kiến Tạo, profile. No compulsory evolution or research; stage3 not yet met. No combat.",
+    "pending_choice": "T104: Day6 11:00:18 at Larkwood guild L02; Lv4 HP170/180 MANA101/155 STA125/130 EXP100/325 Gold379 INT15, STR10 VIT10 AGI5 WIL5, free0, DEF8 MR10 move5m spell accuracy+3. Fourteen learned skills, ten magic formulas, both optimization slots active. Q009 cancelled without penalty, Q011 completed and paid, Q010/Q012/Q013/Q014/Q015 available; D-rank eligible. Choose 1 accept/depart missing caravan Q012, 2 Nham Hùng Q014, 3 abandoned quarry Q015, 4 rest5h, 5 shop, 6 explore freely, 7 original magic design, 8 profile. v17 contextual combat grouping; no mechanical nerf. No combat.",
     "discovered_regions": [
       "R02"
     ],
@@ -552,9 +630,10 @@
     ],
     "discovered_species": [
       "SP55",
-      "SP56"
+      "SP56",
+      "SP57"
     ],
-    "local_location": "L05",
+    "local_location": "L02",
     "discovered_local_areas": [
       "L01",
       "L02",
@@ -681,6 +760,20 @@
         "location": "L11",
         "status": "partially_explored",
         "notes": "Worktables and 3-drawer cabinet looted, cabinet unlocked by IT050 now sold; tank2m with green cloudy liquid, pipe downward, intact valve unoperated; collapsed floor to liquid reservoir, no contact or descent. Ancient plan suggests supply store/control room/reservoir unvisited; no confirmed routes beyond old plan."
+      },
+      {
+        "id": "FEAT014",
+        "name": "Silverbrook farm",
+        "location": "L10",
+        "status": "surveyed",
+        "notes": "Two missing sheep, broken fence; predator located and killed, Q011 completed. No fence repair undertaken."
+      },
+      {
+        "id": "FEAT015",
+        "name": "Hang ổ Lửng Hàm Đen",
+        "location": "L10",
+        "status": "partially_explored",
+        "notes": "Approx300m from farm by tracks; 9m dirt den under roots; CRE008 killed, loot and pouch17G/knife recovered, goods sold. Narrow rock fissure deeper, cold airflow, not explored."
       }
     ],
     "discovered_creatures": [
@@ -689,10 +782,11 @@
       "CRE003",
       "CRE004",
       "CRE005",
-      "CRE006"
+      "CRE006",
+      "CRE008"
     ],
     "position": {
-      "description": "Larkwood, near supply shop / quiet study location, after completing optimization; escort tomorrow."
+      "description": "Hội Mạo Hiểm Larkwood, Lena's D-rank board"
     },
     "phase": "exploration",
     "library_access": {
@@ -1148,6 +1242,68 @@
           20,
           25
         ]
+      },
+      {
+        "id": "CRE008",
+        "species_id": "SP57",
+        "name": "Lửng Hàm Đen",
+        "variant": "observed Silverbrook individual",
+        "level": 6,
+        "location": "L10",
+        "position": "Den beneath old tree roots, about300m beyond farm",
+        "disposition": "none",
+        "intent": "none",
+        "status": "dead",
+        "hp": {
+          "current": 0,
+          "max": 155
+        },
+        "def": null,
+        "mr": 8,
+        "move_m": 6,
+        "agi": null,
+        "natural_damage_range": null,
+        "notes": "Low long body nearly2m, dark brown-black fur and large claws; found feeding on sheep; no observed attack damage, exact DEF or AGI. MR8 and move6 established T098; no unstated values invented. Initial visible range14m unobstructed. Tier1 locality.",
+        "xp_reward": 75,
+        "gold_reward": 35,
+        "quest_eligible": true,
+        "loot_source_id": "LOOT-CRE008",
+        "loot_table": [
+          {
+            "item": "Da Lửng Hàm Đen",
+            "qty": 1,
+            "chance": 1
+          },
+          {
+            "item": "Móng vuốt đen",
+            "qty": 4,
+            "chance": 1
+          },
+          {
+            "item": "Nanh Lửng Hàm Đen",
+            "qty": 2,
+            "chance": 1
+          },
+          {
+            "item": "Thịt thú",
+            "qty": 6,
+            "chance": 1
+          }
+        ],
+        "defeated_turn": 100,
+        "reward_receipts": [
+          "XP-T100-001",
+          "PAY-T100-001",
+          "LEDGER-T100-001"
+        ],
+        "killed_turn": 101,
+        "loot_resolution": {
+          "turn": 101,
+          "source_id": "LOOT-CRE008",
+          "receipt_id": "LOOT-T101-001",
+          "status": "recovered",
+          "remaining_recoverable_items": []
+        }
       }
     ],
     "constructs": [
@@ -1527,7 +1683,7 @@
         "name": "Khẩu phần",
         "kind": "consumable",
         "rank": "Common",
-        "qty": 5,
+        "qty": 4,
         "owner": "PC001",
         "acquired_turn": 30,
         "source_quote": "MQ029-07",
@@ -2036,6 +2192,61 @@
         "contract": {
           "length_m": 15
         }
+      },
+      {
+        "id": "IT065",
+        "name": "Da Lửng Hàm Đen",
+        "rank": "Rare I",
+        "qty": 1,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-CRE008",
+        "acquired_turn": 101,
+        "equipped": false
+      },
+      {
+        "id": "IT066",
+        "name": "Móng vuốt đen",
+        "rank": "Common III",
+        "qty": 4,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-CRE008",
+        "acquired_turn": 101,
+        "equipped": false
+      },
+      {
+        "id": "IT067",
+        "name": "Nanh Lửng Hàm Đen",
+        "rank": "Common II",
+        "qty": 2,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-CRE008",
+        "acquired_turn": 101,
+        "equipped": false
+      },
+      {
+        "id": "IT068",
+        "name": "Thịt thú",
+        "rank": "Common I",
+        "qty": 6,
+        "kind": "consumable",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-CRE008",
+        "acquired_turn": 101,
+        "equipped": false
+      },
+      {
+        "id": "IT069",
+        "name": "Dao sắt gỉ",
+        "rank": "Unranked",
+        "qty": 1,
+        "kind": "utility",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-SILVERBROOK-DEN-POUCH",
+        "acquired_turn": 102,
+        "equipped": false
       }
     ],
     "organizations": [],
@@ -2104,7 +2315,7 @@
         },
         {
           "item_id": "IT028",
-          "qty": 5
+          "qty": 4
         },
         {
           "item_id": "IT035",
@@ -2324,6 +2535,26 @@
         },
         {
           "item_id": "IT025",
+          "qty": 1
+        },
+        {
+          "item_id": "IT065",
+          "qty": 1
+        },
+        {
+          "item_id": "IT066",
+          "qty": 4
+        },
+        {
+          "item_id": "IT067",
+          "qty": 2
+        },
+        {
+          "item_id": "IT068",
+          "qty": 6
+        },
+        {
+          "item_id": "IT069",
           "qty": 1
         }
       ]
@@ -2675,7 +2906,7 @@
       "rank": "E",
       "issuer": "Hội Mạo Hiểm",
       "contact": "NPC004",
-      "status": "active",
+      "status": "cancelled",
       "accepted_turn": 90,
       "location": "R02",
       "objectives": [
@@ -2698,7 +2929,178 @@
         "minute_of_day": 480,
         "meeting_location": "L09",
         "notes": "Escort herb collectors into Elderwood and safely return to Larkwood; no reward until verified."
-      }
+      },
+      "cancelled_turn": 95,
+      "cancel_reason": "Player withdrew before scheduled departure; reassigned to other adventurers",
+      "penalty": 0
+    },
+    {
+      "id": "Q010",
+      "title": "Dấu chân trong rừng Oldroot",
+      "rank": "E",
+      "issuer": "Hội Mạo Hiểm",
+      "contact": "NPC004",
+      "status": "available",
+      "offered_turn": 95,
+      "accepted_turn": null,
+      "location": "L14",
+      "objectives": [
+        {
+          "id": "Q010-O1",
+          "type": "survey",
+          "target": "Identify creature behind large tracks and fallen trees",
+          "current": 0,
+          "target_count": 1
+        }
+      ],
+      "reward": {
+        "gold": 90,
+        "xp": 65
+      },
+      "fee": 0,
+      "paid": false
+    },
+    {
+      "id": "Q011",
+      "title": "Kẻ săn mồi bên bờ suối",
+      "rank": "E",
+      "issuer": "Hội Mạo Hiểm",
+      "contact": "NPC004",
+      "status": "completed",
+      "offered_turn": 95,
+      "accepted_turn": 96,
+      "location": "L10",
+      "objectives": [
+        {
+          "id": "Q011-O1",
+          "type": "kill",
+          "target": "CRE008",
+          "current": 1,
+          "target_count": 1
+        }
+      ],
+      "reward": {
+        "gold": 120,
+        "xp": 80
+      },
+      "fee": 0,
+      "paid": true,
+      "turn_in_ready": false,
+      "ready_turn": 101,
+      "completed_turn": 102,
+      "reward_receipts": [
+        "XP-T102-001",
+        "PAY-T102-001",
+        "LEDGER-T102-002"
+      ]
+    },
+    {
+      "id": "Q012",
+      "title": "Đoàn xe mất tích",
+      "rank": "D",
+      "issuer": "Hội Mạo Hiểm",
+      "contact": "NPC004",
+      "status": "available",
+      "offered_turn": 95,
+      "accepted_turn": null,
+      "location": "R02",
+      "objectives": [
+        {
+          "id": "Q012-O1",
+          "type": "investigate",
+          "target": "Locate missing caravan and establish people status",
+          "current": 0,
+          "target_count": 1
+        }
+      ],
+      "reward": {
+        "gold": 220,
+        "xp": 130
+      },
+      "fee": 0,
+      "paid": false,
+      "eligibility": "Eligible after Lena's T103 review, no extra test required",
+      "notes": "Six people, two days overdue, eastern route; no confirmed cause or exact location."
+    },
+    {
+      "id": "Q013",
+      "title": "Thu hái Nguyệt Thảo",
+      "rank": "F",
+      "issuer": "Điện Dược Sư",
+      "contact": "NPC004",
+      "status": "available",
+      "offered_turn": 95,
+      "accepted_turn": null,
+      "location": "R02",
+      "objectives": [
+        {
+          "id": "Q013-O1",
+          "type": "gather_and_deliver",
+          "target": "Nguyệt Thảo",
+          "current": 0,
+          "target_count": 8
+        }
+      ],
+      "reward": {
+        "gold": 48,
+        "xp": 30
+      },
+      "fee": 0,
+      "paid": false
+    },
+    {
+      "id": "Q014",
+      "title": "Lãnh địa của Nham Hùng",
+      "rank": "D",
+      "issuer": "Hội Mạo Hiểm",
+      "contact": "NPC004",
+      "status": "available",
+      "offered_turn": 103,
+      "accepted_turn": null,
+      "location": "R02",
+      "objectives": [
+        {
+          "id": "Q014-O1",
+          "type": "kill",
+          "target": "Nham Hùng occupying northern logging area",
+          "current": 0,
+          "target_count": 1
+        }
+      ],
+      "reward": {
+        "gold": 250,
+        "xp": 150
+      },
+      "fee": 0,
+      "paid": false,
+      "eligibility": "PC001 eligible at T103"
+    },
+    {
+      "id": "Q015",
+      "title": "Mỏ đá bị bỏ hoang",
+      "rank": "D",
+      "issuer": "Hội Mạo Hiểm",
+      "contact": "NPC004",
+      "status": "available",
+      "offered_turn": 103,
+      "accepted_turn": null,
+      "location": "R02",
+      "objectives": [
+        {
+          "id": "Q015-O1",
+          "type": "survey",
+          "target": "Explore abandoned quarry tunnels and determine source of sounds",
+          "current": 0,
+          "target_count": 1
+        }
+      ],
+      "reward": {
+        "gold": 200,
+        "xp": 140
+      },
+      "fee": 0,
+      "paid": false,
+      "eligibility": "PC001 eligible at T103"
     }
   ],
   "contracts": [],
@@ -2760,7 +3162,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 1060,
+    "last_processed_minute": 660,
     "active_regions": [
       "R02"
     ],
@@ -3528,6 +3930,76 @@
           }
         ],
         "balance_after": 73
+      },
+      {
+        "id": "LEDGER-T100-001",
+        "turn": 100,
+        "currency": "Gold",
+        "type": "kill_reward",
+        "source_entity": "CRE008",
+        "payee": "PC001",
+        "amount": 35,
+        "balance_after": 108
+      },
+      {
+        "id": "LEDGER-T102-001",
+        "turn": 102,
+        "currency": "Gold",
+        "type": "found_currency",
+        "source_id": "LOOT-SILVERBROOK-DEN-POUCH",
+        "payee": "PC001",
+        "amount": 17,
+        "balance_after": 125
+      },
+      {
+        "id": "LEDGER-T102-002",
+        "turn": 102,
+        "currency": "Gold",
+        "type": "quest_reward",
+        "source_quest": "Q011",
+        "payee": "PC001",
+        "amount": 120,
+        "balance_after": 245
+      },
+      {
+        "id": "LEDGER-T103-001",
+        "turn": 103,
+        "currency": "Gold",
+        "type": "sale",
+        "payer": "Larkwood merchants (Doran/Neris)",
+        "payee": "PC001",
+        "amount": 134,
+        "debit": {
+          "account_owner": "Larkwood merchants (Doran/Neris)",
+          "amount": 134
+        },
+        "credit": {
+          "account_owner": "PC001",
+          "amount": 134
+        },
+        "items": [
+          {
+            "item_id": "IT065",
+            "qty": 1
+          },
+          {
+            "item_id": "IT066",
+            "qty": 4
+          },
+          {
+            "item_id": "IT067",
+            "qty": 2
+          },
+          {
+            "item_id": "IT068",
+            "qty": 6
+          },
+          {
+            "item_id": "IT069",
+            "qty": 1
+          }
+        ],
+        "balance_after": 379
       }
     ],
     "market_quotes": [
@@ -4601,6 +5073,66 @@
         "expiry_elapsed_seconds": null,
         "status": "sold",
         "sold_turn": 90
+      },
+      {
+        "id": "BQ103-065",
+        "item_id": "IT065",
+        "unit_price": 50,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 441318,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 103
+      },
+      {
+        "id": "BQ103-066",
+        "item_id": "IT066",
+        "unit_price": 12,
+        "qty": 4,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 441318,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 103
+      },
+      {
+        "id": "BQ103-067",
+        "item_id": "IT067",
+        "unit_price": 8,
+        "qty": 2,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 441318,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 103
+      },
+      {
+        "id": "BQ103-068",
+        "item_id": "IT068",
+        "unit_price": 3,
+        "qty": 6,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 441318,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 103
+      },
+      {
+        "id": "BQ103-069",
+        "item_id": "IT069",
+        "unit_price": 2,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 441318,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 103
       }
     ]
   },
@@ -4939,6 +5471,22 @@
         "source_quest": "Q008",
         "amount": 70,
         "verified": true
+      },
+      {
+        "id": "XP-T100-001",
+        "turn": 100,
+        "actor": "PC001",
+        "source_entity": "CRE008",
+        "amount": 75,
+        "verified": true
+      },
+      {
+        "id": "XP-T102-001",
+        "turn": 102,
+        "actor": "PC001",
+        "source_quest": "Q011",
+        "amount": 80,
+        "verified": true
       }
     ],
     "loot": [
@@ -5181,6 +5729,50 @@
             "qty": 1
           }
         ],
+        "verified": true
+      },
+      {
+        "id": "LOOT-T101-001",
+        "turn": 101,
+        "actor": "PC001",
+        "source_entity": "CRE008",
+        "source_id": "LOOT-CRE008",
+        "source": "LOOT-CRE008",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT065",
+            "qty": 1
+          },
+          {
+            "item_id": "IT066",
+            "qty": 4
+          },
+          {
+            "item_id": "IT067",
+            "qty": 2
+          },
+          {
+            "item_id": "IT068",
+            "qty": 6
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "LOOT-T102-001",
+        "turn": 102,
+        "actor": "PC001",
+        "source_id": "LOOT-SILVERBROOK-DEN-POUCH",
+        "source": "LOOT-SILVERBROOK-DEN-POUCH",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT069",
+            "qty": 1
+          }
+        ],
+        "gold": 17,
         "verified": true
       }
     ],
@@ -5653,6 +6245,44 @@
         "purpose": "purchase",
         "item_ids": [
           "IT064"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T100-001",
+        "turn": 100,
+        "actor": "PC001",
+        "source_entity": "CRE008",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 35,
+        "verified": true
+      },
+      {
+        "id": "PAY-T102-001",
+        "turn": 102,
+        "actor": "PC001",
+        "source_quest": "Q011",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 120,
+        "verified": true
+      },
+      {
+        "id": "PAY-T103-001",
+        "turn": 103,
+        "actor": "PC001",
+        "payer": "Larkwood merchants (Doran/Neris)",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 134,
+        "purpose": "sale",
+        "item_ids": [
+          "IT065",
+          "IT066",
+          "IT067",
+          "IT068",
+          "IT069"
         ],
         "verified": true
       }
@@ -6302,6 +6932,82 @@
           }
         ],
         "verified": true
+      },
+      {
+        "id": "TRANSFER-T101-001",
+        "turn": 101,
+        "actor": "PC001",
+        "source": "LOOT-CRE008",
+        "destination": "INV001",
+        "source_owner": "LOOT-CRE008",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT065",
+            "qty": 1
+          },
+          {
+            "item_id": "IT066",
+            "qty": 4
+          },
+          {
+            "item_id": "IT067",
+            "qty": 2
+          },
+          {
+            "item_id": "IT068",
+            "qty": 6
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T102-001",
+        "turn": 102,
+        "actor": "PC001",
+        "source": "LOOT-SILVERBROOK-DEN-POUCH",
+        "destination": "INV001",
+        "source_owner": "LOOT-SILVERBROOK-DEN-POUCH",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT069",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T103-001",
+        "turn": 103,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "INV005",
+        "source_owner": "PC001",
+        "destination_owner": "Larkwood merchants (Doran/Neris)",
+        "items": [
+          {
+            "item_id": "IT065",
+            "qty": 1
+          },
+          {
+            "item_id": "IT066",
+            "qty": 4
+          },
+          {
+            "item_id": "IT067",
+            "qty": 2
+          },
+          {
+            "item_id": "IT068",
+            "qty": 6
+          },
+          {
+            "item_id": "IT069",
+            "qty": 1
+          }
+        ],
+        "verified": true
       }
     ],
     "skill_mastery": [
@@ -6504,17 +7210,44 @@
         "delta": 5,
         "reason": "first ice arrow in construct combat",
         "verified": true
+      },
+      {
+        "id": "MASTERY-T098-001",
+        "turn": 98,
+        "actor": "PC001",
+        "skill_id": "SK006",
+        "delta": 5,
+        "reason": "first distinct use against Lửng Hàm Đen in this encounter",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T099-001",
+        "turn": 99,
+        "actor": "PC001",
+        "skill_id": "SK008",
+        "delta": 5,
+        "reason": "first distinct use against Lửng Hàm Đen in this encounter",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T100-001",
+        "turn": 100,
+        "actor": "PC001",
+        "skill_id": "SK001",
+        "delta": 5,
+        "reason": "first distinct use against Lửng Hàm Đen in this encounter",
+        "verified": true
       }
     ]
   },
   "rng": {
     "algorithm": "xorshift32",
-    "seed": 1162864640,
-    "draw_index": 48
+    "seed": 2838295425,
+    "draw_index": 51
   },
   "journal": {
-    "last_event_id": "ASTER-T094",
-    "last_durable_turn": 94,
+    "last_event_id": "ASTER-T103",
+    "last_durable_turn": 103,
     "checkpoint_interval": 30,
     "last_archived_turn": 90,
     "next_periodic_checkpoint": 120,
