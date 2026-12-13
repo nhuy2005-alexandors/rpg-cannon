@@ -1,26 +1,26 @@
 {
   "snapshot_version": "WORLD-T975",
-  "last_completed_turn": 1075,
-  "next_turn": 1076,
-  "as_of": "T1075",
-  "location": "red hill pass approaching Hắc Sa Trạm",
+  "last_completed_turn": 1095,
+  "next_turn": 1096,
+  "as_of": "2026-12-13",
+  "location": "Bellford",
   "player": {
     "name": "Vô Danh",
     "class": "Huyết Ma Thần Sứ",
-    "level": 18,
-    "exp": 590,
-    "exp_next": 1600,
+    "level": 19,
+    "exp": 85,
+    "exp_next": 1700,
     "unallocated_points": 0,
     "attributes": {
       "STR_base": 65,
       "STR_effective": 71,
       "VIT": 34,
-      "DEF_total": 208,
+      "DEF_total": 210,
       "post_T375_physical_attack_bonus": 3,
-      "HuyetNha_effective_ATK_min": 250,
-      "HuyetNha_effective_ATK_max": 280,
+      "HuyetNha_effective_ATK_min": 257,
+      "HuyetNha_effective_ATK_max": 287,
       "DEF_status": "T790 armor+18 T793 gloves+3 boots+3",
-      "MR_total": 216,
+      "MR_total": 218,
       "MR_source": "T790 armor+28 T793 gloves+3 boots+4",
       "level_V2_natural_ATK_bonus": 16,
       "level_V2_natural_DEF_bonus": 16,
@@ -32,30 +32,31 @@
       ],
       "magic_ATK_reference_T915": "HISTORICAL_SUPERSEDED_T919",
       "ATK": [
-        250,
-        280
+        257,
+        287
       ],
       "attack_model": "UNIFIED_ATK_T919",
-      "direct_ATK_allocation_T1075": 5
+      "direct_ATK_allocation_T1075": 5,
+      "direct_ATK_allocation_T1089": 5
     },
     "resources": {
       "HP": {
         "current": 1095,
-        "max": 1095
+        "max": 1110
       },
       "STA": {
-        "current": 375,
-        "max": 375
+        "current": 380,
+        "max": 380
       },
       "BLOOD": {
-        "current": 330,
-        "max": 330
+        "current": 335,
+        "max": 335
       },
       "MANA": {
-        "current": 330,
-        "max": 330
+        "current": 335,
+        "max": 335
       },
-      "souls": 3106
+      "souls": 2053
     },
     "passives": {
       "HapHuyet": {
@@ -26736,14 +26737,12 @@
     }
   },
   "checkpoint": {
-    "id": "WORLD-T1055-CHECKPOINT",
-    "last_completed_turn": 1055,
-    "previous_verified_commit": "63095b579d6eaa9c521fd6024b721b5f57a6d772",
-    "previous_verified_turn": 1035,
-    "source_events": [
-      "events/1036-1055.md"
-    ],
-    "status": "CHECKPOINT_CREATED_FROM_NARRATED_TURNS"
+    "last_completed_turn": 1095,
+    "next_turn": 1096,
+    "authority": "current_authority_T1095",
+    "base_commit": "917b63d1142666f53d21a329c8eeadff666247f6",
+    "event_ledger": "events/1076-1095.md",
+    "next_checkpoint": 1115
   },
   "scene_state_T345": {
     "last_completed_turn": 345,
@@ -53798,5 +53797,970 @@
     "Unified ATK, no new weapon resource, Atlas armor energy separate, no radial King skill.",
     "Do not assume historical aliases additive. No new territories/outposts. No fabricated NPC location, trade delivery, economy output, or resource debit.",
     "Keep historical accepted final HUD despite intermediate arithmetic flaws; current state and explicitly disclosed unknowns authoritative."
+  ],
+  "current_authority_T1095": {
+    "last_completed_turn": 1095,
+    "next_turn": 1096,
+    "base_commit": "917b63d1142666f53d21a329c8eeadff666247f6",
+    "authority": "T1095 overlay takes precedence; historical aliases NOT additive. Unchanged contracts inherit T1075/T1055. Accepted HUD authoritative, no replay.",
+    "player": {
+      "level": 19,
+      "exp": 85,
+      "exp_next": 1700,
+      "points": 0,
+      "STR": 71,
+      "VIT": 34,
+      "ATK": [
+        257,
+        287
+      ],
+      "DEF": 210,
+      "MR": 218,
+      "move": 5,
+      "HP": [
+        1095,
+        1110
+      ],
+      "STA": [
+        380,
+        380
+      ],
+      "BLOOD": [
+        335,
+        335
+      ],
+      "MANA": [
+        335,
+        335
+      ],
+      "souls": 2053,
+      "all_CDs_ready": true
+    },
+    "skill_changes": {
+      "retired": [
+        "Huyết Lưu Nhị Liên",
+        "Phá Giáp",
+        "Huyết Trảm",
+        "Thiết Cốt Trảm",
+        "Hấp Huyết",
+        "Ma Mạch Hấp Nạp",
+        "Ngắm Bắn Ổn Định",
+        "Phối Hợp Kiếm–Nỏ",
+        "Nhãn Quan Hiệp Chiến",
+        "Huyết Mạch Nghịch Chuyển",
+        "Ma Lực Hồi Phục",
+        "Ma Lực Dẫn Truyền"
+      ],
+      "active_combat": [
+        "Thiên Lôi Bạo",
+        "Huyết Ma Thiên Trảm",
+        "Siêu Tải",
+        "Cường Thể",
+        "Hộ Giới",
+        "Huyết Ma Bộ",
+        "Quân Trận",
+        "Gạt Kiếm"
+      ],
+      "active_passives": [
+        "Huyết Ma Thần Mạch II",
+        "Huyết Ma Linh Thuẫn I",
+        "Cổ Long Thể I",
+        "Ma Kháng Cường Thể I",
+        "U Minh Thống Linh Pháp I"
+      ],
+      "utility": "Cảm Tri",
+      "equipment_effects_retained": true,
+      "lightning": {
+        "name": "Thiên Lôi Bạo",
+        "rarity": "Legendary",
+        "level": 1,
+        "mastery": [
+          17,
+          150
+        ],
+        "primary": 3,
+        "secondary": 1.8,
+        "MRpen": 0.45,
+        "range": 23,
+        "radius": 6,
+        "cost": {
+          "B": 22,
+          "M": 22,
+          "STA": 18
+        },
+        "CD": 5,
+        "FF": true,
+        "roof_blocked": true,
+        "burn": false,
+        "replaces": "Bạo Hỏa Lôi II"
+      },
+      "ThienTram_mastery": [
+        200,
+        205
+      ],
+      "SieuTai_mastery": [
+        55,
+        205
+      ]
+    },
+    "allies": {
+      "King": {
+        "level": 21,
+        "HP": [
+          3350,
+          3350
+        ],
+        "MANA": [
+          600,
+          600
+        ],
+        "EXP": [
+          1400,
+          1900
+        ],
+        "ATK_powered": [
+          317,
+          373
+        ],
+        "ATK_unpowered": [
+          305,
+          355
+        ],
+        "DEF": 260,
+        "MR": 210,
+        "CP": [
+          58,
+          60
+        ],
+        "move": 6,
+        "Atlas": [
+          140,
+          200
+        ],
+        "body": "II",
+        "weapon": "Colossus",
+        "Vương_Kiếm": {
+          "mult": 2.35,
+          "AP": 0.25,
+          "range": 4,
+          "M": 20,
+          "CD": 3
+        },
+        "Vạn_Hồn_Xung": {
+          "mult": 2.3,
+          "MRpen": 0.2,
+          "cone": 90,
+          "range": 15,
+          "M": 45,
+          "CD": 4,
+          "FF": true
+        },
+        "radial_VanHonChan": "REMOVED",
+        "BatDietVuongGiap": {
+          "shield": 450,
+          "M": 50,
+          "duration": 3,
+          "CD": 6,
+          "knockback_resist": 0.5,
+          "nonstack_Atlas": true
+        },
+        "TaiSinh": {
+          "heal": 502,
+          "M": 60,
+          "once_per_encounter": true
+        },
+        "location": "Bellford"
+      },
+      "Brann": {
+        "level": 18,
+        "HP": [
+          820,
+          820
+        ],
+        "MANA": [
+          80,
+          150
+        ],
+        "EXP": [
+          190,
+          1600
+        ],
+        "ATK": [
+          171,
+          196
+        ],
+        "DEF": 148,
+        "MR": 126,
+        "location": "Hắc Sa Trạm",
+        "growth": "accepted HUD; companion natural growth unresolved"
+      },
+      "Maela": {
+        "level": 16,
+        "HP": [
+          305,
+          305
+        ],
+        "MANA": [
+          115,
+          115
+        ],
+        "EXP": [
+          1200,
+          1400
+        ],
+        "ATK": [
+          193,
+          228
+        ],
+        "DEF": 44,
+        "MR": 40,
+        "arrows": [
+          18,
+          8,
+          30
+        ],
+        "reserve": {
+          "normal": 30,
+          "AP40": 10
+        },
+        "location": "Bellford"
+      },
+      "Orren": {
+        "location": "Xưởng Vực Sâu",
+        "role": "research and custody",
+        "wage": "60/week; last paid T1055, accrued next unknown"
+      },
+      "constructs": {
+        "owned_combat": 18,
+        "field": 13,
+        "guard_Nhal": 3,
+        "guard_DienRongCo": 2,
+        "field_HP": "Bastion B1570 C1780 D1850; Aegis full; other last full",
+        "magic_MANA": [
+          125,
+          125
+        ],
+        "other_six_MANA": "last full before fight; exact debit not settled",
+        "logistics_owned": 10,
+        "magic_MANA_status": "last explicit T1090",
+        "Bastions": {
+          "count": 3,
+          "level": 19,
+          "rarity": "Epic",
+          "CP_each": 6,
+          "HP": [
+            1570,
+            1780,
+            1850
+          ],
+          "maxHP": 1850,
+          "MANA_each": [
+            105,
+            160
+          ],
+          "ATK": [
+            180,
+            220
+          ],
+          "DEF": 175,
+          "MR": 110,
+          "move": 3,
+          "shield": 0,
+          "skills": {
+            "ThanhLuy": {
+              "shield": 350,
+              "M": 30,
+              "duration": 3,
+              "CD": 5
+            },
+            "ChuyCongPha": {
+              "mult": 2.2,
+              "AP": 0.25,
+              "range": 3,
+              "M": 25,
+              "CD": 3
+            },
+            "HoVe": {
+              "range": 2,
+              "intercept": 1,
+              "CD": 3
+            }
+          }
+        },
+        "Aegis": {
+          "count": 2,
+          "level": 20,
+          "rarity": "Epic",
+          "CP_each": 8,
+          "HP_each": [
+            1400,
+            1400
+          ],
+          "MANA_each": [
+            260,
+            260
+          ],
+          "ATK": [
+            140,
+            170
+          ],
+          "DEF": 130,
+          "MR": 185,
+          "move": "unknown",
+          "skills": {
+            "ManChan": {
+              "shield": 600,
+              "range": 8,
+              "width": 6,
+              "M": 60,
+              "CD": 6,
+              "duration": 3,
+              "directional": true
+            },
+            "XungTrietMa": {
+              "mult": 1.8,
+              "MRpen": 0.25,
+              "range": 15,
+              "radius": 4,
+              "M": 35,
+              "CD": 4,
+              "FF": true
+            },
+            "TiepTe": {
+              "max": 50,
+              "range": 10,
+              "CD": 3,
+              "actual_debit": true
+            }
+          }
+        },
+        "Porters": {
+          "count": 6,
+          "location": "Hắc Sa",
+          "rarity": "Rare",
+          "level": 14,
+          "HPmax": 600,
+          "MANAmax": 120,
+          "DEF": 65,
+          "MR": 40,
+          "move": 3,
+          "lift_kg": 500,
+          "CP": 0,
+          "role": "loading only; current resources unknown"
+        }
+      }
+    },
+    "scene": {
+      "location": "Bellford neutral industrial center",
+      "combat_active": false,
+      "player_party": 21,
+      "party_note": "22 arrived T1093 minus one Alder courier T1094. 3 heroes,10 field constructs (3 Bastion 2 Aegis 2 magic 3 melee),8 Alder; exact melee types unresolved. Three Bastions total, not five.",
+      "HacSa": 65,
+      "Calder_convoy": 18,
+      "Xuong": 13,
+      "Alder_report_courier": 1,
+      "total_campaign_combat_and_support": 118,
+      "Porters_additional": 6,
+      "new_engineers_separate": 3,
+      "no_deaths": true
+    },
+    "military": {
+      "Alder_attached": 100,
+      "paid_by": "Alder",
+      "distribution": {
+        "Bellford": 8,
+        "HacSa": 61,
+        "Calder_convoy": 18,
+        "Xuong": 12,
+        "courier": 1
+      },
+      "main_own": 17,
+      "rear_Orren": 1,
+      "field_constructs": 13,
+      "heavy_HP_max": 620,
+      "heavy_DEF": 120,
+      "HP_after_treatment": "UNKNOWN aggregate damage; no deaths",
+      "ammo_and_mage_MANA": "unsettled",
+      "King_commands": "own constructs only",
+      "Brann": "heavy",
+      "Maela": "archers",
+      "Alder_officer": "mages/engineers",
+      "prisoners": {
+        "Calder": 10,
+        "HacSa": 11,
+        "not_in_force_counts": true
+      }
+    },
+    "quests": {
+      "SS": {
+        "progress": [
+          4,
+          4
+        ],
+        "status": "report physically dispatched T1094, acceptance pending"
+      },
+      "SSS": {
+        "progress": [
+          4,
+          5
+        ],
+        "status": "direct funding documented T1091, report dispatched T1094",
+        "remaining": [
+          "Edric acceptance"
+        ],
+        "ultimate_beneficial_owner_Ironvale": "unknown; not additional gate unless Edric requires"
+      },
+      "advance_paid": 1800,
+      "combined_remaining_unpaid": 4200
+    },
+    "inventory": {
+      "expedition": {
+        "HP_pots": 20,
+        "STA_pots": 25,
+        "crystals": 5,
+        "ration_total": "UNKNOWN",
+        "ration_delta": "T1057 +100 transfer, T1074 -8, other travel debit unsettled"
+      },
+      "Varn_rations_last_booked": 629,
+      "protected_old_VuongHach": 0,
+      "loot_T1069": {
+        "settled_souls": 234,
+        "damaged_armor": 8,
+        "damaged_construct_bodies": 2,
+        "unappraised_core_assemblies": 2,
+        "location": "expedition/Xưởng custody, not Varn"
+      },
+      "staged_Xuong": {
+        "owner": "Vô Danh under lawful loot terms",
+        "location": "Xưởng Vực Sâu",
+        "delivered_Varn": false,
+        "Legendary_Goliath_core": 1,
+        "Epic_controller": 1,
+        "Epic_movement_station": 1,
+        "Epic_hydraulics": 4,
+        "Epic_plates": 12,
+        "Rare_assist_cores": 6,
+        "Rare_joints": 16,
+        "damaged_body_net": 1,
+        "iron": 180,
+        "refined_mana": 120,
+        "ore": 480,
+        "Epic_alloy": 24,
+        "Epic_cores": 3,
+        "Rare_cores": 18,
+        "crystals": 160,
+        "Rare_armor": 12,
+        "Rare_crossbows": 8,
+        "mixed_ammo": 600,
+        "documents": [
+          "transport ledger",
+          "orders",
+          "technical files",
+          "finance ledger",
+          "route map"
+        ],
+        "souls_T1074_paid_once": 464
+      },
+      "transport_order": {
+        "wagons_requested": 8,
+        "owned_horses": 8,
+        "logistics_requested": 2,
+        "receipt_departure_load_arrival": "Varn original 8 wagon order receipt and Xưởng arrival unknown; Calder departure confirmed, arrival unknown",
+        "merchant_wagons_owned": 0,
+        "fees": "UNKNOWN",
+        "owned_wagons_total": 16,
+        "owned_horses_total": 24,
+        "Calder_departed_T1083": true
+      },
+      "Calder_convoy": {
+        "location": "en route Varn; arrival unknown",
+        "wagons": 8,
+        "cargo_wagons": 6,
+        "armored_wagons": 2,
+        "horses": 16,
+        "escort": 18,
+        "prisoners": 10,
+        "iron": 240,
+        "refined_mana": 180,
+        "Epic_alloy": 32,
+        "Epic_cores": 6,
+        "Rare_cores": 24,
+        "crystals": 240,
+        "Rare_armor": 20,
+        "Rare_crossbows": 12,
+        "mixed_ammo": 800,
+        "charger": 1,
+        "maintenance_toolkit": "quantity unspecified",
+        "command_station": 1,
+        "loot": {
+          "Rask_Ravager_Epic_sword": 1,
+          "Calder_Epic_armor": 1,
+          "Bastion_Epic_core": 1,
+          "Rare_mace": 1,
+          "damaged_shield": 1,
+          "Rare_merc_armor": 10
+        },
+        "documents": "copies/originals across convoy/player; do not duplicate",
+        "delivered_Varn": false
+      },
+      "HacSa": {
+        "location": "Hắc Sa Trạm temporarily controlled, not territory",
+        "iron": 348,
+        "refined_mana": 200,
+        "ore": 960,
+        "Epic_alloy": 36,
+        "Epic_cores": 8,
+        "Rare_cores": 36,
+        "crystals": 320,
+        "Rare_armor": 24,
+        "Rare_crossbows": 16,
+        "mixed_ammo": 1200,
+        "HP_pots": 40,
+        "STA_pots": 30,
+        "rations": 600,
+        "Epic_test_benches": 2,
+        "Epic_multichannel_charger": 1,
+        "Porters": 6,
+        "loot_T1089": {
+          "souls_paid_once": 552,
+          "eligible": 12,
+          "Epic_patrol_cores": 4,
+          "Rare_drives": 8,
+          "Rare_plates": 16,
+          "Rare_guard_armor": 5,
+          "Rare_crossbows": 3,
+          "damaged_bodies": 4,
+          "body_and_parts_not_double_counted_for_salvage": true
+        },
+        "maintenance_room": {
+          "crystals": 58,
+          "Epic_load_alloy": 8,
+          "Rare_couplers": 2,
+          "Rare_switch_controllers": 2,
+          "Rare_charger": 1
+        },
+        "M7": {
+          "rarity": "Epic",
+          "repaired": true,
+          "test": "2 km no load passed T1093",
+          "design_speed_kmh": 30,
+          "cars": 3,
+          "design_tons_per_car": 5,
+          "max_load_unverified": true,
+          "repair_consumed": {
+            "iron": 12,
+            "refined_mana": 10,
+            "Epic_alloy": 4,
+            "Rare_couplers": 2
+          },
+          "test_crystals": 2
+        },
+        "delivered_Varn": false
+      },
+      "three_main_lots_totals": {
+        "iron": 768,
+        "refined_mana": 500,
+        "ore": 1440,
+        "Epic_alloy": 92,
+        "Epic_cores": 17,
+        "Rare_cores": 78,
+        "crystals": 720,
+        "Rare_armor": 56,
+        "Rare_crossbows": 36,
+        "mixed_ammo": 2600,
+        "excludes": "salvage, maintenance room, existing Varn, expedition"
+      }
+    },
+    "economy": {
+      "territories": [
+        "Krag",
+        "Vương lăng Nhal",
+        "Điện Rồng Cổ",
+        "Lò Varn",
+        "Cổng Rook"
+      ],
+      "joint_available_last_booked": 1682,
+      "reserved_500_refinery_craft": "consumed T1060",
+      "trạm_ngã_ba": "reserved500 Souls20 iron, not built",
+      "Saren_trade": {
+        "ore": 96,
+        "iron": 20,
+        "gross": 312,
+        "transport": 30,
+        "received_T1062": true,
+        "profit": "not settled"
+      },
+      "autonomous_growth": "Authorized; no new actual Varn output/receipts after T1062 verified. Need bounded simulated elapsed time and physical report. Do not infer delivery.",
+      "Nexus": "Varn–Krag short coded signal only, no voice",
+      "mining_last": {
+        "ore_at_mine": 74,
+        "MANA": 75,
+        "as_of": 1061,
+        "recharge": "not confirmed"
+      },
+      "bodyII_materials": {
+        "old_core": 1,
+        "Epic_metal": 8,
+        "iron": 24,
+        "refined_mana": 20,
+        "personal_souls": 400,
+        "source_material_buckets": "not settled"
+      },
+      "refinery_craft_materials": {
+        "Rare": 2,
+        "iron": 14,
+        "refined_mana": 10,
+        "raw_mana": 20,
+        "source_buckets": "not settled"
+      },
+      "production": {
+        "ore_hauled": 288,
+        "ore_to_iron": 48,
+        "iron_produced": 24,
+        "components": 4,
+        "components_inputs": "unknown"
+      },
+      "personal_souls": 2053,
+      "Ardent": {
+        "status": "framework signed T1095",
+        "standard_list_price_discount": 0.05,
+        "entry_fee": 0,
+        "nonexclusive": true,
+        "no_military_alliance": true,
+        "no_secret_tech_transfer": true,
+        "no_immunity": true,
+        "individual_project_approval": true,
+        "engineers": {
+          "Elise_Ward": {
+            "level": 20,
+            "rarity": "Epic",
+            "role": "rail",
+            "weekly": 100
+          },
+          "Tomas_Reed": {
+            "level": 19,
+            "rarity": "Epic",
+            "role": "automation",
+            "weekly": 85
+          },
+          "Martin_Hale": {
+            "level": 18,
+            "rarity": "Rare",
+            "role": "energy",
+            "weekly": 75
+          },
+          "contract_weeks": 4,
+          "week1_paid_personal": 260,
+          "remaining_commitment": 780,
+          "location": "Bellford; orders to Varn via Hắc Sa, no arrival",
+          "work_at_Varn_started": false
+        },
+        "Aegis_deal": {
+          "total": 3200,
+          "cash": 1800,
+          "iron": 60,
+          "iron_value": 360,
+          "refined_mana": 50,
+          "mana_value": 400,
+          "Epic_alloy": 8,
+          "alloy_value": 640,
+          "settled_T1093": true
+        }
+      }
+    },
+    "research": {
+      "Goliath": "intact core Xưởng, Orren initial study, Adrian agreed to help upon access, integration unverified",
+      "compatibility": "unverified Body II/Atlas",
+      "Varn_research_custody": "T1055 unchanged except distinct older protected core consumed",
+      "Ardent_rail_docs": [
+        "M7 design",
+        "load-bearing rail",
+        "rail power station",
+        "automatic switching",
+        "safety standards"
+      ],
+      "rail_doc_dedup": "M7/rail already recovered T1090",
+      "M12": "Legendary not transferred",
+      "Krag_Varn_rail": "survey request dispatched; no construction/budget",
+      "Foundry": {
+        "owner": "Ironvale",
+        "executive": "Victor Rennard",
+        "location": "Dunmere",
+        "technical_partner": "Ardent",
+        "customer": "Xích Kỳ",
+        "status": "pilot line per records",
+        "models": [
+          "Vanguard mass infantry",
+          "Tempest artillery",
+          "Titan multi-core heavy prototype"
+        ],
+        "blueprints": "not acquired",
+        "stats_and_output": "unknown"
+      },
+      "funding": {
+        "contract_shares": {
+          "Ardent": 45,
+          "Calder": 15,
+          "Ironvale": 40
+        },
+        "intermediary": "Meridian",
+        "ultimate_beneficial_owner": "unknown"
+      }
+    },
+    "gm_rules": [
+      "User controls Vô Danh, GM world/NPC, third-person Vietnamese, numbered menu.",
+      "Do not default all encounters to outside-range siege approach; aggregate uneventful movement and legal enemy reactions; stop meaningful decision. No teleport.",
+      "Actual hits only, range/LOS/FF, valid actions/CD/resources, tactical map when combat. Immediate eligible EXP, Souls on unique loot only, army-only kills no rewards.",
+      "Unified ATK, no new weapon resource, Atlas armor energy separate, no radial King skill.",
+      "Do not assume historical aliases additive. No new territories/outposts. No fabricated NPC location, trade delivery, economy output, or resource debit.",
+      "Keep historical accepted final HUD despite intermediate arithmetic flaws; current state and explicitly disclosed unknowns authoritative.",
+      "Keep accepted stats despite intermediate arithmetic errors. T1095 partnership terms and wage timing are GM rulings; no additional spending. No unsolicited external pictures for fictional canon."
+    ],
+    "source": "events/1076-1095.md",
+    "next_menu": [
+      "Seek CP expansion technology",
+      "Negotiate Legendary core test equipment",
+      "Negotiate M-12 design",
+      "Travel to Dunmere for Foundry investigation",
+      "Return via Hắc Sa and Xưởng toward Varn",
+      "Inspect Bellford market and manufacturing",
+      "Arrange Hắc Sa cargo transport and rail survey",
+      "Check Edric acceptance via physical courier",
+      "Plan Goliath study with Adrian",
+      "Rest/review skills and build"
+    ]
+  },
+  "pending_action_T1096": {
+    "status": "not played",
+    "menu": [
+      "Seek CP expansion technology",
+      "Negotiate Legendary core test equipment",
+      "Negotiate M-12 design",
+      "Travel to Dunmere for Foundry investigation",
+      "Return via Hắc Sa and Xưởng toward Varn",
+      "Inspect Bellford market and manufacturing",
+      "Arrange Hắc Sa cargo transport and rail survey",
+      "Check Edric acceptance via physical courier",
+      "Plan Goliath study with Adrian",
+      "Rest/review skills and build"
+    ]
+  },
+  "scene_state_T1095": {
+    "location": "Bellford neutral industrial center",
+    "combat_active": false,
+    "player_party": 21,
+    "party_note": "22 arrived T1093 minus one Alder courier T1094. 3 heroes,10 field constructs (3 Bastion 2 Aegis 2 magic 3 melee),8 Alder; exact melee types unresolved. Three Bastions total, not five.",
+    "HacSa": 65,
+    "Calder_convoy": 18,
+    "Xuong": 13,
+    "Alder_report_courier": 1,
+    "total_campaign_combat_and_support": 118,
+    "Porters_additional": 6,
+    "new_engineers_separate": 3,
+    "no_deaths": true
+  },
+  "military_T1095": {
+    "Alder_attached": 100,
+    "paid_by": "Alder",
+    "distribution": {
+      "Bellford": 8,
+      "HacSa": 61,
+      "Calder_convoy": 18,
+      "Xuong": 12,
+      "courier": 1
+    },
+    "main_own": 17,
+    "rear_Orren": 1,
+    "field_constructs": 13,
+    "heavy_HP_max": 620,
+    "heavy_DEF": 120,
+    "HP_after_treatment": "UNKNOWN aggregate damage; no deaths",
+    "ammo_and_mage_MANA": "unsettled",
+    "King_commands": "own constructs only",
+    "Brann": "heavy",
+    "Maela": "archers",
+    "Alder_officer": "mages/engineers",
+    "prisoners": {
+      "Calder": 10,
+      "HacSa": 11,
+      "not_in_force_counts": true
+    }
+  },
+  "npc_current_T1095": {
+    "King": "Bellford",
+    "Maela": "Bellford",
+    "Brann": "Hắc Sa Trạm",
+    "Orren": "Xưởng Vực Sâu",
+    "Adrian": "Bellford",
+    "new_engineers": {
+      "Elise_Ward": {
+        "level": 20,
+        "rarity": "Epic",
+        "role": "rail",
+        "weekly": 100
+      },
+      "Tomas_Reed": {
+        "level": 19,
+        "rarity": "Epic",
+        "role": "automation",
+        "weekly": 85
+      },
+      "Martin_Hale": {
+        "level": 18,
+        "rarity": "Rare",
+        "role": "energy",
+        "weekly": 75
+      },
+      "contract_weeks": 4,
+      "week1_paid_personal": 260,
+      "remaining_commitment": 780,
+      "location": "Bellford; orders to Varn via Hắc Sa, no arrival",
+      "work_at_Varn_started": false
+    }
+  },
+  "research_T1095": {
+    "Goliath": "intact core Xưởng, Orren initial study, Adrian agreed to help upon access, integration unverified",
+    "compatibility": "unverified Body II/Atlas",
+    "Varn_research_custody": "T1055 unchanged except distinct older protected core consumed",
+    "Ardent_rail_docs": [
+      "M7 design",
+      "load-bearing rail",
+      "rail power station",
+      "automatic switching",
+      "safety standards"
+    ],
+    "rail_doc_dedup": "M7/rail already recovered T1090",
+    "M12": "Legendary not transferred",
+    "Krag_Varn_rail": "survey request dispatched; no construction/budget",
+    "Foundry": {
+      "owner": "Ironvale",
+      "executive": "Victor Rennard",
+      "location": "Dunmere",
+      "technical_partner": "Ardent",
+      "customer": "Xích Kỳ",
+      "status": "pilot line per records",
+      "models": [
+        "Vanguard mass infantry",
+        "Tempest artillery",
+        "Titan multi-core heavy prototype"
+      ],
+      "blueprints": "not acquired",
+      "stats_and_output": "unknown"
+    },
+    "funding": {
+      "contract_shares": {
+        "Ardent": 45,
+        "Calder": 15,
+        "Ironvale": 40
+      },
+      "intermediary": "Meridian",
+      "ultimate_beneficial_owner": "unknown"
+    }
+  },
+  "territorial_governance_T1095": {
+    "territories": [
+      "Krag",
+      "Vương lăng Nhal",
+      "Điện Rồng Cổ",
+      "Lò Varn",
+      "Cổng Rook"
+    ],
+    "joint_available_last_booked": 1682,
+    "reserved_500_refinery_craft": "consumed T1060",
+    "trạm_ngã_ba": "reserved500 Souls20 iron, not built",
+    "Saren_trade": {
+      "ore": 96,
+      "iron": 20,
+      "gross": 312,
+      "transport": 30,
+      "received_T1062": true,
+      "profit": "not settled"
+    },
+    "autonomous_growth": "Authorized; no new actual Varn output/receipts after T1062 verified. Need bounded simulated elapsed time and physical report. Do not infer delivery.",
+    "Nexus": "Varn–Krag short coded signal only, no voice",
+    "mining_last": {
+      "ore_at_mine": 74,
+      "MANA": 75,
+      "as_of": 1061,
+      "recharge": "not confirmed"
+    },
+    "bodyII_materials": {
+      "old_core": 1,
+      "Epic_metal": 8,
+      "iron": 24,
+      "refined_mana": 20,
+      "personal_souls": 400,
+      "source_material_buckets": "not settled"
+    },
+    "refinery_craft_materials": {
+      "Rare": 2,
+      "iron": 14,
+      "refined_mana": 10,
+      "raw_mana": 20,
+      "source_buckets": "not settled"
+    },
+    "production": {
+      "ore_hauled": 288,
+      "ore_to_iron": 48,
+      "iron_produced": 24,
+      "components": 4,
+      "components_inputs": "unknown"
+    },
+    "personal_souls": 2053,
+    "Ardent": {
+      "status": "framework signed T1095",
+      "standard_list_price_discount": 0.05,
+      "entry_fee": 0,
+      "nonexclusive": true,
+      "no_military_alliance": true,
+      "no_secret_tech_transfer": true,
+      "no_immunity": true,
+      "individual_project_approval": true,
+      "engineers": {
+        "Elise_Ward": {
+          "level": 20,
+          "rarity": "Epic",
+          "role": "rail",
+          "weekly": 100
+        },
+        "Tomas_Reed": {
+          "level": 19,
+          "rarity": "Epic",
+          "role": "automation",
+          "weekly": 85
+        },
+        "Martin_Hale": {
+          "level": 18,
+          "rarity": "Rare",
+          "role": "energy",
+          "weekly": 75
+        },
+        "contract_weeks": 4,
+        "week1_paid_personal": 260,
+        "remaining_commitment": 780,
+        "location": "Bellford; orders to Varn via Hắc Sa, no arrival",
+        "work_at_Varn_started": false
+      },
+      "Aegis_deal": {
+        "total": 3200,
+        "cash": 1800,
+        "iron": 60,
+        "iron_value": 360,
+        "refined_mana": 50,
+        "mana_value": 400,
+        "Epic_alloy": 8,
+        "alloy_value": 640,
+        "settled_T1093": true
+      }
+    }
+  },
+  "gm_rules_T1095": [
+    "User controls Vô Danh, GM world/NPC, third-person Vietnamese, numbered menu.",
+    "Do not default all encounters to outside-range siege approach; aggregate uneventful movement and legal enemy reactions; stop meaningful decision. No teleport.",
+    "Actual hits only, range/LOS/FF, valid actions/CD/resources, tactical map when combat. Immediate eligible EXP, Souls on unique loot only, army-only kills no rewards.",
+    "Unified ATK, no new weapon resource, Atlas armor energy separate, no radial King skill.",
+    "Do not assume historical aliases additive. No new territories/outposts. No fabricated NPC location, trade delivery, economy output, or resource debit.",
+    "Keep historical accepted final HUD despite intermediate arithmetic flaws; current state and explicitly disclosed unknowns authoritative.",
+    "Keep accepted stats despite intermediate arithmetic errors. T1095 partnership terms and wage timing are GM rulings; no additional spending. No unsolicited external pictures for fictional canon."
   ]
 }
