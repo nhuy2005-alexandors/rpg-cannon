@@ -1,0 +1,1417 @@
+{
+  "world_id": "asterra",
+  "events": [
+    {
+      "id": "ASTER-T121",
+      "turn": 121,
+      "action": "Search shelf and three stone chests",
+      "elapsed_minutes": 10,
+      "elapsed_seconds": 600,
+      "changes": [
+        "Gold318; slab, alloy8 (2 shelf +6 chest), silver4, mana crystals2, unidentified bracelet. Chests emptied."
+      ],
+      "receipts": [
+        "LOOT-T121-001",
+        "TRANSFER-T121-001",
+        "LEDGER-T121-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Search shelf and three stone chests"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T121-S01",
+          "elapsed_seconds": 600,
+          "action": "Search shelf and three stone chests",
+          "changes": [
+            "Gold318; slab, alloy8 (2 shelf +6 chest), silver4, mana crystals2, unidentified bracelet. Chests emptied."
+          ],
+          "receipt_ids": [
+            "LOOT-T121-001",
+            "TRANSFER-T121-001",
+            "LEDGER-T121-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T122",
+      "turn": 122,
+      "action": "Analyze bracelet, read slab and explore north door",
+      "elapsed_minutes": 25,
+      "elapsed_seconds": 1500,
+      "changes": [
+        "MP50, bracelet identified +3 effective WIL +4 MP/hr safe rest; not equipped. Room8x8, wheel and three pipes, third vibrating; no operation."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Analyze bracelet, read slab and explore north door"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T122-S01",
+          "elapsed_seconds": 1500,
+          "action": "Analyze bracelet, read slab and explore north door",
+          "changes": [
+            "MP50, bracelet identified +3 effective WIL +4 MP/hr safe rest; not equipped. Room8x8, wheel and three pipes, third vibrating; no operation."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T123",
+      "turn": 123,
+      "action": "Equip bracelet, loot cabinet, inspect runes and wheel",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "WIL effective8, safe rest15MP/h; cabinet emptied; tools/gears/oil/diagram taken. Wheel jammed; I and II closed; III high pressure. No repair or operation."
+      ],
+      "receipts": [
+        "LOOT-T123-001",
+        "TRANSFER-T123-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Equip bracelet, loot cabinet, inspect runes and wheel"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T123-S01",
+          "elapsed_seconds": 900,
+          "action": "Equip bracelet, loot cabinet, inspect runes and wheel",
+          "changes": [
+            "WIL effective8, safe rest15MP/h; cabinet emptied; tools/gears/oil/diagram taken. Wheel jammed; I and II closed; III high pressure. No repair or operation."
+          ],
+          "receipt_ids": [
+            "LOOT-T123-001",
+            "TRANSFER-T123-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T124",
+      "turn": 124,
+      "action": "Return and report Q014",
+      "elapsed_minutes": 90,
+      "elapsed_seconds": 5400,
+      "changes": [
+        "Gold568 EXP50/400 Lv5; HP170/190 MP50/160 STA100/135; free points5; MS005 opened; water system unchanged."
+      ],
+      "receipts": [
+        "XP-T124-001",
+        "PAY-T124-001",
+        "LEDGER-T124-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Return and report Q014"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T124-S01",
+          "elapsed_seconds": 5400,
+          "action": "Return and report Q014",
+          "changes": [
+            "Gold568 EXP50/400 Lv5; HP170/190 MP50/160 STA100/135; free points5; MS005 opened; water system unchanged."
+          ],
+          "receipt_ids": [
+            "XP-T124-001",
+            "PAY-T124-001",
+            "LEDGER-T124-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T125",
+      "turn": 125,
+      "action": "Allocate INT and inspect path contracts",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "INT base20 effective24, MP max185, accuracy+5; Thông Thái II replaces I (+35% magic); no class selected. Offered Kiến Tạo research25% time/20% MP requires original structure; Chiến Pháp +10% direct magic,10% attack mana reduction,+1m combat move qualifies; Nguyên Tố 15% elemental penetration,+1m ice slow qualifies; Unbound available."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Allocate INT and inspect path contracts"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T125-S01",
+          "elapsed_seconds": 900,
+          "action": "Allocate INT and inspect path contracts",
+          "changes": [
+            "INT base20 effective24, MP max185, accuracy+5; Thông Thái II replaces I (+35% magic); no class selected. Offered Kiến Tạo research25% time/20% MP requires original structure; Chiến Pháp +10% direct magic,10% attack mana reduction,+1m combat move qualifies; Nguyên Tố 15% elemental penetration,+1m ice slow qualifies; Unbound available."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T126",
+      "turn": 126,
+      "action": "Choose Nguyên Tố Sư",
+      "elapsed_minutes": 0,
+      "elapsed_seconds": 0,
+      "changes": [
+        "Elemental penetration15 percentage points; ice slows3m instead of2, duration unchanged. Pure mana no elemental bonus. No extra active skill."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Choose Nguyên Tố Sư"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T126-S01",
+          "elapsed_seconds": 0,
+          "action": "Choose Nguyên Tố Sư",
+          "changes": [
+            "Elemental penetration15 percentage points; ice slows3m instead of2, duration unchanged. Pure mana no elemental bonus. No extra active skill."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T127",
+      "turn": 127,
+      "action": "Overnight rest, appraise loot and browse elemental equipment",
+      "elapsed_minutes": 643.3,
+      "elapsed_seconds": 38598,
+      "changes": [
+        "Day7 09:15; resources full; rations4->3. Appraisal later corrected to1452G, no sale yet."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Overnight rest, appraise loot and browse elemental equipment"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T127-S01",
+          "elapsed_seconds": 38598,
+          "action": "Overnight rest, appraise loot and browse elemental equipment",
+          "changes": [
+            "Day7 09:15; resources full; rations4->3. Appraisal later corrected to1452G, no sale yet."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T128",
+      "turn": 128,
+      "action": "Sell listed sixteen loot/material types",
+      "elapsed_minutes": 20,
+      "elapsed_seconds": 1200,
+      "changes": [
+        "69 units sold, +1452G, Gold568->2020; retain stone slab and diagram, flint/rope/pouch and equipped bracelet."
+      ],
+      "receipts": [
+        "PAY-T128-001",
+        "TRANSFER-T128-001",
+        "LEDGER-T128-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Sell listed sixteen loot/material types"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T128-S01",
+          "elapsed_seconds": 1200,
+          "action": "Sell listed sixteen loot/material types",
+          "changes": [
+            "69 units sold, +1452G, Gold568->2020; retain stone slab and diagram, flint/rope/pouch and equipped bracelet."
+          ],
+          "receipt_ids": [
+            "PAY-T128-001",
+            "TRANSFER-T128-001",
+            "LEDGER-T128-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T129",
+      "turn": 129,
+      "action": "Buy and equip selected six gear pieces and buy two formulas",
+      "elapsed_minutes": 30,
+      "elapsed_seconds": 1800,
+      "changes": [
+        "Cost1850G, Gold170. HP max235 current190, MP max195 current185, STA135; effective INT26 WIL10, DEF13 MR13 effective move6; elemental pen25%. IT059 and IT005 unequipped, IT058 retained. FORM008/012 not yet learned."
+      ],
+      "receipts": [
+        "PAY-T129-001",
+        "TRANSFER-T129-001",
+        "LEDGER-T129-001",
+        "PAY-T129-002",
+        "TRANSFER-T129-002",
+        "LEDGER-T129-002",
+        "PAY-T129-003",
+        "TRANSFER-T129-003",
+        "LEDGER-T129-003",
+        "PAY-T129-004",
+        "TRANSFER-T129-004",
+        "LEDGER-T129-004",
+        "PAY-T129-005",
+        "TRANSFER-T129-005",
+        "LEDGER-T129-005",
+        "PAY-T129-006",
+        "TRANSFER-T129-006",
+        "LEDGER-T129-006",
+        "PAY-T129-007",
+        "TRANSFER-T129-007",
+        "LEDGER-T129-007",
+        "PAY-T129-008",
+        "TRANSFER-T129-008",
+        "LEDGER-T129-008"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Buy and equip selected six gear pieces and buy two formulas"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T129-S01",
+          "elapsed_seconds": 1800,
+          "action": "Buy and equip selected six gear pieces and buy two formulas",
+          "changes": [
+            "Cost1850G, Gold170. HP max235 current190, MP max195 current185, STA135; effective INT26 WIL10, DEF13 MR13 effective move6; elemental pen25%. IT059 and IT005 unequipped, IT058 retained. FORM008/012 not yet learned."
+          ],
+          "receipt_ids": [
+            "PAY-T129-001",
+            "TRANSFER-T129-001",
+            "LEDGER-T129-001",
+            "PAY-T129-002",
+            "TRANSFER-T129-002",
+            "LEDGER-T129-002",
+            "PAY-T129-003",
+            "TRANSFER-T129-003",
+            "LEDGER-T129-003",
+            "PAY-T129-004",
+            "TRANSFER-T129-004",
+            "LEDGER-T129-004",
+            "PAY-T129-005",
+            "TRANSFER-T129-005",
+            "LEDGER-T129-005",
+            "PAY-T129-006",
+            "TRANSFER-T129-006",
+            "LEDGER-T129-006",
+            "PAY-T129-007",
+            "TRANSFER-T129-007",
+            "LEDGER-T129-007",
+            "PAY-T129-008",
+            "TRANSFER-T129-008",
+            "LEDGER-T129-008"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Retain base move_m5 plus gear1 rather than double count. Legacy garments retain stated effects. Existing proposed Hỏa Cầu x1.4 superseded by actual x1.35 offer before purchase; no previous learned skill changed."
+      ],
+      "design_decisions": [
+        {
+          "id": "ASTER-D018",
+          "version": 18,
+          "effective_turn": 129,
+          "decision": "Expand equipment slots: main/offhand1 each (actual weapon hand requirement applies), head/body/cloak/hands/legs/feet1 each, necklace1, ring2, bracelet2, earring2, belt1, special accessory1; artifact independent. Each armor/clothing piece should have appropriate basic DEF/MR/HP in new designs plus special effects, avoid automatic retrofit of old items. Distinct jewelry effects stack, duplicate unique effects do not. Equip only owned legal pieces; replacement removes old modifier; no automatic HP/MP refill from max increases. Attribute gear bonuses are effective for skills/source, not permanent milestones or allocation-derived stats.",
+          "source": "User equipment correction after T128; exact new stock and limits offered before T129 purchase",
+          "elapsed_minutes": 0
+        }
+      ]
+    },
+    {
+      "id": "ASTER-T130",
+      "turn": 130,
+      "action": "Sell old staff/boots, rest1h, learn Hỏa Cầu and Lôi Tiễn",
+      "elapsed_minutes": 150,
+      "elapsed_seconds": 9000,
+      "changes": [
+        "Gold392; HP190/235 MP183/195 STA135/135; 16 skills,12 formulas. Two learned in one campaign turn."
+      ],
+      "receipts": [
+        "PAY-T130-001",
+        "TRANSFER-T130-001",
+        "LEDGER-T130-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Sell old staff/boots, rest1h, learn Hỏa Cầu and Lôi Tiễn"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T130-S01",
+          "elapsed_seconds": 9000,
+          "action": "Sell old staff/boots, rest1h, learn Hỏa Cầu and Lôi Tiễn",
+          "changes": [
+            "Gold392; HP190/235 MP183/195 STA135/135; 16 skills,12 formulas. Two learned in one campaign turn."
+          ],
+          "receipt_ids": [
+            "PAY-T130-001",
+            "TRANSFER-T130-001",
+            "LEDGER-T130-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Only total learning 80min/12MP narrated; per-project 40min/6MP bookkeeping split, no additional cost or benefit."
+      ]
+    },
+    {
+      "id": "ASTER-T131",
+      "turn": 131,
+      "action": "Create Tứ Nguyên Cộng Hưởng and evolve Ma Điển to Kiến Tạo",
+      "elapsed_minutes": 150,
+      "elapsed_seconds": 9000,
+      "changes": [
+        "MP183->153; passive learned Rare I mastery0/90; verified original structure fulfills ARC-R03; stage2->3 without extra cost. No combat RNG or mastery. Prior proposed Ma Trận/Ấn not learned."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Create Tứ Nguyên Cộng Hưởng and evolve Ma Điển to Kiến Tạo"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T131-S01",
+          "elapsed_seconds": 9000,
+          "action": "Create Tứ Nguyên Cộng Hưởng and evolve Ma Điển to Kiến Tạo",
+          "changes": [
+            "MP183->153; passive learned Rare I mastery0/90; verified original structure fulfills ARC-R03; stage2->3 without extra cost. No combat RNG or mastery. Prior proposed Ma Trận/Ấn not learned."
+          ]
+        }
+      ],
+      "pending": "T132 Day7 15:05, Lv5 Nguyên Tố Sư HP190/235 MP153/195 STA135/135 EXP50/400 Gold392, base INT20 effective26 WIL base5 effective10, DEF13 MR13 move6, elemental pen25%; Ma Điển Kiến Tạo stage3, Tứ Nguyên Cộng Hưởng passive ready. Choose new quests, travel, return water station, or recover. v20 skill tree organized: elemental schools and distinct functional lineages; no mechanical changes. Future same-lineage successors share cooldown; actual current spell choices all retained.",
+      "adjudications": [
+        "Post-T131 approved canon revision effective T132, metadata only; no added campaign action, time, cost, XP, mastery or RNG."
+      ],
+      "design_decisions": [
+        {
+          "id": "ASTER-D019",
+          "version": 19,
+          "effective_turn": 131,
+          "decision": "Elemental taxonomy for fusion: single-element, primary/secondary, equal dual/multi-element, or pure mana. Define actual elemental composition before learning; no forced primary element. Successful paid manual offensive elemental cast in actual combat counts at most one of Phong/Băng/Hỏa/Lôi if it hits an eligible hostile living/active target; no accumulation from scenery, deliberate friendly hits or autonomous echoes. Count distinct elements in current and previous3 rounds within same encounter. Main+secondary uses primary only; equal multi-element uses first not already accumulated in formula-declared stable element order (if none, first listed; refresh that element timestamp). Upon third distinct eligible element, release one fixed extra hit of missing element at a surviving hostile target hit by triggering cast (if multiple, target chosen by player when declared, otherwise stable entity ID). floor(0.5 * triggering cast's outgoing pre-defense raw damage), do not roll again or reapply outgoing multipliers, apply current elemental penetration then target's MR, elemental resistance, reductions, shields and HP cap. No status, AoE, extra action, MP, mastery for echoed source spell, or recursive trigger. If all hit targets already down, no echo; consume accumulated cycle and start cooldown when trigger condition reached. Clear cycle on activation and encounter end; no accumulation during four-round cooldown from triggering round's start. Once cooldown ready, start new cycle. Passive mastery +5 once per distinct meaningful encounter; no automatic evolution without rank contract.",
+          "source": "User accepted one element per Fusion cast and prior Tứ Nguyên Cộng Hưởng design; interpret Ok as approval to complete original research",
+          "elapsed_minutes": 0
+        },
+        {
+          "id": "ASTER-D020",
+          "version": 20,
+          "effective_turn": 132,
+          "decision": "Organize skills as elemental schools and functional branches with explicit evolutionary successors. Same-lineage higher versions replace lower default display, retain executable lower formula for research/cheap casting and share branch cooldown/mastery. Different roles and fusion roots remain independent. No actual spell changes or new spell acquisition on migration.",
+          "source": "User: Phép 1 nguyên tố cao sẽ đè lên phép thấp hơn đúng ko; accepted detailed rule and requested Ok bắt đầu tổ chức lại skill",
+          "elapsed_minutes": 0,
+          "details": {
+            "effective_turn": 132,
+            "model": "school -> functional branch -> explicitly contracted evolution versions",
+            "schools": "Phong, Băng, Hỏa and Lôi are Vô Danh's known offensive elements. World elements are open, including Thủy, Thổ and other grounded elements when discovered. Băng and Thủy not automatically identical; no free new elemental knowledge. Nonoffensive schools/roles are organizational labels, not new elemental damage tags. Quang Cầu/Quang Ấn remain illumination utility, not an unlocked offensive Quang element. Khiên Gió classified in Phong school but retains projectile-only shielding contract.",
+            "lineage": "An explicit same-function successor replaces the predecessor as the default active presentation of that branch, regardless of whether gained by mastery promotion, ordinary learning, component improvement or fusion. Higher rarity alone does not imply succession; confirm matching purpose and actual upgrade relation before commitment. Distinct function, geometry with substantive tactical difference, or new mechanism may justify another branch. No required base spell or tier grind unless actual learning prerequisites demand it. Preserve existing rank order/thresholds, no invented tiers or rank promotion from reorganization.",
+            "archive": "On genuine evolution within a branch, retain old skill/formula IDs, effect contracts and research provenance for fusion, study and deliberate lower-cost casting. Show only current version in default combat choices; earlier executable versions accessible by exact name through Ma Điển or explicit command, using their actual mana/target/range/effect/cooldown and usual artifact recast restrictions if used through artifact. Passive formulas never become active casts. Do not turn prior archived forms into extra actions, slots or independent attacks.",
+            "cooldown": "Only actual versions in one evolutionary branch share a cooldown. Preflight max(branch.shared_ready_at_elapsed_seconds, chosen skill.ready_at_elapsed_seconds, applicable artifact cooldown). On use set branch shared readiness to action start + chosen version's own CD*6; synchronize current branch versions to that time, never shorten a pre-existing active cooldown. On evolution carry forward maximum of prior branch/skill readiness and any new documented lockout; no reset. Existing unrelated Băng Tiễn/Lưỡi Băng/Băng Xung, general/projectile shields and mobile/fixed lights remain separate branches with separate existing cooldowns. No global element cooldown. No additional action from choosing a branch or version.",
+            "mastery": "One advancement record per lineage; retain accumulated meaningful-use evidence and existing mastery on successor. A genuine promotion follows existing rank threshold policy and the documented next-rank transition contract; no automatic duplication, arbitrary reset, or extra mastery from reorganizing. Casting an older version counts at most once toward the same lineage's eligible meaningful-use mastery for that encounter/application, never a separate farmable pool. If the new rank has a different threshold or mastery consumption, define the transfer before promotion and record once. Existing optimizations belong to their contracted formulas; transfer only if compatible and explicitly included in evolution, no free additional optimization slot.",
+            "fusion": "Fusion is horizontal, not mandatory advancement. Use existing genuine understood formulas and compatible principles, define result's elemental tags, mechanics, cost, rank and relation to a branch in advance. Improvement to existing branch becomes successor or useful contracted variant, not redundant separate combat row; distinct hybrid role may be its own lineage. Do not delete component formulas or automatically consume their independent branches. Do not assume hybrid damage is superior to pure same-tier magic. v19 one eligible element per cast, no new echo triggers from changing forms.",
+            "creation": "Independent creation at Architect stage creates genuinely new mechanics or develops a meaningful existing branch using understood principles. Preserve v16 one resolved project for successful development/verification/learning; no separate repeated test, confirm or study. No free power, mastery, action or new skill from changing classification.",
+            "presentation": "Normally display 3–5 relevant legal tactical options, including movement/terrain, not full tree; one current-version choice per applicable role/branch, select relevant Băng geometry, distinguish elemental single target options only when tactically useful, hide contextual and passive options unless pertinent. Free commands and legal older versions remain accessible. No automatic choice of cast or movement.",
+            "migration": "Metadata only at T131 boundary effective T132; all 17 learned skill IDs, 13 understood formula IDs, rank/mastery/stats/cost/damage/cooldowns/optimizations remain identical. No skills learned or removed, no time/MP/gold/RNG/turn change. Each currently learned skill is an independent lineage root because no current pair is a documented same-role successor. No shared cooldown across existing spells."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ASTER-T132",
+      "turn": 132,
+      "action": "Buy two training manuals, practice nine distinct exercises and promote Phong lineage",
+      "elapsed_minutes": 160,
+      "elapsed_seconds": 9600,
+      "changes": [
+        "Books IT101/102 purchased160G; Gold232; nine casts80MP ->73; Phong Trảm replaces Lưỡi Gió default, Băng Tiễn mastery30, Hỏa Cầu5, Lôi Tiễn5; HP/STA/XP unchanged, no new branch."
+      ],
+      "receipts": [
+        "PAY-T132-001",
+        "TRANSFER-T132-001",
+        "LEDGER-T132-001",
+        "PAY-T132-002",
+        "TRANSFER-T132-002",
+        "LEDGER-T132-002",
+        "MASTERY-T132-001",
+        "MASTERY-T132-002",
+        "MASTERY-T132-003",
+        "MASTERY-T132-004",
+        "MASTERY-T132-005",
+        "MASTERY-T132-006",
+        "MASTERY-T132-007",
+        "MASTERY-T132-008",
+        "MASTERY-T132-009"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 62,
+          "seed_before": 3268900625,
+          "raw": 2862440555,
+          "seed_after": 2862440555,
+          "sides": 9,
+          "result": 6,
+          "purpose": "T132-EX01 Lưỡi Gió supervised training source50–58"
+        },
+        {
+          "draw_index": 63,
+          "seed_before": 2862440555,
+          "raw": 3566233411,
+          "seed_after": 3566233411,
+          "sides": 9,
+          "result": 8,
+          "purpose": "T132-EX02 Lưỡi Gió supervised training source50–58"
+        },
+        {
+          "draw_index": 64,
+          "seed_before": 3566233411,
+          "raw": 3614770335,
+          "seed_after": 3614770335,
+          "sides": 9,
+          "result": 4,
+          "purpose": "T132-EX03 Lưỡi Gió supervised training source50–58"
+        },
+        {
+          "draw_index": 65,
+          "seed_before": 3614770335,
+          "raw": 2336043756,
+          "seed_after": 2336043756,
+          "sides": 9,
+          "result": 4,
+          "purpose": "T132-EX04 Lưỡi Gió supervised training source50–58"
+        },
+        {
+          "draw_index": 66,
+          "seed_before": 2336043756,
+          "raw": 2171875292,
+          "seed_after": 2171875292,
+          "sides": 9,
+          "result": 9,
+          "purpose": "T132-EX05 Lưỡi Gió supervised training source50–58"
+        },
+        {
+          "draw_index": 67,
+          "seed_before": 2171875292,
+          "raw": 2507808507,
+          "seed_after": 2507808507,
+          "sides": 9,
+          "result": 7,
+          "purpose": "T132-EX06 Băng Tiễn supervised training source50–58"
+        },
+        {
+          "draw_index": 68,
+          "seed_before": 2507808507,
+          "raw": 34054281,
+          "seed_after": 34054281,
+          "sides": 9,
+          "result": 1,
+          "purpose": "T132-EX07 Băng Tiễn supervised training source50–58"
+        },
+        {
+          "draw_index": 69,
+          "seed_before": 34054281,
+          "raw": 885623746,
+          "seed_after": 885623746,
+          "sides": 9,
+          "result": 5,
+          "purpose": "T132-EX08 Hỏa Cầu supervised training source50–58"
+        },
+        {
+          "draw_index": 70,
+          "seed_before": 885623746,
+          "raw": 3012094554,
+          "seed_after": 3012094554,
+          "sides": 9,
+          "result": 7,
+          "purpose": "T132-EX09 Lôi Tiễn supervised training source50–58"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Mua sách và luyện skill"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T132-S01",
+          "elapsed_seconds": 1200,
+          "action": "Purchase two relevant training manuals",
+          "changes": [
+            "IT10195G and IT10265G; Gold392->232. Books retained, no instant mastery."
+          ],
+          "receipt_ids": [
+            "PAY-T132-001",
+            "TRANSFER-T132-001",
+            "LEDGER-T132-001",
+            "PAY-T132-002",
+            "TRANSFER-T132-002",
+            "LEDGER-T132-002"
+          ]
+        },
+        {
+          "id": "ASTER-T132-S02",
+          "elapsed_seconds": 2400,
+          "action": "Study manuals and establish advancement contract",
+          "changes": [
+            "Phong Trảm Common II successor contract defined before training: x1.45,9MP,CD2,single base15m+4m staff, no extra status. Fifty mastery spent once on promotion, past evidence retained. Băng manual prepares practical exercises, no instant buffs or progress. Free supervised guild training ground access established by GM for this session."
+          ]
+        },
+        {
+          "id": "ASTER-T132-S03",
+          "elapsed_seconds": 660,
+          "action": "Long-range precision at 19m",
+          "changes": [
+            "One target at legal range19m, open sight",
+            "Lưỡi Gió: 8MP, source55, pre-defense raw159; training ward absorbs full output; +5 mastery ->30/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-001"
+          ],
+          "rng_draw_indices": [
+            62
+          ]
+        },
+        {
+          "id": "ASTER-T132-S04",
+          "elapsed_seconds": 660,
+          "action": "Timing a moving training target",
+          "changes": [
+            "Rail target exposed in legal range when cast, no active dodge",
+            "Lưỡi Gió: 8MP, source57, pre-defense raw165; training ward absorbs full output; +5 mastery ->35/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-002"
+          ],
+          "rng_draw_indices": [
+            63
+          ]
+        },
+        {
+          "id": "ASTER-T132-S05",
+          "elapsed_seconds": 660,
+          "action": "Clear path through narrow opening",
+          "changes": [
+            "Line of sight through open gap; target visible, no partial-cover contest",
+            "Lưỡi Gió: 8MP, source53, pre-defense raw153; training ward absorbs full output; +5 mastery ->40/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-003"
+          ],
+          "rng_draw_indices": [
+            64
+          ]
+        },
+        {
+          "id": "ASTER-T132-S06",
+          "elapsed_seconds": 660,
+          "action": "Reposition and cast from a different angle",
+          "changes": [
+            "Move4m within effective6m, then hit legal target avoiding complete obstruction",
+            "Lưỡi Gió: 8MP, source53, pre-defense raw153; training ward absorbs full output; +5 mastery ->45/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-004"
+          ],
+          "rng_draw_indices": [
+            65
+          ]
+        },
+        {
+          "id": "ASTER-T132-S07",
+          "elapsed_seconds": 660,
+          "action": "Selective target amid adjacent markers",
+          "changes": [
+            "Single-target aim selects one warded target, no damage to adjacent markers",
+            "Lưỡi Gió: 8MP, source58, pre-defense raw167; training ward absorbs full output; +5 mastery ->50/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-005"
+          ],
+          "rng_draw_indices": [
+            66
+          ]
+        },
+        {
+          "id": "ASTER-T132-S08",
+          "elapsed_seconds": 660,
+          "action": "Apply Băng slowing to mobile rune target",
+          "changes": [
+            "Training mechanism registers contracted -3m movement for2 rounds, not an added freeze",
+            "Băng Tiễn: 8MP, source56, pre-defense raw149; training ward absorbs full output; +5 mastery ->25/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-006"
+          ],
+          "rng_draw_indices": [
+            67
+          ]
+        },
+        {
+          "id": "ASTER-T132-S09",
+          "elapsed_seconds": 660,
+          "action": "Use slow to preserve distance while retreating",
+          "changes": [
+            "Separate exercise with mobile practice dummy, legal cast and 6m retreat, measure spacing; no actual threat",
+            "Băng Tiễn: 8MP, source50, pre-defense raw133; training ward absorbs full output; +5 mastery ->30/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-007"
+          ],
+          "rng_draw_indices": [
+            68
+          ]
+        },
+        {
+          "id": "ASTER-T132-S10",
+          "elapsed_seconds": 660,
+          "action": "Place Hỏa Cầu blast safely",
+          "changes": [
+            "Two warded targets inside2m radius of visible point within12m, excluded markers outside radius",
+            "Hỏa Cầu: 12MP, source54, pre-defense raw162; training ward absorbs full output; +5 mastery ->5/50. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-008"
+          ],
+          "rng_draw_indices": [
+            69
+          ]
+        },
+        {
+          "id": "ASTER-T132-S11",
+          "elapsed_seconds": 720,
+          "action": "Long-range Lôi Tiễn targeting",
+          "changes": [
+            "Single warded target19m, clear sight; no stun or chaining",
+            "Lôi Tiễn: 12MP, source56, pre-defense raw187; training ward absorbs full output; +5 mastery ->5/90. No XP, loot or Tứ Nguyên proc."
+          ],
+          "receipt_ids": [
+            "MASTERY-T132-009"
+          ],
+          "rng_draw_indices": [
+            70
+          ]
+        },
+        {
+          "id": "ASTER-T132-S12",
+          "elapsed_seconds": 0,
+          "action": "Automatic Phong lineage promotion",
+          "changes": [
+            "SK008 Lưỡi Gió Common I reaches50/50 -> SK018 Phong Trảm Common II, mastery0/50 after consuming one documented threshold; 50 historical preserved. 9MP, CD2, base15+4m, raw161–187. Old form remains executable by exact command, same branch cooldown. No additional cost or test."
+          ]
+        }
+      ],
+      "pending": "T133: Day7 17:45 Larkwood L02; Lv5 HP190/235 MP73/195 STA135/135 EXP50/400 Gold232. Phong Trảm Common II current, Lưỡi Gió archived same lineage, Băng Tiễn30/50 Hỏa Cầu5/50 Lôi Tiễn5/90; other skills unchanged. Rest, quest or travel.",
+      "adjudications": [
+        "GM selected two relevant books costing160G from new established local stock; no specific book selection provided. Price and successor contract established before training. Practice ground is a supervised safe session with warded targets; separate 9 meaningful tasks not repeated dummy hits. Each uses actual MP, legal cast geometry, source roll, no free experience or hostile-combat resonance. One Common I mastery threshold consumed at rank promotion; previous evidence retained, no duplicate pool."
+      ]
+    },
+    {
+      "id": "ASTER-T133",
+      "turn": 133,
+      "action": "Rest overnight, review rank-C trial offers",
+      "elapsed_minutes": 870,
+      "elapsed_seconds": 52200,
+      "changes": [
+        "Day8 08:15, HP235 MP195 STA135, rations3->2, Gold232. C trial access only; Q016–018 offered."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Rest overnight, review rank-C trial offers"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T133-S01",
+          "elapsed_seconds": 52200,
+          "action": "Rest overnight, review rank-C trial offers",
+          "changes": [
+            "Day8 08:15, HP235 MP195 STA135, rations3->2, Gold232. C trial access only; Q016–018 offered."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T134",
+      "turn": 134,
+      "action": "Accept Q017 and travel to tower",
+      "elapsed_minutes": 150,
+      "elapsed_seconds": 9000,
+      "changes": [
+        "350G/240XP objective; arrive10:45, tower24m four floors, exterior intact except damaged roof/window, dry well and shed, purple light top floor; no creatures outside."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Accept Q017 and travel to tower"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T134-S01",
+          "elapsed_seconds": 9000,
+          "action": "Accept Q017 and travel to tower",
+          "changes": [
+            "350G/240XP objective; arrive10:45, tower24m four floors, exterior intact except damaged roof/window, dry well and shed, purple light top floor; no creatures outside."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T135",
+      "turn": 135,
+      "action": "Open unlocked main entrance",
+      "elapsed_minutes": 5,
+      "elapsed_seconds": 300,
+      "changes": [
+        "10:50; hall12x10m, left reception and wood cabinet, right dormant stone guardian, center faint active array, stairs to floor2; observe from threshold."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Open unlocked main entrance"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T135-S01",
+          "elapsed_seconds": 300,
+          "action": "Open unlocked main entrance",
+          "changes": [
+            "10:50; hall12x10m, left reception and wood cabinet, right dormant stone guardian, center faint active array, stairs to floor2; observe from threshold."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T136",
+      "turn": 136,
+      "action": "Sense mana, avoid center array and loot hall",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "MP192, SK00340/90; guardian low energy dormant linked to active center array; books and cabinet looted; Gold250."
+      ],
+      "receipts": [
+        "MASTERY-T136-001",
+        "LOOT-T136-001",
+        "TRANSFER-T136-001",
+        "LEDGER-T136-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Sense mana, avoid center array and loot hall"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T136-S01",
+          "elapsed_seconds": 900,
+          "action": "Sense mana, avoid center array and loot hall",
+          "changes": [
+            "MP192, SK00340/90; guardian low energy dormant linked to active center array; books and cabinet looted; Gold250."
+          ],
+          "receipt_ids": [
+            "MASTERY-T136-001",
+            "LOOT-T136-001",
+            "TRANSFER-T136-001",
+            "LEDGER-T136-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T137",
+      "turn": 137,
+      "action": "Retreat6m then Phong Trảm",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Gap9->15 before cast, source54 raw174 MR effective13 damage161, guardian199/360 advances4m gap11m; MP183, Phong mastery5, resonance Phong1/3. Prior declared chain kill/salvage/analyze held pending chosen opening."
+      ],
+      "receipts": [
+        "MASTERY-T137-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 71,
+          "seed_before": 3012094554,
+          "raw": 1992055387,
+          "seed_after": 1992055387,
+          "sides": 9,
+          "result": 5,
+          "purpose": "Phong Trảm vs CRE010"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Retreat6m then Phong Trảm"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T137-S01",
+          "elapsed_seconds": 6,
+          "action": "Retreat6m then Phong Trảm",
+          "changes": [
+            "Gap9->15 before cast, source54 raw174 MR effective13 damage161, guardian199/360 advances4m gap11m; MP183, Phong mastery5, resonance Phong1/3. Prior declared chain kill/salvage/analyze held pending chosen opening."
+          ],
+          "receipt_ids": [
+            "MASTERY-T137-001"
+          ],
+          "rng_draw_indices": [
+            71
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T138",
+      "turn": 138,
+      "action": "Cast Lôi Tiễn",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Source57 raw190 minus13 damage177, guardian22/360 advances4m gap7m; MP171; Lôi mastery10/90; resonance Phong/Lôi2/3."
+      ],
+      "receipts": [
+        "MASTERY-T138-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 72,
+          "seed_before": 1992055387,
+          "raw": 1126158496,
+          "seed_after": 1126158496,
+          "sides": 9,
+          "result": 8,
+          "purpose": "Lôi Tiễn vs CRE010"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Cast Lôi Tiễn"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T138-S01",
+          "elapsed_seconds": 6,
+          "action": "Cast Lôi Tiễn",
+          "changes": [
+            "Source57 raw190 minus13 damage177, guardian22/360 advances4m gap7m; MP171; Lôi mastery10/90; resonance Phong/Lôi2/3."
+          ],
+          "receipt_ids": [
+            "MASTERY-T138-001"
+          ],
+          "rng_draw_indices": [
+            72
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T139",
+      "turn": 139,
+      "action": "Cường Kích, finish, salvage and analyze",
+      "elapsed_minutes": 10.1,
+      "elapsed_seconds": 606,
+      "changes": [
+        "Guardian destroyed; EXP210/400, MP166 STA129; no Gold reward."
+      ],
+      "receipts": [
+        "MASTERY-T139-001",
+        "XP-T139-001",
+        "LOOT-T139-001",
+        "TRANSFER-T139-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 73,
+          "seed_before": 1126158496,
+          "raw": 2558134405,
+          "seed_after": 2558134405,
+          "sides": 9,
+          "result": 2,
+          "purpose": "Cường Kích vs CRE010"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Cường Kích, finish, salvage and analyze"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T139-S01",
+          "elapsed_seconds": 6,
+          "action": "Advance5m, Cường Kích",
+          "changes": [
+            "Gap2m within staff reach2.5m; source51 raw84 DEF36 damage48 actual22; incapacitated then disabled, XP160; STA129, mastery35/50, encounter ends and resonance cycle clears."
+          ],
+          "receipt_ids": [
+            "MASTERY-T139-001",
+            "XP-T139-001"
+          ],
+          "rng_draw_indices": [
+            73
+          ]
+        },
+        {
+          "id": "ASTER-T139-S02",
+          "elapsed_seconds": 600,
+          "action": "Disable, salvage and analyze hall array",
+          "changes": [
+            "MP166; guardian linked to floor4, array still powered, no automatic repair active. Recovered cracked disabled core and materials."
+          ],
+          "receipt_ids": [
+            "LOOT-T139-001",
+            "TRANSFER-T139-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Original T139 narration omitted exploration duration; checkpoint assigns 10min salvage/analysis plus the 6s combat round. No added action or cost."
+      ]
+    },
+    {
+      "id": "ASTER-T140",
+      "turn": 140,
+      "action": "Explore floor2 and use copper key on glass cabinet",
+      "elapsed_minutes": 20,
+      "elapsed_seconds": 1200,
+      "changes": [
+        "Three research desks, intact Rune engraving table, cabinet emptied; Gold296; books unlearned, stairs unobstructed."
+      ],
+      "receipts": [
+        "LOOT-T140-001",
+        "TRANSFER-T140-001",
+        "LEDGER-T140-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Explore floor2 and use copper key on glass cabinet"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T140-S01",
+          "elapsed_seconds": 1200,
+          "action": "Explore floor2 and use copper key on glass cabinet",
+          "changes": [
+            "Three research desks, intact Rune engraving table, cabinet emptied; Gold296; books unlearned, stairs unobstructed."
+          ],
+          "receipt_ids": [
+            "LOOT-T140-001",
+            "TRANSFER-T140-001",
+            "LEDGER-T140-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T141",
+      "turn": 141,
+      "action": "Explore floor3 library and loot preserved books",
+      "elapsed_minutes": 25,
+      "elapsed_seconds": 1500,
+      "changes": [
+        "Gold358; mostly decayed books, preserved rune-protected texts recovered. Metal door to floor4 purple light and low vibration."
+      ],
+      "receipts": [
+        "LOOT-T141-001",
+        "TRANSFER-T141-001",
+        "LEDGER-T141-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Explore floor3 library and loot preserved books"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T141-S01",
+          "elapsed_seconds": 1500,
+          "action": "Explore floor3 library and loot preserved books",
+          "changes": [
+            "Gold358; mostly decayed books, preserved rune-protected texts recovered. Metal door to floor4 purple light and low vibration."
+          ],
+          "receipt_ids": [
+            "LOOT-T141-001",
+            "TRANSFER-T141-001",
+            "LEDGER-T141-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T142",
+      "turn": 142,
+      "action": "Enter floor4 regulation chamber",
+      "elapsed_minutes": 5,
+      "elapsed_seconds": 300,
+      "changes": [
+        "Round chamber12m diameter; purple core6m away,3 relay pillars (one cracked), three-lever console, metal chest; no creature; safe perimeter. Q017 source found, cause not yet verified."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Enter floor4 regulation chamber"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T142-S01",
+          "elapsed_seconds": 300,
+          "action": "Enter floor4 regulation chamber",
+          "changes": [
+            "Round chamber12m diameter; purple core6m away,3 relay pillars (one cracked), three-lever console, metal chest; no creature; safe perimeter. Q017 source found, cause not yet verified."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T143",
+      "turn": 143,
+      "action": "Loot unlocked metal chest at safe perimeter",
+      "elapsed_minutes": 10,
+      "elapsed_seconds": 600,
+      "changes": [
+        "Gold483; pure crystals total7, conducting alloy total5; necklace and ring in bag, no auto equip."
+      ],
+      "receipts": [
+        "LOOT-T143-001",
+        "TRANSFER-T143-001",
+        "LEDGER-T143-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Loot unlocked metal chest at safe perimeter"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T143-S01",
+          "elapsed_seconds": 600,
+          "action": "Loot unlocked metal chest at safe perimeter",
+          "changes": [
+            "Gold483; pure crystals total7, conducting alloy total5; necklace and ring in bag, no auto equip."
+          ],
+          "receipt_ids": [
+            "LOOT-T143-001",
+            "TRANSFER-T143-001",
+            "LEDGER-T143-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T144",
+      "turn": 144,
+      "action": "Equip necklace, sense/analyze core, inspect console and damaged relay",
+      "elapsed_minutes": 20,
+      "elapsed_seconds": 1200,
+      "changes": [
+        "Effective INT30 (base20), MP max225 current158, MR16, sense45/90. Core Lõi Điều Hòa Ma Lực Rare IV installed, absorbs ambient mana and distributes; cracked pillar causes leak. Lever I uptake ON, II distribution ON, III excess vent OFF. Repair preflight 1 pure crystal,2 alloy,1 ink, pen and effective INT>=25; 45min20MP after shutoff. Q017 objective complete, unpaid."
+      ],
+      "receipts": [
+        "MASTERY-T144-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Equip necklace, sense/analyze core, inspect console and damaged relay"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T144-S01",
+          "elapsed_seconds": 1200,
+          "action": "Equip necklace, sense/analyze core, inspect console and damaged relay",
+          "changes": [
+            "Effective INT30 (base20), MP max225 current158, MR16, sense45/90. Core Lõi Điều Hòa Ma Lực Rare IV installed, absorbs ambient mana and distributes; cracked pillar causes leak. Lever I uptake ON, II distribution ON, III excess vent OFF. Repair preflight 1 pure crystal,2 alloy,1 ink, pen and effective INT>=25; 45min20MP after shutoff. Q017 objective complete, unpaid."
+          ],
+          "receipt_ids": [
+            "MASTERY-T144-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T145",
+      "turn": 145,
+      "action": "Repair tower and finish absorption research",
+      "elapsed_minutes": 135,
+      "elapsed_seconds": 8100,
+      "changes": [
+        "Q017 still unpaid, tower stable, PRJ001 complete, MP128."
+      ],
+      "receipts": [
+        "TRANSFER-T145-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Repair tower and finish absorption research"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T145-S01",
+          "elapsed_seconds": 2700,
+          "action": "Shut down safely, vent energy, repair and restart",
+          "changes": [
+            "Stable core and all three relays restored, leak stopped, materials6/3/3, MP138. Final I and II ON, III safe operational state not separately observed. No ownership transfer."
+          ],
+          "receipt_ids": [
+            "TRANSFER-T145-001"
+          ]
+        },
+        {
+          "id": "ASTER-T145-S02",
+          "elapsed_seconds": 5400,
+          "action": "Complete PRJ001 and verify safe mana conversion",
+          "changes": [
+            "Learn Hấp Thụ Ma Lực Rare I0/90, 5MP/10min compatible source outside combat, nonstack rest; MP128; no extra evolution."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T146",
+      "turn": 146,
+      "action": "Learn eligible spells and absorb ambient mana",
+      "elapsed_minutes": 410,
+      "elapsed_seconds": 24600,
+      "changes": [
+        "MP128->100->225; learn Trụ Đá/Thủy Áp/Lôi Xung/Ma Lực Bộc Phá, mastery of Hấp Thụ5/90. Five roots unlocked. Subsequent user design revisions: 7 current attacks; four research-only, no Băng Vực."
+      ],
+      "receipts": [
+        "MASTERY-T146-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Learn eligible spells and absorb ambient mana"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T146-S01",
+          "elapsed_seconds": 9600,
+          "action": "Learn four eligible formula books",
+          "changes": [
+            "Four new executable formulas; 160min28MP total, 100MP left. Split40min7MP each for bookkeeping only; promotion books remain unlearned. Trụ Đá and Thủy Áp replace unlearned offered Thạch/Thủy Tiễn."
+          ]
+        },
+        {
+          "id": "ASTER-T146-S02",
+          "elapsed_seconds": 15000,
+          "action": "Hấp Thụ Ma Lực at tower until full",
+          "changes": [
+            "25 completed ten-minute intervals, +125MP to225/225; no rest MP stacking; mastery5/90."
+          ],
+          "receipt_ids": [
+            "MASTERY-T146-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": [
+        "Four skill study split is bookkeeping, not extra charge; no RNG. Five-school design effective T146, range and retirement correction effective T147.",
+        "v21 classification and renames reflect T146, subsequent balancing and explicit skill retirement effective T147; no additional turn, spent MP refunded neither, old skill records remain. No other learned skills removed."
+      ],
+      "design_decisions": [
+        {
+          "id": "ASTER-D021",
+          "version": 21,
+          "effective_turn": 146,
+          "decision": "Exactly five basic natural elemental schools: Hỏa (fire/heat), Thủy (water/ice), Thổ (earth/stone/minerals), Phong (air/wind/pressure), Lôi (electricity/electromagnetism). Băng is a form of Thủy, not independent; no Mộc or Sương tree. Quang, Ám, Sinh mệnh, Linh hồn, Không gian, Thời gian, Ma lực thuần are special non-five-element systems when genuinely discovered. Do not force common projectile/area/defense branches. New skills must fit element, have distinct practical purpose or explicit same-lineage upgrade, and range/cost/potency suited to actual delivery mechanism. Rename Lôi Tiễn to Lôi Kích, retain identity/rank/mastery/cost/damage; redesign unlearned Thạch Tiễn and Thủy Tiễn as Trụ Đá and Thủy Áp. Effective T147: pressure stream6m, ground pillar8m, direct electricity12m, no staff projectile range bonus on these mechanisms. Retire Lưỡi Băng, Lôi Xung, Ma Lực Bộc Phá and Băng Xung from executable casting; preserve understood formulas and historical mastery as research-only. Release Lưỡi Băng optimization slot, retain Khiên Gió optimization. No creation of Băng Vực or automatic new powers. Tứ Nguyên counts Thủy/Băng once, Phong/Hỏa/Lôi unchanged, Thổ excluded until genuinely evolved.",
+          "source": "User agreed five natural schools, no Mộc; Băng belongs Thủy; named Trụ Đá; requested range balancing and removal of nonconforming skills including Băng Xung, rejected Băng Vực.",
+          "elapsed_minutes": 0
+        }
+      ]
+    },
+    {
+      "id": "ASTER-T147",
+      "turn": 147,
+      "action": "Overnight rest at tower and survey exterior shed/well",
+      "elapsed_minutes": 644.7,
+      "elapsed_seconds": 38682,
+      "changes": [
+        "Day9 08:25, HP235 MP225 STA135, ration2->1; shed contains iron6 wood8 unfinished rune stones3 copper wire2 locked iron chest, not looted. Dry well8m deep, lateral passage and water pipe observed."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Overnight rest at tower and survey exterior shed/well"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T147-S01",
+          "elapsed_seconds": 38682,
+          "action": "Overnight rest at tower and survey exterior shed/well",
+          "changes": [
+            "Day9 08:25, HP235 MP225 STA135, ration2->1; shed contains iron6 wood8 unfinished rune stones3 copper wire2 locked iron chest, not looted. Dry well8m deep, lateral passage and water pipe observed."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T148",
+      "turn": 148,
+      "action": "Loot shed and unlock chest with copper key",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "Gold528; recovered all shed and chest contents, map shows three connected underground rooms."
+      ],
+      "receipts": [
+        "LOOT-T148-001",
+        "TRANSFER-T148-001",
+        "LEDGER-T148-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Loot shed and unlock chest with copper key"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T148-S01",
+          "elapsed_seconds": 900,
+          "action": "Loot shed and unlock chest with copper key",
+          "changes": [
+            "Gold528; recovered all shed and chest contents, map shows three connected underground rooms."
+          ],
+          "receipt_ids": [
+            "LOOT-T148-001",
+            "TRANSFER-T148-001",
+            "LEDGER-T148-001"
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T149",
+      "turn": 149,
+      "action": "Descend well on fixed rope, cast Quang Cầu and explore20m",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "MP221; illumination radius12m from effective INT30, 60min; corridor intersection left reservoir water sounds, central locked storage matching key, right auxiliary blue light and machine vibration; small unidentified tracks. No encounter."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Descend well on fixed rope, cast Quang Cầu and explore20m"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T149-S01",
+          "elapsed_seconds": 900,
+          "action": "Descend well on fixed rope, cast Quang Cầu and explore20m",
+          "changes": [
+            "MP221; illumination radius12m from effective INT30, 60min; corridor intersection left reservoir water sounds, central locked storage matching key, right auxiliary blue light and machine vibration; small unidentified tracks. No encounter."
+          ]
+        }
+      ],
+      "pending": "Next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T150",
+      "turn": 150,
+      "action": "Open underground storage with tunnel key, explore and loot",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "8x6m, no creatures, all usable crate contents recovered: component kit1, conducting alloy3, storage crystal1, oil2, guardian design1, 36G. Gold564; see mana conduit through wall toward auxiliary room. No additional casting or RNG."
+      ],
+      "receipts": [
+        "LOOT-T150-001",
+        "TRANSFER-T150-001",
+        "LEDGER-T150-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Open underground storage with tunnel key, explore and loot"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T150-S01",
+          "elapsed_seconds": 900,
+          "action": "Open underground storage with tunnel key, explore and loot",
+          "changes": [
+            "8x6m, no creatures, all usable crate contents recovered: component kit1, conducting alloy3, storage crystal1, oil2, guardian design1, 36G. Gold564; see mana conduit through wall toward auxiliary room. No additional casting or RNG."
+          ],
+          "receipt_ids": [
+            "LOOT-T150-001",
+            "TRANSFER-T150-001",
+            "LEDGER-T150-001"
+          ]
+        }
+      ],
+      "pending": "T151 Day9 09:10: underground storage L19, HP235/235 MP221/225 STA135/135 EXP210/400 Gold564, ration1. Q017 ready report 350G240XP unpaid. Choose auxiliary room, reservoir, inspect tracks, or return aboveground. Quang Cầu12m active until09:45; rope deployed at well. Canon v21 active.",
+      "adjudications": []
+    }
+  ]
+}

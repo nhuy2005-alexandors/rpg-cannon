@@ -826,6 +826,24 @@
       "role": "Den and subterranean ruins",
       "status": "partially explored",
       "discovered_turn": 112
+    },
+    {
+      "id": "L18",
+      "name": "Tháp Pháp Sư bỏ hoang",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "role": "Ancient four-floor mana regulation and research tower, northeast forest; ownership unverified",
+      "status": "discovered",
+      "discovered_turn": 134
+    },
+    {
+      "id": "L19",
+      "name": "Công trình ngầm dưới Tháp Pháp Sư",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "role": "Well access; underground corridor, reservoir, storage and auxiliary room",
+      "status": "partially explored",
+      "discovered_turn": 149
     }
   ]
 }
