@@ -121,7 +121,10 @@
         "cash80 to30",
         "receive IT014 free public Mana reference",
         "travel via South Gate to Silverbrook L10",
-        "no encounter or loot generated"
+        "no encounter or loot generated",
+        "instantiate five local Slime entities with fixed stats and unique loot sources",
+        "reveal six Silverleaf plants in north-bank patch and damaged eastern footbridge",
+        "observe visible Mana-fed Slime drawing ambient mana; Q003 observation not yet formally recorded"
       ],
       "receipts": [
         "PAY-T004-001",
@@ -135,7 +138,7 @@
         "ask about free research materials",
         "travel to Silverbrook"
       ],
-      "pending": "T005: survey Silverbrook, locate Slimes, collect Silverleaf, inspect eastern bridge; no encounter instantiated yet"
+      "pending": "T005: choose how to approach visible Brook Slime CRE001 and Mana-fed Slime CRE003, collect Silverleaf, formally observe mana absorption, or inspect eastern footbridge. Combat not started."
     }
   ]
 }

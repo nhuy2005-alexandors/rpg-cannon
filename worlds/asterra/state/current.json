@@ -155,7 +155,7 @@
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T005: survey Silverbrook, locate Slimes, collect Silverleaf, inspect eastern bridge; no encounter instantiated yet",
+    "pending_choice": "T005: choose how to approach visible Brook Slime CRE001 and Mana-fed Slime CRE003, collect Silverleaf, formally observe mana absorption, or inspect eastern footbridge. Combat not started.",
     "discovered_regions": [
       "R02"
     ],
@@ -182,6 +182,40 @@
       "L10",
       "L11",
       "L12"
+    ],
+    "visible_creatures": [
+      "CRE001",
+      "CRE003"
+    ],
+    "features": [
+      {
+        "id": "FEAT001",
+        "name": "Silverleaf patch",
+        "type": "harvestable",
+        "location": "L10",
+        "visibility": "visible",
+        "available_estimate": 6,
+        "notes": "A cluster of silver-veined herbs along the north bank; more may grow downstream."
+      },
+      {
+        "id": "FEAT002",
+        "name": "Eastern footbridge",
+        "type": "structure",
+        "location": "L10",
+        "visibility": "visible",
+        "status": "damaged",
+        "cause": "unknown",
+        "notes": "A section of railing and one support are damaged; no inspection completed."
+      },
+      {
+        "id": "FEAT003",
+        "name": "Mana shimmer",
+        "type": "phenomenon",
+        "location": "L10",
+        "visibility": "visible",
+        "source_entity": "CRE003",
+        "notes": "A Mana-fed Slime is visibly drawing faint blue motes from the stream. Not yet formally logged for Q003."
+      }
     ]
   },
   "entities": {
@@ -260,7 +294,243 @@
         "known": true
       }
     ],
-    "creatures": [],
+    "creatures": [
+      {
+        "id": "CRE001",
+        "species_id": "SP55",
+        "name": "Brook Slime",
+        "variant": "Brook",
+        "level": 2,
+        "location": "L10",
+        "position": "north bank near the public footpath",
+        "allegiance": null,
+        "disposition": "neutral",
+        "intent": "feeding on wet moss",
+        "status": "alive",
+        "hp": {
+          "current": 35,
+          "max": 35
+        },
+        "atk": [
+          8,
+          10
+        ],
+        "def": 2,
+        "mr": 5,
+        "skills": [
+          {
+            "name": "Gel Body",
+            "type": "passive",
+            "effect": "resistant to minor blunt impact; no extra damage reduction beyond listed MR/DEF"
+          }
+        ],
+        "loot_source_id": "LOOT-CRE001",
+        "loot_table": [
+          {
+            "item": "Slime gel sample",
+            "qty": 1,
+            "chance": 1
+          },
+          {
+            "item": "Slime Core",
+            "qty": 1,
+            "chance": 0.5
+          }
+        ],
+        "xp_reward": 10,
+        "gold_reward": 5,
+        "quest_eligible": true,
+        "notes": "No combat initiated. Rewards only on eligible player contribution; unique loot source."
+      },
+      {
+        "id": "CRE002",
+        "species_id": "SP55",
+        "name": "Brook Slime",
+        "variant": "Brook",
+        "level": 2,
+        "location": "L10",
+        "position": "shallow water beside reeds",
+        "allegiance": null,
+        "disposition": "neutral",
+        "intent": "drifting with the current",
+        "status": "alive",
+        "hp": {
+          "current": 35,
+          "max": 35
+        },
+        "atk": [
+          8,
+          10
+        ],
+        "def": 2,
+        "mr": 5,
+        "skills": [
+          {
+            "name": "Gel Body",
+            "type": "passive",
+            "effect": "resistant to minor blunt impact; no extra damage reduction beyond listed MR/DEF"
+          }
+        ],
+        "loot_source_id": "LOOT-CRE002",
+        "loot_table": [
+          {
+            "item": "Slime gel sample",
+            "qty": 1,
+            "chance": 1
+          },
+          {
+            "item": "Slime Core",
+            "qty": 1,
+            "chance": 0.5
+          }
+        ],
+        "xp_reward": 10,
+        "gold_reward": 5,
+        "quest_eligible": true,
+        "notes": "No combat initiated. Rewards only on eligible player contribution; unique loot source."
+      },
+      {
+        "id": "CRE003",
+        "species_id": "SP55",
+        "name": "Mana-fed Slime",
+        "variant": "Mana-fed",
+        "level": 3,
+        "location": "L10",
+        "position": "shallow pool east of the path",
+        "allegiance": null,
+        "disposition": "neutral",
+        "intent": "absorbing ambient mana from the stream",
+        "status": "alive",
+        "hp": {
+          "current": 50,
+          "max": 50
+        },
+        "atk": [
+          10,
+          12
+        ],
+        "def": 3,
+        "mr": 9,
+        "skills": [
+          {
+            "name": "Ambient Mana Absorption",
+            "type": "passive",
+            "effect": "absorbs 1 ambient MANA every 5 minutes while in the stream; no combat healing"
+          }
+        ],
+        "loot_source_id": "LOOT-CRE003",
+        "loot_table": [
+          {
+            "item": "Slime gel sample",
+            "qty": 1,
+            "chance": 1
+          },
+          {
+            "item": "Slime Core",
+            "qty": 1,
+            "chance": 0.5
+          }
+        ],
+        "xp_reward": 10,
+        "gold_reward": 5,
+        "quest_eligible": true,
+        "notes": "No combat initiated. Rewards only on eligible player contribution; unique loot source."
+      },
+      {
+        "id": "CRE004",
+        "species_id": "SP55",
+        "name": "Brook Slime",
+        "variant": "Brook",
+        "level": 2,
+        "location": "L10",
+        "position": "beneath the eastern footbridge",
+        "allegiance": null,
+        "disposition": "neutral",
+        "intent": "feeding on mineral deposits",
+        "status": "alive",
+        "hp": {
+          "current": 35,
+          "max": 35
+        },
+        "atk": [
+          8,
+          10
+        ],
+        "def": 2,
+        "mr": 5,
+        "skills": [
+          {
+            "name": "Gel Body",
+            "type": "passive",
+            "effect": "resistant to minor blunt impact; no extra damage reduction beyond listed MR/DEF"
+          }
+        ],
+        "loot_source_id": "LOOT-CRE004",
+        "loot_table": [
+          {
+            "item": "Slime gel sample",
+            "qty": 1,
+            "chance": 1
+          },
+          {
+            "item": "Slime Core",
+            "qty": 1,
+            "chance": 0.5
+          }
+        ],
+        "xp_reward": 10,
+        "gold_reward": 5,
+        "quest_eligible": true,
+        "notes": "No combat initiated. Rewards only on eligible player contribution; unique loot source."
+      },
+      {
+        "id": "CRE005",
+        "species_id": "SP55",
+        "name": "Brook Slime",
+        "variant": "Brook",
+        "level": 2,
+        "location": "L10",
+        "position": "south bank behind low reeds",
+        "allegiance": null,
+        "disposition": "neutral",
+        "intent": "feeding on wet moss",
+        "status": "alive",
+        "hp": {
+          "current": 35,
+          "max": 35
+        },
+        "atk": [
+          8,
+          10
+        ],
+        "def": 2,
+        "mr": 5,
+        "skills": [
+          {
+            "name": "Gel Body",
+            "type": "passive",
+            "effect": "resistant to minor blunt impact; no extra damage reduction beyond listed MR/DEF"
+          }
+        ],
+        "loot_source_id": "LOOT-CRE005",
+        "loot_table": [
+          {
+            "item": "Slime gel sample",
+            "qty": 1,
+            "chance": 1
+          },
+          {
+            "item": "Slime Core",
+            "qty": 1,
+            "chance": 0.5
+          }
+        ],
+        "xp_reward": 10,
+        "gold_reward": 5,
+        "quest_eligible": true,
+        "notes": "No combat initiated. Rewards only on eligible player contribution; unique loot source."
+      }
+    ],
     "constructs": [],
     "items": [
       {
