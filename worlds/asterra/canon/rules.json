@@ -156,9 +156,17 @@
         "dwarf",
         "elf",
         "beastkin",
-        "construct-born"
+        "construct-born",
+        "fae",
+        "drakekin",
+        "revenant",
+        "vampire",
+        "naga",
+        "tengu",
+        "custom"
       ],
       "origins": [
+        "wanderer",
         "salvager",
         "apprentice engineer",
         "ranger",
@@ -173,7 +181,8 @@
         "ranger",
         "summoner",
         "scholar",
-        "unbound"
+        "unbound",
+        "custom"
       ]
     },
     "baseline": {
@@ -199,6 +208,6 @@
       "rations": 5,
       "free_points": 5
     },
-    "note": "origin and path starter kit/skills fixed in creation receipt before T001; species not automatic power bonuses; explicit user confirmation."
+    "note": "origin and path starter kit/skills fixed in creation receipt before T001; species not automatic power bonuses; explicit user confirmation. Special lineage abilities and limitations must be proposed and accepted before play; no inherited high-tier monster stats. Baseline stays unchanged unless explicitly accepted."
   }
 }

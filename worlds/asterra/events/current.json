@@ -11,13 +11,19 @@
       "rng_draws": [],
       "status": "initialized",
       "player_decisions": [],
-      "pending": "geography review and explicit approval, then character creation",
+      "pending": "character creation",
       "design_decisions": [
         {
           "id": "ASTER-D001",
           "scope": "design approval, not gameplay",
           "decision": "User approved downstream systems but withheld geography design approval. Keep original geography as draft and block T001 until approval.",
           "source": "user message: duyệt mấy cái dưới nhưng chưa duyệt thiết kế địa lý world",
+          "elapsed_minutes": 0
+        },
+        {
+          "id": "ASTER-D002",
+          "scope": "geography and species expansion",
+          "decision": "User accepted revised map and asked to create character. Six major polities, 12 zones, 54 species, special domains. GM assigned local hubs and route estimates. T001 unplayed.",
           "elapsed_minutes": 0
         }
       ]

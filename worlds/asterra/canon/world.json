@@ -1,6 +1,6 @@
 {
   "world_id": "asterra",
-  "version": 1,
+  "version": 2,
   "name": "Asterra",
   "genre": [
     "magitech",
@@ -21,7 +21,7 @@
   "regions": [
     {
       "id": "R01",
-      "name": "Brine Coast",
+      "name": "Thalassar Coast",
       "biome": "coast, marsh, islands",
       "hub": "S01",
       "species": [
@@ -36,11 +36,13 @@
         "tides",
         "salt corrosion",
         "storm"
-      ]
+      ],
+      "layer": "surface",
+      "macro_landmass": "western coastal shelf and islands"
     },
     {
       "id": "R02",
-      "name": "Elderwood",
+      "name": "Elderwood Realm",
       "biome": "temperate forest, deep groves",
       "hub": "S02",
       "species": [
@@ -50,16 +52,19 @@
         "SP10",
         "SP11",
         "SP12",
-        "SP13"
+        "SP13",
+        "SP53"
       ],
       "hazards": [
         "territorial fauna",
         "seasonal migration"
-      ]
+      ],
+      "layer": "surface",
+      "macro_landmass": "central mainland"
     },
     {
       "id": "R03",
-      "name": "Cinder Range",
+      "name": "Draconis Caldera",
       "biome": "volcano, high mountains",
       "hub": "S03",
       "species": [
@@ -67,17 +72,20 @@
         "SP15",
         "SP16",
         "SP17",
-        "SP18"
+        "SP18",
+        "SP54"
       ],
       "hazards": [
         "heat",
         "rockfall",
         "thin air"
-      ]
+      ],
+      "layer": "surface",
+      "macro_landmass": "central mainland"
     },
     {
       "id": "R04",
-      "name": "Glasssteppe",
+      "name": "Saphir Expanse",
       "biome": "dry grassland, desert",
       "hub": "S04",
       "species": [
@@ -90,11 +98,13 @@
       "hazards": [
         "drought",
         "sandstorms"
-      ]
+      ],
+      "layer": "surface",
+      "macro_landmass": "central mainland"
     },
     {
       "id": "R05",
-      "name": "Frostmere",
+      "name": "Thrumheim Frostlands",
       "biome": "tundra, glacier, cold lakes",
       "hub": "S05",
       "species": [
@@ -106,11 +116,13 @@
       "hazards": [
         "cold",
         "whiteout"
-      ]
+      ],
+      "layer": "surface",
+      "macro_landmass": "central mainland"
     },
     {
       "id": "R06",
-      "name": "Underreach",
+      "name": "Deepvein Domain",
       "biome": "caverns, abandoned infrastructure",
       "hub": "S06",
       "species": [
@@ -123,11 +135,13 @@
         "collapse",
         "darkness",
         "residual power"
-      ]
+      ],
+      "layer": "subterranean",
+      "macro_landmass": "central mainland"
     },
     {
       "id": "R07",
-      "name": "Skybreak",
+      "name": "Skyreach Isles",
       "biome": "high plateaus, floating rock islands",
       "hub": "S07",
       "species": [
@@ -140,11 +154,13 @@
         "wind",
         "altitude",
         "unstable lifts"
-      ]
+      ],
+      "layer": "aerial",
+      "macro_landmass": "central mainland"
     },
     {
       "id": "R08",
-      "name": "Iron Basin",
+      "name": "Ironvale Basin",
       "biome": "river valley, industrial ruins",
       "hub": "S08",
       "species": [
@@ -158,6 +174,76 @@
         "pollution",
         "machine failures",
         "faction conflict"
+      ],
+      "layer": "surface",
+      "macro_landmass": "central mainland"
+    },
+    {
+      "id": "R09",
+      "name": "Wardensteppe Plains",
+      "biome": "temperate grassland, river valleys",
+      "hub": "S09",
+      "layer": "surface",
+      "macro_landmass": "central mainland",
+      "hazards": [
+        "migration",
+        "seasonal drought"
+      ],
+      "species": [
+        "SP46",
+        "SP47"
+      ]
+    },
+    {
+      "id": "R10",
+      "name": "The Gravekingdom",
+      "biome": "necropolis cities, ash woodland, marsh",
+      "hub": "S10",
+      "layer": "surface",
+      "macro_landmass": "central mainland",
+      "hazards": [
+        "unbound undead",
+        "necrotic anomalies"
+      ],
+      "species": [
+        "SP41",
+        "SP42",
+        "SP43",
+        "SP44",
+        "SP45"
+      ]
+    },
+    {
+      "id": "R11",
+      "name": "Sunreach Continent",
+      "biome": "savanna, rainforest, highland",
+      "hub": "S11",
+      "layer": "surface",
+      "macro_landmass": "southern continent",
+      "hazards": [
+        "monsoon",
+        "wildlife"
+      ],
+      "species": [
+        "SP48",
+        "SP49"
+      ]
+    },
+    {
+      "id": "R12",
+      "name": "Orchid Archipelago",
+      "biome": "tropical islands, reefs, cloud forest",
+      "hub": "S12",
+      "layer": "surface",
+      "macro_landmass": "southeastern archipelago",
+      "hazards": [
+        "storms",
+        "reefs"
+      ],
+      "species": [
+        "SP50",
+        "SP51",
+        "SP52"
       ]
     }
   ],
@@ -217,6 +303,34 @@
       "region": "R08",
       "role": "manufacturing and engineering guilds",
       "faction": "F03"
+    },
+    {
+      "id": "S09",
+      "name": "Crosswind",
+      "region": "R09",
+      "role": "clan moot and market",
+      "faction": "F11"
+    },
+    {
+      "id": "S10",
+      "name": "Vespergate",
+      "region": "R10",
+      "role": "necropolis trade and diplomacy",
+      "faction": "F10"
+    },
+    {
+      "id": "S11",
+      "name": "Sundock",
+      "region": "R11",
+      "role": "coastal market and exploration",
+      "faction": "F08"
+    },
+    {
+      "id": "S12",
+      "name": "Petal Harbor",
+      "region": "R12",
+      "role": "island trade and artisan guilds",
+      "faction": "F08"
     }
   ],
   "routes": [
@@ -224,89 +338,129 @@
       "id": "RT01",
       "from": "S01",
       "to": "S02",
-      "km": 72,
-      "mode": "road",
-      "status": "mapped; local availability must be checked"
+      "km": 320,
+      "mode": "coastal road",
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
     },
     {
       "id": "RT02",
       "from": "S01",
       "to": "S08",
-      "km": 110,
-      "mode": "road",
-      "status": "mapped; local availability must be checked"
+      "km": 860,
+      "mode": "sea and road",
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
     },
     {
       "id": "RT03",
       "from": "S02",
       "to": "S03",
-      "km": 145,
+      "km": 480,
       "mode": "mountain road",
-      "status": "mapped; local availability must be checked"
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
     },
     {
       "id": "RT04",
       "from": "S02",
-      "to": "S05",
-      "km": 210,
+      "to": "S09",
+      "km": 510,
       "mode": "road",
-      "status": "mapped; local availability must be checked"
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
     },
     {
       "id": "RT05",
       "from": "S03",
       "to": "S08",
-      "km": 90,
+      "km": 720,
       "mode": "rail",
-      "status": "mapped; local availability must be checked"
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
     },
     {
       "id": "RT06",
       "from": "S03",
       "to": "S06",
-      "km": 38,
+      "km": 190,
       "mode": "tunnel",
-      "status": "mapped; local availability must be checked"
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
     },
     {
       "id": "RT07",
       "from": "S08",
       "to": "S06",
-      "km": 65,
+      "km": 330,
       "mode": "tunnel",
-      "status": "mapped; local availability must be checked"
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
     },
     {
       "id": "RT08",
       "from": "S08",
       "to": "S04",
-      "km": 180,
+      "km": 490,
       "mode": "caravan road",
-      "status": "mapped; local availability must be checked"
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
     },
     {
       "id": "RT09",
-      "from": "S04",
-      "to": "S07",
-      "km": 150,
-      "mode": "road/lift",
-      "status": "mapped; local availability must be checked"
+      "from": "S09",
+      "to": "S05",
+      "km": 630,
+      "mode": "mountain road",
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
     },
     {
       "id": "RT10",
-      "from": "S05",
+      "from": "S09",
       "to": "S07",
-      "km": 190,
-      "mode": "mountain road",
-      "status": "mapped; local availability must be checked"
+      "km": 420,
+      "mode": "road/lift",
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
     },
     {
       "id": "RT11",
       "from": "S07",
       "to": "S08",
-      "km": 105,
+      "km": 380,
       "mode": "air route",
-      "status": "mapped; local availability must be checked"
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
+    },
+    {
+      "id": "RT12",
+      "from": "S08",
+      "to": "S10",
+      "km": 290,
+      "mode": "road",
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
+    },
+    {
+      "id": "RT13",
+      "from": "S10",
+      "to": "S06",
+      "km": 150,
+      "mode": "tunnel",
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
+    },
+    {
+      "id": "RT14",
+      "from": "S01",
+      "to": "S11",
+      "km": 920,
+      "mode": "sea",
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
+    },
+    {
+      "id": "RT15",
+      "from": "S11",
+      "to": "S12",
+      "km": 1250,
+      "mode": "sea",
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
+    },
+    {
+      "id": "RT16",
+      "from": "S04",
+      "to": "S12",
+      "km": 760,
+      "mode": "sea",
+      "status": "GM macro-route estimate; local services and travel conditions must be confirmed"
     }
   ],
   "factions": [
@@ -372,6 +526,20 @@
       "type": "private security and credit network",
       "goal": "profit through contracts",
       "conflict": "debt enforcement and rival guilds"
+    },
+    {
+      "id": "F10",
+      "name": "Sepulchral Council",
+      "type": "undead civil government",
+      "goal": "maintain autonomy and regulate soul-anchor law",
+      "conflict": "unbound undead, trade recognition, ethical necromancy"
+    },
+    {
+      "id": "F11",
+      "name": "Steppe Moot",
+      "type": "clan confederation",
+      "goal": "protect migration corridors and caravan rights",
+      "conflict": "grazing rights and border tariffs"
     }
   ],
   "starting_options": [
@@ -389,25 +557,113 @@
       "id": "START3",
       "settlement": "S08",
       "premise": "Workshop apprenticeship and industrial salvage"
+    },
+    {
+      "id": "START4",
+      "settlement": "S10",
+      "premise": "Border necropolis, licensed spirit investigations and commerce"
+    },
+    {
+      "id": "START5",
+      "settlement": "S09",
+      "premise": "Caravan crossroads and plains exploration"
+    },
+    {
+      "id": "START6",
+      "settlement": "S06",
+      "premise": "Underground research and ruins"
     }
   ],
   "discovery_policy": "Only public map and discovered records shown in player view. No claim of omniscient player knowledge. All offscreen events use bounded GM simulation.",
   "design_approval": {
-    "status": "PARTIALLY_APPROVED",
+    "status": "APPROVED",
+    "geography_status": "APPROVED",
+    "source": "user accepted revised map and requested character creation",
     "approved_scope": [
-      "species/ecology concepts",
-      "combat and progression rules",
-      "world simulation and GM protocol",
-      "structured persistence"
+      "macro geography and special territories",
+      "previously accepted rules, ecology and persistence"
     ],
-    "pending_scope": [
-      "global geography/topology",
-      "region boundaries and scale",
-      "settlement placements and route distances",
-      "species distribution and faction territorial placement",
-      "starting locations"
+    "gm_discretion": "Six major polities, 12 geographic zones, 54 species, names, hub/route estimates and extra starting choices instantiated by GM in scope; local details not yet discovered"
+  },
+  "polities": [
+    {
+      "id": "P01",
+      "name": "Thalassar Compact",
+      "core_regions": [
+        "R01"
+      ],
+      "government": "F01",
+      "scope": "major polity; exact boundary and local jurisdictions discovered when relevant"
+    },
+    {
+      "id": "P02",
+      "name": "Elderwood Accord",
+      "core_regions": [
+        "R02"
+      ],
+      "government": "F02",
+      "scope": "major polity; exact boundary and local jurisdictions discovered when relevant"
+    },
+    {
+      "id": "P03",
+      "name": "Ironvale Assembly",
+      "core_regions": [
+        "R08"
+      ],
+      "government": "F03",
+      "scope": "major polity; exact boundary and local jurisdictions discovered when relevant"
+    },
+    {
+      "id": "P04",
+      "name": "Saphir Confederacy",
+      "core_regions": [
+        "R04"
+      ],
+      "government": "F04",
+      "scope": "major polity; exact boundary and local jurisdictions discovered when relevant"
+    },
+    {
+      "id": "P05",
+      "name": "Gravekingdom",
+      "core_regions": [
+        "R10"
+      ],
+      "government": "F10",
+      "scope": "major polity; exact boundary and local jurisdictions discovered when relevant"
+    },
+    {
+      "id": "P06",
+      "name": "Wardensteppe Confederation",
+      "core_regions": [
+        "R09"
+      ],
+      "government": "F11",
+      "scope": "major polity; exact boundary and local jurisdictions discovered when relevant"
+    }
+  ],
+  "geography": {
+    "map_revision": "approved illustrated map revision 2",
+    "map_reference": "conversation image: Asterra with Gravekingdom, Deepvein, Skyreach and Sunreach",
+    "map_scale": "illustrative only",
+    "landmasses": [
+      "central mainland",
+      "western coastal shelf and islands",
+      "southern Sunreach continent",
+      "southeastern Orchid archipelago"
     ],
-    "geography_status": "DRAFT_NOT_APPROVED",
-    "note": "Existing 8 regions, 8 settlements, 11 routes and their geographic references are provisional design data, not playable map canon. Species identities and ecology concepts retained; Rxx placements provisional. User explicitly withheld geography approval."
+    "seas": [
+      "Crown Sea",
+      "Veridian Ocean",
+      "Embertide Sea"
+    ],
+    "nonstate_domains": [
+      "R03",
+      "R05",
+      "R06",
+      "R07",
+      "R11",
+      "R12"
+    ],
+    "policy": "Six major polities only at launch. Special race homelands, clan territories, independent cities, research stations and wilderness are not automatically sovereign nations. No race-exclusive citizenship. Local geography revealed and recorded; new major states require player design approval."
   }
 }
