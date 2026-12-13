@@ -1,16 +1,16 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 59,
-  "next_turn": 60,
+  "last_completed_turn": 60,
+  "next_turn": 61,
   "phase": "exploration",
   "clock": {
     "year": 312,
     "day": 3,
-    "minute_of_day": 885,
+    "minute_of_day": 895,
     "second_of_minute": 0,
-    "total_elapsed_seconds": 197100,
-    "total_elapsed_minutes": 3285
+    "total_elapsed_seconds": 197700,
+    "total_elapsed_minutes": 3295
   },
   "player": {
     "id": "PC001",
@@ -234,6 +234,32 @@
           "unit": "damage_absorbed"
         },
         "contract": "Initial shield strength floor(effective INT*250/100); absorbs damage after defense and passive reductions, expires after3 combat rounds or depletion. Same spell does not stack; a legal recast replaces old layer. No offensive spell damage or staff multiplier."
+      },
+      {
+        "id": "SK010",
+        "name": "Băng Xung",
+        "rank": "Common II",
+        "mastery": 0,
+        "threshold": 50,
+        "action": "main",
+        "mana": 14,
+        "sta": 0,
+        "cd": 3,
+        "range_base_m": 12,
+        "aoe_radius_m": 2,
+        "damage_type": "magic",
+        "damage_multiplier": 1.4,
+        "damage_source": "Compatible equipped spell focus; otherwise documented unfocused source if legal. Use current source damage; applicable direct spell modifier. No double scaling.",
+        "penetration": 0,
+        "target": "area",
+        "staff_range_bonus": false,
+        "on_hit": "movement reduced2m for2 rounds, no stacking; immune targets unaffected",
+        "friendly_fire": true,
+        "ready_at_elapsed_seconds": 197100,
+        "learned_turn": 60,
+        "learning_method": "verified_fusion",
+        "formula_id": "FORM006",
+        "contract": "Cast at a legal visible point within 12m. One damage-source roll shared across all targets of this area cast; apply x1.4, eligible focus damage modifier and magic outgoing passives then resolve each target's MR and reductions independently. Radius2m from point; all affected targets including allies; actual obstruction and immunity apply. Movement reduced2m for2 combat rounds including cast, nonstacking; no single-target staff range bonus. No extra attack."
       }
     ],
     "artifact_id": "ART001",
@@ -249,7 +275,7 @@
     "accuracy_bonus_from_alloc": 1,
     "evasion_bonus_from_alloc": 0,
     "currency": "Gold",
-    "local_location": "L03",
+    "local_location": "L02",
     "milestones": {
       "pending": [],
       "completed": [],
@@ -396,7 +422,8 @@
         "eligible_skill_ids": [
           "SK001",
           "SK006",
-          "SK008"
+          "SK008",
+          "SK010"
         ],
         "conditions": "Only if already learned spell can legally be cast without focus; no staff damage or range modifier."
       }
@@ -405,7 +432,7 @@
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T060: finish/learn Băng Xung (define learning contract before commitment), visit guild, return cave, explore, study a specific magic project, or show profile. Ma Điển Dung Hợp, unlimited automatic access to understood magic; 5 learned spell formulas accessible; PRJ001 suspended; 0/2 active research, 0/2 active optimization; Băng Xung verified but unlearned. HP170/170 MANA81/125 STA125/125 Gold99; no combat. Skill potency v13 preserved.",
+    "pending_choice": "T061: at Hội Mạo Hiểm Larkwood L02, 14:55 day3. Q008 Bí ẩn di tích Avelorn E 100G70XP outer survey; Q009 Hộ tống người thu hái E 85G60XP; both available not accepted. Choose accept one/both if compatible (check escort scheduling before commitment), ask details, go cave, rest, explore, profile. SK010 Băng Xung learned; Ma Điển Dung Hợp unlimited accessible formulas6, active research0/2 optimization0/2. HP170/170 MANA81/125 STA125/125 Gold99. No combat.",
     "discovered_regions": [
       "R02"
     ],
@@ -421,7 +448,7 @@
       "SP55",
       "SP56"
     ],
-    "local_location": "L03",
+    "local_location": "L02",
     "discovered_local_areas": [
       "L01",
       "L02",
@@ -531,7 +558,7 @@
       "CRE006"
     ],
     "position": {
-      "description": "Larkwood library after learning Lưỡi Gió and Ma Lực Hộ Thuẫn"
+      "description": "Hội Mạo Hiểm Larkwood, at quest board after speaking with Lena Ashford"
     },
     "phase": "exploration",
     "library_access": {
@@ -1014,7 +1041,8 @@
             "SK001",
             "SK002",
             "SK006",
-            "SK008"
+            "SK008",
+            "SK010"
           ],
           "transition_receipt": "ASTER-D011",
           "migration_note": "Transitional bonus range chosen once to match prior v10 effective weapon damage at PC001 INT5. Not recalculated after stat or level changes."
@@ -1272,7 +1300,8 @@
             "SK001",
             "SK002",
             "SK006",
-            "SK008"
+            "SK008",
+            "SK010"
           ],
           "transition_receipt": "ASTER-D011",
           "migration_note": "Transitional bonus range chosen once to match prior v10 effective weapon damage at PC001 INT5. Not recalculated after stat or level changes."
@@ -2066,7 +2095,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 885,
+    "last_processed_minute": 895,
     "active_regions": [
       "R02"
     ],
@@ -2979,10 +3008,12 @@
         "material_cost": 0,
         "min_INT": 10
       },
-      "result": "Verified experimental formula available as research evidence; not yet learned or executable.",
+      "result": "Verified T058; learned as SK010 at T060, automatically accessible. No additional research time or costs; no repeat mastery receipt.",
       "evidence_ids": [
         "NOTE007"
-      ]
+      ],
+      "learned_turn": 60,
+      "source_skill_id": "SK010"
     }
   ],
   "receipts": {
@@ -3977,11 +4008,11 @@
     "draw_index": 36
   },
   "journal": {
-    "last_event_id": "ASTER-T059",
-    "last_durable_turn": 59,
+    "last_event_id": "ASTER-T060",
+    "last_durable_turn": 60,
     "checkpoint_interval": 30,
-    "last_archived_turn": 30,
-    "next_periodic_checkpoint": 60,
+    "last_archived_turn": 60,
+    "next_periodic_checkpoint": 90,
     "turn_semantics_version": 6
   },
   "pending_questions": [],
@@ -4046,6 +4077,17 @@
           "status": "understood",
           "research_basis": "IT039",
           "learned_turn": 59,
+          "accessible_from_turn": 60,
+          "access_reason": "automatic v14; no separate action",
+          "optimized": false
+        },
+        {
+          "id": "FORM006",
+          "name": "Băng Xung",
+          "source_skill_id": "SK010",
+          "status": "understood",
+          "research_basis": "PRJ002 / NOTE007, test T058",
+          "learned_turn": 60,
           "accessible_from_turn": 60,
           "access_reason": "automatic v14; no separate action",
           "optimized": false
@@ -4298,6 +4340,17 @@
             "FORM006 verified; area radius2m, range12m, multiplier1.4,14MANA, CD3, slow2m/2 rounds"
           ],
           "limitations": "Not learned; no executable archive entry. No independent combat use yet."
+        },
+        {
+          "id": "NOTE008",
+          "turn": 60,
+          "name": "Hoàn thiện Băng Xung",
+          "type": "learning_completion",
+          "findings": [
+            "PRJ002 successful T058 experiment provides all needed practical evidence",
+            "FORM006 now SK010, Phổ thông II, mastery0/50; no additional cost"
+          ],
+          "limitations": "Does not automatically grant new evolution or optimization; exact area spell contract in SK010."
         }
       ],
       "stage_name_vi": "Dung Hợp",
