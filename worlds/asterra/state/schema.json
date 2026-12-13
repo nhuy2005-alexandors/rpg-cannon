@@ -72,6 +72,15 @@
         "total_elapsed_minutes": {
           "type": "integer",
           "minimum": 0
+        },
+        "second_of_minute": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 59
+        },
+        "total_elapsed_seconds": {
+          "type": "integer",
+          "minimum": 0
         }
       }
     },

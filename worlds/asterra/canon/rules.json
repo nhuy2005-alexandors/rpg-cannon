@@ -1,7 +1,6 @@
 {
-  "version": 5,
+  "version": 6,
   "combat": {
-    "turn_seconds": 6,
     "action_economy": {
       "move": 1,
       "main": 1,
@@ -13,14 +12,16 @@
     "hit": "From T009: deterministic, no d20 hit test, no natural 1/20 automatic miss/hit. An attack hits by default when a legal target is in range, attack path/line of sight is valid, and no successful explicit defense intervenes. Resolve physical interception and actual movement out of range/line of sight first. Ordinary passive evasion or being a low-tier creature does not create a random miss chance. Partial cover or a legal, explicitly declared dodge may contest an otherwise valid attack; use documented cover rating or active defense rating, not an invented post-outcome roll. Accuracy >= applicable defense rating means hit (ties favor attacker); lower accuracy means the cover or dodge defeats the attack. Active dodge uses documented evasion bonus plus applicable explicit skill bonuses; partial cover rating is established from observable geometry before commitment; combine only genuinely applicable ratings. No default free dodge: reaction/skill/action cost and capability must be legal and established. A block or shield uses its explicit contract, not an automatic evasion roll. DEF/MR still mitigate damage as before.",
     "damage": "max(0,floor(ATK_roll*multiplier)-floor(defense*(1-penetration))); physical DEF, magical MR; AP clamped 0..0.8; actual HP loss min(current HP, damage after shields); no damage on miss",
     "resources": "HP, STA, MANA; optional profession resources only once unlocked; no negative values; no free resource recovery",
-    "cooldown": "cast at turn t with CD n -> available at t+n; never decrement twice",
+    "cooldown": "From T024, skill CD n means n*6 seconds of actual simulated time after the action begins; ready_at_elapsed_seconds = action_start_elapsed_seconds + 6*n. Check the absolute clock at every substep. No separate campaign turns to wait, no progress from menu/rules talk, no duplicate decrement. Outside combat, ordinary elapsed travel, research, or safe waiting advances cooldown; inside combat, waiting uses actual legal rounds and NPC actions. A minor slot is still limited to one per round. Temporary effects described as same turn or N turns in pre-v6 skill contracts refer to the same mechanical combat round or N 6-second rounds respectively, never a whole multi-round campaign turn. Other explicit time units are unchanged.",
     "aoe": "list targets by geometry before roll, LOS, terrain, allies affected unless explicit exclusion",
     "boss": "telegraphed phases, independent counters; not only HP",
     "death": "0HP incapacitated; death if lethal follow-up or failed stabilization; no resurrection without defined rule",
     "xp": "only direct or material contribution; one receipt per entity per actor; no XP for army kills not materially contributed",
     "loot": "once per unique source; no automatic drops from sapient peaceful NPCs; ownership, salvage rights and remaining parts explicit",
     "rng": "Seeded public xorshift32 stream; record seed_before, draw index, raw draw and result; no redraw after outcome. RNG is reserved for damage ranges, explicitly contracted chance effects (including crit only when unlocked) and loot chances, not baseline hit or initiative. Do not roll ATK on an invalid or successfully defended attack. No random new effects without an explicit contract. Label deterministic GM rulings.",
-    "accuracy": "Base accuracy 0 plus documented attribute, gear and skill modifiers. SK004 Tập Trung Thi Triển retains +3 accuracy for the next offensive spell in the same turn, now against an applicable deterministic dodge or partial-cover rating; does not ignore full obstruction or range, grant guaranteed criticals or increase damage. No effect on an already undefended attack; all costs, action slots and cooldowns unchanged."
+    "accuracy": "Base accuracy 0 plus documented attribute, gear and skill modifiers. SK004 Tập Trung Thi Triển retains +3 accuracy for the next offensive spell in the same combat round, now against an applicable deterministic dodge or partial-cover rating; does not ignore full obstruction or range, grant guaranteed criticals or increase damage. No effect on an already undefended attack; all costs, action slots and cooldowns unchanged.",
+    "round_seconds": 6,
+    "action_economy_scope": "The move/main/minor/reaction limits apply per participant per 6-second combat round, not per numbered campaign turn. Reactions require a legal trigger. Run initiative and NPC actions for each round, including rounds inside a single campaign turn; a declared multi-round chain may continue only as long as its preconditions and authorization remain valid."
   },
   "progression": {
     "starting_level": 1,
@@ -356,6 +357,29 @@
       "version": 5,
       "effective_turn": 9,
       "decision": "Player approved removing attack-hit dice and retaining randomness only for damage ranges, loot and explicitly probabilistic effects. Deterministic defense/initiative and accuracy conversion implemented by GM; prior outcomes and established initiative retained. No gameplay time or RNG consumed by design change."
+    },
+    {
+      "id": "ASTER-D006",
+      "version": 6,
+      "effective_turn": 24,
+      "decision": "Player directed that one turn may contain an ordered legal action chain, without artificial turn splitting, and periodic GitHub updates every 30 turns. GM separates campaign turns from 6-second combat rounds and absolute cooldown time; preserve old numbering and all outcomes through T023. Next periodic checkpoint T030. No gameplay elapsed or RNG consumed by amendment."
     }
-  ]
+  ],
+  "turn_structure": {
+    "effective_turn": 24,
+    "definition": "One numbered campaign turn is one resolved player-declared decision or ordered chain of actions, not one movement, cooldown wait, combat round, harvest, travel leg, or other atomic operation.",
+    "resolution": "Resolve authorized steps in order within one campaign turn; group routine travel, observations, legal waits, combat rounds, finishing, loot and harvesting when requested. A chain can span multiple mechanical rounds and variable in-world duration. Preflight and revalidate each step against actual resources, range, slots, cooldowns, target state, intervening NPC actions and events. Stop at a material new risk, changed condition, or decision not covered by the instruction; record completed and unexecuted steps. Do not invent new player choices. A chain is not permission for extra attacks, skipped NPC turns or free recovery. A menu, rules discussion or unavailable action with no elapsed time or other change does not increment the campaign turn.",
+    "journal": "One ASTER-T### event per resolved campaign turn. Use ordered substeps with stable substep IDs, elapsed seconds, costs, changed fields, applicable combat round and RNG/receipt references. Increment next_turn once after the chain, never once per substep.",
+    "examples": [
+      "move + minor focus + main spell in one legal combat round = one campaign turn",
+      "approach + attack + explicitly authorized lethal follow-up in a later legal round + recover loot = one campaign turn, with NPC actions between rounds as applicable",
+      "observe a creature + analyze it + wait safely until cooldown ends + analyze a held core + travel to a selected nearby hunt location = one campaign turn, unless an intervening new decision is required"
+    ],
+    "checkpoint_interval": 30
+  },
+  "saves": {
+    "checkpoint_interval": 30,
+    "periodic": "Save at completed campaign turns T030, T060, T090 and so on (absolute turn multiples of 30); ordinary substeps and combat rounds do not count. User-requested saves, canon rule changes, and necessary session handoff are exceptions, not extra periodic checkpoints.",
+    "archive": "Keep the existing T000–T020 archive immutable. At T030 archive the new range T021–T030 as events/0021-0030.json; later T031–T060 as events/0031-0060.json, etc. Preserve one matching boundary event in current.json if needed; do not replay it. Early saves update the snapshot and current window without advancing the regular archive boundary."
+  }
 }

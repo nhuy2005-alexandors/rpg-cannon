@@ -77,9 +77,47 @@
       "player_decisions": [
         "queued hunt request"
       ],
-      "pending": "T024 choose attack or investigation",
+      "pending": "T024: CRE004 Brook Slime beneath east footbridge, neutral, 5m away, no combat. Choose attack, bridge inspection, or another legal action chain. SK005 Origin analysis has 6 simulated seconds remaining at the migration boundary; all other skills ready. One player-declared chain = one campaign turn, subject to legal rounds and decisions.",
       "adjudications": [
         "target selection for nearby encounter only; no automatic player attack; support not disturbed"
+      ],
+      "design_decisions": [
+        {
+          "id": "ASTER-D006",
+          "version": 6,
+          "effective_turn": 24,
+          "decision": "Player directed that one turn may contain an ordered legal action chain, without artificial turn splitting, and periodic GitHub updates every 30 turns. GM separates campaign turns from 6-second combat rounds and absolute cooldown time; preserve old numbering and all outcomes through T023. Next periodic checkpoint T030. No gameplay elapsed or RNG consumed by amendment.",
+          "scope": "turn granularity and checkpoint cadence, not gameplay",
+          "source": "user: ê không được chia nhỏ turn tới vậy mỗi turn có thể có một chuỗi hành động hợp lệ mà update mỗi 30 turn",
+          "elapsed_minutes": 0,
+          "cooldown_migration": [
+            {
+              "skill_id": "SK001",
+              "old_ready_turn": 10,
+              "remaining_seconds": 0
+            },
+            {
+              "skill_id": "SK002",
+              "old_ready_turn": 17,
+              "remaining_seconds": 0
+            },
+            {
+              "skill_id": "SK003",
+              "old_ready_turn": 10,
+              "remaining_seconds": 0
+            },
+            {
+              "skill_id": "SK004",
+              "old_ready_turn": 9,
+              "remaining_seconds": 0
+            },
+            {
+              "skill_id": "SK005",
+              "old_ready_turn": 25,
+              "remaining_seconds": 6
+            }
+          ]
+        }
       ]
     }
   ]

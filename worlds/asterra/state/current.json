@@ -78,13 +78,13 @@
         "mana": 8,
         "sta": 0,
         "cd": 2,
-        "ready_turn": 10,
         "range_base_m": 12,
         "damage_type": "magic",
         "atk_multiplier": 1.3,
         "penetration": 0,
         "target": "single",
-        "contract": "staff grants x1.15 raw direct spell damage and +3m single-target spell range; roll hit and ATK once"
+        "contract": "staff grants x1.15 raw direct spell damage and +3m single-target spell range; resolve hit deterministically under canon; roll ATK once on a legal hit",
+        "ready_at_elapsed_seconds": 6012
       },
       {
         "id": "SK002",
@@ -96,12 +96,12 @@
         "mana": 0,
         "sta": 6,
         "cd": 2,
-        "ready_turn": 17,
         "range_m": 2.5,
         "damage_type": "physical",
         "atk_multiplier": 1.5,
         "penetration": 0,
-        "target": "single"
+        "target": "single",
+        "ready_at_elapsed_seconds": 6012
       },
       {
         "id": "SK003",
@@ -112,9 +112,9 @@
         "action": "minor",
         "mana": 3,
         "cd": 2,
-        "ready_turn": 10,
         "radius_m": 15,
-        "contract": "detect energetic sources, relative direction and intensity, traces; obstacles, masking and interference limit detection; not exact enemy stats or thoughts"
+        "contract": "detect energetic sources, relative direction and intensity, traces; obstacles, masking and interference limit detection; not exact enemy stats or thoughts",
+        "ready_at_elapsed_seconds": 6012
       },
       {
         "id": "SK004",
@@ -125,8 +125,8 @@
         "action": "minor",
         "mana": 4,
         "cd": 3,
-        "ready_turn": 9,
-        "contract": "+3 accuracy to next offensive spell within same turn; expires at end of turn; from T009, accuracy contests legal deterministic dodge/partial cover per rules v5; no damage bonus"
+        "contract": "+3 accuracy to next offensive spell within same combat round; expires at end of round; from T009, accuracy contests legal deterministic dodge/partial cover per rules v5; no damage bonus",
+        "ready_at_elapsed_seconds": 6012
       },
       {
         "id": "SK005",
@@ -134,9 +134,9 @@
         "action": "minor",
         "mana": 5,
         "cd": 3,
-        "ready_turn": 25,
         "range_m": 10,
-        "contract": "analyze clearly observed magical effect, energy type, stability, relative complexity; no automatic copying; staff range bonus does not apply to analysis"
+        "contract": "analyze clearly observed magical effect, energy type, stability, relative complexity; no automatic copying; staff range bonus does not apply to analysis",
+        "ready_at_elapsed_seconds": 6018
       }
     ],
     "artifact_id": "ART001",
@@ -157,7 +157,7 @@
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T024: CRE004 Brook Slime beneath east footbridge, neutral, 5m away, no combat. Choose attack, bridge inspection, or other action. SK005 ready T025, all other skills ready.",
+    "pending_choice": "T024: CRE004 Brook Slime beneath east footbridge, neutral, 5m away, no combat. Choose attack, bridge inspection, or another legal action chain. SK005 Origin analysis has 6 simulated seconds remaining at the migration boundary; all other skills ready. One player-declared chain = one campaign turn, subject to legal rounds and decisions.",
     "discovered_regions": [
       "R02"
     ],
@@ -1301,8 +1301,10 @@
   "journal": {
     "last_event_id": "ASTER-T023",
     "last_durable_turn": 23,
-    "checkpoint_interval": 20,
-    "last_archived_turn": 20
+    "checkpoint_interval": 30,
+    "last_archived_turn": 20,
+    "next_periodic_checkpoint": 30,
+    "turn_semantics_version": 6
   },
   "pending_questions": [],
   "old_world_imports": [],
@@ -1341,7 +1343,7 @@
         "optimization": "one fully researched and optimized formula at a time; ceil(0.9*base MANA), minimum1; no discount until research done",
         "fusion": "research two compatible understood formulas; document inputs, hypothesis, costs, tests, output contract before use; no automatic rarity increase",
         "creation": "future open-ended; formula may exceed current casting capacity",
-        "recast": "main action; understood archived executable formula only; actual formula cost and target limits; shared artifact recast CD4 plus respect source cooldown; no extra attack or free duplication"
+        "recast": "main action; understood archived executable formula only; actual formula cost and target limits; shared artifact recast CD4 (24 simulated seconds from activation) plus respect source cooldown; no extra attack or free duplication"
       },
       "evolution": {
         "hard_cap": null,
