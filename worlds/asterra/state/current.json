@@ -1,14 +1,14 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 1,
-  "next_turn": 2,
+  "last_completed_turn": 4,
+  "next_turn": 5,
   "phase": "exploration",
   "clock": {
     "year": 312,
     "day": 1,
-    "minute_of_day": 495,
-    "total_elapsed_minutes": 15
+    "minute_of_day": 560,
+    "total_elapsed_minutes": 80
   },
   "player": {
     "id": "PC001",
@@ -48,7 +48,7 @@
     "def": 5,
     "mr": 8,
     "move_m": 5,
-    "cash": 80,
+    "cash": 30,
     "location": "S02",
     "traits": [
       {
@@ -150,22 +150,25 @@
     "accuracy_bonus_from_alloc": 0,
     "evasion_bonus_from_alloc": 0,
     "currency": "Gold",
-    "local_location": "L02"
+    "local_location": "L10"
   },
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T002: choose travel to Silverbrook, research, equipment, or NPC conversation",
+    "pending_choice": "T005: survey Silverbrook, locate Slimes, collect Silverleaf, inspect eastern bridge; no encounter instantiated yet",
     "discovered_regions": [
       "R02"
     ],
     "discovered_npcs": [
       "NPC002",
       "NPC004",
-      "NPC005"
+      "NPC005",
+      "NPC006"
     ],
-    "discovered_species": [],
-    "local_location": "L02",
+    "discovered_species": [
+      "SP55"
+    ],
+    "local_location": "L10",
     "discovered_local_areas": [
       "L01",
       "L02",
@@ -240,6 +243,19 @@
         "role": "adventurer guide",
         "motive": "guide travelers and earn fees",
         "disposition": "neutral",
+        "status": "alive",
+        "known": true
+      },
+      {
+        "id": "NPC006",
+        "name": "Elias Rowan",
+        "species": "Elf",
+        "location": "S02",
+        "local_location": "L03",
+        "faction": "F02",
+        "role": "librarian and magic lecturer",
+        "motive": "preserve public magical knowledge and teach safe fundamentals",
+        "disposition": "neutral-friendly",
         "status": "alive",
         "known": true
       }
@@ -342,6 +358,42 @@
         "kind": "utility",
         "qty": 1,
         "owner": "PC001"
+      },
+      {
+        "id": "IT012",
+        "name": "Bản công thức Băng Tiễn",
+        "kind": "formula_scroll",
+        "rank": "Common I",
+        "qty": 1,
+        "owner": "PC001",
+        "purchase_price": 20,
+        "formula_id": "FORM002",
+        "usable": false,
+        "contract": "research source only; not a learned skill"
+      },
+      {
+        "id": "IT013",
+        "name": "Bản công thức Trị Liệu",
+        "kind": "formula_scroll",
+        "rank": "Common I",
+        "qty": 1,
+        "owner": "PC001",
+        "purchase_price": 30,
+        "formula_id": "FORM003",
+        "usable": false,
+        "contract": "research source only; not a learned skill"
+      },
+      {
+        "id": "IT014",
+        "name": "Nguyên lý Ma lực cơ bản",
+        "kind": "research_reference",
+        "rank": "Public",
+        "qty": 1,
+        "owner": "PC001",
+        "purchase_price": 0,
+        "source": "Larkwood Library",
+        "usable_as": "reference for Origin research",
+        "contract": "theory only; grants no spell and no consumable reagent"
       }
     ],
     "organizations": [],
@@ -395,6 +447,18 @@
         {
           "item_id": "IT011",
           "qty": 1
+        },
+        {
+          "item_id": "IT012",
+          "qty": 1
+        },
+        {
+          "item_id": "IT013",
+          "qty": 1
+        },
+        {
+          "item_id": "IT014",
+          "qty": 1
         }
       ]
     }
@@ -433,6 +497,125 @@
       "fee": 0,
       "paid": false,
       "notes": "Some slimes absorb simple magic, exact variants not yet encountered. Orla seeks samples but no separate quest accepted."
+    },
+    {
+      "id": "Q002",
+      "title": "Thảo dược ven suối",
+      "rank": "F",
+      "issuer": "Điện Dược Sư",
+      "contact": "NPC004",
+      "status": "accepted",
+      "accepted_turn": 3,
+      "location": "L10",
+      "objectives": [
+        {
+          "id": "Q002-O1",
+          "type": "gather",
+          "item": "Silverleaf",
+          "current": 0,
+          "target": 8
+        }
+      ],
+      "reward": {
+        "gold": 35,
+        "xp": 20
+      },
+      "fee": 0,
+      "paid": false
+    },
+    {
+      "id": "Q003",
+      "title": "Nghiên cứu biến dị",
+      "rank": "F",
+      "issuer": "Orla Moss",
+      "contact": "NPC002",
+      "status": "accepted",
+      "accepted_turn": 3,
+      "location": "L10",
+      "objectives": [
+        {
+          "id": "Q003-O1",
+          "type": "gather",
+          "item": "Slime gel sample",
+          "current": 0,
+          "target": 3
+        },
+        {
+          "id": "Q003-O2",
+          "type": "observe",
+          "species": "SP55",
+          "condition": "witness mana absorption",
+          "current": 0,
+          "target": 1
+        }
+      ],
+      "reward": {
+        "gold": 45,
+        "xp": 30
+      },
+      "fee": 0,
+      "paid": false
+    },
+    {
+      "id": "Q004",
+      "title": "Tuyến đường bị gián đoạn",
+      "rank": "F",
+      "issuer": "Hội thương nhân Larkwood",
+      "contact": null,
+      "status": "accepted",
+      "accepted_turn": 3,
+      "location": "L10",
+      "objectives": [
+        {
+          "id": "Q004-O1",
+          "type": "investigate",
+          "target": "eastern bridge at Silverbrook",
+          "current": 0,
+          "target_count": 1
+        },
+        {
+          "id": "Q004-O2",
+          "type": "report",
+          "target": "cause of bridge damage",
+          "current": 0,
+          "target_count": 1
+        }
+      ],
+      "reward": {
+        "gold": 30,
+        "xp": 25
+      },
+      "fee": 0,
+      "paid": false
+    },
+    {
+      "id": "Q005",
+      "title": "Kẻ săn mồi ven rừng",
+      "rank": "E",
+      "issuer": "Đội tuần tra Larkwood",
+      "contact": null,
+      "status": "available",
+      "accepted_turn": null,
+      "location": "L10",
+      "objectives": [
+        {
+          "id": "Q005-O1",
+          "type": "investigate_or_subdue",
+          "species": "SP56",
+          "level_estimate": [
+            4,
+            6
+          ],
+          "current": 0,
+          "target_count": 1
+        }
+      ],
+      "reward": {
+        "gold": 120,
+        "xp": 80
+      },
+      "fee": 0,
+      "paid": false
     }
   ],
   "contracts": [],
@@ -494,7 +677,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 15,
+    "last_processed_minute": 560,
     "active_regions": [
       "R02"
     ],
@@ -504,7 +687,30 @@
   },
   "economy": {
     "accounts": [],
-    "ledger": [],
+    "ledger": [
+      {
+        "id": "LEDGER-T004-001",
+        "turn": 4,
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "Thư viện Larkwood",
+        "currency": "Gold",
+        "amount": 50,
+        "items": [
+          {
+            "item_id": "IT012",
+            "qty": 1,
+            "unit_price": 20
+          },
+          {
+            "item_id": "IT013",
+            "qty": 1,
+            "unit_price": 30
+          }
+        ],
+        "balance_after": 30
+      }
+    ],
     "market_quotes": [],
     "production_jobs": []
   },
@@ -512,7 +718,21 @@
   "receipts": {
     "xp": [],
     "loot": [],
-    "payments": [],
+    "payments": [
+      {
+        "id": "PAY-T004-001",
+        "turn": 4,
+        "actor": "PC001",
+        "amount": 50,
+        "currency": "Gold",
+        "purpose": "purchase spell formula scrolls",
+        "item_ids": [
+          "IT012",
+          "IT013"
+        ],
+        "verified": true
+      }
+    ],
     "transfers": [],
     "skill_mastery": []
   },
@@ -522,8 +742,8 @@
     "draw_index": 0
   },
   "journal": {
-    "last_event_id": "ASTER-T001",
-    "last_durable_turn": 1,
+    "last_event_id": "ASTER-T004",
+    "last_durable_turn": 4,
     "checkpoint_interval": 20
   },
   "pending_questions": [],
@@ -575,7 +795,30 @@
           "Genesis"
         ],
         "policy": "Future stages not unlocked; new functions require research and explicit recorded material/time/compatibility conditions. No automatic advancement or free copying."
-      }
+      },
+      "research_sources": [
+        {
+          "item_id": "IT012",
+          "formula_id": "FORM002",
+          "name": "Băng Tiễn",
+          "status": "acquired_unstudied",
+          "acquired_turn": 4
+        },
+        {
+          "item_id": "IT013",
+          "formula_id": "FORM003",
+          "name": "Trị Liệu",
+          "status": "acquired_unstudied",
+          "acquired_turn": 4
+        },
+        {
+          "item_id": "IT014",
+          "name": "Nguyên lý Ma lực cơ bản",
+          "type": "public_reference",
+          "status": "available",
+          "acquired_turn": 4
+        }
+      ]
     }
   ],
   "creation_receipt": {

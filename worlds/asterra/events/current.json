@@ -72,6 +72,70 @@
         "learn NPCs and accept first quest"
       ],
       "pending": "T002: choose travel to Silverbrook, research, equipment, or NPC conversation"
+    },
+    {
+      "id": "ASTER-T002",
+      "turn": 2,
+      "action": "review the adventurers guild quest board",
+      "elapsed_minutes": 5,
+      "changes": [
+        "reveal Q002 through Q005; no acceptance"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "inspect additional quests"
+      ],
+      "pending": "choose contracts and destination"
+    },
+    {
+      "id": "ASTER-T003",
+      "turn": 3,
+      "action": "accept Q002 Q003 Q004 and visit Larkwood Library",
+      "elapsed_minutes": 15,
+      "changes": [
+        "accept Q002 Q003 Q004",
+        "Q005 remains available not accepted",
+        "visit L03",
+        "meet Elias Rowan NPC006",
+        "review spell catalogue"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "accept Q002 Q003 Q004",
+        "visit library"
+      ],
+      "pending": "choose formula purchases and onward route"
+    },
+    {
+      "id": "ASTER-T004",
+      "turn": 4,
+      "action": "purchase two formula sources, obtain public reference and travel to Silverbrook",
+      "elapsed_minutes": 45,
+      "changes": [
+        "purchase IT012 Băng Tiễn for20 Gold",
+        "purchase IT013 Trị Liệu for30 Gold",
+        "cash80 to30",
+        "receive IT014 free public Mana reference",
+        "travel via South Gate to Silverbrook L10",
+        "no encounter or loot generated"
+      ],
+      "receipts": [
+        "PAY-T004-001",
+        "LEDGER-T004-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "buy Băng Tiễn",
+        "buy Trị Liệu",
+        "ask about free research materials",
+        "travel to Silverbrook"
+      ],
+      "pending": "T005: survey Silverbrook, locate Slimes, collect Silverleaf, inspect eastern bridge; no encounter instantiated yet"
     }
   ]
 }
