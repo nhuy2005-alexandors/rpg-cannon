@@ -115,6 +115,969 @@
       "adjudications": [
         "Four-minute shopping and one-minute allocation are deterministic GM timings; buying is not equipping. New item lots recorded separately from starter consumables; no use or recovery. STR modifier applies before physical melee skill multiplier, not to spell damage."
       ]
+    },
+    {
+      "id": "ASTER-T031",
+      "turn": 31,
+      "action": "Equip Rune staff and consult Elias",
+      "elapsed_minutes": 10,
+      "elapsed_seconds": 600,
+      "changes": [
+        "IT001 unequipped; IT025 equipped; unified ATK11–16 ->13–18; melee16–21 ->18–23",
+        "Direct spell multiplier1.25, single target range bonus4m",
+        "Move L05->L03; learning quotes Băng Tiễn 45min/8MP, Trị Liệu 60min/12MP; no new skill or mana cost"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Equip Rune staff and consult Elias"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T031-S01",
+          "elapsed_seconds": 600,
+          "action": "equip IT025 and visit library; consult Elias",
+          "changes": [
+            "IT001 unequipped; IT025 equipped; unified ATK11–16 ->13–18; melee16–21 ->18–23",
+            "Direct spell multiplier1.25, single target range bonus4m",
+            "Move L05->L03; learning quotes Băng Tiễn 45min/8MP, Trị Liệu 60min/12MP; no new skill or mana cost"
+          ]
+        }
+      ],
+      "pending": "T032 next player choice",
+      "adjudications": [
+        "Ten-minute combined duration; learning conditions set by GM; no automatic refills."
+      ]
+    },
+    {
+      "id": "ASTER-T032",
+      "turn": 32,
+      "action": "Suspend absorption and learn both spells sequentially",
+      "elapsed_minutes": 105,
+      "elapsed_seconds": 6300,
+      "changes": [
+        "PRJ001 suspended stage1/3; MP42->34; FORM002 understood; SK006 learned",
+        "MP34->22; FORM003 understood; SK007 learned; Archive3/3; active research slots0/1"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Suspend absorption and learn both spells sequentially"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T032-S01",
+          "elapsed_seconds": 2700,
+          "action": "suspend PRJ001; study Băng Tiễn",
+          "changes": [
+            "PRJ001 suspended stage1/3; MP42->34; FORM002 understood; SK006 learned"
+          ]
+        },
+        {
+          "id": "ASTER-T032-S02",
+          "elapsed_seconds": 3600,
+          "action": "study Trị Liệu",
+          "changes": [
+            "MP34->22; FORM003 understood; SK007 learned; Archive3/3; active research slots0/1"
+          ]
+        }
+      ],
+      "pending": "T033 next player choice",
+      "adjudications": [
+        "No materials consumed; no healing; prior HUD overstated Băng Tiễn raw range, corrected T040."
+      ]
+    },
+    {
+      "id": "ASTER-T033",
+      "turn": 33,
+      "action": "Consult Elias about Synthesis and assess Băng Tiễn optimization",
+      "elapsed_minutes": 20,
+      "elapsed_seconds": 1200,
+      "changes": [
+        "Evolution roadmap: 3 formulas; compatible core; Rune matrix; 60min/10MP linking diagram; 120min/15MP stable ritual",
+        "Proposed Synthesis capacity6, research slots2, optimization slots2; no evolution yet",
+        "ceil(8*0.9)=8; no Băng Tiễn saving; no active optimization; no MP cost"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Consult Elias about Synthesis and assess Băng Tiễn optimization"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T033-S01",
+          "elapsed_seconds": 1200,
+          "action": "consult and calculate optimization",
+          "changes": [
+            "Evolution roadmap: 3 formulas; compatible core; Rune matrix; 60min/10MP linking diagram; 120min/15MP stable ritual",
+            "Proposed Synthesis capacity6, research slots2, optimization slots2; no evolution yet",
+            "ceil(8*0.9)=8; no Băng Tiễn saving; no active optimization; no MP cost"
+          ]
+        }
+      ],
+      "pending": "T034 next player choice",
+      "adjudications": [
+        "Roadmap and costs GM-established; no automatic advancement."
+      ]
+    },
+    {
+      "id": "ASTER-T034",
+      "turn": 34,
+      "action": "Analyze core, complete linking diagram, rest and check guild",
+      "elapsed_minutes": 325,
+      "elapsed_seconds": 19500,
+      "changes": [
+        "MP22->17; core compatible, intact",
+        "MP17->7; diagram completed; Synthesis3/5",
+        "MP7->51; STA85->120; HP150 unchanged; ration10->9; free rest",
+        "Move to L02; reveal Q006–Q009; Q005 remains available"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Analyze core, complete linking diagram, rest and check guild"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T034-S01",
+          "elapsed_seconds": 0,
+          "action": "analyze IT024",
+          "changes": [
+            "MP22->17; core compatible, intact"
+          ]
+        },
+        {
+          "id": "ASTER-T034-S02",
+          "elapsed_seconds": 3600,
+          "action": "research linking diagram",
+          "changes": [
+            "MP17->7; diagram completed; Synthesis3/5"
+          ]
+        },
+        {
+          "id": "ASTER-T034-S03",
+          "elapsed_seconds": 14400,
+          "action": "rest in inn common area",
+          "changes": [
+            "MP7->51; STA85->120; HP150 unchanged; ration10->9; free rest"
+          ]
+        },
+        {
+          "id": "ASTER-T034-S04",
+          "elapsed_seconds": 1500,
+          "action": "travel and consult guild; combined remaining time",
+          "changes": [
+            "Move to L02; reveal Q006–Q009; Q005 remains available"
+          ]
+        }
+      ],
+      "pending": "T035 next player choice",
+      "adjudications": [
+        "Combined 25min travel/conversation timing not separately recorded in narration; 4h rest free at common area."
+      ]
+    },
+    {
+      "id": "ASTER-T035",
+      "turn": 35,
+      "action": "Accept Q005, Q006, Q007",
+      "elapsed_minutes": 5,
+      "elapsed_seconds": 300,
+      "changes": [
+        "Q005/Q006/Q007 accepted; fee0; Gold25 unchanged"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Accept Q005, Q006, Q007"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T035-S01",
+          "elapsed_seconds": 300,
+          "action": "register three quests",
+          "changes": [
+            "Q005/Q006/Q007 accepted; fee0; Gold25 unchanged"
+          ]
+        }
+      ],
+      "pending": "T036 next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T036",
+      "turn": 36,
+      "action": "Rest overnight and survey spring/mineral deposit",
+      "elapsed_minutes": 735.2,
+      "elapsed_seconds": 44112,
+      "changes": [
+        "HP150->160; MP51->85; STA120->120; one new-day ration, 9->8",
+        "Q006 spring surveyed and water sample IT029 collected with guild vial; objectives2/2",
+        "IT030 three unidentified blue crystals collected; Q007 awaiting verification"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Rest overnight and survey spring/mineral deposit"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T036-S01",
+          "elapsed_seconds": 44112,
+          "action": "overnight rest, travel to Silverbrook, survey L13 and collect loose minerals (combined time)",
+          "changes": [
+            "HP150->160; MP51->85; STA120->120; one new-day ration, 9->8",
+            "Q006 spring surveyed and water sample IT029 collected with guild vial; objectives2/2",
+            "IT030 three unidentified blue crystals collected; Q007 awaiting verification"
+          ]
+        }
+      ],
+      "pending": "T037 next player choice",
+      "adjudications": [
+        "Published combined time preserved; separate rest/travel/survey durations unspecified; no extra time invented."
+      ]
+    },
+    {
+      "id": "ASTER-T037",
+      "turn": 37,
+      "action": "Verify minerals, resume absorption project, explore",
+      "elapsed_minutes": 60,
+      "elapsed_seconds": 3600,
+      "changes": [
+        "MP85->77; IT030 identified Common I Lam Thạch Dẫn Ma; Q007 3/3",
+        "MP77->72; consume IT021 ordinary Slime mucus; PRJ001 stage1->2; L13 confirmed mana-rich",
+        "Discover L15 Hang Lam Thạch; stop outside"
+      ],
+      "receipts": [
+        "MASTERY-T037-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Verify minerals, resume absorption project, explore"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T037-S01",
+          "elapsed_seconds": 0,
+          "action": "Aether Sense and analysis",
+          "changes": [
+            "MP85->77; IT030 identified Common I Lam Thạch Dẫn Ma; Q007 3/3"
+          ],
+          "receipt_ids": [
+            "MASTERY-T037-001"
+          ]
+        },
+        {
+          "id": "ASTER-T037-S02",
+          "elapsed_seconds": 1800,
+          "action": "conduct absorption transmission experiment",
+          "changes": [
+            "MP77->72; consume IT021 ordinary Slime mucus; PRJ001 stage1->2; L13 confirmed mana-rich"
+          ]
+        },
+        {
+          "id": "ASTER-T037-S03",
+          "elapsed_seconds": 1800,
+          "action": "remaining survey and travel",
+          "changes": [
+            "Discover L15 Hang Lam Thạch; stop outside"
+          ]
+        }
+      ],
+      "pending": "T038 next player choice",
+      "adjudications": [
+        "30min experiment and total 60min published; remaining survey includes analysis time, precise split unspecified. Final research proposed45min/10MP; corrected before next action."
+      ]
+    },
+    {
+      "id": "ASTER-T038",
+      "turn": 38,
+      "action": "Gather loose Lam Thạch and attempt final absorption theory",
+      "elapsed_minutes": 70,
+      "elapsed_seconds": 4200,
+      "changes": [
+        "IT031 Lam Thạch3; total6",
+        "MP72->62; stage remains2/3; conversion unresolved; no extra materials consumed"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Gather loose Lam Thạch and attempt final absorption theory"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T038-S01",
+          "elapsed_seconds": 1500,
+          "action": "gather and return to Suối Ngọc",
+          "changes": [
+            "IT031 Lam Thạch3; total6"
+          ]
+        },
+        {
+          "id": "ASTER-T038-S02",
+          "elapsed_seconds": 2700,
+          "action": "research final theory",
+          "changes": [
+            "MP72->62; stage remains2/3; conversion unresolved; no extra materials consumed"
+          ]
+        }
+      ],
+      "pending": "T039 next player choice",
+      "adjudications": [
+        "Player questioned effectiveness of low-grade gel; GM clarified ordinary mucus only supports test, not core ingredient. Final 45min study did not unlock ability."
+      ]
+    },
+    {
+      "id": "ASTER-T039",
+      "turn": 39,
+      "action": "Analyze Mana-fed mucus, scout cave and find Thornwolf",
+      "elapsed_minutes": 80,
+      "elapsed_seconds": 4800,
+      "changes": [
+        "MP62->57 from analysis IT023, intact; no independent absorption",
+        "MP57->54 Aether Sense; no creature within15m of shallow cave; two unexplored branches",
+        "CRE006 Thornwolf sighted at22m, unaware; Q005 investigation sufficient; no combat"
+      ],
+      "receipts": [
+        "MASTERY-T039-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Analyze Mana-fed mucus, scout cave and find Thornwolf"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T039-S01",
+          "elapsed_seconds": 4800,
+          "action": "combined analysis, cave scouting, tracking",
+          "changes": [
+            "MP62->57 from analysis IT023, intact; no independent absorption",
+            "MP57->54 Aether Sense; no creature within15m of shallow cave; two unexplored branches",
+            "CRE006 Thornwolf sighted at22m, unaware; Q005 investigation sufficient; no combat"
+          ],
+          "receipt_ids": [
+            "MASTERY-T039-001"
+          ]
+        }
+      ],
+      "pending": "T040 next player choice",
+      "adjudications": [
+        "Total80min published, exact split unspecified. No exact enemy statistics revealed yet."
+      ]
+    },
+    {
+      "id": "ASTER-T040",
+      "turn": 40,
+      "action": "Advance5m and cast Băng Tiễn",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "distance22->17; MP54->46; CRE006 HP110->95; slow6m/round, dash12m; distance5m, no bite"
+      ],
+      "receipts": [
+        "MASTERY-T040-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 28,
+          "seed_before": 412137112,
+          "raw": 3325396633,
+          "seed_after": 3325396633,
+          "sides": 6,
+          "result": 2,
+          "purpose": "Băng Tiễn ATK13..18"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Advance5m and cast Băng Tiễn"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T040-S01",
+          "elapsed_seconds": 6,
+          "action": "Advance5m and cast Băng Tiễn",
+          "changes": [
+            "distance22->17; MP54->46; CRE006 HP110->95; slow6m/round, dash12m; distance5m, no bite"
+          ],
+          "combat_round": 1,
+          "initiative_order": [
+            "PC001",
+            "CRE006"
+          ],
+          "rng_draw_indices": [
+            28
+          ],
+          "receipt_ids": [
+            "MASTERY-T040-001"
+          ]
+        }
+      ],
+      "pending": "T041 next player choice",
+      "adjudications": [
+        "PC001 and CRE006 AGI5; initiating PC first; deterministic legal hit; no enemy scaling.",
+        "CRE006 stats and guaranteed loot/kill rewards fixed before draw #28. Băng Tiễn raw damage 19–27, corrected earlier display."
+      ]
+    },
+    {
+      "id": "ASTER-T041",
+      "turn": 41,
+      "action": "Retreat5m and cast Ma Lực Xung",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "distance5->10; MP46->38; wolf HP95->77; wolf dashes8m to2m, no bite; slow expires"
+      ],
+      "receipts": [
+        "MASTERY-T041-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 29,
+          "seed_before": 3325396633,
+          "raw": 2855608490,
+          "seed_after": 2855608490,
+          "sides": 6,
+          "result": 3,
+          "purpose": "Ma Lực Xung ATK13..18"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Retreat5m and cast Ma Lực Xung"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T041-S01",
+          "elapsed_seconds": 6,
+          "action": "Retreat5m and cast Ma Lực Xung",
+          "changes": [
+            "distance5->10; MP46->38; wolf HP95->77; wolf dashes8m to2m, no bite; slow expires"
+          ],
+          "combat_round": 2,
+          "initiative_order": [
+            "PC001",
+            "CRE006"
+          ],
+          "rng_draw_indices": [
+            29
+          ],
+          "receipt_ids": [
+            "MASTERY-T041-001"
+          ]
+        }
+      ],
+      "pending": "T042 next player choice",
+      "adjudications": [
+        "PC001 and CRE006 AGI5; initiating PC first; deterministic legal hit; no enemy scaling."
+      ]
+    },
+    {
+      "id": "ASTER-T042",
+      "turn": 42,
+      "action": "Cường Kích in place",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "STA120->114; CRE006 HP77->51; Nanh Xé retaliation21, HP160->139; distance2m"
+      ],
+      "receipts": [
+        "MASTERY-T042-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 30,
+          "seed_before": 2855608490,
+          "raw": 3391918330,
+          "seed_after": 3391918330,
+          "sides": 6,
+          "result": 5,
+          "purpose": "Cường Kích melee ATK18..23"
+        },
+        {
+          "draw_index": 31,
+          "seed_before": 3391918330,
+          "raw": 1582063747,
+          "seed_after": 1582063747,
+          "sides": 6,
+          "result": 2,
+          "purpose": "Thornwolf Nanh Xé ATK20..25"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Cường Kích in place"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T042-S01",
+          "elapsed_seconds": 6,
+          "action": "Cường Kích in place",
+          "changes": [
+            "STA120->114; CRE006 HP77->51; Nanh Xé retaliation21, HP160->139; distance2m"
+          ],
+          "combat_round": 3,
+          "initiative_order": [
+            "PC001",
+            "CRE006"
+          ],
+          "rng_draw_indices": [
+            30,
+            31
+          ],
+          "receipt_ids": [
+            "MASTERY-T042-001"
+          ]
+        }
+      ],
+      "pending": "T043 next player choice",
+      "adjudications": [
+        "PC001 and CRE006 AGI5; initiating PC first; deterministic legal hit; no enemy scaling."
+      ]
+    },
+    {
+      "id": "ASTER-T043",
+      "turn": 43,
+      "action": "Retreat5m then Băng Tiễn",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "MP38->30; wolf HP51->30; slow; wolf pursues5m and ordinary bite18, HP139->121; distance2m"
+      ],
+      "receipts": [],
+      "rng_draws": [
+        {
+          "draw_index": 32,
+          "seed_before": 1582063747,
+          "raw": 2580634637,
+          "seed_after": 2580634637,
+          "sides": 6,
+          "result": 6,
+          "purpose": "Băng Tiễn ATK13..18"
+        },
+        {
+          "draw_index": 33,
+          "seed_before": 2580634637,
+          "raw": 4165206405,
+          "seed_after": 4165206405,
+          "sides": 6,
+          "result": 4,
+          "purpose": "Thornwolf normal bite ATK20..25"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Retreat5m then Băng Tiễn"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T043-S01",
+          "elapsed_seconds": 6,
+          "action": "Retreat5m then Băng Tiễn",
+          "changes": [
+            "MP38->30; wolf HP51->30; slow; wolf pursues5m and ordinary bite18, HP139->121; distance2m"
+          ],
+          "combat_round": 4,
+          "initiative_order": [
+            "PC001",
+            "CRE006"
+          ],
+          "rng_draw_indices": [
+            32,
+            33
+          ]
+        }
+      ],
+      "pending": "T044 next player choice",
+      "adjudications": [
+        "PC001 and CRE006 AGI5; initiating PC first; deterministic legal hit; no enemy scaling."
+      ]
+    },
+    {
+      "id": "ASTER-T044",
+      "turn": 44,
+      "action": "Cường Kích in place",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "STA114->108; wolf HP30->6; Nanh Xé26, HP121->95; slow expires; distance2m"
+      ],
+      "receipts": [],
+      "rng_draws": [
+        {
+          "draw_index": 34,
+          "seed_before": 4165206405,
+          "raw": 1994861151,
+          "seed_after": 1994861151,
+          "sides": 6,
+          "result": 4,
+          "purpose": "Cường Kích melee ATK18..23"
+        },
+        {
+          "draw_index": 35,
+          "seed_before": 1994861151,
+          "raw": 3862753961,
+          "seed_after": 3862753961,
+          "sides": 6,
+          "result": 6,
+          "purpose": "Thornwolf Nanh Xé ATK20..25"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Cường Kích in place"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T044-S01",
+          "elapsed_seconds": 6,
+          "action": "Cường Kích in place",
+          "changes": [
+            "STA114->108; wolf HP30->6; Nanh Xé26, HP121->95; slow expires; distance2m"
+          ],
+          "combat_round": 5,
+          "initiative_order": [
+            "PC001",
+            "CRE006"
+          ],
+          "rng_draw_indices": [
+            34,
+            35
+          ]
+        }
+      ],
+      "pending": "T045 next player choice",
+      "adjudications": [
+        "PC001 and CRE006 AGI5; initiating PC first; deterministic legal hit; no enemy scaling."
+      ]
+    },
+    {
+      "id": "ASTER-T045",
+      "turn": 45,
+      "action": "Normal attack, lethal follow-up and loot",
+      "elapsed_minutes": 1.2,
+      "elapsed_seconds": 72,
+      "changes": [
+        "ATK23, DEF7; damage16, actual HP loss6; CRE006 HP6->0 incapacitated",
+        "CRE006 dead; EXP65->95; Gold25->40",
+        "IT032 hide1, IT033 fangs2, Common II; no core; Q005 kill confirmed"
+      ],
+      "receipts": [
+        "XP-T045-001",
+        "PAY-T045-001",
+        "LEDGER-T045-001",
+        "LOOT-T045-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 36,
+          "seed_before": 3862753961,
+          "raw": 1968454973,
+          "seed_after": 1968454973,
+          "sides": 6,
+          "result": 6,
+          "purpose": "normal melee ATK18..23"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Normal attack, lethal follow-up and loot"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T045-S01",
+          "elapsed_seconds": 6,
+          "action": "normal attack",
+          "changes": [
+            "ATK23, DEF7; damage16, actual HP loss6; CRE006 HP6->0 incapacitated"
+          ],
+          "combat_round": 6,
+          "rng_draw_indices": [
+            36
+          ]
+        },
+        {
+          "id": "ASTER-T045-S02",
+          "elapsed_seconds": 6,
+          "action": "authorized lethal follow-up",
+          "changes": [
+            "CRE006 dead; EXP65->95; Gold25->40"
+          ],
+          "combat_round": 7,
+          "receipt_ids": [
+            "XP-T045-001",
+            "PAY-T045-001",
+            "LEDGER-T045-001"
+          ]
+        },
+        {
+          "id": "ASTER-T045-S03",
+          "elapsed_seconds": 60,
+          "action": "recover loot",
+          "changes": [
+            "IT032 hide1, IT033 fangs2, Common II; no core; Q005 kill confirmed"
+          ],
+          "receipt_ids": [
+            "LOOT-T045-001"
+          ]
+        }
+      ],
+      "pending": "T046 next player choice",
+      "adjudications": [
+        "No repeat mastery for same application. User then questioned excessive analysis: ordinary known materials show name/rank/common use automatically; rare hidden traits, magic mechanisms and research may use Origin analysis. No elapsed time for clarification."
+      ]
+    },
+    {
+      "id": "ASTER-T046",
+      "turn": 46,
+      "action": "Rest at Suối Ngọc and explore cave branches",
+      "elapsed_minutes": 175,
+      "elapsed_seconds": 10500,
+      "changes": [
+        "MP30->52; STA108->120; HP95 unchanged",
+        "Narrow branch: deep Lam Thạch vein and underground water; deep branch: dark slippery passage; stop before darkness; no combat"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Rest at Suối Ngọc and explore cave branches"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T046-S01",
+          "elapsed_seconds": 7200,
+          "action": "safe rest2h",
+          "changes": [
+            "MP30->52; STA108->120; HP95 unchanged"
+          ]
+        },
+        {
+          "id": "ASTER-T046-S02",
+          "elapsed_seconds": 3300,
+          "action": "travel and explore both branches",
+          "changes": [
+            "Narrow branch: deep Lam Thạch vein and underground water; deep branch: dark slippery passage; stop before darkness; no combat"
+          ]
+        }
+      ],
+      "pending": "T047 next player choice",
+      "adjudications": [
+        "55min combined travel/survey, free safe rest."
+      ]
+    },
+    {
+      "id": "ASTER-T047",
+      "turn": 47,
+      "action": "Cast Trị Liệu three times and drink HP potion",
+      "elapsed_minutes": 1,
+      "elapsed_seconds": 60,
+      "changes": [
+        "HP95->115; MP52->40",
+        "HP115->135; MP40->28",
+        "HP135->155; MP28->16",
+        "HP155->160; IT007 qty2->1; second requested potion retained because HP full"
+      ],
+      "receipts": [
+        "MASTERY-T047-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Cast Trị Liệu three times and drink HP potion"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T047-S01",
+          "elapsed_seconds": 24,
+          "action": "Trị Liệu first cast and wait",
+          "changes": [
+            "HP95->115; MP52->40"
+          ],
+          "receipt_ids": [
+            "MASTERY-T047-001"
+          ]
+        },
+        {
+          "id": "ASTER-T047-S02",
+          "elapsed_seconds": 24,
+          "action": "second cast and wait",
+          "changes": [
+            "HP115->135; MP40->28"
+          ]
+        },
+        {
+          "id": "ASTER-T047-S03",
+          "elapsed_seconds": 6,
+          "action": "third cast",
+          "changes": [
+            "HP135->155; MP28->16"
+          ]
+        },
+        {
+          "id": "ASTER-T047-S04",
+          "elapsed_seconds": 6,
+          "action": "drink one HP potion",
+          "changes": [
+            "HP155->160; IT007 qty2->1; second requested potion retained because HP full"
+          ]
+        }
+      ],
+      "pending": "T048 next player choice",
+      "adjudications": [
+        "Only one HP potion consumed as published; actual healing5 on potion. No repeat mastery."
+      ]
+    },
+    {
+      "id": "ASTER-T048",
+      "turn": 48,
+      "action": "Aether Sense at dark branch",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "MP16->13; stationary energy at6m, groundwater5m, two mobile signals13–15m; unknown species"
+      ],
+      "receipts": [
+        "MASTERY-T048-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Aether Sense at dark branch"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T048-S01",
+          "elapsed_seconds": 6,
+          "action": "sense",
+          "changes": [
+            "MP16->13; stationary energy at6m, groundwater5m, two mobile signals13–15m; unknown species"
+          ],
+          "receipt_ids": [
+            "MASTERY-T048-001"
+          ]
+        }
+      ],
+      "pending": "T049 next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T049",
+      "turn": 49,
+      "action": "Approach stationary energy source",
+      "elapsed_minutes": 2,
+      "elapsed_seconds": 120,
+      "changes": [
+        "Stationary source is known Lam Thạch vein; two mobile signals deeper, unaware; no cost"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Approach stationary energy source"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T049-S01",
+          "elapsed_seconds": 120,
+          "action": "advance6m and inspect",
+          "changes": [
+            "Stationary source is known Lam Thạch vein; two mobile signals deeper, unaware; no cost"
+          ]
+        }
+      ],
+      "pending": "T050 next player choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T050",
+      "turn": 50,
+      "action": "Collect crystals, return and turn in three quests; ask Rune matrix; buy tools",
+      "elapsed_minutes": 90,
+      "elapsed_seconds": 5400,
+      "changes": [
+        "IT034 Lam Thạch2, total8; deliver IT029 water and IT030 Lam Thạch3; remaining5",
+        "Q005/Q006/Q007 completed and paid; Gold40->245; EXP95+140->Lv3 EXP60/250; +5 unallocated; maxHP170 maxMP90 maxSTA125; unified ATK14–19 before v8, physical melee19–24; no refill",
+        "Rune matrix quote35G+3 Lam Thạch,90min, no order",
+        "IT035 iron pickaxe1 25G, IT036 torch1 4G; Gold245->216",
+        "Rules v8 effective T051: shared ATK19–24, former melee-only modifier migrated once; 5 free points unchanged."
+      ],
+      "receipts": [
+        "XP-T050-001",
+        "PAY-T050-001",
+        "LEDGER-T050-001",
+        "XP-T050-002",
+        "PAY-T050-002",
+        "LEDGER-T050-002",
+        "XP-T050-003",
+        "PAY-T050-003",
+        "LEDGER-T050-003",
+        "TRANSFER-T050-001",
+        "PAY-T050-004",
+        "LEDGER-T050-004",
+        "TRANSFER-T050-002",
+        "PAY-T050-005",
+        "LEDGER-T050-005",
+        "TRANSFER-T050-003"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Collect crystals, return and turn in three quests; ask Rune matrix; buy tools"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T050-S01",
+          "elapsed_seconds": 5400,
+          "action": "combined gathering, return, guild and shops",
+          "changes": [
+            "IT034 Lam Thạch2, total8; deliver IT029 water and IT030 Lam Thạch3; remaining5",
+            "Q005/Q006/Q007 completed and paid; Gold40->245; EXP95+140->Lv3 EXP60/250; +5 unallocated; maxHP170 maxMP90 maxSTA125; unified ATK14–19 before v8, physical melee19–24; no refill",
+            "Rune matrix quote35G+3 Lam Thạch,90min, no order",
+            "IT035 iron pickaxe1 25G, IT036 torch1 4G; Gold245->216"
+          ],
+          "receipt_ids": [
+            "XP-T050-001",
+            "PAY-T050-001",
+            "LEDGER-T050-001",
+            "XP-T050-002",
+            "PAY-T050-002",
+            "LEDGER-T050-002",
+            "XP-T050-003",
+            "PAY-T050-003",
+            "LEDGER-T050-003",
+            "TRANSFER-T050-001",
+            "PAY-T050-004",
+            "LEDGER-T050-004",
+            "TRANSFER-T050-002",
+            "PAY-T050-005",
+            "LEDGER-T050-005",
+            "TRANSFER-T050-003"
+          ]
+        }
+      ],
+      "pending": "T051: allocate 5 points (STR now +1 shared ATK per point); order Rune matrix (35G/3 Lam Thạch/90min), recover mana, shop, return to cave, visit ecology institute. ATK19–24 shared. No action taken by rule change.",
+      "adjudications": [
+        "90min combined duration published; exact subdivisions not recorded. User now requests one unified ATK, effective T051, no time/action/RNG; preserve all prior combat."
+      ],
+      "design_decisions": [
+        {
+          "id": "ASTER-D008",
+          "version": 8,
+          "effective_turn": 51,
+          "decision": "User explicitly requests one ATK type. One shared stored atk range for normal and all ATK-based skills. STR allocation adds +1 to both shared ATK bounds; T030 +5 formerly melee-only migrates once into stored ATK14–19 ->19–24 at T050 boundary. Never add a separate STR/melee bonus again. Keep skill multipliers, staff direct spell modifier, DEF/MR, healing fixed values, prior outcomes and starting baseline unchanged. Known ordinary materials show name/rank/common use without mandatory Origin analysis; hidden properties and magic research retain analysis. No action/time/RNG or point use.",
+          "source": "user: thống nhất 1 loại atk thôi; earlier user: tại sao phải phân tích nhiều thế?",
+          "elapsed_minutes": 0
+        }
+      ]
     }
   ]
 }

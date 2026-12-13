@@ -1,16 +1,16 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 30,
-  "next_turn": 31,
+  "last_completed_turn": 50,
+  "next_turn": 51,
   "phase": "exploration",
   "clock": {
     "year": 312,
-    "day": 1,
-    "minute_of_day": 719,
-    "total_elapsed_minutes": 239,
+    "day": 2,
+    "minute_of_day": 959,
+    "total_elapsed_minutes": 1919,
     "second_of_minute": 48,
-    "total_elapsed_seconds": 14388
+    "total_elapsed_seconds": 115188
   },
   "player": {
     "id": "PC001",
@@ -18,9 +18,9 @@
     "species": "Aetherborn",
     "origin": "Wanderer",
     "path": "Unbound",
-    "level": 2,
-    "exp": 65,
-    "exp_next": 175,
+    "level": 3,
+    "exp": 60,
+    "exp_next": 250,
     "attributes": {
       "STR": 10,
       "VIT": 10,
@@ -28,29 +28,29 @@
       "INT": 5,
       "WIL": 5
     },
-    "free_points": 0,
+    "free_points": 5,
     "resources": {
       "HP": {
-        "current": 150,
-        "max": 160
+        "current": 160,
+        "max": 170
       },
       "MANA": {
-        "current": 42,
-        "max": 85
+        "current": 13,
+        "max": 90
       },
       "STA": {
-        "current": 85,
-        "max": 120
+        "current": 120,
+        "max": 125
       }
     },
     "atk": [
-      11,
-      16
+      19,
+      24
     ],
     "def": 5,
     "mr": 8,
     "move_m": 5,
-    "cash": 25,
+    "cash": 216,
     "location": "S02",
     "traits": [
       {
@@ -72,7 +72,7 @@
         "id": "SK001",
         "name": "Ma Lực Xung",
         "rank": "Common I",
-        "mastery": 6,
+        "mastery": 11,
         "threshold": 50,
         "action": "main",
         "mana": 8,
@@ -83,14 +83,14 @@
         "atk_multiplier": 1.3,
         "penetration": 0,
         "target": "single",
-        "contract": "staff grants x1.15 raw direct spell damage and +3m single-target spell range; resolve hit deterministically under canon; roll ATK once on a legal hit",
-        "ready_at_elapsed_seconds": 6012
+        "contract": "Roll shared ATK once; x1.3 skill and x1.25 equipped staff direct spell damage; range12+4m; deterministic hit; no separate physical/spell ATK.",
+        "ready_at_elapsed_seconds": 99018
       },
       {
         "id": "SK002",
         "name": "Cường Kích",
         "rank": "Common I",
-        "mastery": 25,
+        "mastery": 30,
         "threshold": 50,
         "action": "main",
         "mana": 0,
@@ -101,20 +101,20 @@
         "atk_multiplier": 1.5,
         "penetration": 0,
         "target": "single",
-        "ready_at_elapsed_seconds": 6258
+        "ready_at_elapsed_seconds": 99036
       },
       {
         "id": "SK003",
         "name": "Aether Sense",
         "rank": "Rare I",
-        "mastery": 5,
+        "mastery": 20,
         "threshold": 90,
         "action": "minor",
         "mana": 3,
         "cd": 2,
         "radius_m": 15,
         "contract": "detect energetic sources, relative direction and intensity, traces; obstacles, masking and interference limit detection; not exact enemy stats or thoughts",
-        "ready_at_elapsed_seconds": 6012
+        "ready_at_elapsed_seconds": 109674
       },
       {
         "id": "SK004",
@@ -136,19 +136,54 @@
         "cd": 3,
         "range_m": 10,
         "contract": "analyze clearly observed magical effect, energy type, stability, relative complexity; no automatic copying; staff range bonus does not apply to analysis",
-        "ready_at_elapsed_seconds": 6366
+        "ready_at_elapsed_seconds": 99018
+      },
+      {
+        "id": "SK006",
+        "name": "Băng Tiễn",
+        "rank": "Common I",
+        "mastery": 5,
+        "threshold": 50,
+        "action": "main",
+        "mana": 8,
+        "sta": 0,
+        "cd": 2,
+        "range_base_m": 15,
+        "damage_type": "magic",
+        "atk_multiplier": 1.2,
+        "penetration": 0,
+        "target": "single",
+        "on_hit": "movement reduced 2m for 2 combat rounds, no stacking; immunity if contracted",
+        "contract": "equipped staff x1.25 direct damage and +4m single target range; shared ATK",
+        "ready_at_elapsed_seconds": 99030
+      },
+      {
+        "id": "SK007",
+        "name": "Trị Liệu",
+        "rank": "Common I",
+        "mastery": 5,
+        "threshold": 50,
+        "action": "main",
+        "mana": 12,
+        "sta": 0,
+        "cd": 4,
+        "range_m": 5,
+        "heal_hp": 20,
+        "target": "self_or_single_ally_conscious",
+        "staff_bonus": false,
+        "ready_at_elapsed_seconds": 109674
       }
     ],
     "artifact_id": "ART001",
     "equipped_item_ids": [
-      "IT001",
+      "IT025",
       "IT002",
       "IT003",
       "IT004",
       "IT005"
     ],
     "status": "ready",
-    "stat_basis": "latest staff build base HP100 MANA80 STA90 ATK10–15 DEF5 MR8, plus five allocated VIT = HP+50 STA+25; equipment bonuses already included; Lv2 adds HP+10 STA+5 MANA+5 unified ATK+1–1; T030 STR+5 grants melee physical ATK bonus +5 applied to the equipped unified ATK range before melee skill multipliers, not to magical attacks.",
+    "stat_basis": "Base equipped ATK14–19 at Lv3, includes IT025 replacement and two earned level increments; T030 five STR points now add +5 to universal ATK from T051 only; stored atk19–24 already includes this bonus. Do not add twice. VIT allocation unchanged; current resource values not refilled.",
     "accuracy_bonus_from_alloc": 0,
     "evasion_bonus_from_alloc": 0,
     "currency": "Gold",
@@ -167,9 +202,14 @@
         "adjustment": 2,
         "total": 5,
         "amendment": "ASTER-D007"
+      },
+      {
+        "id": "LEVEL-PC001-003",
+        "level": 3,
+        "earned_turn": 50,
+        "total": 5
       }
     ],
-    "melee_physical_atk_bonus_from_alloc": 5,
     "attribute_allocations": [
       {
         "id": "ALLOC-T030-001",
@@ -185,12 +225,13 @@
         "free_points_before": 5,
         "free_points_after": 0
       }
-    ]
+    ],
+    "atk_bonus_from_str_alloc": 5
   },
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T031: at L05 market, choose equip IT025 Trượng Gỗ Rune, rest, visit library/ecology institute, new quests, or another legal chain. IT001 remains equipped; no potion used; 25 Gold, no free points.",
+    "pending_choice": "T051: allocate 5 points (STR now +1 shared ATK per point); order Rune matrix (35G/3 Lam Thạch/90min), recover mana, shop, return to cave, visit ecology institute. ATK19–24 shared. No action taken by rule change.",
     "discovered_regions": [
       "R02"
     ],
@@ -203,7 +244,8 @@
       "NPC008"
     ],
     "discovered_species": [
-      "SP55"
+      "SP55",
+      "SP56"
     ],
     "local_location": "L05",
     "discovered_local_areas": [
@@ -220,7 +262,8 @@
       "L11",
       "L12",
       "L13",
-      "L14"
+      "L14",
+      "L15"
     ],
     "visible_creatures": [],
     "features": [
@@ -269,15 +312,16 @@
         "type": "discovered_location",
         "location": "L13",
         "visibility": "discovered",
-        "notes": "Clear spring with blue motes; potential mana research; no sampling."
+        "notes": "Mana-rich spring confirmed at T037; Q006 sample delivered T050; safe rest used; absorption theory unresolved."
       },
       {
         "id": "FEAT006",
-        "name": "Mạch khoáng chưa xác định",
+        "name": "Lam Thạch Dẫn Ma deposit",
         "type": "resource_deposit",
         "location": "survey trail beyond L10; precise position relative to spring unspecified",
         "visibility": "discovered",
-        "notes": "Blue crystals in rock fissures; untested, no harvest."
+        "notes": "3 loose crystals IT030 collected T036, identified T037, delivered T050; remaining attached vein not harvested.",
+        "status": "loose_crystals_harvested"
       },
       {
         "id": "FEAT007",
@@ -286,6 +330,22 @@
         "location": "L14",
         "visibility": "discovered",
         "notes": "Large hoofprints unidentified; deeper hazardous area not entered."
+      },
+      {
+        "id": "FEAT008",
+        "name": "Hang Lam Thạch entrance deposit",
+        "type": "resource_deposit",
+        "location": "L15",
+        "status": "loose_crystals_harvested",
+        "notes": "IT031 x3 collected T038; remaining requires pickaxe."
+      },
+      {
+        "id": "FEAT009",
+        "name": "Underground Lam Thạch vein",
+        "type": "resource_deposit",
+        "location": "L15",
+        "status": "partially_scouted",
+        "notes": "Two loose crystals IT034 harvested T050; attached vein not mined, stock unknown; groundwater and deep dark slippery passage; two unidentified moving energy signals remain deeper, no contact."
       }
     ],
     "discovered_creatures": [
@@ -293,10 +353,11 @@
       "CRE002",
       "CRE003",
       "CRE004",
-      "CRE005"
+      "CRE005",
+      "CRE006"
     ],
     "position": {
-      "description": "Larkwood merchant market; Doran Birch and Neris Vale stalls"
+      "description": "Larkwood shops after buying pickaxe and torch; exact shop not named"
     },
     "phase": "exploration"
   },
@@ -677,6 +738,72 @@
           "core_drop": true,
           "remaining_recoverable_items": []
         }
+      },
+      {
+        "id": "CRE006",
+        "species_id": "SP56",
+        "name": "Thornwolf",
+        "level": 5,
+        "location": "L10",
+        "position": "Silverbrook woodland combat site",
+        "allegiance": null,
+        "disposition": "none",
+        "intent": "none",
+        "status": "dead",
+        "hp": {
+          "current": 0,
+          "max": 110
+        },
+        "atk": [
+          20,
+          25
+        ],
+        "def": 7,
+        "mr": 6,
+        "agi": 5,
+        "move_m": 8,
+        "skills": [
+          {
+            "name": "Nanh Xé",
+            "action": "main",
+            "damage_type": "physical",
+            "atk_multiplier": 1.25,
+            "cd": 2,
+            "range_m": 2,
+            "ready_at_elapsed_seconds": 99036
+          },
+          {
+            "name": "Đòn cắn thường",
+            "action": "main",
+            "damage_type": "physical",
+            "atk_multiplier": 1,
+            "range_m": 2
+          }
+        ],
+        "loot_source_id": "LOOT-CRE006",
+        "loot_table": [
+          {
+            "item": "Da Thornwolf",
+            "qty": 1,
+            "chance": 1
+          },
+          {
+            "item": "Nanh Thornwolf",
+            "qty": 2,
+            "chance": 1
+          }
+        ],
+        "xp_reward": 30,
+        "gold_reward": 15,
+        "quest_eligible": true,
+        "stat_fixed_before_draw": 28,
+        "loot_resolution": {
+          "turn": 45,
+          "source_id": "LOOT-CRE006",
+          "receipt_id": "LOOT-T045-001",
+          "status": "recovered",
+          "remaining_recoverable_items": []
+        }
       }
     ],
     "constructs": [],
@@ -688,7 +815,7 @@
         "rank": "Common I",
         "qty": 1,
         "owner": "PC001",
-        "equipped": true,
+        "equipped": false,
         "contract": {
           "included_total_atk": [
             10,
@@ -737,14 +864,14 @@
         "id": "IT006",
         "name": "Khẩu phần",
         "kind": "consumable",
-        "qty": 5,
+        "qty": 3,
         "owner": "PC001"
       },
       {
         "id": "IT007",
         "name": "Thuốc hồi HP",
         "kind": "consumable",
-        "qty": 2,
+        "qty": 1,
         "owner": "PC001",
         "restore_hp": 30
       },
@@ -787,7 +914,7 @@
         "purchase_price": 20,
         "formula_id": "FORM002",
         "usable": false,
-        "contract": "research source only; not a learned skill"
+        "contract": "retained research source; corresponding formula learned at T032"
       },
       {
         "id": "IT013",
@@ -799,7 +926,7 @@
         "purchase_price": 30,
         "formula_id": "FORM003",
         "usable": false,
-        "contract": "research source only; not a learned skill"
+        "contract": "retained research source; corresponding formula learned at T032"
       },
       {
         "id": "IT014",
@@ -879,11 +1006,12 @@
         "name": "Slime gel sample",
         "kind": "material",
         "rank": "Common",
-        "qty": 1,
+        "qty": 0,
         "owner": "PC001",
         "source_id": "LOOT-CRE005",
         "acquired_turn": 25,
-        "variant": "Brook"
+        "variant": "Brook",
+        "status": "consumed"
       },
       {
         "id": "IT022",
@@ -939,7 +1067,7 @@
           "single_target_spell_range_bonus_m": 4,
           "melee_range_m": 2.5
         },
-        "equipped": false
+        "equipped": true
       },
       {
         "id": "IT026",
@@ -985,6 +1113,95 @@
         "seller": "NPC008",
         "purchase_price_per_unit": 4,
         "contract": {}
+      },
+      {
+        "id": "IT029",
+        "name": "Mẫu nước Suối Ngọc",
+        "kind": "quest_material",
+        "qty": 1,
+        "owner": "Hội Mạo Hiểm",
+        "acquired_turn": 36,
+        "source_id": "FEAT005",
+        "quest_id": "Q006"
+      },
+      {
+        "id": "IT030",
+        "name": "Lam Thạch Dẫn Ma",
+        "kind": "material",
+        "qty": 3,
+        "owner": "Hội Mạo Hiểm",
+        "acquired_turn": 36,
+        "rank": "Common I",
+        "source_id": "FEAT006",
+        "identified_turn": 37,
+        "quest_id": "Q007"
+      },
+      {
+        "id": "IT031",
+        "name": "Lam Thạch Dẫn Ma",
+        "kind": "material",
+        "qty": 3,
+        "owner": "PC001",
+        "acquired_turn": 38,
+        "rank": "Common I",
+        "source_id": "FEAT008"
+      },
+      {
+        "id": "IT032",
+        "name": "Da Thornwolf",
+        "kind": "material",
+        "qty": 1,
+        "owner": "PC001",
+        "acquired_turn": 45,
+        "rank": "Common II",
+        "source_id": "LOOT-CRE006"
+      },
+      {
+        "id": "IT033",
+        "name": "Nanh Thornwolf",
+        "kind": "material",
+        "qty": 2,
+        "owner": "PC001",
+        "acquired_turn": 45,
+        "rank": "Common II",
+        "source_id": "LOOT-CRE006"
+      },
+      {
+        "id": "IT034",
+        "name": "Lam Thạch Dẫn Ma",
+        "kind": "material",
+        "qty": 2,
+        "owner": "PC001",
+        "acquired_turn": 50,
+        "rank": "Common I",
+        "source_id": "FEAT009"
+      },
+      {
+        "id": "IT035",
+        "name": "Cuốc chim sắt",
+        "kind": "utility",
+        "qty": 1,
+        "owner": "PC001",
+        "acquired_turn": 50,
+        "rank": "Common I",
+        "purchase_price_per_unit": 25,
+        "contract": {
+          "mining": "ordinary mineral deposits"
+        }
+      },
+      {
+        "id": "IT036",
+        "name": "Đuốc",
+        "kind": "consumable",
+        "qty": 1,
+        "owner": "PC001",
+        "acquired_turn": 50,
+        "purchase_price_per_unit": 4,
+        "contract": {
+          "light_radius_m": 8,
+          "burn_seconds": 3600
+        },
+        "lit": false
       }
     ],
     "organizations": [],
@@ -1017,11 +1234,11 @@
         },
         {
           "item_id": "IT006",
-          "qty": 5
+          "qty": 3
         },
         {
           "item_id": "IT007",
-          "qty": 2
+          "qty": 1
         },
         {
           "item_id": "IT008",
@@ -1053,7 +1270,7 @@
         },
         {
           "item_id": "IT021",
-          "qty": 1
+          "qty": 0
         },
         {
           "item_id": "IT023",
@@ -1078,6 +1295,30 @@
         {
           "item_id": "IT028",
           "qty": 5
+        },
+        {
+          "item_id": "IT031",
+          "qty": 3
+        },
+        {
+          "item_id": "IT032",
+          "qty": 1
+        },
+        {
+          "item_id": "IT033",
+          "qty": 2
+        },
+        {
+          "item_id": "IT034",
+          "qty": 2
+        },
+        {
+          "item_id": "IT035",
+          "qty": 1
+        },
+        {
+          "item_id": "IT036",
+          "qty": 1
         }
       ]
     },
@@ -1092,6 +1333,14 @@
         {
           "item_id": "IT022",
           "qty": 1
+        },
+        {
+          "item_id": "IT029",
+          "qty": 1
+        },
+        {
+          "item_id": "IT030",
+          "qty": 3
         }
       ]
     },
@@ -1303,8 +1552,8 @@
       "rank": "E",
       "issuer": "Đội tuần tra Larkwood",
       "contact": null,
-      "status": "available",
-      "accepted_turn": null,
+      "status": "completed",
+      "accepted_turn": 35,
       "location": "L10",
       "objectives": [
         {
@@ -1315,13 +1564,147 @@
             4,
             6
           ],
-          "current": 0,
+          "current": 1,
           "target_count": 1
         }
       ],
       "reward": {
         "gold": 120,
         "xp": 80
+      },
+      "fee": 0,
+      "paid": true,
+      "completed_turn": 50,
+      "turn_in_ready": false,
+      "reward_receipts": [
+        "XP-T050-001",
+        "PAY-T050-001",
+        "LEDGER-T050-001"
+      ],
+      "delivered_item_ids": []
+    },
+    {
+      "id": "Q006",
+      "title": "Khảo sát mạch nước ma lực",
+      "rank": "F",
+      "issuer": "Hội Mạo Hiểm",
+      "contact": "NPC004",
+      "status": "completed",
+      "accepted_turn": 35,
+      "location": "L13",
+      "objectives": [
+        {
+          "id": "Q006-O1",
+          "type": "survey",
+          "current": 1,
+          "target_count": 1
+        },
+        {
+          "id": "Q006-O2",
+          "type": "deliver",
+          "item": "Mẫu nước Suối Ngọc",
+          "current": 1,
+          "target_count": 1
+        }
+      ],
+      "reward": {
+        "gold": 35,
+        "xp": 25
+      },
+      "fee": 0,
+      "paid": true,
+      "completed_turn": 50,
+      "turn_in_ready": false,
+      "reward_receipts": [
+        "XP-T050-002",
+        "PAY-T050-002",
+        "LEDGER-T050-002"
+      ],
+      "delivered_item_ids": [
+        "IT029"
+      ]
+    },
+    {
+      "id": "Q007",
+      "title": "Khoáng thạch dẫn ma",
+      "rank": "F",
+      "issuer": "Hội Mạo Hiểm",
+      "contact": "NPC004",
+      "status": "completed",
+      "accepted_turn": 35,
+      "location": "L10",
+      "objectives": [
+        {
+          "id": "Q007-O1",
+          "type": "gather_and_deliver",
+          "item": "Lam Thạch Dẫn Ma",
+          "current": 3,
+          "target_count": 3
+        }
+      ],
+      "reward": {
+        "gold": 50,
+        "xp": 35
+      },
+      "fee": 0,
+      "paid": true,
+      "completed_turn": 50,
+      "turn_in_ready": false,
+      "reward_receipts": [
+        "XP-T050-003",
+        "PAY-T050-003",
+        "LEDGER-T050-003"
+      ],
+      "delivered_item_ids": [
+        "IT030"
+      ]
+    },
+    {
+      "id": "Q008",
+      "title": "Bí ẩn di tích Avelorn",
+      "rank": "E",
+      "issuer": "Hội Mạo Hiểm",
+      "contact": "NPC004",
+      "status": "available",
+      "accepted_turn": null,
+      "location": "L11",
+      "objectives": [
+        {
+          "id": "Q008-O1",
+          "type": "survey",
+          "target": "outer ruins and ancient magic traces",
+          "current": 0,
+          "target_count": 1
+        }
+      ],
+      "reward": {
+        "gold": 100,
+        "xp": 70
+      },
+      "fee": 0,
+      "paid": false
+    },
+    {
+      "id": "Q009",
+      "title": "Hộ tống người thu hái",
+      "rank": "E",
+      "issuer": "Hội Mạo Hiểm",
+      "contact": "NPC004",
+      "status": "available",
+      "accepted_turn": null,
+      "location": "R02",
+      "objectives": [
+        {
+          "id": "Q009-O1",
+          "type": "escort",
+          "target": "herb collectors",
+          "current": 0,
+          "target_count": 1
+        }
+      ],
+      "reward": {
+        "gold": 85,
+        "xp": 60
       },
       "fee": 0,
       "paid": false
@@ -1386,7 +1769,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 719,
+    "last_processed_minute": 959,
     "active_regions": [
       "R02"
     ],
@@ -1612,6 +1995,96 @@
           }
         ],
         "balance_after": 25
+      },
+      {
+        "id": "LEDGER-T045-001",
+        "turn": 45,
+        "currency": "Gold",
+        "type": "kill_reward",
+        "source_entity": "CRE006",
+        "payee": "PC001",
+        "amount": 15,
+        "balance_after": 40
+      },
+      {
+        "id": "LEDGER-T050-001",
+        "turn": 50,
+        "currency": "Gold",
+        "type": "quest_reward",
+        "source_quest": "Q005",
+        "payee": "PC001",
+        "amount": 120,
+        "balance_after": 160
+      },
+      {
+        "id": "LEDGER-T050-002",
+        "turn": 50,
+        "currency": "Gold",
+        "type": "quest_reward",
+        "source_quest": "Q006",
+        "payee": "PC001",
+        "amount": 35,
+        "balance_after": 195
+      },
+      {
+        "id": "LEDGER-T050-003",
+        "turn": 50,
+        "currency": "Gold",
+        "type": "quest_reward",
+        "source_quest": "Q007",
+        "payee": "PC001",
+        "amount": 50,
+        "balance_after": 245
+      },
+      {
+        "id": "LEDGER-T050-004",
+        "turn": 50,
+        "currency": "Gold",
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "Larkwood tool merchant",
+        "amount": 25,
+        "debit": {
+          "account_owner": "PC001",
+          "amount": 25
+        },
+        "credit": {
+          "account_owner": "Larkwood tool merchant",
+          "amount": 25
+        },
+        "items": [
+          {
+            "item_id": "IT035",
+            "qty": 1,
+            "unit_price": 25
+          }
+        ],
+        "balance_after": 220
+      },
+      {
+        "id": "LEDGER-T050-005",
+        "turn": 50,
+        "currency": "Gold",
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "Larkwood tool merchant",
+        "amount": 4,
+        "debit": {
+          "account_owner": "PC001",
+          "amount": 4
+        },
+        "credit": {
+          "account_owner": "Larkwood tool merchant",
+          "amount": 4
+        },
+        "items": [
+          {
+            "item_id": "IT036",
+            "qty": 1,
+            "unit_price": 4
+          }
+        ],
+        "balance_after": 216
       }
     ],
     "market_quotes": [
@@ -1657,7 +2130,7 @@
           "def_delta": 3
         },
         "notes": "DEF5->8; replaces current armor",
-        "status": "open"
+        "status": "expired"
       },
       {
         "id": "MQ029-03",
@@ -1677,7 +2150,7 @@
           "max_mana_delta": 10
         },
         "notes": "MR8->10, max MANA85->95; no refill",
-        "status": "open"
+        "status": "expired"
       },
       {
         "id": "MQ029-04",
@@ -1696,7 +2169,7 @@
           "max_mana_delta": 10
         },
         "notes": "One ring slot currently empty; max MANA85->95; no refill",
-        "status": "open"
+        "status": "expired"
       },
       {
         "id": "MQ029-05",
@@ -1714,7 +2187,7 @@
           "restore_hp": 30
         },
         "notes": "+30 HP, capped at max",
-        "status": "open"
+        "status": "expired"
       },
       {
         "id": "MQ029-06",
@@ -1732,7 +2205,7 @@
           "restore_mana": 20
         },
         "notes": "+20 MANA, capped at max",
-        "status": "open"
+        "status": "expired"
       },
       {
         "id": "MQ029-07",
@@ -1748,7 +2221,7 @@
         "expiry_elapsed_seconds": 17688,
         "contract": {},
         "notes": "One day ration per unit",
-        "status": "open"
+        "status": "expired"
       },
       {
         "id": "MQ029-08",
@@ -1767,10 +2240,28 @@
           "effect": "protect fragile samples against ordinary travel impacts; no quantified capacity increase"
         },
         "notes": "Replaces starter bag; no automatic stat increase",
-        "status": "open"
+        "status": "expired"
       }
     ],
-    "production_jobs": []
+    "production_jobs": [],
+    "crafting_quotes": [
+      {
+        "id": "CQ050-01",
+        "seller": "Xưởng Rune",
+        "name": "Ma trận Rune dẫn truyền",
+        "rank": "Rare I",
+        "requirements": [
+          {
+            "name": "Lam Thạch Dẫn Ma",
+            "qty": 3
+          }
+        ],
+        "gold": 35,
+        "elapsed_minutes": 90,
+        "quoted_turn": 50,
+        "status": "quoted_not_ordered"
+      }
+    ]
   },
   "research": [
     {
@@ -1779,31 +2270,35 @@
       "artifact_id": "ART001",
       "status": "active",
       "started_turn": 27,
-      "stage": 1,
+      "stage": 2,
       "stage_count": 3,
       "completed_stages": [
-        "analyze absorption principle"
+        "analyze absorption principle",
+        "conduct mana transmission experiment T037"
       ],
       "evidence_ids": [
         "NOTE001",
         "NOTE002",
-        "NOTE003"
+        "NOTE003",
+        "NOTE005",
+        "NOTE006"
       ],
       "hypothesis": "reproduce gel-mediated ambient mana uptake using Energy Resonance; outside combat only; final efficiency unknown",
       "next_stage": {
-        "name": "conduct mana transmission experiment",
-        "consumables": [
-          {
-            "name": "Slime gel sample",
-            "variant": "Brook",
-            "qty": 1
-          }
+        "name": "verify safe conversion to usable mana",
+        "requirements": [
+          "compatible material or verified mechanism with absorption property",
+          "free Archive formula slot before executable storage"
         ],
-        "mana": 5,
-        "elapsed_minutes": 30,
-        "location_requirement": "mana-rich environment such as Silverbrook"
+        "cost": "not yet established; no further spend without defined contract",
+        "previous_theory_attempt": {
+          "turn": 38,
+          "mana": 10,
+          "minutes": 45,
+          "success": false
+        }
       },
-      "final_stage": "verify and finalize formula; cost and efficacy not yet established",
+      "final_stage": "conversion and verification unresolved",
       "no_executable_formula": true
     }
   ],
@@ -1879,6 +2374,38 @@
         "actor": "PC001",
         "source_quest": "Q004",
         "amount": 25,
+        "verified": true
+      },
+      {
+        "id": "XP-T045-001",
+        "turn": 45,
+        "actor": "PC001",
+        "source_entity": "CRE006",
+        "amount": 30,
+        "verified": true
+      },
+      {
+        "id": "XP-T050-001",
+        "turn": 50,
+        "actor": "PC001",
+        "source_quest": "Q005",
+        "amount": 80,
+        "verified": true
+      },
+      {
+        "id": "XP-T050-002",
+        "turn": 50,
+        "actor": "PC001",
+        "source_quest": "Q006",
+        "amount": 25,
+        "verified": true
+      },
+      {
+        "id": "XP-T050-003",
+        "turn": 50,
+        "actor": "PC001",
+        "source_quest": "Q007",
+        "amount": 35,
         "verified": true
       }
     ],
@@ -1978,6 +2505,26 @@
           }
         ],
         "core_roll": 13,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T045-001",
+        "turn": 45,
+        "actor": "PC001",
+        "source_entity": "CRE006",
+        "source_id": "LOOT-CRE006",
+        "source": "LOOT-CRE006",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT032",
+            "qty": 1
+          },
+          {
+            "item_id": "IT033",
+            "qty": 2
+          }
+        ],
         "verified": true
       }
     ],
@@ -2144,6 +2691,74 @@
           "IT028"
         ],
         "verified": true
+      },
+      {
+        "id": "PAY-T045-001",
+        "turn": 45,
+        "actor": "PC001",
+        "source_entity": "CRE006",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 15,
+        "verified": true
+      },
+      {
+        "id": "PAY-T050-001",
+        "turn": 50,
+        "actor": "PC001",
+        "source_quest": "Q005",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 120,
+        "verified": true
+      },
+      {
+        "id": "PAY-T050-002",
+        "turn": 50,
+        "actor": "PC001",
+        "source_quest": "Q006",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 35,
+        "verified": true
+      },
+      {
+        "id": "PAY-T050-003",
+        "turn": 50,
+        "actor": "PC001",
+        "source_quest": "Q007",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 50,
+        "verified": true
+      },
+      {
+        "id": "PAY-T050-004",
+        "turn": 50,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "Larkwood tool merchant",
+        "currency": "Gold",
+        "amount": 25,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT035"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T050-005",
+        "turn": 50,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "Larkwood tool merchant",
+        "currency": "Gold",
+        "amount": 4,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT036"
+        ],
+        "verified": true
       }
     ],
     "transfers": [
@@ -2300,6 +2915,56 @@
           }
         ],
         "verified": true
+      },
+      {
+        "id": "TRANSFER-T050-001",
+        "turn": 50,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "INV002",
+        "source_owner": "PC001",
+        "destination_owner": "Hội Mạo Hiểm",
+        "items": [
+          {
+            "item_id": "IT029",
+            "qty": 1
+          },
+          {
+            "item_id": "IT030",
+            "qty": 3
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T050-002",
+        "turn": 50,
+        "actor": "PC001",
+        "source": "Larkwood tool merchant",
+        "source_owner": "Larkwood tool merchant",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT035",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T050-003",
+        "turn": 50,
+        "actor": "PC001",
+        "source": "Larkwood tool merchant",
+        "source_owner": "Larkwood tool merchant",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT036",
+            "qty": 1
+          }
+        ],
+        "verified": true
       }
     ],
     "skill_mastery": [
@@ -2374,17 +3039,73 @@
         "skill_id": "SK002",
         "delta": 5,
         "reason": "effective Cường Kích vs CRE003"
+      },
+      {
+        "id": "MASTERY-T037-001",
+        "turn": 37,
+        "actor": "PC001",
+        "skill_id": "SK003",
+        "delta": 5,
+        "reason": "identify conductive minerals"
+      },
+      {
+        "id": "MASTERY-T039-001",
+        "turn": 39,
+        "actor": "PC001",
+        "skill_id": "SK003",
+        "delta": 5,
+        "reason": "scout new cave"
+      },
+      {
+        "id": "MASTERY-T040-001",
+        "turn": 40,
+        "actor": "PC001",
+        "skill_id": "SK006",
+        "delta": 5,
+        "reason": "first effective Băng Tiễn vs CRE006"
+      },
+      {
+        "id": "MASTERY-T041-001",
+        "turn": 41,
+        "actor": "PC001",
+        "skill_id": "SK001",
+        "delta": 5,
+        "reason": "first effective Ma Lực Xung vs CRE006"
+      },
+      {
+        "id": "MASTERY-T042-001",
+        "turn": 42,
+        "actor": "PC001",
+        "skill_id": "SK002",
+        "delta": 5,
+        "reason": "first effective Cường Kích vs CRE006"
+      },
+      {
+        "id": "MASTERY-T047-001",
+        "turn": 47,
+        "actor": "PC001",
+        "skill_id": "SK007",
+        "delta": 5,
+        "reason": "effective healing after Thornwolf"
+      },
+      {
+        "id": "MASTERY-T048-001",
+        "turn": 48,
+        "actor": "PC001",
+        "skill_id": "SK003",
+        "delta": 5,
+        "reason": "detect new moving energy signals"
       }
     ]
   },
   "rng": {
     "algorithm": "xorshift32",
-    "seed": 412137112,
-    "draw_index": 27
+    "seed": 1968454973,
+    "draw_index": 36
   },
   "journal": {
-    "last_event_id": "ASTER-T030",
-    "last_durable_turn": 30,
+    "last_event_id": "ASTER-T050",
+    "last_durable_turn": 50,
     "checkpoint_interval": 30,
     "last_archived_turn": 30,
     "next_periodic_checkpoint": 60,
@@ -2415,6 +3136,24 @@
           "status": "understood",
           "research_basis": "starter spell; known by creation",
           "optimized": false
+        },
+        {
+          "id": "FORM002",
+          "name": "Băng Tiễn",
+          "source_skill_id": "SK006",
+          "status": "understood",
+          "research_basis": "IT012",
+          "learned_turn": 32,
+          "optimized": false
+        },
+        {
+          "id": "FORM003",
+          "name": "Trị Liệu",
+          "source_skill_id": "SK007",
+          "status": "understood",
+          "research_basis": "IT013",
+          "learned_turn": 32,
+          "optimized": false
         }
       ],
       "active_optimization": null,
@@ -2443,21 +3182,66 @@
           "Dominion",
           "Genesis"
         ],
-        "policy": "Future stages not unlocked; new functions require research and explicit recorded material/time/compatibility conditions. No automatic advancement or free copying."
+        "policy": "Future stages not unlocked; new functions require research and explicit recorded material/time/compatibility conditions. No automatic advancement or free copying.",
+        "next_stage_requirements": {
+          "stage": 2,
+          "name": "Synthesis",
+          "status": "researching",
+          "requirements": [
+            {
+              "id": "SYN-01",
+              "name": "three understood formulas",
+              "met": true
+            },
+            {
+              "id": "SYN-02",
+              "name": "compatible Mana-fed core",
+              "item_id": "IT024",
+              "met": true,
+              "verified_turn": 34
+            },
+            {
+              "id": "SYN-03",
+              "name": "Ma trận Rune dẫn truyền",
+              "met": false
+            },
+            {
+              "id": "SYN-04",
+              "name": "linking diagram Ma Lực Xung/Băng Tiễn",
+              "met": true,
+              "verified_turn": 34
+            },
+            {
+              "id": "SYN-05",
+              "name": "evolution ritual",
+              "met": false,
+              "mana": 15,
+              "elapsed_minutes": 120,
+              "location_requirement": "stable environment"
+            }
+          ],
+          "proposed_unlocks": {
+            "capacity": 6,
+            "research_slots": 2,
+            "optimization_slots": 2,
+            "fusion": "expanded; exact output contracts still require research"
+          },
+          "materials_consumed": false
+        }
       },
       "research_sources": [
         {
           "item_id": "IT012",
           "formula_id": "FORM002",
           "name": "Băng Tiễn",
-          "status": "acquired_unstudied",
+          "status": "studied",
           "acquired_turn": 4
         },
         {
           "item_id": "IT013",
           "formula_id": "FORM003",
           "name": "Trị Liệu",
-          "status": "acquired_unstudied",
+          "status": "studied",
           "acquired_turn": 4
         },
         {
@@ -2505,6 +3289,37 @@
             "potential compatibility with Energy Resonance"
           ],
           "limitations": "hypothesis only; no direct absorption or formula learned"
+        },
+        {
+          "id": "NOTE004",
+          "turn": 34,
+          "name": "Synthesis compatibility and linking diagram",
+          "type": "research_evidence",
+          "findings": [
+            "IT024 compatible as a potential mana buffer; completed linking diagram between FORM001 and FORM002"
+          ],
+          "limitations": "No fusion formula or ritual yet."
+        },
+        {
+          "id": "NOTE005",
+          "turn": 37,
+          "name": "Lam Thạch and absorption transmission",
+          "type": "research_evidence",
+          "findings": [
+            "Lam Thạch conducts mana; low storage; stable",
+            "Ordinary Slime mucus supported transmission experiment only"
+          ],
+          "limitations": "No conversion into usable MANA and no learned ability."
+        },
+        {
+          "id": "NOTE006",
+          "turn": 39,
+          "name": "Mana-fed Slime mucus",
+          "type": "research_evidence",
+          "findings": [
+            "Conducts mana but does not independently absorb it; low storage; living body and core cooperate"
+          ],
+          "limitations": "IT023 intact; insufficient alone to complete absorption."
         }
       ]
     }

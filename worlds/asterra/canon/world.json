@@ -54,7 +54,8 @@
         "SP12",
         "SP13",
         "SP53",
-        "SP55"
+        "SP55",
+        "SP56"
       ],
       "hazards": [
         "territorial fauna",
@@ -795,6 +796,16 @@
       "status": "discovered by PC001, deeper trail unexplored",
       "distance_from_south_gate_km": null,
       "discovered_turn": 28
+    },
+    {
+      "id": "L15",
+      "name": "Hang Lam Thạch",
+      "role": "partly explored mineral cave, deep passage unknown",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "status": "discovered by PC001",
+      "distance_from_south_gate_km": null,
+      "discovered_turn": 37
     }
   ]
 }

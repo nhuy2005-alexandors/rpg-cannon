@@ -713,5 +713,18 @@
     "counterplay": "physical damage, observe elemental susceptibility, avoid corrosion",
     "harvest_or_trade": "gel and possible core, exact individual loot fixed before combat",
     "stat_policy": "individual instance required; no automatic hostility"
+  },
+  {
+    "id": "SP56",
+    "name": "Thornwolf",
+    "kind": "beast",
+    "region": "R02",
+    "tier": 1,
+    "habitat": "woodland margins near Silverbrook",
+    "behavior": "territorial predator; observed marking territory",
+    "signature": "thick fur and hard dorsal spines, fast pursuit",
+    "counterplay": "maintain range or use terrain; no inherent magical immunity established",
+    "harvest_or_trade": "hide and fangs; fixed per individual",
+    "stat_policy": "individual instance required; no level scaling or automatic hostility"
   }
 ]

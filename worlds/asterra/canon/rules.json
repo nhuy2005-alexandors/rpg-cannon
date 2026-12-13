@@ -1,5 +1,5 @@
 {
-  "version": 7,
+  "version": 8,
   "combat": {
     "action_economy": {
       "move": 1,
@@ -36,7 +36,7 @@
     },
     "no_auto_refill": true,
     "attributes": {
-      "STR": "melee physical ATK +1 per allocated point",
+      "STR": "Each allocated STR point adds +1 to both bounds of the single shared ATK range for all ATK-based attacks and spells; already included in player.atk; no separate melee or spell ATK.",
       "VIT": "HP+10 STA+5",
       "AGI": "evasion +1 per 3 points and initiative",
       "INT": "MANA+5 per point; spell accuracy +1 per 3",
@@ -82,7 +82,8 @@
         }
       ],
       "higher_thresholds": "From level40, each multiple of10 opens a differentiated milestone opportunity (MS040, MS050, etc) defined before choice, no automatic reward."
-    }
+    },
+    "atk_policy": "One stored shared ATK range; equipment, earned level increments and allocated STR included once. Skills apply their own damage multiplier and applicable equipment modifier; damage type selects DEF or MR. Fixed heal unchanged. Effective T051 only; historical outcomes preserved."
   },
   "economy": {
     "currency": "Gold",
@@ -341,15 +342,15 @@
       "mana": 8,
       "cd": 2,
       "range_base_m": 15,
-      "staff_bonus_m": 3,
+      "staff_bonus_m": 4,
       "damage_type": "magic",
       "atk_multiplier": 1.2,
-      "staff_damage_multiplier": 1.15,
-      "effective_multiplier": 1.38,
+      "staff_damage_multiplier": 1.25,
+      "effective_multiplier": 1.5,
       "penetration": 0,
       "target": "single",
       "on_hit": "target movement reduced by 2m for 2 turns; no stacking; targets immune to slow ignore this effect",
-      "status": "not learned; requires Origin research"
+      "status": "learned T032, SK006; current staff modifier applies"
     },
     {
       "id": "FORM003",
@@ -364,14 +365,14 @@
       "target": "self_or_single_ally",
       "line_of_sight": true,
       "staff_bonus": false,
-      "status": "not learned; requires Origin research",
+      "status": "learned T032, SK007",
       "limits": "cannot revive; cannot target dead/incapacitated entities"
     }
   ],
   "research": {
     "origin": {
       "formula_capacity": 3,
-      "currently_understood": 1,
+      "currently_understood": 3,
       "research_slots": 1,
       "projects_active": 1,
       "acquired_sources": [
@@ -379,7 +380,8 @@
         "IT013",
         "IT014"
       ],
-      "policy": "acquired formula sources do not count as understood archive formulas; a formula becomes castable only after research and explicit learning record; one active project at a time"
+      "policy": "acquired formula sources do not count as understood archive formulas; a formula becomes castable only after research and explicit learning record; one active project at a time",
+      "identification_policy": "Ordinary known loot/materials automatically show known name, rank and ordinary use. Unknown materials may be identified by ordinary observation, existing knowledge or NPC. Origin analysis is for hidden properties and magical mechanisms, not a mandatory per-item tax."
     }
   },
   "revision_history": [
@@ -401,6 +403,14 @@
       "effective_turn": 29,
       "decision": "User directs five free attribute points per level and special level milestones. GM defines Lv5/10/20/30 and every10 from40 opportunities; no forced selection or automatic species/artifact evolution. Reconcile earned Lv2 once: +2 free points, 3->5. Creation allocations unchanged; no points assigned; no game time or RNG consumed.",
       "source": "user: 5 điểm mỗi cấp / với các mốc cấp nhất định thì có gì đó xảy ra / 2",
+      "elapsed_minutes": 0
+    },
+    {
+      "id": "ASTER-D008",
+      "version": 8,
+      "effective_turn": 51,
+      "decision": "User explicitly requests one ATK type. One shared stored atk range for normal and all ATK-based skills. STR allocation adds +1 to both shared ATK bounds; T030 +5 formerly melee-only migrates once into stored ATK14–19 ->19–24 at T050 boundary. Never add a separate STR/melee bonus again. Keep skill multipliers, staff direct spell modifier, DEF/MR, healing fixed values, prior outcomes and starting baseline unchanged. Known ordinary materials show name/rank/common use without mandatory Origin analysis; hidden properties and magic research retain analysis. No action/time/RNG or point use.",
+      "source": "user: thống nhất 1 loại atk thôi; earlier user: tại sao phải phân tích nhiều thế?",
       "elapsed_minutes": 0
     }
   ],
