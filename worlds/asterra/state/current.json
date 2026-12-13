@@ -1,16 +1,16 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 50,
-  "next_turn": 51,
+  "last_completed_turn": 51,
+  "next_turn": 52,
   "phase": "exploration",
   "clock": {
     "year": 312,
     "day": 2,
-    "minute_of_day": 959,
-    "total_elapsed_minutes": 1919,
+    "minute_of_day": 960,
+    "total_elapsed_minutes": 1920,
     "second_of_minute": 48,
-    "total_elapsed_seconds": 115188
+    "total_elapsed_seconds": 115248
   },
   "player": {
     "id": "PC001",
@@ -25,10 +25,10 @@
       "STR": 10,
       "VIT": 10,
       "AGI": 5,
-      "INT": 5,
+      "INT": 10,
       "WIL": 5
     },
-    "free_points": 5,
+    "free_points": 0,
     "resources": {
       "HP": {
         "current": 160,
@@ -36,7 +36,7 @@
       },
       "MANA": {
         "current": 13,
-        "max": 90
+        "max": 115
       },
       "STA": {
         "current": 120,
@@ -184,7 +184,7 @@
     ],
     "status": "ready",
     "stat_basis": "No character ATK from T051 v11. Damage derived from selected equipped compatible weapon, documented innate attack, or spell-specific source. Stored attributes and weapon contracts are authoritative; displayed damage range is derived, never stored as a separate player attack stat. STR allocations no longer add universal ATK; earned levels no longer add ATK. Prior allocation and level receipts remain valid.",
-    "accuracy_bonus_from_alloc": 0,
+    "accuracy_bonus_from_alloc": 1,
     "evasion_bonus_from_alloc": 0,
     "currency": "Gold",
     "local_location": "L05",
@@ -224,6 +224,20 @@
         "total": 5,
         "free_points_before": 5,
         "free_points_after": 0
+      },
+      {
+        "id": "ALLOC-T051-001",
+        "turn": 51,
+        "points": {
+          "STR": 0,
+          "VIT": 0,
+          "AGI": 0,
+          "INT": 5,
+          "WIL": 0
+        },
+        "total": 5,
+        "free_points_before": 5,
+        "free_points_after": 0
       }
     ],
     "attribute_breakthroughs": {
@@ -248,6 +262,16 @@
           "event_utility": "Endurance, environmental hardships and bodily stress checks; no automatic immunity, resource recovery or extra HP beyond existing per-point rules.",
           "unlocked_at_turn": 51,
           "source": "ASTER-D009"
+        },
+        "INT": {
+          "threshold": 10,
+          "passive": "Thông Thái I",
+          "effects": {
+            "magic_damage_bonus_percent": 20
+          },
+          "event_utility": "Reasoning, Rune or puzzle interpretation, recognizing formula errors, informed dialogue and alternative solutions with accessible evidence; not free spell learning or guaranteed comprehension.",
+          "unlocked_at_turn": 51,
+          "source": "ALLOC-T051-001"
         }
       },
       "policy_id": "ASTER-D009",
@@ -262,6 +286,12 @@
           "attribute": "VIT",
           "threshold": 10,
           "passive": "Thể Chất Cường Kiện",
+          "turn": 51
+        },
+        {
+          "attribute": "INT",
+          "threshold": 10,
+          "passive": "Thông Thái I",
           "turn": 51
         }
       ]
@@ -312,7 +342,7 @@
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T051: allocate5 free points or choose action. No player ATK. Equipped IT025 Trượng Gỗ Rune INT100% + bonus14–19 = derived DMG19–24 at INT5; normal physical, qualifying spells magic x1.25 range+4m. STR10 Cường Lực +10% physical DMG; VIT10 Thể Chất Cường Kiện −5% physical after DEF. No paired traits. Rune matrix35G/3 Lam Thạch/90min; recover mana, shop, return cave or ecology institute. Provisional v11 weapon scaling.",
+    "pending_choice": "T052: Vô Danh in Larkwood. Choose recover mana, shop, return cave, visit ecology institute or library, or other legal action. Synthesis material shopping list retired; no forced Rune/core integration. INT10, 0 free points, MANA13/115, IT025 DMG24–29, Thông Thái I active. No new action yet.",
     "discovered_regions": [
       "R02"
     ],
@@ -1876,7 +1906,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 959,
+    "last_processed_minute": 960,
     "active_regions": [
       "R02"
     ],
@@ -2366,7 +2396,8 @@
         "gold": 35,
         "elapsed_minutes": 90,
         "quoted_turn": 50,
-        "status": "quoted_not_ordered"
+        "status": "quoted_not_ordered",
+        "notes": "Ordinary optional crafting quote, not required for Origin advancement; no order. No further invented utility for PC001."
       }
     ]
   },
@@ -3211,8 +3242,8 @@
     "draw_index": 36
   },
   "journal": {
-    "last_event_id": "ASTER-T050",
-    "last_durable_turn": 50,
+    "last_event_id": "ASTER-T051",
+    "last_durable_turn": 51,
     "checkpoint_interval": 30,
     "last_archived_turn": 30,
     "next_periodic_checkpoint": 60,
@@ -3289,42 +3320,21 @@
           "Dominion",
           "Genesis"
         ],
-        "policy": "Future stages not unlocked; new functions require research and explicit recorded material/time/compatibility conditions. No automatic advancement or free copying.",
+        "policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, capacity handling, and outputs must be established before player commitment. Do not force every acquired magical item into a project.",
         "next_stage_requirements": {
           "stage": 2,
           "name": "Synthesis",
-          "status": "researching",
+          "status": "revised_research_direction",
+          "established_evidence": [
+            "Three understood formulas",
+            "Existing linking diagram between FORM001 and FORM002"
+          ],
           "requirements": [
             {
-              "id": "SYN-01",
-              "name": "three understood formulas",
-              "met": true
-            },
-            {
-              "id": "SYN-02",
-              "name": "compatible Mana-fed core",
-              "item_id": "IT024",
-              "met": true,
-              "verified_turn": 34
-            },
-            {
-              "id": "SYN-03",
-              "name": "Ma trận Rune dẫn truyền",
-              "met": false
-            },
-            {
-              "id": "SYN-04",
-              "name": "linking diagram Ma Lực Xung/Băng Tiễn",
-              "met": true,
-              "verified_turn": 34
-            },
-            {
-              "id": "SYN-05",
-              "name": "evolution ritual",
+              "id": "SYN-R01",
+              "name": "Demonstrate a genuine successful synthesis of compatible understood magic",
               "met": false,
-              "mana": 15,
-              "elapsed_minutes": 120,
-              "location_requirement": "stable environment"
+              "status": "exact experiment contract not yet defined"
             }
           ],
           "proposed_unlocks": {
@@ -3333,7 +3343,58 @@
             "optimization_slots": 2,
             "fusion": "expanded; exact output contracts still require research"
           },
+          "conditions": "Specific legal test and costs must be defined in advance; research-slot occupancy and Archive capacity must be handled explicitly. Do not grant a new formula or evolution merely for reaching this direction. No mandatory Slime core, Rune matrix, or previously proposed generic ritual. No time or MANA cost until a concrete chosen experiment is contracted.",
           "materials_consumed": false
+        },
+        "previous_proposal": {
+          "superseded_turn": 52,
+          "source": "T033–T050",
+          "requirements": {
+            "stage": 2,
+            "name": "Synthesis",
+            "status": "researching",
+            "requirements": [
+              {
+                "id": "SYN-01",
+                "name": "three understood formulas",
+                "met": true
+              },
+              {
+                "id": "SYN-02",
+                "name": "compatible Mana-fed core",
+                "item_id": "IT024",
+                "met": true,
+                "verified_turn": 34
+              },
+              {
+                "id": "SYN-03",
+                "name": "Ma trận Rune dẫn truyền",
+                "met": false
+              },
+              {
+                "id": "SYN-04",
+                "name": "linking diagram Ma Lực Xung/Băng Tiễn",
+                "met": true,
+                "verified_turn": 34
+              },
+              {
+                "id": "SYN-05",
+                "name": "evolution ritual",
+                "met": false,
+                "mana": 15,
+                "elapsed_minutes": 120,
+                "location_requirement": "stable environment"
+              }
+            ],
+            "proposed_unlocks": {
+              "capacity": 6,
+              "research_slots": 2,
+              "optimization_slots": 2,
+              "fusion": "expanded; exact output contracts still require research"
+            },
+            "materials_consumed": false
+          },
+          "reason": "Unjustified core/Rune/ritual upgrade shopping list retired; no materials consumed or order placed."
         }
       },
       "research_sources": [

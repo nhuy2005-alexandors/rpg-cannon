@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "combat": {
     "action_economy": {
       "move": 1,
@@ -954,7 +954,13 @@
         "IT014"
       ],
       "policy": "acquired formula sources do not count as understood archive formulas; a formula becomes castable only after research and explicit learning record; one active project at a time",
-      "identification_policy": "Ordinary known loot/materials automatically show known name, rank and ordinary use. Unknown materials may be identified by ordinary observation, existing knowledge or NPC. Origin analysis is for hidden properties and magical mechanisms, not a mandatory per-item tax."
+      "identification_policy": "Ordinary known loot/materials automatically show known name, rank and ordinary use. Unknown materials may be identified by ordinary observation, existing knowledge or NPC. Origin analysis is for hidden properties and magical mechanisms, not a mandatory per-item tax.",
+      "evolution_policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, capacity handling, and outputs must be established before player commitment. Do not force every acquired magical item into a project."
+    },
+    "world_first_item_policy": {
+      "effective_turn": 52,
+      "principle": "World-first item design. Items exist for their intrinsic properties, ecology, culture, professions, economy and ordinary uses, not to create progression for PC001. Some may support actual player needs; others may be traded, used by other actors, mundane, unsuitable, or of negligible value. No forced synergy, tailored drop, upgrade, fusion, absorption, or artifact/species compatibility merely because the player obtained an item. Ordinary item descriptions should be concise, with no compulsory upgrade suggestion or analysis. Require a concrete causal mechanism and relevant established contract before proposing use in a specific project. Preserve actual findings and past costs, do not invent new hidden benefits or automatic uses.",
+      "artifact_policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, capacity handling, and outputs must be established before player commitment. Do not force every acquired magical item into a project."
     }
   },
   "revision_history": [
@@ -1009,6 +1015,14 @@
       "status": "provisional_trial",
       "decision": "User temporarily approves removing character ATK in favor of weapon-specific percentage scaling + flat bonus damage range. Ordinary scaling weights total100, use attributes and/or independent intrinsic BASE_DMG; damage type independent. Keep v9/v10 passives and skills; no automatic level damage or universal STR bonus. Migrate IT001 and IT025 to INT100%, bonus ranges12–17 and14–19, preserving old effective ranges17–22 and19–24 at INT5. Existing native creature ranges unchanged. GM operational choices: single inclusive range roll, independent BASE_DMG for Hexblade, compatible focus/weapon sources, unarmed STR+[0,2] and legal unfocused INT+[0,2] fallback, transitional bonus values, fixed future forward-only balancing. No refund/respec, stat allocation, resources, time, RNG, or actual gameplay change. Trial balance not yet tested.",
       "source": "user: ok tạm duyệt (following approved design discussion of weapon attribute scaling and bonus)",
+      "elapsed_minutes": 0
+    },
+    {
+      "id": "ASTER-D012",
+      "version": 12,
+      "effective_turn": 52,
+      "decision": "User directs GM not to invent integration or character upgrades for every item. Adopt world-first item and ecology policy. Retire unjustified mandatory Mana-fed core and Rune matrix requirements for Synthesis and associated generic upgrade ritual; keep actual findings and past research. Synthesis direction is demonstrated compatible magic synthesis, exact test/costs not yet defined. No new item effect, automatic evolution, compensation, or skill. No resource, RNG, or time change from design clarification. T051 allocation recorded separately.",
+      "source": "user: mày đừng thấy item gì cũng cố vẻ ra hướng nnag cấp hay tích hợp cho nhân vật / có thể có hoặc không mà",
       "elapsed_minutes": 0
     }
   ],

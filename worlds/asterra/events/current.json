@@ -1106,6 +1106,47 @@
           "elapsed_minutes": 0
         }
       ]
+    },
+    {
+      "id": "ASTER-T051",
+      "turn": 51,
+      "action": "Allocate five free points to INT",
+      "elapsed_minutes": 1,
+      "elapsed_seconds": 60,
+      "changes": [
+        "INT5->10; free points5->0; max MANA90->115, current13 unchanged; spell accuracy+1; IT025 derived DMG19–24->24–29; unlock Thông Thái I +20% magic damage; no combined traits"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Phân bổ STR +0, VIT +0, AGI +0, INT +5, WIL +0"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T051-S01",
+          "elapsed_seconds": 60,
+          "action": "allocate attributes",
+          "changes": [
+            "INT5->10; free points5->0; max MANA90->115, current13 unchanged; spell accuracy+1; IT025 derived DMG19–24->24–29; unlock Thông Thái I +20% magic damage; no combined traits"
+          ],
+          "allocation_id": "ALLOC-T051-001"
+        }
+      ],
+      "adjudications": [
+        "One-minute allocation duration as previously narrated; no automatic MANA refill, no RNG."
+      ],
+      "design_decisions": [
+        {
+          "id": "ASTER-D012",
+          "version": 12,
+          "effective_turn": 52,
+          "decision": "User directs GM not to invent integration or character upgrades for every item. Adopt world-first item and ecology policy. Retire unjustified mandatory Mana-fed core and Rune matrix requirements for Synthesis and associated generic upgrade ritual; keep actual findings and past research. Synthesis direction is demonstrated compatible magic synthesis, exact test/costs not yet defined. No new item effect, automatic evolution, compensation, or skill. No resource, RNG, or time change from design clarification. T051 allocation recorded separately.",
+          "source": "user: mày đừng thấy item gì cũng cố vẻ ra hướng nnag cấp hay tích hợp cho nhân vật / có thể có hoặc không mà",
+          "elapsed_minutes": 0
+        }
+      ],
+      "pending": "T052: Vô Danh in Larkwood. Choose recover mana, shop, return cave, visit ecology institute or library, or other legal action. Synthesis material shopping list retired; no forced Rune/core integration. INT10, 0 free points, MANA13/115, IT025 DMG24–29, Thông Thái I active. No new action yet."
     }
   ]
 }
