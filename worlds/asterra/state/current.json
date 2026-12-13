@@ -1,16 +1,16 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 51,
-  "next_turn": 52,
+  "last_completed_turn": 59,
+  "next_turn": 60,
   "phase": "exploration",
   "clock": {
     "year": 312,
-    "day": 2,
-    "minute_of_day": 960,
-    "total_elapsed_minutes": 1920,
-    "second_of_minute": 48,
-    "total_elapsed_seconds": 115248
+    "day": 3,
+    "minute_of_day": 885,
+    "second_of_minute": 0,
+    "total_elapsed_seconds": 197100,
+    "total_elapsed_minutes": 3285
   },
   "player": {
     "id": "PC001",
@@ -31,22 +31,22 @@
     "free_points": 0,
     "resources": {
       "HP": {
-        "current": 160,
+        "current": 170,
         "max": 170
       },
       "MANA": {
-        "current": 13,
-        "max": 115
+        "current": 81,
+        "max": 125
       },
       "STA": {
-        "current": 120,
+        "current": 125,
         "max": 125
       }
     },
-    "def": 5,
-    "mr": 8,
+    "def": 8,
+    "mr": 10,
     "move_m": 5,
-    "cash": 216,
+    "cash": 99,
     "location": "S02",
     "traits": [
       {
@@ -124,8 +124,15 @@
         "action": "minor",
         "mana": 4,
         "cd": 3,
-        "contract": "+3 accuracy to next offensive spell within same combat round; expires at end of round; from T009, accuracy contests legal deterministic dodge/partial cover per rules v5; no damage bonus",
-        "ready_at_elapsed_seconds": 6012
+        "contract": "Grant floor(effective INT*30/100) accuracy to next offensive spell in same combat round, against a legal deterministic dodge/partial cover. No damage or automatic hit, no stacking.",
+        "ready_at_elapsed_seconds": 6012,
+        "accuracy_scaling": {
+          "source": "attribute",
+          "attribute": "INT",
+          "percent": 30,
+          "rounding": "floor",
+          "unit": "spell_accuracy"
+        }
       },
       {
         "id": "SK005",
@@ -168,18 +175,73 @@
         "sta": 0,
         "cd": 4,
         "range_m": 5,
-        "heal_hp": 20,
         "target": "self_or_single_ally_conscious",
         "staff_bonus": false,
-        "ready_at_elapsed_seconds": 109674
+        "ready_at_elapsed_seconds": 109674,
+        "heal_scaling": {
+          "source": "attribute",
+          "attribute": "INT",
+          "percent": 200,
+          "rounding": "floor",
+          "unit": "HP"
+        },
+        "contract": "Restore floor(effective INT*200/100) HP, capped at missing HP; no revival; no offensive spell damage or staff multiplier. Cost and range unchanged."
+      },
+      {
+        "id": "SK008",
+        "name": "Lưỡi Gió",
+        "rank": "Common I",
+        "mastery": 0,
+        "threshold": 50,
+        "action": "main",
+        "mana": 8,
+        "sta": 0,
+        "cd": 2,
+        "ready_at_elapsed_seconds": 191700,
+        "learned_turn": 59,
+        "learning_method": "ordinary",
+        "formula_id": "FORM004",
+        "range_base_m": 15,
+        "damage_type": "magic",
+        "damage_multiplier": 1.3,
+        "damage_source": "Compatible equipped spell focus; otherwise documented unfocused source if legal. Use current source damage; applicable direct spell modifier. No double scaling.",
+        "penetration": 0,
+        "target": "single"
+      },
+      {
+        "id": "SK009",
+        "name": "Ma Lực Hộ Thuẫn",
+        "rank": "Common II",
+        "mastery": 0,
+        "threshold": 50,
+        "action": "main",
+        "mana": 10,
+        "sta": 0,
+        "cd": 4,
+        "ready_at_elapsed_seconds": 197100,
+        "learned_turn": 59,
+        "learning_method": "ordinary",
+        "formula_id": "FORM005",
+        "target": "self",
+        "duration_rounds": 3,
+        "staff_bonus": false,
+        "limits": "Absorbs post-defense and applicable reductions; no stacking with same spell, expires after duration or depleted.",
+        "shield_scaling": {
+          "source": "attribute",
+          "attribute": "INT",
+          "percent": 250,
+          "rounding": "floor",
+          "unit": "damage_absorbed"
+        },
+        "contract": "Initial shield strength floor(effective INT*250/100); absorbs damage after defense and passive reductions, expires after3 combat rounds or depletion. Same spell does not stack; a legal recast replaces old layer. No offensive spell damage or staff multiplier."
       }
     ],
     "artifact_id": "ART001",
     "equipped_item_ids": [
       "IT025",
       "IT002",
-      "IT003",
-      "IT004",
+      "IT037",
+      "IT038",
       "IT005"
     ],
     "status": "ready",
@@ -187,7 +249,7 @@
     "accuracy_bonus_from_alloc": 1,
     "evasion_bonus_from_alloc": 0,
     "currency": "Gold",
-    "local_location": "L05",
+    "local_location": "L03",
     "milestones": {
       "pending": [],
       "completed": [],
@@ -333,7 +395,8 @@
         "damage_type": "magic",
         "eligible_skill_ids": [
           "SK001",
-          "SK006"
+          "SK006",
+          "SK008"
         ],
         "conditions": "Only if already learned spell can legally be cast without focus; no staff damage or range modifier."
       }
@@ -342,7 +405,7 @@
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T052: Vô Danh in Larkwood. Choose recover mana, shop, return cave, visit ecology institute or library, or other legal action. Synthesis material shopping list retired; no forced Rune/core integration. INT10, 0 free points, MANA13/115, IT025 DMG24–29, Thông Thái I active. No new action yet.",
+    "pending_choice": "T060: finish/learn Băng Xung (must define learning contract before commitment), archive Lưỡi Gió and shield if chosen, visit guild, return cave, explore or show profile. Ma Điển Dung Hợp 3/6; PRJ001 suspended; 0/2 active research; Băng Xung verified not learned. HP170/170 MANA81/125 STA125/125 Gold99; no combat. Skill potency v13: heal INT200%, shield INT250%, focus accuracy INT30%; current INT10.",
     "discovered_regions": [
       "R02"
     ],
@@ -358,7 +421,7 @@
       "SP55",
       "SP56"
     ],
-    "local_location": "L05",
+    "local_location": "L03",
     "discovered_local_areas": [
       "L01",
       "L02",
@@ -468,9 +531,15 @@
       "CRE006"
     ],
     "position": {
-      "description": "Larkwood shops after buying pickaxe and torch; exact shop not named"
+      "description": "Larkwood library after learning Lưỡi Gió and Ma Lực Hộ Thuẫn"
     },
-    "phase": "exploration"
+    "phase": "exploration",
+    "library_access": {
+      "npc_id": "NPC006",
+      "granted_turn": 54,
+      "level": "advanced public theory",
+      "basis": "Thông Thái I and INT10; no automatic skill"
+    }
   },
   "entities": {
     "npcs": [
@@ -925,7 +994,7 @@
         "kind": "weapon",
         "rank": "Common I",
         "qty": 1,
-        "owner": "PC001",
+        "owner": "Larkwood merchants (Doran/Neris)",
         "equipped": false,
         "contract": {
           "melee_range_m": 2.5,
@@ -944,7 +1013,8 @@
           "compatible_damage_skills": [
             "SK001",
             "SK002",
-            "SK006"
+            "SK006",
+            "SK008"
           ],
           "transition_receipt": "ASTER-D011",
           "migration_note": "Transitional bonus range chosen once to match prior v10 effective weapon damage at PC001 INT5. Not recalculated after stat or level changes."
@@ -965,16 +1035,16 @@
         "name": "Giáp da lữ hành",
         "kind": "armor",
         "qty": 1,
-        "owner": "PC001",
-        "equipped": true
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "equipped": false
       },
       {
         "id": "IT004",
         "name": "Áo choàng",
         "kind": "clothing",
         "qty": 1,
-        "owner": "PC001",
-        "equipped": true
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "equipped": false
       },
       {
         "id": "IT005",
@@ -988,7 +1058,7 @@
         "id": "IT006",
         "name": "Khẩu phần",
         "kind": "consumable",
-        "qty": 3,
+        "qty": 2,
         "owner": "PC001"
       },
       {
@@ -1154,10 +1224,11 @@
         "kind": "material",
         "rank": "Common",
         "qty": 1,
-        "owner": "PC001",
+        "owner": "Larkwood merchants (Doran/Neris)",
         "source_id": "LOOT-CRE003",
         "acquired_turn": 26,
-        "variant": "Mana-fed"
+        "variant": "Mana-fed",
+        "equipped": false
       },
       {
         "id": "IT024",
@@ -1165,10 +1236,11 @@
         "kind": "material",
         "rank": "Common",
         "qty": 1,
-        "owner": "PC001",
+        "owner": "Larkwood merchants (Doran/Neris)",
         "source_id": "LOOT-CRE003",
         "acquired_turn": 26,
-        "variant": "Mana-fed"
+        "variant": "Mana-fed",
+        "equipped": false
       },
       {
         "id": "IT025",
@@ -1199,7 +1271,8 @@
           "compatible_damage_skills": [
             "SK001",
             "SK002",
-            "SK006"
+            "SK006",
+            "SK008"
           ],
           "transition_receipt": "ASTER-D011",
           "migration_note": "Transitional bonus range chosen once to match prior v10 effective weapon damage at PC001 INT5. Not recalculated after stat or level changes."
@@ -1278,40 +1351,44 @@
         "name": "Lam Thạch Dẫn Ma",
         "kind": "material",
         "qty": 3,
-        "owner": "PC001",
+        "owner": "Larkwood merchants (Doran/Neris)",
         "acquired_turn": 38,
         "rank": "Common I",
-        "source_id": "FEAT008"
+        "source_id": "FEAT008",
+        "equipped": false
       },
       {
         "id": "IT032",
         "name": "Da Thornwolf",
         "kind": "material",
         "qty": 1,
-        "owner": "PC001",
+        "owner": "Larkwood merchants (Doran/Neris)",
         "acquired_turn": 45,
         "rank": "Common II",
-        "source_id": "LOOT-CRE006"
+        "source_id": "LOOT-CRE006",
+        "equipped": false
       },
       {
         "id": "IT033",
         "name": "Nanh Thornwolf",
         "kind": "material",
         "qty": 2,
-        "owner": "PC001",
+        "owner": "Larkwood merchants (Doran/Neris)",
         "acquired_turn": 45,
         "rank": "Common II",
-        "source_id": "LOOT-CRE006"
+        "source_id": "LOOT-CRE006",
+        "equipped": false
       },
       {
         "id": "IT034",
         "name": "Lam Thạch Dẫn Ma",
         "kind": "material",
         "qty": 2,
-        "owner": "PC001",
+        "owner": "Larkwood merchants (Doran/Neris)",
         "acquired_turn": 50,
         "rank": "Common I",
-        "source_id": "FEAT009"
+        "source_id": "FEAT009",
+        "equipped": false
       },
       {
         "id": "IT035",
@@ -1339,6 +1416,67 @@
           "burn_seconds": 3600
         },
         "lit": false
+      },
+      {
+        "id": "IT037",
+        "name": "Giáp Da Gia Cố",
+        "kind": "armor",
+        "rank": "Common II",
+        "qty": 1,
+        "owner": "PC001",
+        "acquired_turn": 53,
+        "source_quote": "MQ052-03",
+        "seller": "NPC007",
+        "purchase_price_per_unit": 85,
+        "contract": {
+          "replacement_of": "IT003",
+          "def_delta": 3
+        },
+        "equipped": true
+      },
+      {
+        "id": "IT038",
+        "name": "Áo Choàng Rune",
+        "kind": "clothing",
+        "rank": "Common II",
+        "qty": 1,
+        "owner": "PC001",
+        "acquired_turn": 53,
+        "source_quote": "MQ052-05",
+        "seller": "NPC007",
+        "purchase_price_per_unit": 90,
+        "contract": {
+          "replacement_of": "IT004",
+          "mr_delta": 2,
+          "max_mana_delta": 10
+        },
+        "equipped": true
+      },
+      {
+        "id": "IT039",
+        "name": "Bản công thức Ma Lực Hộ Thuẫn",
+        "kind": "formula_scroll",
+        "rank": "Common II",
+        "qty": 1,
+        "owner": "PC001",
+        "acquired_turn": 57,
+        "purchase_price": 40,
+        "formula_id": "FORM005",
+        "usable": false,
+        "contract": "retained learning source; corresponding spell learned T059"
+      },
+      {
+        "id": "IT040",
+        "name": "Bản công thức Lưỡi Gió",
+        "kind": "formula_scroll",
+        "rank": "Common I",
+        "qty": 1,
+        "owner": "PC001",
+        "acquired_turn": 57,
+        "purchase_price": 25,
+        "formula_id": "FORM004",
+        "usable": false,
+        "contract": "retained learning source; corresponding spell learned T059"
       }
     ],
     "organizations": [],
@@ -1350,19 +1488,7 @@
       "owner": "PC001",
       "stacks": [
         {
-          "item_id": "IT001",
-          "qty": 1
-        },
-        {
           "item_id": "IT002",
-          "qty": 1
-        },
-        {
-          "item_id": "IT003",
-          "qty": 1
-        },
-        {
-          "item_id": "IT004",
           "qty": 1
         },
         {
@@ -1371,7 +1497,7 @@
         },
         {
           "item_id": "IT006",
-          "qty": 3
+          "qty": 2
         },
         {
           "item_id": "IT007",
@@ -1410,14 +1536,6 @@
           "qty": 0
         },
         {
-          "item_id": "IT023",
-          "qty": 1
-        },
-        {
-          "item_id": "IT024",
-          "qty": 1
-        },
-        {
           "item_id": "IT025",
           "qty": 1
         },
@@ -1434,27 +1552,27 @@
           "qty": 5
         },
         {
-          "item_id": "IT031",
-          "qty": 3
-        },
-        {
-          "item_id": "IT032",
-          "qty": 1
-        },
-        {
-          "item_id": "IT033",
-          "qty": 2
-        },
-        {
-          "item_id": "IT034",
-          "qty": 2
-        },
-        {
           "item_id": "IT035",
           "qty": 1
         },
         {
           "item_id": "IT036",
+          "qty": 1
+        },
+        {
+          "item_id": "IT037",
+          "qty": 1
+        },
+        {
+          "item_id": "IT038",
+          "qty": 1
+        },
+        {
+          "item_id": "IT039",
+          "qty": 1
+        },
+        {
+          "item_id": "IT040",
           "qty": 1
         }
       ]
@@ -1510,6 +1628,48 @@
         {
           "item_id": "IT020",
           "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "INV005",
+      "owner": "Larkwood merchants (Doran/Neris)",
+      "stacks": [
+        {
+          "item_id": "IT001",
+          "qty": 1
+        },
+        {
+          "item_id": "IT003",
+          "qty": 1
+        },
+        {
+          "item_id": "IT004",
+          "qty": 1
+        },
+        {
+          "item_id": "IT032",
+          "qty": 1
+        },
+        {
+          "item_id": "IT033",
+          "qty": 2
+        },
+        {
+          "item_id": "IT023",
+          "qty": 1
+        },
+        {
+          "item_id": "IT024",
+          "qty": 1
+        },
+        {
+          "item_id": "IT031",
+          "qty": 3
+        },
+        {
+          "item_id": "IT034",
+          "qty": 2
         }
       ]
     }
@@ -1906,7 +2066,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 960,
+    "last_processed_minute": 885,
     "active_regions": [
       "R02"
     ],
@@ -2222,6 +2382,158 @@
           }
         ],
         "balance_after": 216
+      },
+      {
+        "id": "LEDGER-T053-001",
+        "turn": 53,
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC007",
+        "currency": "Gold",
+        "amount": 85,
+        "debit": {
+          "account_owner": "PC001",
+          "amount": 85
+        },
+        "credit": {
+          "account_owner": "NPC007",
+          "amount": 85
+        },
+        "items": [
+          {
+            "item_id": "IT037",
+            "qty": 1
+          }
+        ],
+        "balance_after": 131
+      },
+      {
+        "id": "LEDGER-T053-002",
+        "turn": 53,
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC007",
+        "currency": "Gold",
+        "amount": 90,
+        "debit": {
+          "account_owner": "PC001",
+          "amount": 90
+        },
+        "credit": {
+          "account_owner": "NPC007",
+          "amount": 90
+        },
+        "items": [
+          {
+            "item_id": "IT038",
+            "qty": 1
+          }
+        ],
+        "balance_after": 41
+      },
+      {
+        "id": "LEDGER-T055-001",
+        "turn": 55,
+        "type": "sale",
+        "payer": "Larkwood merchants (Doran/Neris)",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 123,
+        "debit": {
+          "account_owner": "Larkwood merchants (Doran/Neris)",
+          "amount": 123
+        },
+        "credit": {
+          "account_owner": "PC001",
+          "amount": 123
+        },
+        "items": [
+          {
+            "item_id": "IT001",
+            "qty": 1
+          },
+          {
+            "item_id": "IT003",
+            "qty": 1
+          },
+          {
+            "item_id": "IT004",
+            "qty": 1
+          },
+          {
+            "item_id": "IT032",
+            "qty": 1
+          },
+          {
+            "item_id": "IT033",
+            "qty": 2
+          },
+          {
+            "item_id": "IT023",
+            "qty": 1
+          },
+          {
+            "item_id": "IT024",
+            "qty": 1
+          },
+          {
+            "item_id": "IT031",
+            "qty": 3
+          },
+          {
+            "item_id": "IT034",
+            "qty": 2
+          }
+        ],
+        "balance_after": 164
+      },
+      {
+        "id": "LEDGER-T057-001",
+        "turn": 57,
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "Thư viện Larkwood",
+        "currency": "Gold",
+        "amount": 40,
+        "debit": {
+          "account_owner": "PC001",
+          "amount": 40
+        },
+        "credit": {
+          "account_owner": "Thư viện Larkwood",
+          "amount": 40
+        },
+        "items": [
+          {
+            "item_id": "IT039",
+            "qty": 1
+          }
+        ],
+        "balance_after": 124
+      },
+      {
+        "id": "LEDGER-T057-002",
+        "turn": 57,
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "Thư viện Larkwood",
+        "currency": "Gold",
+        "amount": 25,
+        "debit": {
+          "account_owner": "PC001",
+          "amount": 25
+        },
+        "credit": {
+          "account_owner": "Thư viện Larkwood",
+          "amount": 25
+        },
+        "items": [
+          {
+            "item_id": "IT040",
+            "qty": 1
+          }
+        ],
+        "balance_after": 99
       }
     ],
     "market_quotes": [
@@ -2378,6 +2690,104 @@
         },
         "notes": "Replaces starter bag; no automatic stat increase",
         "status": "expired"
+      },
+      {
+        "id": "MQ052-01",
+        "seller": "NPC008",
+        "name": "Nhẫn Tích Ma",
+        "kind": "accessory",
+        "rank": "Common I",
+        "unit_price": 60,
+        "contract": {
+          "slot": "ring",
+          "max_mana_delta": 10
+        },
+        "currency": "Gold",
+        "location": "L05",
+        "stock": 1,
+        "quoted_at_elapsed_seconds": 174000,
+        "expiry_elapsed_seconds": null,
+        "status": "quoted",
+        "notes": "No expiry specified; recheck before new purchase."
+      },
+      {
+        "id": "MQ052-02",
+        "seller": "NPC008",
+        "name": "Nhẫn Hộ Ma",
+        "kind": "accessory",
+        "rank": "Common II",
+        "unit_price": 70,
+        "contract": {
+          "slot": "ring",
+          "mr_delta": 2
+        },
+        "currency": "Gold",
+        "location": "L05",
+        "stock": 1,
+        "quoted_at_elapsed_seconds": 174000,
+        "expiry_elapsed_seconds": null,
+        "status": "quoted",
+        "notes": "No expiry specified; recheck before new purchase."
+      },
+      {
+        "id": "MQ052-03",
+        "seller": "NPC007",
+        "name": "Giáp Da Gia Cố",
+        "kind": "armor",
+        "rank": "Common II",
+        "unit_price": 85,
+        "contract": {
+          "replacement_of": "IT003",
+          "def_delta": 3
+        },
+        "currency": "Gold",
+        "location": "L05",
+        "stock": 0,
+        "quoted_at_elapsed_seconds": 174000,
+        "expiry_elapsed_seconds": null,
+        "status": "sold_out",
+        "notes": "No expiry specified; recheck before new purchase."
+      },
+      {
+        "id": "MQ052-04",
+        "seller": "NPC007",
+        "name": "Giáp Xích Sắt",
+        "kind": "armor",
+        "rank": "Common III",
+        "unit_price": 130,
+        "contract": {
+          "replacement_of": "IT003",
+          "def_delta": 5,
+          "min_STR": 10,
+          "move_delta_m": -1
+        },
+        "currency": "Gold",
+        "location": "L05",
+        "stock": 1,
+        "quoted_at_elapsed_seconds": 174000,
+        "expiry_elapsed_seconds": null,
+        "status": "quoted",
+        "notes": "No expiry specified; recheck before new purchase."
+      },
+      {
+        "id": "MQ052-05",
+        "seller": "NPC007",
+        "name": "Áo Choàng Rune",
+        "kind": "clothing",
+        "rank": "Common II",
+        "unit_price": 90,
+        "contract": {
+          "replacement_of": "IT004",
+          "mr_delta": 2,
+          "max_mana_delta": 10
+        },
+        "currency": "Gold",
+        "location": "L05",
+        "stock": 0,
+        "quoted_at_elapsed_seconds": 174000,
+        "expiry_elapsed_seconds": null,
+        "status": "sold_out",
+        "notes": "No expiry specified; recheck before new purchase."
       }
     ],
     "production_jobs": [],
@@ -2399,6 +2809,116 @@
         "status": "quoted_not_ordered",
         "notes": "Ordinary optional crafting quote, not required for Origin advancement; no order. No further invented utility for PC001."
       }
+    ],
+    "buyback_quotes": [
+      {
+        "id": "BQ054-01",
+        "item_id": "IT001",
+        "unit_price": 20,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 177300,
+        "expiry_elapsed_seconds": 187200,
+        "status": "sold",
+        "sold_turn": 55
+      },
+      {
+        "id": "BQ054-02",
+        "item_id": "IT003",
+        "unit_price": 15,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 177300,
+        "expiry_elapsed_seconds": 187200,
+        "status": "sold",
+        "sold_turn": 55
+      },
+      {
+        "id": "BQ054-03",
+        "item_id": "IT004",
+        "unit_price": 5,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 177300,
+        "expiry_elapsed_seconds": 187200,
+        "status": "sold",
+        "sold_turn": 55
+      },
+      {
+        "id": "BQ054-04",
+        "item_id": "IT032",
+        "unit_price": 18,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 177300,
+        "expiry_elapsed_seconds": 187200,
+        "status": "sold",
+        "sold_turn": 55
+      },
+      {
+        "id": "BQ054-05",
+        "item_id": "IT033",
+        "unit_price": 7,
+        "qty": 2,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 177300,
+        "expiry_elapsed_seconds": 187200,
+        "status": "sold",
+        "sold_turn": 55
+      },
+      {
+        "id": "BQ054-06",
+        "item_id": "IT023",
+        "unit_price": 4,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 177300,
+        "expiry_elapsed_seconds": 187200,
+        "status": "sold",
+        "sold_turn": 55
+      },
+      {
+        "id": "BQ054-07",
+        "item_id": "IT024",
+        "unit_price": 12,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 177300,
+        "expiry_elapsed_seconds": 187200,
+        "status": "sold",
+        "sold_turn": 55
+      },
+      {
+        "id": "BQ054-08",
+        "item_id": "IT031",
+        "unit_price": 7,
+        "qty": 3,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 177300,
+        "expiry_elapsed_seconds": 187200,
+        "status": "sold",
+        "sold_turn": 55
+      },
+      {
+        "id": "BQ054-09",
+        "item_id": "IT034",
+        "unit_price": 7,
+        "qty": 2,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 177300,
+        "expiry_elapsed_seconds": 187200,
+        "status": "sold",
+        "sold_turn": 55
+      }
     ]
   },
   "research": [
@@ -2406,7 +2926,7 @@
       "id": "PRJ001",
       "name": "Hấp Thụ Ma Lực",
       "artifact_id": "ART001",
-      "status": "active",
+      "status": "suspended",
       "started_turn": 27,
       "stage": 2,
       "stage_count": 3,
@@ -2438,6 +2958,32 @@
       },
       "final_stage": "conversion and verification unresolved",
       "no_executable_formula": true
+    },
+    {
+      "id": "PRJ002",
+      "name": "Dung hợp Băng Xung",
+      "artifact_id": "ART001",
+      "status": "completed",
+      "started_turn": 58,
+      "completed_turn": 58,
+      "stage": 1,
+      "stage_count": 1,
+      "inputs": [
+        "FORM001",
+        "FORM002"
+      ],
+      "formula_id": "FORM006",
+      "test": {
+        "elapsed_minutes": 90,
+        "mana": 16,
+        "success": true,
+        "material_cost": 0,
+        "min_INT": 10
+      },
+      "result": "verified experimental formula, not yet executable learned skill or archive entry",
+      "evidence_ids": [
+        "NOTE007"
+      ]
     }
   ],
   "receipts": {
@@ -2897,6 +3443,84 @@
           "IT036"
         ],
         "verified": true
+      },
+      {
+        "id": "PAY-T053-001",
+        "turn": 53,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC007",
+        "currency": "Gold",
+        "amount": 85,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT037"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T053-002",
+        "turn": 53,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC007",
+        "currency": "Gold",
+        "amount": 90,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT038"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T055-001",
+        "turn": 55,
+        "actor": "PC001",
+        "payer": "Larkwood merchants (Doran/Neris)",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 123,
+        "purpose": "sale",
+        "item_ids": [
+          "IT001",
+          "IT003",
+          "IT004",
+          "IT032",
+          "IT033",
+          "IT023",
+          "IT024",
+          "IT031",
+          "IT034"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T057-001",
+        "turn": 57,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "Thư viện Larkwood",
+        "currency": "Gold",
+        "amount": 40,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT039"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T057-002",
+        "turn": 57,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "Thư viện Larkwood",
+        "currency": "Gold",
+        "amount": 25,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT040"
+        ],
+        "verified": true
       }
     ],
     "transfers": [
@@ -3103,6 +3727,118 @@
           }
         ],
         "verified": true
+      },
+      {
+        "id": "TRANSFER-T053-001",
+        "turn": 53,
+        "actor": "PC001",
+        "source": "MQ052-03",
+        "source_owner": "NPC007",
+        "source_stock_before": 1,
+        "source_stock_after": 0,
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT037",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T053-002",
+        "turn": 53,
+        "actor": "PC001",
+        "source": "MQ052-05",
+        "source_owner": "NPC007",
+        "source_stock_before": 1,
+        "source_stock_after": 0,
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT038",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T055-001",
+        "turn": 55,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "INV005",
+        "source_owner": "PC001",
+        "destination_owner": "Larkwood merchants (Doran/Neris)",
+        "items": [
+          {
+            "item_id": "IT001",
+            "qty": 1
+          },
+          {
+            "item_id": "IT003",
+            "qty": 1
+          },
+          {
+            "item_id": "IT004",
+            "qty": 1
+          },
+          {
+            "item_id": "IT032",
+            "qty": 1
+          },
+          {
+            "item_id": "IT033",
+            "qty": 2
+          },
+          {
+            "item_id": "IT023",
+            "qty": 1
+          },
+          {
+            "item_id": "IT024",
+            "qty": 1
+          },
+          {
+            "item_id": "IT031",
+            "qty": 3
+          },
+          {
+            "item_id": "IT034",
+            "qty": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T057-001",
+        "turn": 57,
+        "actor": "PC001",
+        "source": "Thư viện Larkwood",
+        "destination": "INV001",
+        "source_owner": "Thư viện Larkwood",
+        "items": [
+          {
+            "item_id": "IT039",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T057-002",
+        "turn": 57,
+        "actor": "PC001",
+        "source": "Thư viện Larkwood",
+        "destination": "INV001",
+        "source_owner": "Thư viện Larkwood",
+        "items": [
+          {
+            "item_id": "IT040",
+            "qty": 1
+          }
+        ],
+        "verified": true
       }
     ],
     "skill_mastery": [
@@ -3242,8 +3978,8 @@
     "draw_index": 36
   },
   "journal": {
-    "last_event_id": "ASTER-T051",
-    "last_durable_turn": 51,
+    "last_event_id": "ASTER-T059",
+    "last_durable_turn": 59,
     "checkpoint_interval": 30,
     "last_archived_turn": 30,
     "next_periodic_checkpoint": 60,
@@ -3262,10 +3998,10 @@
       "item_id": "IT002",
       "owner": "PC001",
       "name": "Origin — Ma Điển Vô Hạn",
-      "stage": 1,
-      "stage_name": "Archive",
-      "status": "dormant_bonded",
-      "capacity": 3,
+      "stage": 2,
+      "stage_name": "Synthesis",
+      "status": "evolved_bonded",
+      "capacity": 6,
       "formulas": [
         {
           "id": "FORM001",
@@ -3295,20 +4031,24 @@
         }
       ],
       "active_optimization": null,
-      "optimization_slots": 1,
-      "research_slots": 1,
+      "optimization_slots": 2,
+      "research_slots": 2,
       "projects": [
         {
           "id": "PRJ001",
-          "status": "active"
+          "status": "suspended"
+        },
+        {
+          "id": "PRJ002",
+          "status": "completed"
         }
       ],
       "capabilities": {
         "analysis": "SK005",
-        "archive": "store up to 3 understood formulas; research notes not executable formulas",
-        "optimization": "one fully researched and optimized formula at a time; ceil(0.9*base MANA), minimum1; no discount until research done",
-        "fusion": "research two compatible understood formulas; document inputs, hypothesis, costs, tests, output contract before use; no automatic rarity increase",
-        "creation": "future open-ended; formula may exceed current casting capacity",
+        "archive": "Store up to 6 understood explicitly archived formulas; current3; independent of learned skills; verified research notes are not executable.",
+        "optimization": "Up to two independently fully researched and optimized archived formulas; existing ceil(0.9*base MANA), minimum1 and v10 Metamagic interaction; currently zero active. No duplicate discount.",
+        "fusion": "Expanded compatible formula research; establish input, hypothesis, cost, testing and output contract before use; no free learning or rarity gain.",
+        "creation": "Future open-ended; stage3 capabilities not automatically unlocked.",
         "recast": "main action; understood archived executable formula only; actual formula cost and target limits; shared artifact recast CD4 (24 simulated seconds from activation) plus respect source cooldown; no extra attack or free duplication"
       },
       "evolution": {
@@ -3322,29 +4062,11 @@
         ],
         "policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, capacity handling, and outputs must be established before player commitment. Do not force every acquired magical item into a project.",
         "next_stage_requirements": {
-          "stage": 2,
-          "name": "Synthesis",
-          "status": "revised_research_direction",
-          "established_evidence": [
-            "Three understood formulas",
-            "Existing linking diagram between FORM001 and FORM002"
-          ],
-          "requirements": [
-            {
-              "id": "SYN-R01",
-              "name": "Demonstrate a genuine successful synthesis of compatible understood magic",
-              "met": false,
-              "status": "exact experiment contract not yet defined"
-            }
-          ],
-          "proposed_unlocks": {
-            "capacity": 6,
-            "research_slots": 2,
-            "optimization_slots": 2,
-            "fusion": "expanded; exact output contracts still require research"
-          },
-          "conditions": "Specific legal test and costs must be defined in advance; research-slot occupancy and Archive capacity must be handled explicitly. Do not grant a new formula or evolution merely for reaching this direction. No mandatory Slime core, Rune matrix, or previously proposed generic ritual. No time or MANA cost until a concrete chosen experiment is contracted.",
-          "materials_consumed": false
+          "stage": 3,
+          "name": "Architect",
+          "name_vi": "Kiến Tạo",
+          "status": "undiscovered_requirements",
+          "policy": "Must be grounded in meaningful demonstrated development; no automatic test, shopping list or advancement."
         },
         "previous_proposal": {
           "superseded_turn": 52,
@@ -3395,7 +4117,49 @@
             "materials_consumed": false
           },
           "reason": "Unjustified core/Rune/ritual upgrade shopping list retired; no materials consumed or order placed."
-        }
+        },
+        "completed_stage_receipts": [
+          {
+            "id": "EVOLVE-T059-001",
+            "turn": 59,
+            "from_stage": 1,
+            "to_stage": 2,
+            "evidence": "PRJ002",
+            "requirements": {
+              "stage": 2,
+              "name": "Synthesis",
+              "status": "eligible_awaiting_confirmation",
+              "established_evidence": [
+                "Three understood formulas",
+                "Existing linking diagram between FORM001 and FORM002"
+              ],
+              "requirements": [
+                {
+                  "id": "SYN-R01",
+                  "name": "Demonstrate a genuine successful synthesis of compatible understood magic",
+                  "met": true,
+                  "status": "verified by PRJ002",
+                  "verified_turn": 58
+                }
+              ],
+              "proposed_unlocks": {
+                "capacity": 6,
+                "research_slots": 2,
+                "optimization_slots": 2,
+                "fusion": "expanded; exact output contracts still require research"
+              },
+              "conditions": "Specific legal test and costs must be defined in advance; research-slot occupancy and Archive capacity must be handled explicitly. Do not grant a new formula or evolution merely for reaching this direction. No mandatory Slime core, Rune matrix, or previously proposed generic ritual. No time or MANA cost until a concrete chosen experiment is contracted.",
+              "materials_consumed": false
+            },
+            "cost": {
+              "mana": 0,
+              "gold": 0,
+              "materials": [],
+              "seconds": 0
+            },
+            "player_confirmed": true
+          }
+        ]
       },
       "research_sources": [
         {
@@ -3418,6 +4182,20 @@
           "type": "public_reference",
           "status": "available",
           "acquired_turn": 4
+        },
+        {
+          "item_id": "IT039",
+          "formula_id": "FORM005",
+          "name": "Ma Lực Hộ Thuẫn",
+          "status": "studied_ordinary",
+          "acquired_turn": 57
+        },
+        {
+          "item_id": "IT040",
+          "formula_id": "FORM004",
+          "name": "Lưỡi Gió",
+          "status": "studied_ordinary",
+          "acquired_turn": 57
         }
       ],
       "research_notes": [
@@ -3488,8 +4266,21 @@
             "Conducts mana but does not independently absorb it; low storage; living body and core cooperate"
           ],
           "limitations": "IT023 intact; insufficient alone to complete absorption."
+        },
+        {
+          "id": "NOTE007",
+          "turn": 58,
+          "name": "Thử nghiệm Băng Xung",
+          "type": "verified_fusion_experiment",
+          "findings": [
+            "Ma Lực Xung and Băng Tiễn structure successfully combined",
+            "FORM006 verified; area radius2m, range12m, multiplier1.4,14MANA, CD3, slow2m/2 rounds"
+          ],
+          "limitations": "Not learned; no executable archive entry. No independent combat use yet."
         }
-      ]
+      ],
+      "stage_name_vi": "Dung Hợp",
+      "active_optimizations": []
     }
   ],
   "creation_receipt": {

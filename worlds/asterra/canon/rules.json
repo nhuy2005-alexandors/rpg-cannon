@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "combat": {
     "action_economy": {
       "move": 1,
@@ -10,7 +10,7 @@
     "movement": "Base 5m unless documented otherwise. Effective move includes highest recorded AGI breakthrough movement bonus once, then terrain and active effects. Dash main action doubles applicable normal move. No extra action.",
     "initiative": "New encounters from T009: deterministic AGI descending (documented initiative modifiers apply); missing AGI defaults to 0. Ties: initiating side first, then stable entity ID. Keep existing encounter order until its end; no new initiative roll or retroactive change.",
     "hit": "From T009: deterministic, no d20 hit test, no natural 1/20 automatic miss/hit. An attack hits by default when a legal target is in range, attack path/line of sight is valid, and no successful explicit defense intervenes. Resolve physical interception and actual movement out of range/line of sight first. Ordinary passive evasion or being a low-tier creature does not create a random miss chance. Partial cover or a legal, explicitly declared dodge may contest an otherwise valid attack; use documented cover rating or active defense rating, not an invented post-outcome roll. Accuracy >= applicable defense rating means hit (ties favor attacker); lower accuracy means the cover or dodge defeats the attack. Active dodge uses documented evasion bonus plus applicable explicit skill bonuses; partial cover rating is established from observable geometry before commitment; combine only genuinely applicable ratings. No default free dodge: reaction/skill/action cost and capability must be legal and established. A block or shield uses its explicit contract, not an automatic evasion roll. DEF/MR still mitigate damage as before.",
-    "damage": "From T051 v11: choose a legal compatible weapon or documented source, compute its scaling-plus-bonus damage range per progression.weapon_scaling, and roll once on the legal damaging attack. For scaled damage, raw=max(0,floor(source_roll*skill_multiplier*applicable_equipment_multiplier*attribute_passive_multiplier)-floor(effective_defense*(1-penetration))). Use actual physical DEF (Toughness adds floor(stored DEF*bonus percent/100) once before penetration) or magic MR; AP clamped0..0.8. Apply matching VIT/WIL incoming reduction as raw-floor(raw*reduction_percent/100), then shields and actual HP-loss cap. Fixed-value effects keep own contracts; no implicit outgoing multipliers. Native creature ranges unchanged. No damage on miss; no separate character ATK, no extra STR/level modifier. All pre-v11 outcomes preserved.",
+    "damage": "From T051 v11: choose a legal compatible weapon or documented source, compute its scaling-plus-bonus damage range per progression.weapon_scaling, and roll once on the legal damaging attack. For scaled damage, raw=max(0,floor(source_roll*skill_multiplier*applicable_equipment_multiplier*attribute_passive_multiplier)-floor(effective_defense*(1-penetration))). Use actual physical DEF (Toughness adds floor(stored DEF*bonus percent/100) once before penetration) or magic MR; AP clamped0..0.8. Apply matching VIT/WIL incoming reduction as raw-floor(raw*reduction_percent/100), then shields and actual HP-loss cap. Fixed-value effects keep own contracts; no implicit outgoing multipliers. Native creature ranges unchanged. No damage on miss; no separate character ATK, no extra STR/level modifier. All pre-v11 outcomes preserved. From v13, non-damage skill potency is determined by its own scaling contract, not the outgoing damage formula. Heal and shield do not receive offensive modifiers; refer to progression.skill_effect_scaling.",
     "resources": "HP, STA, MANA; optional profession resources only once unlocked; no negative values; no free resource recovery",
     "cooldown": "From T024, skill CD n means n*6 seconds of actual simulated time after the action begins; ready_at_elapsed_seconds = action_start_elapsed_seconds + 6*n. Check the absolute clock at every substep. No separate campaign turns to wait, no progress from menu/rules talk, no duplicate decrement. Outside combat, ordinary elapsed travel, research, or safe waiting advances cooldown; inside combat, waiting uses actual legal rounds and NPC actions. A minor slot is still limited to one per round. Temporary effects described as same turn or N turns in pre-v6 skill contracts refer to the same mechanical combat round or N 6-second rounds respectively, never a whole multi-round campaign turn. Other explicit time units are unchanged.",
     "aoe": "list targets by geometry before roll, LOS, terrain, allies affected unless explicit exclusion",
@@ -19,10 +19,11 @@
     "xp": "only direct or material contribution; one receipt per entity per actor; no XP for army kills not materially contributed",
     "loot": "once per unique source; no automatic drops from sapient peaceful NPCs; ownership, salvage rights and remaining parts explicit",
     "rng": "Seeded public xorshift32 stream; record seed_before, draw index, raw draw and result; no redraw after outcome. RNG is reserved for damage ranges, explicitly contracted chance effects (including crit only when unlocked) and loot chances, not baseline hit or initiative. Do not roll damage on an invalid or successfully defended attack. No random new effects without an explicit contract. Label deterministic GM rulings.",
-    "accuracy": "Base accuracy 0 plus documented attribute, gear and skill modifiers. SK004 Tập Trung Thi Triển retains +3 accuracy for the next offensive spell in the same combat round, now against an applicable deterministic dodge or partial-cover rating; does not ignore full obstruction or range, grant guaranteed criticals or increase damage. No effect on an already undefended attack; all costs, action slots and cooldowns unchanged. From T051 add eligible Weapon Mastery physical accuracy once; no bonus to magic.",
+    "accuracy": "Base accuracy 0 plus documented attribute, gear and skill modifiers. SK004 Tập Trung Thi Triển grants floor(effective INT*30/100) accuracy from T060 (previously +3) for the next offensive spell in the same combat round, now against an applicable deterministic dodge or partial-cover rating; does not ignore full obstruction or range, grant guaranteed criticals or increase damage. No effect on an already undefended attack; all costs, action slots and cooldowns unchanged. From T051 add eligible Weapon Mastery physical accuracy once; no bonus to magic.",
     "round_seconds": 6,
     "action_economy_scope": "The move/main/minor/reaction limits apply per participant per 6-second combat round, not per numbered campaign turn. Reactions require a legal trigger. Run initiative and NPC actions for each round, including rounds inside a single campaign turn; a declared multi-round chain may continue only as long as its preconditions and authorization remain valid.",
-    "spell_mana_cost": "From v10, follow progression.combined_attribute_traits.stacking.mana for eligible learned spells and artifact optimization. Preflight the actual cost before action; no extra discount on research or nonspell skills."
+    "spell_mana_cost": "From v10, follow progression.combined_attribute_traits.stacking.mana for eligible learned spells and artifact optimization. Preflight the actual cost before action; no extra discount on research or nonspell skills.",
+    "skill_potency": "Use progression.skill_effect_scaling and each skill's explicit coefficient; no fixed player primary potency, no double counting attributes or offensive bonuses on utility."
   },
   "progression": {
     "starting_level": 1,
@@ -536,7 +537,7 @@
       "bonus_policy": "Store weapon bonus_damage_range separately from scaling. Add only documented applicable flat bonuses from upgrades, Rune, gear and effects once at the damage-source stage; no blanket level bonus, no universal STR bonus. Quality, rarity, crafting or enhancement never implies unspecified additional damage. Set actual base/bonus/scaling/type/range/requirements/effects before offering a new weapon.",
       "source_selection": "Ordinary armed attack uses the chosen equipped weapon's own damage source and normal damage type. A skill selects its documented compatible melee weapon, spell focus, innate source, or independent fixed/attribute-scaled damage contract; cannot borrow incompatible gear or stack two complete weapon damage ranges without explicit contract. Existing SK001 and SK006 may use compatible staff/focus; absent focus use PC001 documented unfocused INT+[0,2] only if legally castable. SK002 uses compatible melee weapon and its reach. Ordinary unarmed PC001 attack uses STR+[0,2], physical, range1m. Natural creature attacks keep their preexisting native damage range, not automatic player scaling. Legacy creature atk fields only as backward-compatible historical natural-damage input until migrated; no separate player ATK.",
       "damage_type": "Scaling source is independent of damage type. Ordinary staff strike may scale INT but be physical, qualifying spells may scale INT and be magic. The actual skill/weapon contract chooses type, applicable passive and DEF/MR. Hybrid weapon weights do not automatically split damage types or grant two passive multipliers. For explicitly mixed-type future attacks, define separate components and their mitigation beforehand.",
-      "passive_policy": "Keep v9/v10 physical STR and magic INT damage multiplier by actual damage type for weapon/source-scaled attacks, highest tier only. Keep VIT/WIL incoming reductions, combined traits, mana discounts, mastery, all cooldowns and costs. Fixed-value damage/healing stays fixed unless a contract explicitly scales it. No added level damage.",
+      "passive_policy": "Keep v9/v10 physical STR and magic INT damage multiplier by actual damage type for weapon/source-scaled attacks, highest tier only. Keep VIT/WIL incoming reductions, combined traits, mana discounts, mastery, all cooldowns and costs. From v13 player skill potency scales under explicit contracts; healing/shields use own attribute coefficients, not offensive multipliers. Historical nonplayer fixed effects retain their contracts. No added level damage.",
       "examples": [
         {
           "name": "Sword",
@@ -661,6 +662,71 @@
         ],
         "policy": "Freeze transition bonuses once using current INT5 to preserve both staff damage ranges; preserve staff multiplier, reach and spell range bonuses. Old STR and level investment are already reflected in migration bonus; do not add them again or dynamically compensate future builds. No refund or respec authorized; five unallocated points remain. Historical receipts/outcomes stay unchanged."
       }
+    },
+    "skill_effect_scaling": {
+      "effective_turn": 60,
+      "policy": "Primary numerical potency of skills follows documented relevant attributes or weapon/source damage, not a permanently fixed amount. Formula and coefficient must be established before learning/use. Attack skills use v11 damage source and multiplier, do not apply same attribute twice except existing explicit milestone modifier. Attribute-derived effects use effective applicable attribute, integer floor of value*percent/100 unless an explicitly recorded alternative formula. Skill rank/mastery upgrade may alter documented coefficients, not grant invented effects. Fixed costs, targeting, duration, cooldown, range and secondary conditions remain independent unless explicitly scaled. Qualitative perception, analysis, travel and utility conditions do not require arbitrary numerical damage or scaling. Consumable amounts and historical creature native damage ranges are not player skill potency and remain as contracted. No offensive damage passive or staff multiplier on healing, shields or other nondamage effects unless explicitly stated.",
+      "current_contracts": [
+        {
+          "skill_id": "SK007",
+          "effect": "healing",
+          "scaling": {
+            "source": "attribute",
+            "attribute": "INT",
+            "percent": 200,
+            "rounding": "floor",
+            "unit": "HP"
+          }
+        },
+        {
+          "skill_id": "SK009",
+          "effect": "shield",
+          "scaling": {
+            "source": "attribute",
+            "attribute": "INT",
+            "percent": 250,
+            "rounding": "floor",
+            "unit": "damage_absorbed"
+          }
+        },
+        {
+          "skill_id": "SK004",
+          "effect": "spell accuracy",
+          "scaling": {
+            "source": "attribute",
+            "attribute": "INT",
+            "percent": 30,
+            "rounding": "floor",
+            "unit": "spell_accuracy"
+          }
+        },
+        {
+          "formula_id": "FORM007",
+          "effect": "light radius",
+          "scaling": {
+            "source": "attribute",
+            "attribute": "INT",
+            "percent": 80,
+            "rounding": "floor",
+            "unit": "m"
+          },
+          "status": "unlearned"
+        },
+        {
+          "formula_id": "FORM009",
+          "effect": "movable mass",
+          "scaling": {
+            "source": "attribute",
+            "attribute": "INT",
+            "percent": 50,
+            "rounding": "floor",
+            "unit": "kg"
+          },
+          "status": "unlearned"
+        }
+      ],
+      "shield_snapshot": "Evaluate at cast time, store remaining shield capacity, no recalculation of existing shield when attributes change; cap damage absorbed by remaining amount; cannot stack same spell. No existing shield active at T059.",
+      "migration": "At INT10 the prior heal20, shield25, focus accuracy3 and proposed light8m/mass5kg remain identical. Previous outcomes through T059 remain unchanged, including T047 healing at INT5. No retroactive refund or recalculation."
     }
   },
   "economy": {
@@ -934,26 +1000,155 @@
       "mana": 12,
       "cd": 4,
       "range_m": 5,
-      "heal_hp": 20,
       "target": "self_or_single_ally",
       "line_of_sight": true,
       "staff_bonus": false,
       "status": "learned T032, SK007",
-      "limits": "cannot revive; cannot target dead/incapacitated entities"
+      "limits": "cannot revive; cannot target dead/incapacitated entities",
+      "heal_scaling": {
+        "source": "attribute",
+        "attribute": "INT",
+        "percent": 200,
+        "rounding": "floor",
+        "unit": "HP"
+      }
+    },
+    {
+      "id": "FORM004",
+      "name": "Lưỡi Gió",
+      "previous_name": "Phong Nhận",
+      "rank": "Common I",
+      "mana": 8,
+      "cd": 2,
+      "range_base_m": 15,
+      "damage_type": "magic",
+      "damage_multiplier": 1.3,
+      "damage_source": "Compatible equipped spell focus; otherwise documented unfocused source if legal. Use current source damage; applicable direct spell modifier. No double scaling.",
+      "action": "main",
+      "target": "single",
+      "penetration": 0,
+      "price": 25,
+      "learning": {
+        "minutes": 60,
+        "mana": 8,
+        "min_INT": 10
+      },
+      "status": "learned_T059_not_archived",
+      "source_item": "IT040",
+      "source_skill_id": "SK008"
+    },
+    {
+      "id": "FORM005",
+      "name": "Ma Lực Hộ Thuẫn",
+      "rank": "Common II",
+      "mana": 10,
+      "cd": 4,
+      "duration_rounds": 3,
+      "target": "self",
+      "action": "main",
+      "staff_bonus": false,
+      "price": 40,
+      "learning": {
+        "minutes": 90,
+        "mana": 10,
+        "min_INT": 10
+      },
+      "status": "learned_T059_not_archived",
+      "limits": "Absorbs post-defense and applicable reductions; no stacking with same spell, expires after duration or depleted.",
+      "source_item": "IT039",
+      "source_skill_id": "SK009",
+      "shield_scaling": {
+        "source": "attribute",
+        "attribute": "INT",
+        "percent": 250,
+        "rounding": "floor",
+        "unit": "damage_absorbed"
+      }
+    },
+    {
+      "id": "FORM006",
+      "name": "Băng Xung",
+      "rank": "unassigned",
+      "mana": 14,
+      "cd": 3,
+      "range_base_m": 12,
+      "aoe_radius_m": 2,
+      "damage_type": "magic",
+      "damage_multiplier": 1.4,
+      "damage_source": "Compatible equipped spell focus; otherwise documented unfocused source if legal. Use current source damage; applicable direct spell modifier. No double scaling.",
+      "action": "main",
+      "target": "area",
+      "penetration": 0,
+      "staff_range_bonus": false,
+      "on_hit": "movement reduced2m for2 rounds, no stacking; immune targets unaffected",
+      "friendly_fire": true,
+      "status": "verified_experiment_not_learned"
+    },
+    {
+      "id": "FORM007",
+      "name": "Quang Cầu",
+      "rank": "Common I",
+      "mana": 3,
+      "duration_minutes": 15,
+      "price": 10,
+      "status": "offered",
+      "learning": "not yet contracted",
+      "light_radius_scaling": {
+        "source": "attribute",
+        "attribute": "INT",
+        "percent": 80,
+        "rounding": "floor",
+        "unit": "m"
+      },
+      "notes": "Illustrative radius8m at INT10; light intensity/duration not otherwise altered; unlearned."
+    },
+    {
+      "id": "FORM008",
+      "name": "Hỏa Cầu",
+      "rank": "Common II",
+      "mana": 12,
+      "range_base_m": 12,
+      "aoe_radius_m": 2,
+      "damage_type": "magic",
+      "damage_multiplier": 1.4,
+      "damage_source": "Compatible equipped spell focus; otherwise documented unfocused source if legal. Use current source damage; applicable direct spell modifier. No double scaling.",
+      "price": 45,
+      "status": "offered",
+      "learning": "not yet contracted"
+    },
+    {
+      "id": "FORM009",
+      "name": "Niệm Động",
+      "rank": "Rare I",
+      "mana": 8,
+      "range_m": 5,
+      "price": 80,
+      "status": "offered",
+      "learning": "not yet contracted",
+      "max_mass_scaling": {
+        "source": "attribute",
+        "attribute": "INT",
+        "percent": 50,
+        "rounding": "floor",
+        "unit": "kg"
+      },
+      "notes": "Illustrative5kg at INT10; target range5m unchanged; unlearned."
     }
   ],
   "research": {
     "origin": {
-      "formula_capacity": 3,
+      "formula_capacity": 6,
       "currently_understood": 3,
-      "research_slots": 1,
-      "projects_active": 1,
+      "research_slots": 2,
+      "projects_active": 0,
       "acquired_sources": [
         "IT012",
         "IT013",
-        "IT014"
+        "IT014",
+        "IT039",
+        "IT040"
       ],
-      "policy": "acquired formula sources do not count as understood archive formulas; a formula becomes castable only after research and explicit learning record; one active project at a time",
+      "policy": "Ordinary spells may be learned through study/practice without Origin; archive capacity only limits explicitly archived formulas. Stage2 has two active research and two optimization slots. Archived executable formulas must be understood and explicitly recorded; no automatic skill gain from a verified experimental note.",
       "identification_policy": "Ordinary known loot/materials automatically show known name, rank and ordinary use. Unknown materials may be identified by ordinary observation, existing knowledge or NPC. Origin analysis is for hidden properties and magical mechanisms, not a mandatory per-item tax.",
       "evolution_policy": "Origin advances by demonstrated understanding and development of magical structures, rather than a mandatory equipment-material shopping list. Reagents are optional or required only for a specific justified experiment, spell, or construction, never arbitrary generic upgrade ingredients. No automatic evolution or unlocked ability. Stage-specific tests, costs, time, capacity handling, and outputs must be established before player commitment. Do not force every acquired magical item into a project."
     },
@@ -1024,6 +1219,14 @@
       "decision": "User directs GM not to invent integration or character upgrades for every item. Adopt world-first item and ecology policy. Retire unjustified mandatory Mana-fed core and Rune matrix requirements for Synthesis and associated generic upgrade ritual; keep actual findings and past research. Synthesis direction is demonstrated compatible magic synthesis, exact test/costs not yet defined. No new item effect, automatic evolution, compensation, or skill. No resource, RNG, or time change from design clarification. T051 allocation recorded separately.",
       "source": "user: mày đừng thấy item gì cũng cố vẻ ra hướng nnag cấp hay tích hợp cho nhân vật / có thể có hoặc không mà",
       "elapsed_minutes": 0
+    },
+    {
+      "id": "ASTER-D013",
+      "version": 13,
+      "effective_turn": 60,
+      "decision": "User requests skill potency scaled by attributes instead of fixed values. Set Trị Liệu INT200%, Ma Lực Hộ Thuẫn INT250%, Tập Trung Thi Triển INT30% accuracy, proposed unlearned Quang Cầu INT80% light radius and Niệm Động INT50% mass; retain weapon/source-scaled attack multipliers and independent costs, durations, ranges, cooldowns, conditions. GM chooses coefficients to preserve current INT10 values and avoid retroactive changes. Vietnamese presentation from T059 and rename Phong Nhận->Lưỡi Gió recorded. No new action, time, mana or RNG.",
+      "source": "user: skill scale theo chỉ số nhe đừng có giá trị cụ thể; T059 user requests Vietnamese and renamed spell",
+      "elapsed_minutes": 0
     }
   ],
   "turn_structure": {
@@ -1042,5 +1245,52 @@
     "checkpoint_interval": 30,
     "periodic": "Save at completed campaign turns T030, T060, T090 and so on (absolute turn multiples of 30); ordinary substeps and combat rounds do not count. User-requested saves, canon rule changes, and necessary session handoff are exceptions, not extra periodic checkpoints.",
     "archive": "Keep the existing T000–T020 archive immutable. At T030 archive the new range T021–T030 as events/0021-0030.json; later T031–T060 as events/0031-0060.json, etc. Preserve one matching boundary event in current.json if needed; do not replay it. Early saves update the snapshot and current window without advancing the regular archive boundary."
+  },
+  "presentation": {
+    "effective_turn": 59,
+    "language": "Vietnamese user-facing narration, HUD, rank and skill names. Preserve established proper names and internal IDs/enum keys for continuity. No gratuitous English-Vietnamese mixing.",
+    "labels": {
+      "stages": {
+        "Archive": "Lưu Trữ",
+        "Synthesis": "Dung Hợp",
+        "Architect": "Kiến Tạo",
+        "Dominion": "Chi Phối",
+        "Genesis": "Khởi Nguyên"
+      },
+      "rarity": {
+        "Common": "Phổ thông",
+        "Rare": "Hiếm",
+        "Epic": "Sử thi",
+        "Legendary": "Huyền thoại",
+        "Mythic": "Thần thoại"
+      },
+      "attributes": {
+        "STR": "Sức mạnh",
+        "VIT": "Thể chất",
+        "AGI": "Nhanh nhẹn",
+        "INT": "Trí tuệ",
+        "WIL": "Ý chí"
+      },
+      "resources": {
+        "HP": "Sinh lực",
+        "MANA": "Ma lực",
+        "STA": "Thể lực",
+        "EXP": "Kinh nghiệm",
+        "Gold": "Vàng"
+      },
+      "skill_names": {
+        "SK003": "Cảm Nhận Ma Lực",
+        "SK005": "Ma Điển: Phân Tích",
+        "SK008": "Lưỡi Gió"
+      }
+    },
+    "name_changes": [
+      {
+        "formula_id": "FORM004",
+        "old": "Phong Nhận",
+        "name": "Lưỡi Gió",
+        "effective_turn": 59
+      }
+    ]
   }
 }

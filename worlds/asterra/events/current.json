@@ -1147,6 +1147,329 @@
         }
       ],
       "pending": "T052: Vô Danh in Larkwood. Choose recover mana, shop, return cave, visit ecology institute or library, or other legal action. Synthesis material shopping list retired; no forced Rune/core integration. INT10, 0 free points, MANA13/115, IT025 DMG24–29, Thông Thái I active. No new action yet."
+    },
+    {
+      "id": "ASTER-T052",
+      "turn": 52,
+      "action": "Rest overnight and obtain armor and magic-ring quotes",
+      "elapsed_minutes": 979.2,
+      "elapsed_seconds": 58752,
+      "changes": [
+        "HP160->170; MANA13->115; STA120->125; ration8->7; free common room",
+        "Day3 08:20, new market quotes; no purchase"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Rest overnight and obtain armor and magic-ring quotes"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T052-S01",
+          "elapsed_seconds": 58752,
+          "action": "overnight rest, day3 ration and market visit (combined published duration)",
+          "changes": [
+            "HP160->170; MANA13->115; STA120->125; ration8->7; free common room",
+            "Day3 08:20, new market quotes; no purchase"
+          ]
+        }
+      ],
+      "adjudications": [
+        "Narration gave minute precision at endpoint; set seconds to00, combined rest/travel time preserved. Rest long enough for published recovery; exact split unspecified."
+      ],
+      "pending": "T53 next player choice"
+    },
+    {
+      "id": "ASTER-T053",
+      "turn": 53,
+      "action": "Purchase and equip reinforced leather armor and Rune cloak",
+      "elapsed_minutes": 5,
+      "elapsed_seconds": 300,
+      "changes": [
+        "IT037 Giáp Da Gia Cố 85G; IT038 Áo Choàng Rune90G; Gold216->41",
+        "DEF5->8 MR8->10 maxMANA115->125; MANA115 unchanged; IT003 IT004 unequipped"
+      ],
+      "receipts": [
+        "PAY-T053-001",
+        "LEDGER-T053-001",
+        "TRANSFER-T053-001",
+        "PAY-T053-002",
+        "LEDGER-T053-002",
+        "TRANSFER-T053-002"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Purchase and equip reinforced leather armor and Rune cloak"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T053-S01",
+          "elapsed_seconds": 300,
+          "action": "buy and equip",
+          "changes": [
+            "IT037 Giáp Da Gia Cố 85G; IT038 Áo Choàng Rune90G; Gold216->41",
+            "DEF5->8 MR8->10 maxMANA115->125; MANA115 unchanged; IT003 IT004 unequipped"
+          ],
+          "receipt_ids": [
+            "PAY-T053-001",
+            "LEDGER-T053-001",
+            "TRANSFER-T053-001",
+            "PAY-T053-002",
+            "LEDGER-T053-002",
+            "TRANSFER-T053-002"
+          ]
+        }
+      ],
+      "adjudications": [],
+      "pending": "T54 next player choice"
+    },
+    {
+      "id": "ASTER-T054",
+      "turn": 54,
+      "action": "Obtain buyback quotes and visit advanced library",
+      "elapsed_minutes": 50,
+      "elapsed_seconds": 3000,
+      "changes": [
+        "Buyback prices: IT00120, IT00315, IT0045, IT03218, IT0337/unit, IT0234, IT02412, Lam Thạch7/unit; expiry day3 12:00",
+        "Thông Thái I meets knowledge access; Elias grants access to advanced public material; learns conceptual distinction of mana shaping, elemental conversion and formula modification; no skill or MANA cost"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Obtain buyback quotes and visit advanced library"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T054-S01",
+          "elapsed_seconds": 3000,
+          "action": "combined appraisal, travel and reading",
+          "changes": [
+            "Buyback prices: IT00120, IT00315, IT0045, IT03218, IT0337/unit, IT0234, IT02412, Lam Thạch7/unit; expiry day3 12:00",
+            "Thông Thái I meets knowledge access; Elias grants access to advanced public material; learns conceptual distinction of mana shaping, elemental conversion and formula modification; no skill or MANA cost"
+          ]
+        }
+      ],
+      "adjudications": [
+        "Exact subdivision of combined 50min unspecified."
+      ],
+      "pending": "T55 next player choice"
+    },
+    {
+      "id": "ASTER-T055",
+      "turn": 55,
+      "action": "Sell all eight selected item categories",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "13 items sold across nine item lots; 123G received; Gold41->164; all items transferred out of PC inventory"
+      ],
+      "receipts": [
+        "PAY-T055-001",
+        "LEDGER-T055-001",
+        "TRANSFER-T055-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Sell all eight selected item categories"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T055-S01",
+          "elapsed_seconds": 900,
+          "action": "return to market and sell",
+          "changes": [
+            "13 items sold across nine item lots; 123G received; Gold41->164; all items transferred out of PC inventory"
+          ],
+          "receipt_ids": [
+            "PAY-T055-001",
+            "LEDGER-T055-001",
+            "TRANSFER-T055-001"
+          ]
+        }
+      ],
+      "adjudications": [
+        "Published aggregate buyer Doran/Neris; exact division of purchases not stated, preserve collective custody rather than invent individual buyers."
+      ],
+      "pending": "T56 next player choice"
+    },
+    {
+      "id": "ASTER-T056",
+      "turn": 56,
+      "action": "View magic catalogue and study fusion theory",
+      "elapsed_minutes": 60,
+      "elapsed_seconds": 3600,
+      "changes": [
+        "Catalogue: Quang Cầu10G, Lưỡi Gió (then Phong Nhận)25G, Ma Lực Hộ Thuẫn40G, Hỏa Cầu45G, Niệm Động80G",
+        "Băng Xung hypothesis: FORM001+FORM002, INT10, previous link diagram; research90min/16MANA; no materials; suspend active project before test",
+        "Initial 8m range corrected to12m before commitment; proposed damage x1.4 magic, AoE2m,14MANA,CD3, slow2m/2 rounds; friendly fire; no single-target range bonus"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "View magic catalogue and study fusion theory"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T056-S01",
+          "elapsed_seconds": 3600,
+          "action": "library visit and theory",
+          "changes": [
+            "Catalogue: Quang Cầu10G, Lưỡi Gió (then Phong Nhận)25G, Ma Lực Hộ Thuẫn40G, Hỏa Cầu45G, Niệm Động80G",
+            "Băng Xung hypothesis: FORM001+FORM002, INT10, previous link diagram; research90min/16MANA; no materials; suspend active project before test",
+            "Initial 8m range corrected to12m before commitment; proposed damage x1.4 magic, AoE2m,14MANA,CD3, slow2m/2 rounds; friendly fire; no single-target range bonus"
+          ]
+        }
+      ],
+      "adjudications": [
+        "No acquisition or mana cost; range correction out-of-game no time."
+      ],
+      "pending": "T57 next player choice"
+    },
+    {
+      "id": "ASTER-T057",
+      "turn": 57,
+      "action": "Purchase shield and wind spell formulas",
+      "elapsed_minutes": 5,
+      "elapsed_seconds": 300,
+      "changes": [
+        "IT039 Ma Lực Hộ Thuẫn40G; IT040 Phong Nhận (renamed Lưỡi Gió at T059)25G; Gold164->99; neither spell learned"
+      ],
+      "receipts": [
+        "PAY-T057-001",
+        "LEDGER-T057-001",
+        "TRANSFER-T057-001",
+        "PAY-T057-002",
+        "LEDGER-T057-002",
+        "TRANSFER-T057-002"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Purchase shield and wind spell formulas"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T057-S01",
+          "elapsed_seconds": 300,
+          "action": "purchase two research sources",
+          "changes": [
+            "IT039 Ma Lực Hộ Thuẫn40G; IT040 Phong Nhận (renamed Lưỡi Gió at T059)25G; Gold164->99; neither spell learned"
+          ],
+          "receipt_ids": [
+            "PAY-T057-001",
+            "LEDGER-T057-001",
+            "TRANSFER-T057-001",
+            "PAY-T057-002",
+            "LEDGER-T057-002",
+            "TRANSFER-T057-002"
+          ]
+        }
+      ],
+      "adjudications": [],
+      "pending": "T58 next player choice"
+    },
+    {
+      "id": "ASTER-T058",
+      "turn": 58,
+      "action": "Suspend absorption, test Băng Xung and ask about ordinary learning",
+      "elapsed_minutes": 100,
+      "elapsed_seconds": 6000,
+      "changes": [
+        "MANA115->99; PRJ001 suspended stage2/3; successful controlled test of FORM006, no materials; verified hypothesis, not learned or archived; SYN-R01 met, evolution awaits choice",
+        "Ordinary spell learning independent of Ma Điển storage capacity; owned sources meet INT10; Lưỡi Gió60min/8MANA, shield90min/10MANA"
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Suspend absorption, test Băng Xung and ask about ordinary learning"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T058-S01",
+          "elapsed_seconds": 5400,
+          "action": "suspend PRJ001 and conduct fusion test",
+          "changes": [
+            "MANA115->99; PRJ001 suspended stage2/3; successful controlled test of FORM006, no materials; verified hypothesis, not learned or archived; SYN-R01 met, evolution awaits choice"
+          ]
+        },
+        {
+          "id": "ASTER-T058-S02",
+          "elapsed_seconds": 600,
+          "action": "consult Elias and move",
+          "changes": [
+            "Ordinary spell learning independent of Ma Điển storage capacity; owned sources meet INT10; Lưỡi Gió60min/8MANA, shield90min/10MANA"
+          ]
+        }
+      ],
+      "adjudications": [
+        "Deterministic success of precontracted experiment; no RNG; no new spell or archive entry."
+      ],
+      "pending": "T59 next player choice"
+    },
+    {
+      "id": "ASTER-T059",
+      "turn": 59,
+      "action": "Evolve Ma Điển and learn two spells through ordinary practice",
+      "elapsed_minutes": 150,
+      "elapsed_seconds": 9000,
+      "changes": [
+        "ART001 stage1->2; Lưu Trữ->Dung Hợp; capacity3->6, research slots1->2, optimization slots1->2; no cost; no new stored formula",
+        "SK008 learned, mastery0/50; MANA99->91; ordinary learning, no archive slot",
+        "SK009 learned, mastery0/50; MANA91->81; ordinary learning, no archive slot",
+        "Rules v13 effective T060: derived skill potency; Vietnamese labels; no gameplay effect at current INT10, no time or resource cost."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Evolve Ma Điển and learn two spells through ordinary practice"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T059-S01",
+          "elapsed_seconds": 0,
+          "action": "confirm evolution",
+          "changes": [
+            "ART001 stage1->2; Lưu Trữ->Dung Hợp; capacity3->6, research slots1->2, optimization slots1->2; no cost; no new stored formula"
+          ]
+        },
+        {
+          "id": "ASTER-T059-S02",
+          "elapsed_seconds": 3600,
+          "action": "learn Lưỡi Gió from IT040",
+          "changes": [
+            "SK008 learned, mastery0/50; MANA99->91; ordinary learning, no archive slot"
+          ]
+        },
+        {
+          "id": "ASTER-T059-S03",
+          "elapsed_seconds": 5400,
+          "action": "learn Ma Lực Hộ Thuẫn from IT039",
+          "changes": [
+            "SK009 learned, mastery0/50; MANA91->81; ordinary learning, no archive slot"
+          ]
+        }
+      ],
+      "adjudications": [
+        "User requested Vietnamese labels and renamed Phong Nhận to Lưỡi Gió. New spell cooldowns and shield semantics published T059. Evolution no extra time or resource cost."
+      ],
+      "pending": "T060: finish/learn Băng Xung (must define learning contract before commitment), archive Lưỡi Gió and shield if chosen, visit guild, return cave, explore or show profile. Ma Điển Dung Hợp 3/6; PRJ001 suspended; 0/2 active research; Băng Xung verified not learned. HP170/170 MANA81/125 STA125/125 Gold99; no combat. Skill potency v13: heal INT200%, shield INT250%, focus accuracy INT30%; current INT10.",
+      "design_decisions": [
+        {
+          "id": "ASTER-D013",
+          "version": 13,
+          "effective_turn": 60,
+          "decision": "User requests skill potency scaled by attributes instead of fixed values. Set Trị Liệu INT200%, Ma Lực Hộ Thuẫn INT250%, Tập Trung Thi Triển INT30% accuracy, proposed unlearned Quang Cầu INT80% light radius and Niệm Động INT50% mass; retain weapon/source-scaled attack multipliers and independent costs, durations, ranges, cooldowns, conditions. GM chooses coefficients to preserve current INT10 values and avoid retroactive changes. Vietnamese presentation from T059 and rename Phong Nhận->Lưỡi Gió recorded. No new action, time, mana or RNG.",
+          "source": "user: skill scale theo chỉ số nhe đừng có giá trị cụ thể; T059 user requests Vietnamese and renamed spell",
+          "elapsed_minutes": 0
+        }
+      ]
     }
   ]
 }
