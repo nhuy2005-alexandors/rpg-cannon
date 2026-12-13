@@ -2,900 +2,118 @@
   "world_id": "asterra",
   "events": [
     {
-      "id": "ASTER-T020",
-      "turn": 20,
-      "action": "inspect core visually while analysis cools down",
-      "elapsed_minutes": 0.1,
-      "elapsed_seconds": 6,
+      "id": "ASTER-T030",
+      "turn": 30,
+      "action": "purchase specified goods and allocate five points to STR",
+      "elapsed_minutes": 5,
+      "elapsed_seconds": 300,
       "changes": [
-        "IT019 remains intact; SK005 unavailable until T022; no costs"
+        "Trượng Gỗ Rune x1: 150 Gold; quote stock 1->0; PC cash 225->75",
+        "Thuốc hồi HP x1: 12 Gold; quote stock 6->5; PC cash 75->63",
+        "Thuốc hồi MANA x1: 18 Gold; quote stock 5->4; PC cash 63->45",
+        "Khẩu phần x5: 20 Gold; quote stock 10->5; PC cash 45->25",
+        "STR5->10; free points5->0; +5 melee physical ATK (effective16–21 with IT001); unified ATK11–16 unchanged; IT025 owned unequipped; no consumables used"
       ],
-      "receipts": [],
+      "receipts": [
+        "PAY-T030-001",
+        "TRANSFER-T030-001",
+        "LEDGER-T030-001",
+        "PAY-T030-002",
+        "TRANSFER-T030-002",
+        "LEDGER-T030-002",
+        "PAY-T030-003",
+        "TRANSFER-T030-003",
+        "LEDGER-T030-003",
+        "PAY-T030-004",
+        "TRANSFER-T030-004",
+        "LEDGER-T030-004"
+      ],
       "rng_draws": [],
       "status": "complete",
       "player_decisions": [
-        "queued core analysis, wait prerequisite"
+        "Mua Trượng Gỗ Rune x1, Thuốc hồi HP x1, Thuốc hồi MANA x1, Khẩu phần x5; sau đó phân bổ STR +5, VIT +0, AGI +0, INT +0, WIL +0"
       ],
-      "pending": "T021 continue cooldown wait",
-      "adjudications": [
-        "safe waiting implied by requested sequence; no resource recovery"
-      ]
-    },
-    {
-      "id": "ASTER-T021",
-      "turn": 21,
-      "action": "continue safe observation, wait cooldown",
-      "elapsed_minutes": 0.1,
-      "elapsed_seconds": 6,
-      "changes": [
-        "no resource change; SK005 available T022"
-      ],
-      "receipts": [],
-      "rng_draws": [],
-      "status": "complete",
-      "player_decisions": [
-        "queued core analysis, wait prerequisite"
-      ],
-      "pending": "T022 analyze core",
-      "adjudications": []
-    },
-    {
-      "id": "ASTER-T022",
-      "turn": 22,
-      "action": "Origin: Phân Tích on held Slime Core",
-      "elapsed_minutes": 0.1,
-      "elapsed_seconds": 6,
-      "changes": [
-        "MANA52->47; SK005 ready T025",
-        "record NOTE002: weak stable stored mana; potential research reagent, absorption safety unknown",
-        "IT019 retained, no consumption, no new spell"
-      ],
-      "receipts": [],
-      "rng_draws": [],
-      "status": "complete",
-      "player_decisions": [
-        "queued core analysis"
-      ],
-      "pending": "T023 find next Slime",
-      "adjudications": [
-        "core's qualitative energy observation, no invented potency"
-      ]
-    },
-    {
-      "id": "ASTER-T023",
-      "turn": 23,
-      "action": "locate next hunt target by eastern footbridge",
-      "elapsed_minutes": 1,
-      "elapsed_seconds": 60,
-      "changes": [
-        "CRE004 discovered feeding on mineral deposits beneath damaged bridge, distance5m from accessible bank, neutral",
-        "CRE003 left undisturbed; no combat initiated or bridge investigation"
-      ],
-      "receipts": [],
-      "rng_draws": [],
-      "status": "complete",
-      "player_decisions": [
-        "queued hunt request"
-      ],
-      "pending": "T024: CRE004 Brook Slime beneath east footbridge, neutral, 5m away, no combat. Choose attack, bridge inspection, or another legal action chain. SK005 Origin analysis has 6 simulated seconds remaining at the migration boundary; all other skills ready. One player-declared chain = one campaign turn, subject to legal rounds and decisions.",
-      "adjudications": [
-        "target selection for nearby encounter only; no automatic player attack; support not disturbed"
-      ],
-      "design_decisions": [
+      "substeps": [
         {
-          "id": "ASTER-D006",
-          "version": 6,
-          "effective_turn": 24,
-          "decision": "Player directed that one turn may contain an ordered legal action chain, without artificial turn splitting, and periodic GitHub updates every 30 turns. GM separates campaign turns from 6-second combat rounds and absolute cooldown time; preserve old numbering and all outcomes through T023. Next periodic checkpoint T030. No gameplay elapsed or RNG consumed by amendment.",
-          "scope": "turn granularity and checkpoint cadence, not gameplay",
-          "source": "user: ê không được chia nhỏ turn tới vậy mỗi turn có thể có một chuỗi hành động hợp lệ mà update mỗi 30 turn",
-          "elapsed_minutes": 0,
-          "cooldown_migration": [
+          "id": "ASTER-T030-S01",
+          "elapsed_seconds": 240,
+          "action": "purchase four specified item lines",
+          "changes": [
+            "Trượng Gỗ Rune x1: 150 Gold; quote stock 1->0; PC cash 225->75",
+            "Thuốc hồi HP x1: 12 Gold; quote stock 6->5; PC cash 75->63",
+            "Thuốc hồi MANA x1: 18 Gold; quote stock 5->4; PC cash 63->45",
+            "Khẩu phần x5: 20 Gold; quote stock 10->5; PC cash 45->25"
+          ],
+          "receipt_ids": [
+            "PAY-T030-001",
+            "TRANSFER-T030-001",
+            "LEDGER-T030-001",
+            "PAY-T030-002",
+            "TRANSFER-T030-002",
+            "LEDGER-T030-002",
+            "PAY-T030-003",
+            "TRANSFER-T030-003",
+            "LEDGER-T030-003",
+            "PAY-T030-004",
+            "TRANSFER-T030-004",
+            "LEDGER-T030-004"
+          ],
+          "purchases": [
             {
-              "skill_id": "SK001",
-              "old_ready_turn": 10,
-              "remaining_seconds": 0
+              "quote_id": "MQ029-01",
+              "item_id": "IT025",
+              "qty": 1,
+              "unit_price": 150,
+              "amount": 150,
+              "seller": "NPC007",
+              "stock_before": 1,
+              "stock_after": 0
             },
             {
-              "skill_id": "SK002",
-              "old_ready_turn": 17,
-              "remaining_seconds": 0
+              "quote_id": "MQ029-05",
+              "item_id": "IT026",
+              "qty": 1,
+              "unit_price": 12,
+              "amount": 12,
+              "seller": "NPC008",
+              "stock_before": 6,
+              "stock_after": 5
             },
             {
-              "skill_id": "SK003",
-              "old_ready_turn": 10,
-              "remaining_seconds": 0
+              "quote_id": "MQ029-06",
+              "item_id": "IT027",
+              "qty": 1,
+              "unit_price": 18,
+              "amount": 18,
+              "seller": "NPC008",
+              "stock_before": 5,
+              "stock_after": 4
             },
             {
-              "skill_id": "SK004",
-              "old_ready_turn": 9,
-              "remaining_seconds": 0
-            },
-            {
-              "skill_id": "SK005",
-              "old_ready_turn": 25,
-              "remaining_seconds": 6
+              "quote_id": "MQ029-07",
+              "item_id": "IT028",
+              "qty": 5,
+              "unit_price": 4,
+              "amount": 20,
+              "seller": "NPC008",
+              "stock_before": 10,
+              "stock_after": 5
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "ASTER-T024",
-      "turn": 24,
-      "action": "hunt and recover CRE004",
-      "elapsed_minutes": 1.4,
-      "elapsed_seconds": 84,
-      "changes": [
-        "CRE004 HP 35->18; ATK13, DEF2, computed damage17, actual HP loss17",
-        "target flees5m; no counterattack; distance5m",
-        "STA 103->97",
-        "CRE004 HP 18->9; ATK11, DEF2, computed damage9, actual HP loss9",
-        "target flees5m; no counterattack; distance5m",
-        "CRE004 HP 9->0; ATK15, DEF2, computed damage13, actual HP loss9",
-        "target incapacitated",
-        "CRE004 dead; EXP20->30; Gold40->45",
-        "IT020 gel+1",
-        "core does not drop",
-        "Q001 kills 3/5, core held 1; Q003 gel 3/3"
-      ],
-      "receipts": [
-        "MASTERY-T024-001",
-        "XP-T024-001",
-        "PAY-T024-001",
-        "LOOT-T024-001",
-        "LEDGER-T024-001"
-      ],
-      "rng_draws": [
-        {
-          "draw_index": 12,
-          "seed_before": 3741798711,
-          "raw": 2434064199,
-          "seed_after": 2434064199,
-          "sides": 6,
-          "result": 4,
-          "purpose": "CRE004 Cường Kích ATK range 10..15"
         },
         {
-          "draw_index": 13,
-          "seed_before": 2434064199,
-          "raw": 1434156313,
-          "seed_after": 1434156313,
-          "sides": 6,
-          "result": 2,
-          "purpose": "CRE004 normal attack ATK range 10..15"
-        },
-        {
-          "draw_index": 14,
-          "seed_before": 1434156313,
-          "raw": 1641041621,
-          "seed_after": 1641041621,
-          "sides": 6,
-          "result": 6,
-          "purpose": "CRE004 normal attack ATK range 10..15"
-        },
-        {
-          "draw_index": 15,
-          "seed_before": 1641041621,
-          "raw": 1766949072,
-          "seed_after": 1766949072,
-          "sides": 100,
-          "result": 73,
-          "purpose": "CRE004 core drop <=50"
-        }
-      ],
-      "status": "complete",
-      "player_decisions": [
-        "1: approach + Cường Kích + normal attacks until incapacitated + finish + recover"
-      ],
-      "substeps": [
-        {
-          "id": "ASTER-T024-S01",
-          "elapsed_seconds": 6,
-          "action": "move5m and Cường Kích",
-          "changes": [
-            "CRE004 HP 35->18; ATK13, DEF2, computed damage17, actual HP loss17",
-            "target flees5m; no counterattack; distance5m",
-            "STA 103->97"
-          ],
-          "combat_round": 1,
-          "actor": "PC001",
-          "target": "CRE004",
-          "sta_cost": 6,
-          "rng_draw_indices": [
-            12
-          ],
-          "initiative_order": [
-            "PC001",
-            "CRE004"
-          ]
-        },
-        {
-          "id": "ASTER-T024-S02",
-          "elapsed_seconds": 6,
-          "action": "move5m and normal attack",
-          "changes": [
-            "CRE004 HP 18->9; ATK11, DEF2, computed damage9, actual HP loss9",
-            "target flees5m; no counterattack; distance5m"
-          ],
-          "combat_round": 2,
-          "actor": "PC001",
-          "target": "CRE004",
-          "sta_cost": 0,
-          "rng_draw_indices": [
-            13
-          ],
-          "initiative_order": [
-            "PC001",
-            "CRE004"
-          ]
-        },
-        {
-          "id": "ASTER-T024-S03",
-          "elapsed_seconds": 6,
-          "action": "move5m and normal attack",
-          "changes": [
-            "CRE004 HP 9->0; ATK15, DEF2, computed damage13, actual HP loss9",
-            "target incapacitated"
-          ],
-          "combat_round": 3,
-          "actor": "PC001",
-          "target": "CRE004",
-          "sta_cost": 0,
-          "rng_draw_indices": [
-            14
-          ],
-          "initiative_order": [
-            "PC001",
-            "CRE004"
-          ]
-        },
-        {
-          "id": "ASTER-T024-S04",
-          "elapsed_seconds": 6,
-          "action": "authorized lethal follow-up",
-          "changes": [
-            "CRE004 dead; EXP20->30; Gold40->45"
-          ],
-          "combat_round": 4,
-          "receipt_ids": [
-            "XP-T024-001",
-            "PAY-T024-001",
-            "LEDGER-T024-001"
-          ]
-        },
-        {
-          "id": "ASTER-T024-S05",
+          "id": "ASTER-T030-S02",
           "elapsed_seconds": 60,
-          "action": "recover unique loot",
+          "action": "allocate five free attribute points",
           "changes": [
-            "IT020 gel+1",
-            "core does not drop",
-            "Q001 kills 3/5, core held 1; Q003 gel 3/3"
+            "STR5->10; free points5->0; melee physical ATK bonus +5; effective melee16–21; unified ATK11–16"
           ],
-          "receipt_ids": [
-            "LOOT-T024-001"
-          ],
-          "rng_draw_indices": [
-            15
-          ]
+          "allocation_id": "ALLOC-T030-001"
         }
       ],
-      "pending": "T025 choose next action",
+      "pending": "T031: at L05 market, choose equip IT025 Trượng Gỗ Rune, rest, visit library/ecology institute, new quests, or another legal chain. IT001 remains equipped; no potion used; 25 Gold, no free points.",
       "adjudications": [
-        "Flee 5m each live round, no counterattack; prior narration preserved; exact positions relative."
-      ]
-    },
-    {
-      "id": "ASTER-T025",
-      "turn": 25,
-      "action": "hunt and recover CRE005",
-      "elapsed_minutes": 2.5,
-      "elapsed_seconds": 150,
-      "changes": [
-        "CRE005 revealed, neutral, full HP; 5m approach distance",
-        "CRE005 HP 35->21; ATK11, DEF2, computed damage14, actual HP loss14",
-        "target flees5m; no counterattack; distance5m",
-        "STA 97->91",
-        "CRE005 HP 21->12; ATK11, DEF2, computed damage9, actual HP loss9",
-        "target flees5m; no counterattack; distance5m",
-        "CRE005 HP 12->4; ATK10, DEF2, computed damage8, actual HP loss8",
-        "target flees5m; no counterattack; distance5m",
-        "CRE005 HP 4->0; ATK14, DEF2, computed damage12, actual HP loss4",
-        "target incapacitated",
-        "CRE005 dead; EXP30->40; Gold45->50",
-        "IT021 gel+1",
-        "IT022 core+1",
-        "Q001 kills 4/5, core held 2; Q003 gel 4/3"
-      ],
-      "receipts": [
-        "MASTERY-T025-001",
-        "XP-T025-001",
-        "PAY-T025-001",
-        "LOOT-T025-001",
-        "LEDGER-T025-001"
-      ],
-      "rng_draws": [
-        {
-          "draw_index": 16,
-          "seed_before": 1766949072,
-          "raw": 1883120341,
-          "seed_after": 1883120341,
-          "sides": 6,
-          "result": 2,
-          "purpose": "CRE005 Cường Kích ATK range 10..15"
-        },
-        {
-          "draw_index": 17,
-          "seed_before": 1883120341,
-          "raw": 956285959,
-          "seed_after": 956285959,
-          "sides": 6,
-          "result": 2,
-          "purpose": "CRE005 normal attack ATK range 10..15"
-        },
-        {
-          "draw_index": 18,
-          "seed_before": 956285959,
-          "raw": 3482829624,
-          "seed_after": 3482829624,
-          "sides": 6,
-          "result": 1,
-          "purpose": "CRE005 normal attack ATK range 10..15"
-        },
-        {
-          "draw_index": 19,
-          "seed_before": 3482829624,
-          "raw": 3387670720,
-          "seed_after": 3387670720,
-          "sides": 6,
-          "result": 5,
-          "purpose": "CRE005 normal attack ATK range 10..15"
-        },
-        {
-          "draw_index": 20,
-          "seed_before": 3387670720,
-          "raw": 2407571225,
-          "seed_after": 2407571225,
-          "sides": 100,
-          "result": 26,
-          "purpose": "CRE005 core drop <=50"
-        }
-      ],
-      "status": "complete",
-      "player_decisions": [
-        "2: find and kill next Slime, recover loot using Cường Kích and normal attacks"
-      ],
-      "substeps": [
-        {
-          "id": "ASTER-T025-S01",
-          "elapsed_seconds": 60,
-          "action": "locate and approach target",
-          "changes": [
-            "CRE005 revealed, neutral, full HP; 5m approach distance"
-          ]
-        },
-        {
-          "id": "ASTER-T025-S02",
-          "elapsed_seconds": 6,
-          "action": "move5m and Cường Kích",
-          "changes": [
-            "CRE005 HP 35->21; ATK11, DEF2, computed damage14, actual HP loss14",
-            "target flees5m; no counterattack; distance5m",
-            "STA 97->91"
-          ],
-          "combat_round": 1,
-          "actor": "PC001",
-          "target": "CRE005",
-          "sta_cost": 6,
-          "rng_draw_indices": [
-            16
-          ],
-          "initiative_order": [
-            "PC001",
-            "CRE005"
-          ]
-        },
-        {
-          "id": "ASTER-T025-S03",
-          "elapsed_seconds": 6,
-          "action": "move5m and normal attack",
-          "changes": [
-            "CRE005 HP 21->12; ATK11, DEF2, computed damage9, actual HP loss9",
-            "target flees5m; no counterattack; distance5m"
-          ],
-          "combat_round": 2,
-          "actor": "PC001",
-          "target": "CRE005",
-          "sta_cost": 0,
-          "rng_draw_indices": [
-            17
-          ],
-          "initiative_order": [
-            "PC001",
-            "CRE005"
-          ]
-        },
-        {
-          "id": "ASTER-T025-S04",
-          "elapsed_seconds": 6,
-          "action": "move5m and normal attack",
-          "changes": [
-            "CRE005 HP 12->4; ATK10, DEF2, computed damage8, actual HP loss8",
-            "target flees5m; no counterattack; distance5m"
-          ],
-          "combat_round": 3,
-          "actor": "PC001",
-          "target": "CRE005",
-          "sta_cost": 0,
-          "rng_draw_indices": [
-            18
-          ],
-          "initiative_order": [
-            "PC001",
-            "CRE005"
-          ]
-        },
-        {
-          "id": "ASTER-T025-S05",
-          "elapsed_seconds": 6,
-          "action": "move5m and normal attack",
-          "changes": [
-            "CRE005 HP 4->0; ATK14, DEF2, computed damage12, actual HP loss4",
-            "target incapacitated"
-          ],
-          "combat_round": 4,
-          "actor": "PC001",
-          "target": "CRE005",
-          "sta_cost": 0,
-          "rng_draw_indices": [
-            19
-          ],
-          "initiative_order": [
-            "PC001",
-            "CRE005"
-          ]
-        },
-        {
-          "id": "ASTER-T025-S06",
-          "elapsed_seconds": 6,
-          "action": "authorized lethal follow-up",
-          "changes": [
-            "CRE005 dead; EXP30->40; Gold45->50"
-          ],
-          "combat_round": 5,
-          "receipt_ids": [
-            "XP-T025-001",
-            "PAY-T025-001",
-            "LEDGER-T025-001"
-          ]
-        },
-        {
-          "id": "ASTER-T025-S07",
-          "elapsed_seconds": 60,
-          "action": "recover unique loot",
-          "changes": [
-            "IT021 gel+1",
-            "IT022 core+1",
-            "Q001 kills 4/5, core held 2; Q003 gel 4/3"
-          ],
-          "receipt_ids": [
-            "LOOT-T025-001"
-          ],
-          "rng_draw_indices": [
-            20
-          ]
-        }
-      ],
-      "pending": "T026 choose next action",
-      "adjudications": [
-        "Flee 5m each live round, no counterattack; prior narration preserved; exact positions relative."
-      ]
-    },
-    {
-      "id": "ASTER-T026",
-      "turn": 26,
-      "action": "hunt and recover CRE003",
-      "elapsed_minutes": 1.7,
-      "elapsed_seconds": 102,
-      "changes": [
-        "CRE003 HP 50->38; ATK10, DEF3, computed damage12, actual HP loss12",
-        "target flees5m; no counterattack; distance5m",
-        "STA 91->85",
-        "CRE003 HP 38->31; ATK10, DEF3, computed damage7, actual HP loss7",
-        "target flees5m; no counterattack; distance5m",
-        "CRE003 HP 31->22; ATK12, DEF3, computed damage9, actual HP loss9",
-        "target flees5m; no counterattack; distance5m",
-        "CRE003 HP 22->15; ATK10, DEF3, computed damage7, actual HP loss7",
-        "target flees5m; no counterattack; distance5m",
-        "CRE003 HP 15->4; ATK14, DEF3, computed damage11, actual HP loss11",
-        "target flees5m; no counterattack; distance5m",
-        "CRE003 HP 4->0; ATK12, DEF3, computed damage9, actual HP loss4",
-        "target incapacitated",
-        "CRE003 dead; EXP40->50; Gold50->55",
-        "IT023 gel+1",
-        "IT024 core+1",
-        "Q001 kills 5/5, core held 3; Q003 gel 5/3"
-      ],
-      "receipts": [
-        "MASTERY-T026-001",
-        "XP-T026-001",
-        "PAY-T026-001",
-        "LOOT-T026-001",
-        "LEDGER-T026-001"
-      ],
-      "rng_draws": [
-        {
-          "draw_index": 21,
-          "seed_before": 2407571225,
-          "raw": 270390312,
-          "seed_after": 270390312,
-          "sides": 6,
-          "result": 1,
-          "purpose": "CRE003 Cường Kích ATK range 10..15"
-        },
-        {
-          "draw_index": 22,
-          "seed_before": 270390312,
-          "raw": 4186484196,
-          "seed_after": 4186484196,
-          "sides": 6,
-          "result": 1,
-          "purpose": "CRE003 normal attack ATK range 10..15"
-        },
-        {
-          "draw_index": 23,
-          "seed_before": 4186484196,
-          "raw": 1790911550,
-          "seed_after": 1790911550,
-          "sides": 6,
-          "result": 3,
-          "purpose": "CRE003 normal attack ATK range 10..15"
-        },
-        {
-          "draw_index": 24,
-          "seed_before": 1790911550,
-          "raw": 1227671394,
-          "seed_after": 1227671394,
-          "sides": 6,
-          "result": 1,
-          "purpose": "CRE003 normal attack ATK range 10..15"
-        },
-        {
-          "draw_index": 25,
-          "seed_before": 1227671394,
-          "raw": 3923582914,
-          "seed_after": 3923582914,
-          "sides": 6,
-          "result": 5,
-          "purpose": "CRE003 normal attack ATK range 10..15"
-        },
-        {
-          "draw_index": 26,
-          "seed_before": 3923582914,
-          "raw": 243933392,
-          "seed_after": 243933392,
-          "sides": 6,
-          "result": 3,
-          "purpose": "CRE003 normal attack ATK range 10..15"
-        },
-        {
-          "draw_index": 27,
-          "seed_before": 243933392,
-          "raw": 412137112,
-          "seed_after": 412137112,
-          "sides": 100,
-          "result": 13,
-          "purpose": "CRE003 core drop <=50"
-        }
-      ],
-      "status": "complete",
-      "player_decisions": [
-        "Săn Mana-fed Slime bằng Cường Kích và đánh thường, kết liễu rồi thu hồi loot"
-      ],
-      "substeps": [
-        {
-          "id": "ASTER-T026-S01",
-          "elapsed_seconds": 6,
-          "action": "move5m and Cường Kích",
-          "changes": [
-            "CRE003 HP 50->38; ATK10, DEF3, computed damage12, actual HP loss12",
-            "target flees5m; no counterattack; distance5m",
-            "STA 91->85"
-          ],
-          "combat_round": 1,
-          "actor": "PC001",
-          "target": "CRE003",
-          "sta_cost": 6,
-          "rng_draw_indices": [
-            21
-          ],
-          "initiative_order": [
-            "PC001",
-            "CRE003"
-          ]
-        },
-        {
-          "id": "ASTER-T026-S02",
-          "elapsed_seconds": 6,
-          "action": "move5m and normal attack",
-          "changes": [
-            "CRE003 HP 38->31; ATK10, DEF3, computed damage7, actual HP loss7",
-            "target flees5m; no counterattack; distance5m"
-          ],
-          "combat_round": 2,
-          "actor": "PC001",
-          "target": "CRE003",
-          "sta_cost": 0,
-          "rng_draw_indices": [
-            22
-          ],
-          "initiative_order": [
-            "PC001",
-            "CRE003"
-          ]
-        },
-        {
-          "id": "ASTER-T026-S03",
-          "elapsed_seconds": 6,
-          "action": "move5m and normal attack",
-          "changes": [
-            "CRE003 HP 31->22; ATK12, DEF3, computed damage9, actual HP loss9",
-            "target flees5m; no counterattack; distance5m"
-          ],
-          "combat_round": 3,
-          "actor": "PC001",
-          "target": "CRE003",
-          "sta_cost": 0,
-          "rng_draw_indices": [
-            23
-          ],
-          "initiative_order": [
-            "PC001",
-            "CRE003"
-          ]
-        },
-        {
-          "id": "ASTER-T026-S04",
-          "elapsed_seconds": 6,
-          "action": "move5m and normal attack",
-          "changes": [
-            "CRE003 HP 22->15; ATK10, DEF3, computed damage7, actual HP loss7",
-            "target flees5m; no counterattack; distance5m"
-          ],
-          "combat_round": 4,
-          "actor": "PC001",
-          "target": "CRE003",
-          "sta_cost": 0,
-          "rng_draw_indices": [
-            24
-          ],
-          "initiative_order": [
-            "PC001",
-            "CRE003"
-          ]
-        },
-        {
-          "id": "ASTER-T026-S05",
-          "elapsed_seconds": 6,
-          "action": "move5m and normal attack",
-          "changes": [
-            "CRE003 HP 15->4; ATK14, DEF3, computed damage11, actual HP loss11",
-            "target flees5m; no counterattack; distance5m"
-          ],
-          "combat_round": 5,
-          "actor": "PC001",
-          "target": "CRE003",
-          "sta_cost": 0,
-          "rng_draw_indices": [
-            25
-          ],
-          "initiative_order": [
-            "PC001",
-            "CRE003"
-          ]
-        },
-        {
-          "id": "ASTER-T026-S06",
-          "elapsed_seconds": 6,
-          "action": "move5m and normal attack",
-          "changes": [
-            "CRE003 HP 4->0; ATK12, DEF3, computed damage9, actual HP loss4",
-            "target incapacitated"
-          ],
-          "combat_round": 6,
-          "actor": "PC001",
-          "target": "CRE003",
-          "sta_cost": 0,
-          "rng_draw_indices": [
-            26
-          ],
-          "initiative_order": [
-            "PC001",
-            "CRE003"
-          ]
-        },
-        {
-          "id": "ASTER-T026-S07",
-          "elapsed_seconds": 6,
-          "action": "authorized lethal follow-up",
-          "changes": [
-            "CRE003 dead; EXP40->50; Gold50->55"
-          ],
-          "combat_round": 7,
-          "receipt_ids": [
-            "XP-T026-001",
-            "PAY-T026-001",
-            "LEDGER-T026-001"
-          ]
-        },
-        {
-          "id": "ASTER-T026-S08",
-          "elapsed_seconds": 60,
-          "action": "recover unique loot",
-          "changes": [
-            "IT023 gel+1",
-            "IT024 core+1",
-            "Q001 kills 5/5, core held 3; Q003 gel 5/3"
-          ],
-          "receipt_ids": [
-            "LOOT-T026-001"
-          ],
-          "rng_draw_indices": [
-            27
-          ]
-        }
-      ],
-      "pending": "T027 choose next action",
-      "adjudications": [
-        "Flee 5m each live round, no counterattack; prior narration preserved; exact positions relative.",
-        "Prior narrated return to the pool had no separate travel allowance; preserve the previously published 102-second total, exact route time unspecified."
-      ]
-    },
-    {
-      "id": "ASTER-T027",
-      "turn": 27,
-      "action": "begin absorption research and inspect bridge",
-      "elapsed_minutes": 29,
-      "elapsed_seconds": 1740,
-      "changes": [
-        "MANA47->42",
-        "NOTE003 recorded; PRJ001 active 1/3, no material consumed or new spell",
-        "FEAT002 probable log impact plus erosion; Q004 investigation 1/1; report pending"
-      ],
-      "receipts": [],
-      "rng_draws": [],
-      "status": "complete",
-      "player_decisions": [
-        "2 1: open Origin to research Hấp Thụ Ma Lực, then investigate bridge"
-      ],
-      "substeps": [
-        {
-          "id": "ASTER-T027-S01",
-          "elapsed_seconds": 1200,
-          "action": "research stage1 and Origin analysis",
-          "changes": [
-            "MANA47->42",
-            "NOTE003 recorded; PRJ001 active 1/3, no material consumed or new spell"
-          ]
-        },
-        {
-          "id": "ASTER-T027-S02",
-          "elapsed_seconds": 540,
-          "action": "inspect damaged footbridge",
-          "changes": [
-            "FEAT002 probable log impact plus erosion; Q004 investigation 1/1; report pending"
-          ]
-        }
-      ],
-      "pending": "T028 choose next action",
-      "adjudications": [
-        "Research stages and field evidence were established by GM in prior narration."
-      ]
-    },
-    {
-      "id": "ASTER-T028",
-      "turn": 28,
-      "action": "survey Elderwood, return and complete Q001–Q004",
-      "elapsed_minutes": 90,
-      "elapsed_seconds": 5400,
-      "changes": [
-        "discover L13 Suối Ngọc, FEAT006 unknown mineral deposit, L14 trail toward Oldroot; no sampling or deeper entry",
-        "move PC001 to L02; verify all four contracts; retain variant loot",
-        "Q001 completed; +60 Gold +40 EXP",
-        "Q002 completed; +35 Gold +20 EXP",
-        "Q003 completed; +45 Gold +30 EXP",
-        "Q004 completed; +30 Gold +25 EXP",
-        "Lv1->2; EXP65/175; HP max160, MANA max85, STA max120, ATK11–16; +3 unallocated points under v6; no auto-refill"
-      ],
-      "receipts": [
-        "TRANSFER-T028-001",
-        "XP-T028-001",
-        "PAY-T028-001",
-        "LEDGER-T028-001",
-        "TRANSFER-T028-002",
-        "XP-T028-002",
-        "PAY-T028-002",
-        "LEDGER-T028-002",
-        "TRANSFER-T028-003",
-        "XP-T028-003",
-        "PAY-T028-003",
-        "LEDGER-T028-003",
-        "XP-T028-004",
-        "PAY-T028-004",
-        "LEDGER-T028-004"
-      ],
-      "rng_draws": [],
-      "status": "complete",
-      "player_decisions": [
-        "4 2: explore then return to Larkwood and turn in all four quests"
-      ],
-      "substeps": [
-        {
-          "id": "ASTER-T028-S01",
-          "elapsed_seconds": 1800,
-          "action": "survey Elderwood",
-          "changes": [
-            "discover L13 Suối Ngọc, FEAT006 unknown mineral deposit, L14 trail toward Oldroot; no sampling or deeper entry"
-          ]
-        },
-        {
-          "id": "ASTER-T028-S02",
-          "elapsed_seconds": 3600,
-          "action": "return to Larkwood and submit Q001–Q004",
-          "changes": [
-            "move PC001 to L02; verify all four contracts; retain variant loot",
-            "Q001 completed; +60 Gold +40 EXP",
-            "Q002 completed; +35 Gold +20 EXP",
-            "Q003 completed; +45 Gold +30 EXP",
-            "Q004 completed; +30 Gold +25 EXP",
-            "Lv1->2; EXP65/175; HP max160, MANA max85, STA max120, ATK11–16; +3 unallocated points under v6; no auto-refill"
-          ]
-        }
-      ],
-      "pending": "T029 market, library, other choice; 3 free points awaiting allocation",
-      "adjudications": [
-        "Prior travel and verification combined 60 minutes; ordinary herb/core lots chosen first as authorized; no additional RNG."
-      ],
-      "design_decisions": [
-        {
-          "id": "ASTER-D007",
-          "version": 7,
-          "effective_turn": 29,
-          "decision": "User directs five free attribute points per level and special level milestones. GM defines Lv5/10/20/30 and every10 from40 opportunities; no forced selection or automatic species/artifact evolution. Reconcile earned Lv2 once: +2 free points, 3->5. Creation allocations unchanged; no points assigned; no game time or RNG consumed.",
-          "source": "user: 5 điểm mỗi cấp / với các mốc cấp nhất định thì có gì đó xảy ra / 2",
-          "elapsed_minutes": 0
-        }
-      ]
-    },
-    {
-      "id": "ASTER-T029",
-      "turn": 29,
-      "action": "visit Larkwood market and request quotes",
-      "elapsed_minutes": 10,
-      "elapsed_seconds": 600,
-      "changes": [
-        "meet Doran Birch NPC007 and Neris Vale NPC008; quotes MQ029-01..08, no purchases or point allocation"
-      ],
-      "receipts": [],
-      "rng_draws": [],
-      "status": "complete",
-      "player_decisions": [
-        "2: Đến chợ mua trang bị và vật phẩm; inspect stock first, no item specified"
-      ],
-      "substeps": [
-        {
-          "id": "ASTER-T029-S01",
-          "elapsed_seconds": 600,
-          "action": "walk to L05 and view stock",
-          "changes": [
-            "meet Doran Birch NPC007 and Neris Vale NPC008; quotes MQ029-01..08, no purchases or point allocation"
-          ]
-        }
-      ],
-      "pending": "T030: buy equipment/supplies from MQ029 quotes, allocate five free points, or choose another action; no purchase or allocation yet.",
-      "adjudications": [
-        "Shop prices, stock, item contracts and 10-minute visit are GM-created; quote valid one game hour."
+        "Four-minute shopping and one-minute allocation are deterministic GM timings; buying is not equipping. New item lots recorded separately from starter consumables; no use or recovery. STR modifier applies before physical melee skill multiplier, not to spell damage."
       ]
     }
   ]

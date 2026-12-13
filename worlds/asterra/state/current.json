@@ -1,16 +1,16 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 29,
-  "next_turn": 30,
+  "last_completed_turn": 30,
+  "next_turn": 31,
   "phase": "exploration",
   "clock": {
     "year": 312,
     "day": 1,
-    "minute_of_day": 714,
-    "total_elapsed_minutes": 234,
+    "minute_of_day": 719,
+    "total_elapsed_minutes": 239,
     "second_of_minute": 48,
-    "total_elapsed_seconds": 14088
+    "total_elapsed_seconds": 14388
   },
   "player": {
     "id": "PC001",
@@ -22,13 +22,13 @@
     "exp": 65,
     "exp_next": 175,
     "attributes": {
-      "STR": 5,
+      "STR": 10,
       "VIT": 10,
       "AGI": 5,
       "INT": 5,
       "WIL": 5
     },
-    "free_points": 5,
+    "free_points": 0,
     "resources": {
       "HP": {
         "current": 150,
@@ -50,7 +50,7 @@
     "def": 5,
     "mr": 8,
     "move_m": 5,
-    "cash": 225,
+    "cash": 25,
     "location": "S02",
     "traits": [
       {
@@ -148,7 +148,7 @@
       "IT005"
     ],
     "status": "ready",
-    "stat_basis": "latest staff build base HP100 MANA80 STA90 ATK10–15 DEF5 MR8, plus five allocated VIT = HP+50 STA+25; equipment bonuses already included",
+    "stat_basis": "latest staff build base HP100 MANA80 STA90 ATK10–15 DEF5 MR8, plus five allocated VIT = HP+50 STA+25; equipment bonuses already included; Lv2 adds HP+10 STA+5 MANA+5 unified ATK+1–1; T030 STR+5 grants melee physical ATK bonus +5 applied to the equipped unified ATK range before melee skill multipliers, not to magical attacks.",
     "accuracy_bonus_from_alloc": 0,
     "evasion_bonus_from_alloc": 0,
     "currency": "Gold",
@@ -168,12 +168,29 @@
         "total": 5,
         "amendment": "ASTER-D007"
       }
+    ],
+    "melee_physical_atk_bonus_from_alloc": 5,
+    "attribute_allocations": [
+      {
+        "id": "ALLOC-T030-001",
+        "turn": 30,
+        "points": {
+          "STR": 5,
+          "VIT": 0,
+          "AGI": 0,
+          "INT": 0,
+          "WIL": 0
+        },
+        "total": 5,
+        "free_points_before": 5,
+        "free_points_after": 0
+      }
     ]
   },
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T030: buy equipment/supplies from MQ029 quotes, allocate five free points, or choose another action; no purchase or allocation yet.",
+    "pending_choice": "T031: at L05 market, choose equip IT025 Trượng Gỗ Rune, rest, visit library/ecology institute, new quests, or another legal chain. IT001 remains equipped; no potion used; 25 Gold, no free points.",
     "discovered_regions": [
       "R02"
     ],
@@ -900,6 +917,74 @@
         "source_id": "LOOT-CRE003",
         "acquired_turn": 26,
         "variant": "Mana-fed"
+      },
+      {
+        "id": "IT025",
+        "name": "Trượng Gỗ Rune",
+        "kind": "weapon",
+        "rank": "Rare I",
+        "qty": 1,
+        "owner": "PC001",
+        "acquired_turn": 30,
+        "source_quote": "MQ029-01",
+        "seller": "NPC007",
+        "purchase_price_per_unit": 150,
+        "contract": {
+          "replacement_of": "IT001",
+          "unified_atk_delta": [
+            2,
+            2
+          ],
+          "direct_spell_multiplier": 1.25,
+          "single_target_spell_range_bonus_m": 4,
+          "melee_range_m": 2.5
+        },
+        "equipped": false
+      },
+      {
+        "id": "IT026",
+        "name": "Thuốc hồi HP",
+        "kind": "consumable",
+        "rank": "Common",
+        "qty": 1,
+        "owner": "PC001",
+        "acquired_turn": 30,
+        "source_quote": "MQ029-05",
+        "seller": "NPC008",
+        "purchase_price_per_unit": 12,
+        "contract": {
+          "restore_hp": 30
+        },
+        "restore_hp": 30
+      },
+      {
+        "id": "IT027",
+        "name": "Thuốc hồi MANA",
+        "kind": "consumable",
+        "rank": "Common",
+        "qty": 1,
+        "owner": "PC001",
+        "acquired_turn": 30,
+        "source_quote": "MQ029-06",
+        "seller": "NPC008",
+        "purchase_price_per_unit": 18,
+        "contract": {
+          "restore_mana": 20
+        },
+        "restore_mana": 20
+      },
+      {
+        "id": "IT028",
+        "name": "Khẩu phần",
+        "kind": "consumable",
+        "rank": "Common",
+        "qty": 5,
+        "owner": "PC001",
+        "acquired_turn": 30,
+        "source_quote": "MQ029-07",
+        "seller": "NPC008",
+        "purchase_price_per_unit": 4,
+        "contract": {}
       }
     ],
     "organizations": [],
@@ -977,6 +1062,22 @@
         {
           "item_id": "IT024",
           "qty": 1
+        },
+        {
+          "item_id": "IT025",
+          "qty": 1
+        },
+        {
+          "item_id": "IT026",
+          "qty": 1
+        },
+        {
+          "item_id": "IT027",
+          "qty": 1
+        },
+        {
+          "item_id": "IT028",
+          "qty": 5
         }
       ]
     },
@@ -1285,7 +1386,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 714,
+    "last_processed_minute": 719,
     "active_regions": [
       "R02"
     ],
@@ -1407,6 +1508,110 @@
         "currency": "Gold",
         "amount": 30,
         "balance_after": 225
+      },
+      {
+        "id": "LEDGER-T030-001",
+        "turn": 30,
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC007",
+        "currency": "Gold",
+        "amount": 150,
+        "debit": {
+          "account_owner": "PC001",
+          "amount": 150
+        },
+        "credit": {
+          "account_owner": "NPC007",
+          "amount": 150
+        },
+        "quote_id": "MQ029-01",
+        "items": [
+          {
+            "item_id": "IT025",
+            "qty": 1,
+            "unit_price": 150
+          }
+        ],
+        "balance_after": 75
+      },
+      {
+        "id": "LEDGER-T030-002",
+        "turn": 30,
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "currency": "Gold",
+        "amount": 12,
+        "debit": {
+          "account_owner": "PC001",
+          "amount": 12
+        },
+        "credit": {
+          "account_owner": "NPC008",
+          "amount": 12
+        },
+        "quote_id": "MQ029-05",
+        "items": [
+          {
+            "item_id": "IT026",
+            "qty": 1,
+            "unit_price": 12
+          }
+        ],
+        "balance_after": 63
+      },
+      {
+        "id": "LEDGER-T030-003",
+        "turn": 30,
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "currency": "Gold",
+        "amount": 18,
+        "debit": {
+          "account_owner": "PC001",
+          "amount": 18
+        },
+        "credit": {
+          "account_owner": "NPC008",
+          "amount": 18
+        },
+        "quote_id": "MQ029-06",
+        "items": [
+          {
+            "item_id": "IT027",
+            "qty": 1,
+            "unit_price": 18
+          }
+        ],
+        "balance_after": 45
+      },
+      {
+        "id": "LEDGER-T030-004",
+        "turn": 30,
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "currency": "Gold",
+        "amount": 20,
+        "debit": {
+          "account_owner": "PC001",
+          "amount": 20
+        },
+        "credit": {
+          "account_owner": "NPC008",
+          "amount": 20
+        },
+        "quote_id": "MQ029-07",
+        "items": [
+          {
+            "item_id": "IT028",
+            "qty": 5,
+            "unit_price": 4
+          }
+        ],
+        "balance_after": 25
       }
     ],
     "market_quotes": [
@@ -1419,7 +1624,7 @@
         "rank": "Rare I",
         "unit_price": 150,
         "currency": "Gold",
-        "stock": 1,
+        "stock": 0,
         "quoted_at_elapsed_seconds": 14088,
         "expiry_elapsed_seconds": 17688,
         "contract": {
@@ -1433,7 +1638,7 @@
           "melee_range_m": 2.5
         },
         "notes": "Replace starter staff; ATK13–18 with current build; no stacking staff bonuses",
-        "status": "open"
+        "status": "sold_out"
       },
       {
         "id": "MQ029-02",
@@ -1502,7 +1707,7 @@
         "rank": "Common",
         "unit_price": 12,
         "currency": "Gold",
-        "stock": 6,
+        "stock": 5,
         "quoted_at_elapsed_seconds": 14088,
         "expiry_elapsed_seconds": 17688,
         "contract": {
@@ -1520,7 +1725,7 @@
         "rank": "Common",
         "unit_price": 18,
         "currency": "Gold",
-        "stock": 5,
+        "stock": 4,
         "quoted_at_elapsed_seconds": 14088,
         "expiry_elapsed_seconds": 17688,
         "contract": {
@@ -1538,7 +1743,7 @@
         "rank": "Common",
         "unit_price": 4,
         "currency": "Gold",
-        "stock": 10,
+        "stock": 5,
         "quoted_at_elapsed_seconds": 14088,
         "expiry_elapsed_seconds": 17688,
         "contract": {},
@@ -1879,6 +2084,66 @@
         "currency": "Gold",
         "purpose": "verified quest reward",
         "verified": true
+      },
+      {
+        "id": "PAY-T030-001",
+        "turn": 30,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC007",
+        "quote_id": "MQ029-01",
+        "currency": "Gold",
+        "amount": 150,
+        "purpose": "purchase market goods",
+        "item_ids": [
+          "IT025"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T030-002",
+        "turn": 30,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "quote_id": "MQ029-05",
+        "currency": "Gold",
+        "amount": 12,
+        "purpose": "purchase market goods",
+        "item_ids": [
+          "IT026"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T030-003",
+        "turn": 30,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "quote_id": "MQ029-06",
+        "currency": "Gold",
+        "amount": 18,
+        "purpose": "purchase market goods",
+        "item_ids": [
+          "IT027"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T030-004",
+        "turn": 30,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "quote_id": "MQ029-07",
+        "currency": "Gold",
+        "amount": 20,
+        "purpose": "purchase market goods",
+        "item_ids": [
+          "IT028"
+        ],
+        "verified": true
       }
     ],
     "transfers": [
@@ -1967,6 +2232,74 @@
           }
         ],
         "verified": true
+      },
+      {
+        "id": "TRANSFER-T030-001",
+        "turn": 30,
+        "actor": "PC001",
+        "source": "MQ029-01",
+        "source_owner": "NPC007",
+        "source_stock_before": 1,
+        "source_stock_after": 0,
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT025",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T030-002",
+        "turn": 30,
+        "actor": "PC001",
+        "source": "MQ029-05",
+        "source_owner": "NPC008",
+        "source_stock_before": 6,
+        "source_stock_after": 5,
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT026",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T030-003",
+        "turn": 30,
+        "actor": "PC001",
+        "source": "MQ029-06",
+        "source_owner": "NPC008",
+        "source_stock_before": 5,
+        "source_stock_after": 4,
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT027",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T030-004",
+        "turn": 30,
+        "actor": "PC001",
+        "source": "MQ029-07",
+        "source_owner": "NPC008",
+        "source_stock_before": 10,
+        "source_stock_after": 5,
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT028",
+            "qty": 5
+          }
+        ],
+        "verified": true
       }
     ],
     "skill_mastery": [
@@ -2050,11 +2383,11 @@
     "draw_index": 27
   },
   "journal": {
-    "last_event_id": "ASTER-T029",
-    "last_durable_turn": 29,
+    "last_event_id": "ASTER-T030",
+    "last_durable_turn": 30,
     "checkpoint_interval": 30,
-    "last_archived_turn": 20,
-    "next_periodic_checkpoint": 30,
+    "last_archived_turn": 30,
+    "next_periodic_checkpoint": 60,
     "turn_semantics_version": 6
   },
   "pending_questions": [],
