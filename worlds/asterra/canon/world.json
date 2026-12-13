@@ -56,7 +56,8 @@
         "SP53",
         "SP55",
         "SP56",
-        "SP57"
+        "SP57",
+        "SP58"
       ],
       "hazards": [
         "territorial fauna",
@@ -807,6 +808,24 @@
       "status": "discovered by PC001",
       "distance_from_south_gate_km": null,
       "discovered_turn": 37
+    },
+    {
+      "id": "L16",
+      "name": "Khu khai thác gỗ phía bắc",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "role": "Abandoned logging site; Nham Hùng den approx400m away",
+      "status": "discovered",
+      "discovered_turn": 105
+    },
+    {
+      "id": "L17",
+      "name": "Hang Nham Hùng và trạm điều tiết nước ngầm cổ Elf",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "role": "Den and subterranean ruins",
+      "status": "partially explored",
+      "discovered_turn": 112
     }
   ]
 }

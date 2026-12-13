@@ -1,52 +1,52 @@
 {
   "world_id": "asterra",
   "schema_version": 1,
-  "last_completed_turn": 103,
-  "next_turn": 104,
+  "last_completed_turn": 131,
+  "next_turn": 132,
   "phase": "exploration",
   "clock": {
     "year": 312,
-    "day": 6,
-    "minute_of_day": 660,
-    "second_of_minute": 18,
-    "total_elapsed_seconds": 442818,
-    "total_elapsed_minutes": 7380
+    "day": 7,
+    "minute_of_day": 905,
+    "second_of_minute": 0,
+    "total_elapsed_seconds": 543900,
+    "total_elapsed_minutes": 9065
   },
   "player": {
     "id": "PC001",
     "name": "Vô Danh",
     "species": "Aetherborn",
     "origin": "Wanderer",
-    "path": "Unbound",
-    "level": 4,
-    "exp": 100,
-    "exp_next": 325,
+    "path": "Nguyên Tố Sư",
+    "level": 5,
+    "exp": 50,
+    "exp_next": 400,
     "attributes": {
       "STR": 10,
       "VIT": 10,
       "AGI": 5,
-      "INT": 15,
+      "INT": 20,
       "WIL": 5
     },
     "free_points": 0,
     "resources": {
       "HP": {
-        "current": 170,
-        "max": 180
+        "current": 190,
+        "max": 235
       },
       "MANA": {
-        "current": 101,
-        "max": 155
+        "current": 153,
+        "max": 195
       },
       "STA": {
-        "current": 125,
-        "max": 130
+        "current": 135,
+        "max": 135
       }
     },
-    "def": 8,
-    "mr": 10,
+    "def": 13,
+    "mr": 13,
     "move_m": 5,
-    "cash": 379,
+    "cash": 392,
     "location": "S02",
     "traits": [
       {
@@ -68,7 +68,7 @@
         "id": "SK001",
         "name": "Ma Lực Xung",
         "rank": "Common I",
-        "mastery": 26,
+        "mastery": 31,
         "threshold": 50,
         "action": "main",
         "mana": 8,
@@ -79,9 +79,11 @@
         "penetration": 0,
         "target": "single",
         "contract": "Roll derived compatible spell-focus damage once; x1.3 skill multiplier, applicable equipped focus modifier and INT magic damage passive. Use base range plus applicable focus range bonus, not a fixed bonus from an unequipped staff. Legal deterministic hit.",
-        "ready_at_elapsed_seconds": 437124,
+        "ready_at_elapsed_seconds": 466560,
         "damage_multiplier": 1.3,
-        "damage_source": "compatible equipped spell focus; otherwise documented unfocused source if legal"
+        "damage_source": "compatible equipped spell focus; otherwise documented unfocused source if legal",
+        "elements": [],
+        "primary_element": null
       },
       {
         "id": "SK002",
@@ -106,14 +108,14 @@
         "id": "SK003",
         "name": "Cảm Nhận Ma Lực",
         "rank": "Rare I",
-        "mastery": 30,
+        "mastery": 35,
         "threshold": 90,
         "action": "minor",
         "mana": 3,
         "cd": 2,
         "radius_m": 15,
         "contract": "detect energetic sources, relative direction and intensity, traces; obstacles, masking and interference limit detection; not exact enemy stats or thoughts",
-        "ready_at_elapsed_seconds": 266826
+        "ready_at_elapsed_seconds": 473766
       },
       {
         "id": "SK004",
@@ -142,13 +144,13 @@
         "cd": 3,
         "range_m": 10,
         "contract": "analyze clearly observed magical effect, energy type, stability, relative complexity; no automatic copying; staff range bonus does not apply to analysis",
-        "ready_at_elapsed_seconds": 267714
+        "ready_at_elapsed_seconds": 475620
       },
       {
         "id": "SK006",
         "name": "Băng Tiễn",
         "rank": "Common I",
-        "mastery": 15,
+        "mastery": 20,
         "threshold": 50,
         "action": "main",
         "mana": 8,
@@ -160,9 +162,13 @@
         "target": "single",
         "on_hit": "movement reduced2m for2 combat rounds including cast, no stacking; refresh duration; immunity if contracted",
         "contract": "Roll derived compatible spell-focus damage once; x1.2 skill multiplier, applicable equipped focus modifier and INT magic damage passive. Use base range plus applicable focus range bonus, not a fixed bonus from an unequipped staff. Legal deterministic hit.",
-        "ready_at_elapsed_seconds": 437112,
+        "ready_at_elapsed_seconds": 466554,
         "damage_multiplier": 1.2,
-        "damage_source": "compatible equipped spell focus; otherwise documented unfocused source if legal"
+        "damage_source": "compatible equipped spell focus; otherwise documented unfocused source if legal",
+        "elements": [
+          "Băng"
+        ],
+        "primary_element": "Băng"
       },
       {
         "id": "SK007",
@@ -191,13 +197,13 @@
         "id": "SK008",
         "name": "Lưỡi Gió",
         "rank": "Common I",
-        "mastery": 15,
+        "mastery": 25,
         "threshold": 50,
         "action": "main",
         "mana": 8,
         "sta": 0,
         "cd": 2,
-        "ready_at_elapsed_seconds": 437118,
+        "ready_at_elapsed_seconds": 475008,
         "learned_turn": 59,
         "learning_method": "ordinary",
         "formula_id": "FORM004",
@@ -206,7 +212,11 @@
         "damage_multiplier": 1.3,
         "damage_source": "Compatible equipped spell focus; otherwise documented unfocused source if legal. Use current source damage; applicable direct spell modifier. No double scaling.",
         "penetration": 0,
-        "target": "single"
+        "target": "single",
+        "elements": [
+          "Phong"
+        ],
+        "primary_element": "Phong"
       },
       {
         "id": "SK009",
@@ -259,7 +269,11 @@
         "learned_turn": 60,
         "learning_method": "verified_fusion",
         "formula_id": "FORM006",
-        "contract": "Cast at a legal visible point within 12m. One damage-source roll shared across all targets of this area cast; apply x1.4, eligible focus damage modifier and magic outgoing passives then resolve each target's MR and reductions independently. Radius2m from point; all affected targets including allies; actual obstruction and immunity apply. Movement reduced2m for2 combat rounds including cast, nonstacking; no single-target staff range bonus. No extra attack."
+        "contract": "Cast at a legal visible point within 12m. One damage-source roll shared across all targets of this area cast; apply x1.4, eligible focus damage modifier and magic outgoing passives then resolve each target's MR and reductions independently. Radius2m from point; all affected targets including allies; actual obstruction and immunity apply. Movement reduced2m for2 combat rounds including cast, nonstacking; no single-target staff range bonus. No extra attack.",
+        "elements": [
+          "Băng"
+        ],
+        "primary_element": "Băng"
       },
       {
         "id": "SK011",
@@ -302,7 +316,7 @@
         "target": "self",
         "duration_seconds": 3600,
         "staff_bonus": false,
-        "ready_at_elapsed_seconds": 362100,
+        "ready_at_elapsed_seconds": 475794,
         "learned_turn": 90,
         "learning_method": "ordinary",
         "formula_id": "FORM007",
@@ -343,7 +357,11 @@
         "formula_id": "FORM011",
         "contract": "Legal visible line15m long and1m wide, actual obstacles matter; one shared source damage roll, resolve each target's defense and reductions independently; friendly fire; no single-target range bonus; prior PRJ005 test credited, no extra cost.",
         "base_mana": 12,
-        "optimization_percent": 10
+        "optimization_percent": 10,
+        "elements": [
+          "Băng"
+        ],
+        "primary_element": "Băng"
       },
       {
         "id": "SK014",
@@ -365,6 +383,93 @@
         "duration_seconds": 7200,
         "staff_bonus": false,
         "contract": "Stationary non-damaging light at legal visible location within10m; fixed radius10m, duration120min; no shield or offensive multiplier."
+      },
+      {
+        "mastery": 0,
+        "action": "main",
+        "mana": 12,
+        "sta": 0,
+        "cd": 3,
+        "damage_type": "magic",
+        "penetration": 0,
+        "ready_at_elapsed_seconds": 534900,
+        "learned_turn": 130,
+        "learning_method": "ordinary",
+        "damage_source": "Compatible equipped spell focus, exact equipment multipliers by elemental tag.",
+        "id": "SK015",
+        "name": "Hỏa Cầu",
+        "rank": "Common II",
+        "threshold": 50,
+        "formula_id": "FORM008",
+        "elements": [
+          "Hỏa"
+        ],
+        "primary_element": "Hỏa",
+        "range_base_m": 12,
+        "aoe_radius_m": 2,
+        "target": "area",
+        "damage_multiplier": 1.35,
+        "staff_range_bonus": false,
+        "friendly_fire": true,
+        "contract": "One shared source roll for all targets in radius2m around legal visible point within12m, allies included. Can ignite flammable material when appropriate; no automatic burn."
+      },
+      {
+        "mastery": 0,
+        "action": "main",
+        "mana": 12,
+        "sta": 0,
+        "cd": 3,
+        "damage_type": "magic",
+        "penetration": 0,
+        "ready_at_elapsed_seconds": 534900,
+        "learned_turn": 130,
+        "learning_method": "ordinary",
+        "damage_source": "Compatible equipped spell focus, exact equipment multipliers by elemental tag.",
+        "id": "SK016",
+        "name": "Lôi Tiễn",
+        "rank": "Rare I",
+        "threshold": 90,
+        "formula_id": "FORM012",
+        "elements": [
+          "Lôi"
+        ],
+        "primary_element": "Lôi",
+        "range_base_m": 15,
+        "target": "single",
+        "damage_multiplier": 1.5,
+        "contract": "Single legal target, staff range bonus applies. No automatic stun or chaining."
+      },
+      {
+        "id": "SK017",
+        "name": "Tứ Nguyên Cộng Hưởng",
+        "rank": "Rare I",
+        "mastery": 0,
+        "threshold": 90,
+        "action": "passive",
+        "mana": 0,
+        "sta": 0,
+        "cd": 4,
+        "ready_at_elapsed_seconds": 543900,
+        "learned_turn": 131,
+        "learning_method": "verified_original_structure",
+        "formula_id": "FORM016",
+        "elements": [
+          "Phong",
+          "Băng",
+          "Hỏa",
+          "Lôi"
+        ],
+        "primary_element": null,
+        "passive": true,
+        "executable_as_active": false,
+        "contract": "Successful paid manual offensive elemental cast in actual combat counts at most one of Phong/Băng/Hỏa/Lôi if it hits an eligible hostile living/active target; no accumulation from scenery, deliberate friendly hits or autonomous echoes. Count distinct elements in current and previous3 rounds within same encounter. Main+secondary uses primary only; equal multi-element uses first not already accumulated in formula-declared stable element order (if none, first listed; refresh that element timestamp). Upon third distinct eligible element, release one fixed extra hit of missing element at a surviving hostile target hit by triggering cast (if multiple, target chosen by player when declared, otherwise stable entity ID). floor(0.5 * triggering cast's outgoing pre-defense raw damage), do not roll again or reapply outgoing multipliers, apply current elemental penetration then target's MR, elemental resistance, reductions, shields and HP cap. No status, AoE, extra action, MP, mastery for echoed source spell, or recursive trigger. If all hit targets already down, no echo; consume accumulated cycle and start cooldown when trigger condition reached. Clear cycle on activation and encounter end; no accumulation during four-round cooldown from triggering round's start. Once cooldown ready, start new cycle. Passive mastery +5 once per distinct meaningful encounter; no automatic evolution without rank contract.",
+        "echo_damage_fraction": 0.5,
+        "window_rounds": 4,
+        "distinct_elements_required": 3,
+        "tracking": {
+          "encounter_id": null,
+          "accumulated": []
+        }
       }
     ],
     "artifact_id": "ART001",
@@ -372,20 +477,51 @@
       "IT002",
       "IT037",
       "IT038",
-      "IT005",
-      "IT058",
-      "IT059"
+      "IT070",
+      "IT088",
+      "IT093",
+      "IT094",
+      "IT095",
+      "IT096",
+      "IT097",
+      "IT100"
     ],
     "status": "ready",
     "stat_basis": "No character ATK from T051 v11. Damage derived from selected equipped compatible weapon, documented innate attack, or spell-specific source. Stored attributes and weapon contracts are authoritative; displayed damage range is derived, never stored as a separate player attack stat. STR allocations no longer add universal ATK; earned levels no longer add ATK. Prior allocation and level receipts remain valid.",
-    "accuracy_bonus_from_alloc": 3,
+    "accuracy_bonus_from_alloc": 5,
     "evasion_bonus_from_alloc": 0,
     "currency": "Gold",
-    "local_location": "L02",
+    "local_location": "L05",
     "milestones": {
       "pending": [],
-      "completed": [],
-      "next_level": 5
+      "completed": [
+        {
+          "id": "MS005",
+          "level": 5,
+          "opened_turn": 124,
+          "completed_turn": 126,
+          "path": "Nguyên Tố Sư",
+          "contract": {
+            "milestone_id": "MS005",
+            "chosen_turn": 126,
+            "passive": "Cộng Hưởng Nguyên Tố",
+            "elemental_magic_penetration_percent": 15,
+            "ice_slow_bonus_m": 1,
+            "environmental_interactions": "actual defined effects only",
+            "eligibility_evidence": [
+              "T098 Băng Tiễn",
+              "T099 Lưỡi Gió",
+              "T106–110 Băng/Phong vs Nham Hùng"
+            ],
+            "cost": {
+              "mana": 0,
+              "gold": 0,
+              "seconds": 0
+            }
+          }
+        }
+      ],
+      "next_level": 10
     },
     "level_point_grants": [
       {
@@ -407,6 +543,12 @@
         "id": "LEVEL-PC001-004",
         "level": 4,
         "earned_turn": 100,
+        "total": 5
+      },
+      {
+        "id": "LEVEL-PC001-005",
+        "level": 5,
+        "earned_turn": 124,
         "total": 5
       }
     ],
@@ -452,6 +594,20 @@
         "total": 5,
         "free_points_before": 5,
         "free_points_after": 0
+      },
+      {
+        "id": "ALLOC-T125-001",
+        "turn": 125,
+        "points": {
+          "STR": 0,
+          "VIT": 0,
+          "AGI": 0,
+          "INT": 5,
+          "WIL": 0
+        },
+        "total": 5,
+        "free_points_before": 5,
+        "free_points_after": 0
       }
     ],
     "attribute_breakthroughs": {
@@ -478,14 +634,14 @@
           "source": "ASTER-D009"
         },
         "INT": {
-          "threshold": 10,
-          "passive": "Thông Thái I",
+          "threshold": 20,
+          "passive": "Thông Thái II",
           "effects": {
-            "magic_damage_bonus_percent": 20
+            "magic_damage_bonus_percent": 35
           },
           "event_utility": "Reasoning, Rune or puzzle interpretation, recognizing formula errors, informed dialogue and alternative solutions with accessible evidence; not free spell learning or guaranteed comprehension.",
-          "unlocked_at_turn": 51,
-          "source": "ALLOC-T051-001"
+          "unlocked_at_turn": 125,
+          "source": "ALLOC-T125-001"
         }
       },
       "policy_id": "ASTER-D009",
@@ -507,6 +663,12 @@
           "threshold": 10,
           "passive": "Thông Thái I",
           "turn": 51
+        },
+        {
+          "attribute": "INT",
+          "threshold": 20,
+          "passive": "Thông Thái II",
+          "turn": 125
         }
       ]
     },
@@ -599,6 +761,20 @@
             "SK007"
           ],
           "policy": "Show when PC or legal ally needs recovery."
+        },
+        {
+          "id": "CB05",
+          "name": "Hỏa — diện rộng",
+          "skill_ids": [
+            "SK015"
+          ]
+        },
+        {
+          "id": "CB06",
+          "name": "Lôi — dồn sát thương",
+          "skill_ids": [
+            "SK016"
+          ]
         }
       ],
       "contextual_skill_ids": [
@@ -610,13 +786,86 @@
         "SK014"
       ],
       "mechanical_change": false,
-      "free_command_access": true
+      "free_command_access": true,
+      "passive_skill_ids": [
+        "SK017"
+      ]
+    },
+    "path_contract": {
+      "milestone_id": "MS005",
+      "chosen_turn": 126,
+      "passive": "Cộng Hưởng Nguyên Tố",
+      "elemental_magic_penetration_percent": 15,
+      "ice_slow_bonus_m": 1,
+      "environmental_interactions": "actual defined effects only",
+      "eligibility_evidence": [
+        "T098 Băng Tiễn",
+        "T099 Lưỡi Gió",
+        "T106–110 Băng/Phong vs Nham Hùng"
+      ],
+      "cost": {
+        "mana": 0,
+        "gold": 0,
+        "seconds": 0
+      }
+    },
+    "equipment_slots": {
+      "main_weapon": [
+        "IT094"
+      ],
+      "offhand": [],
+      "head": [
+        "IT100"
+      ],
+      "body": [
+        "IT037"
+      ],
+      "cloak": [
+        "IT038"
+      ],
+      "hands": [],
+      "legs": [],
+      "feet": [
+        "IT095"
+      ],
+      "necklace": [],
+      "ring": [
+        "IT070",
+        "IT093"
+      ],
+      "bracelet": [
+        "IT088"
+      ],
+      "earring": [
+        "IT096"
+      ],
+      "belt": [
+        "IT097"
+      ],
+      "special": [],
+      "artifact": [
+        "IT002"
+      ]
+    },
+    "equipment_derived": {
+      "effective_attributes": {
+        "STR": 10,
+        "VIT": 10,
+        "AGI": 5,
+        "INT": 26,
+        "WIL": 10
+      },
+      "move_bonus_m": 1,
+      "effective_move_m": 6,
+      "elemental_penetration_percent": 25,
+      "elemental_damage_multiplier": 1.1,
+      "safe_rest_mana_per_hour": 15
     }
   },
   "scene": {
     "location": "S02",
     "combat": null,
-    "pending_choice": "T104: Day6 11:00:18 at Larkwood guild L02; Lv4 HP170/180 MANA101/155 STA125/130 EXP100/325 Gold379 INT15, STR10 VIT10 AGI5 WIL5, free0, DEF8 MR10 move5m spell accuracy+3. Fourteen learned skills, ten magic formulas, both optimization slots active. Q009 cancelled without penalty, Q011 completed and paid, Q010/Q012/Q013/Q014/Q015 available; D-rank eligible. Choose 1 accept/depart missing caravan Q012, 2 Nham Hùng Q014, 3 abandoned quarry Q015, 4 rest5h, 5 shop, 6 explore freely, 7 original magic design, 8 profile. v17 contextual combat grouping; no mechanical nerf. No combat.",
+    "pending_choice": "T132 Day7 15:05, Lv5 Nguyên Tố Sư HP190/235 MP153/195 STA135/135 EXP50/400 Gold392, base INT20 effective26 WIL base5 effective10, DEF13 MR13 move6, elemental pen25%; Ma Điển Kiến Tạo stage3, Tứ Nguyên Cộng Hưởng passive ready. Choose new quests, travel, return water station, or recover.",
     "discovered_regions": [
       "R02"
     ],
@@ -631,9 +880,10 @@
     "discovered_species": [
       "SP55",
       "SP56",
-      "SP57"
+      "SP57",
+      "SP58"
     ],
-    "local_location": "L02",
+    "local_location": "L05",
     "discovered_local_areas": [
       "L01",
       "L02",
@@ -649,7 +899,9 @@
       "L12",
       "L13",
       "L14",
-      "L15"
+      "L15",
+      "L16",
+      "L17"
     ],
     "visible_creatures": [],
     "features": [
@@ -774,6 +1026,34 @@
         "location": "L10",
         "status": "partially_explored",
         "notes": "Approx300m from farm by tracks; 9m dirt den under roots; CRE008 killed, loot and pouch17G/knife recovered, goods sold. Narrow rock fissure deeper, cold airflow, not explored."
+      },
+      {
+        "id": "FEAT016",
+        "name": "Khu khai thác gỗ phía bắc",
+        "location": "L16",
+        "status": "surveyed",
+        "notes": "Nham Hùng CRE009 dead, Q014 completed; no further camp survey."
+      },
+      {
+        "id": "FEAT017",
+        "name": "Hang Nham Hùng",
+        "location": "L17",
+        "status": "partially_explored",
+        "notes": "400m from logging site; den18m, ore seam mined out; pouch emptied; fissure6m, underground pool blue crystals5+1 harvested, downward tunnel25m. Gate destroyed T120; arch stable."
+      },
+      {
+        "id": "FEAT018",
+        "name": "Kho lưu trữ Elf cổ",
+        "location": "L17",
+        "status": "looted",
+        "notes": "Gate rubble, room14x10m, shelf and three chests emptied, north door leads to control chamber."
+      },
+      {
+        "id": "FEAT019",
+        "name": "Phòng điều tiết nước ngầm",
+        "location": "L17",
+        "status": "partially_explored",
+        "notes": "8x8m, wheel jammed, pipes I reservoir/II bypass closed, III pressurized from deep level; cabinet emptied, blueprint translated; no repair or operation, deeper routes unverified. Player left T124."
       }
     ],
     "discovered_creatures": [
@@ -783,10 +1063,11 @@
       "CRE004",
       "CRE005",
       "CRE006",
-      "CRE008"
+      "CRE008",
+      "CRE009"
     ],
     "position": {
-      "description": "Hội Mạo Hiểm Larkwood, Lena's D-rank board"
+      "description": "Larkwood, safe workspace near shops"
     },
     "phase": "exploration",
     "library_access": {
@@ -1304,6 +1585,43 @@
           "status": "recovered",
           "remaining_recoverable_items": []
         }
+      },
+      {
+        "id": "CRE009",
+        "species_id": "SP58",
+        "name": "Nham Hùng",
+        "level": 10,
+        "location": "L16",
+        "status": "dead",
+        "disposition": "none",
+        "intent": "none",
+        "hp": {
+          "current": 0,
+          "max": 330
+        },
+        "mr": 14,
+        "def": null,
+        "move_m": 5,
+        "agi": null,
+        "natural_damage_range": null,
+        "xp_reward": 125,
+        "gold_reward": 60,
+        "loot_source_id": "LOOT-CRE009",
+        "notes": "Rocky armor, high physical defense observed but exact DEF, AGI and damage not revealed. Initial distance18m. No attack landed.",
+        "defeated_turn": 111,
+        "reward_receipts": [
+          "XP-T111-001",
+          "PAY-T111-001",
+          "LEDGER-T111-001"
+        ],
+        "killed_turn": 112,
+        "loot_resolution": {
+          "turn": 112,
+          "source_id": "LOOT-CRE009",
+          "receipt_id": "LOOT-T112-001",
+          "status": "recovered",
+          "remaining_recoverable_items": []
+        }
       }
     ],
     "constructs": [
@@ -1414,8 +1732,8 @@
         "name": "Ủng da",
         "kind": "clothing",
         "qty": 1,
-        "owner": "PC001",
-        "equipped": true
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "equipped": false
       },
       {
         "id": "IT006",
@@ -1683,7 +2001,7 @@
         "name": "Khẩu phần",
         "kind": "consumable",
         "rank": "Common",
-        "qty": 4,
+        "qty": 3,
         "owner": "PC001",
         "acquired_turn": 30,
         "source_quote": "MQ029-07",
@@ -2077,7 +2395,7 @@
           "multiplier": 1.15,
           "scope": "offensive magic only; independent multiplier"
         },
-        "equipped": true
+        "equipped": false
       },
       {
         "id": "IT059",
@@ -2085,7 +2403,7 @@
         "kind": "weapon",
         "rank": "Rare III",
         "qty": 1,
-        "owner": "PC001",
+        "owner": "Larkwood merchants (Doran/Neris)",
         "acquired_turn": 87,
         "purchase_price_per_unit": 380,
         "source_quote": "MQ086-07",
@@ -2113,7 +2431,7 @@
             "future compatible learned damage spells"
           ]
         },
-        "equipped": true
+        "equipped": false
       },
       {
         "id": "IT060",
@@ -2247,6 +2565,489 @@
         "source_id": "LOOT-SILVERBROOK-DEN-POUCH",
         "acquired_turn": 102,
         "equipped": false
+      },
+      {
+        "id": "IT070",
+        "name": "Nhẫn Minh Triết",
+        "rank": "Rare II",
+        "qty": 1,
+        "kind": "accessory",
+        "owner": "PC001",
+        "source_id": "MQ104-04",
+        "acquired_turn": 105,
+        "contract": {
+          "slot": "ring",
+          "attribute_bonus": {
+            "INT": 4
+          }
+        },
+        "equipped": true,
+        "source_quote": "MQ104-04",
+        "seller": "NPC008",
+        "purchase_price_per_unit": 240
+      },
+      {
+        "id": "IT071",
+        "name": "Da Nham Hùng",
+        "rank": "Rare II",
+        "qty": 1,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-CRE009",
+        "acquired_turn": 112,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT072",
+        "name": "Nham Giáp",
+        "rank": "Rare II",
+        "qty": 5,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-CRE009",
+        "acquired_turn": 112,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT073",
+        "name": "Móng vuốt Nham Hùng",
+        "rank": "Rare I",
+        "qty": 4,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-CRE009",
+        "acquired_turn": 112,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT074",
+        "name": "Lõi ma thú hệ Thổ",
+        "rank": "Rare II",
+        "qty": 1,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-CRE009",
+        "acquired_turn": 112,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT075",
+        "name": "Thịt gấu",
+        "rank": "Common II",
+        "qty": 12,
+        "kind": "consumable",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-CRE009",
+        "acquired_turn": 112,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT076",
+        "name": "Túi vải cũ",
+        "rank": "Unranked",
+        "qty": 1,
+        "kind": "utility",
+        "owner": "PC001",
+        "source_id": "LOOT-BEAR-DEN-FLOOR",
+        "acquired_turn": 113,
+        "contract": {
+          "contents_status": "emptied"
+        },
+        "equipped": false
+      },
+      {
+        "id": "IT077",
+        "name": "Quặng sắt",
+        "rank": "Common II",
+        "qty": 10,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "DEPOSIT-BEAR-DEN",
+        "acquired_turn": 113,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT078",
+        "name": "Quặng đồng",
+        "rank": "Common I",
+        "qty": 7,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "DEPOSIT-BEAR-DEN",
+        "acquired_turn": 113,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT079",
+        "name": "Thạch tinh hệ Thổ",
+        "rank": "Rare I",
+        "qty": 3,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "DEPOSIT-BEAR-DEN",
+        "acquired_turn": 113,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT080",
+        "name": "Đá đánh lửa",
+        "rank": "Unranked",
+        "qty": 1,
+        "kind": "utility",
+        "owner": "PC001",
+        "source_id": "LOOT-DEN-POUCH",
+        "acquired_turn": 114,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT081",
+        "name": "Dây thừng 5m",
+        "rank": "Unranked",
+        "qty": 1,
+        "kind": "utility",
+        "owner": "PC001",
+        "source_id": "LOOT-DEN-POUCH",
+        "acquired_turn": 114,
+        "contract": {
+          "length_m": 5
+        },
+        "equipped": false
+      },
+      {
+        "id": "IT082",
+        "name": "Lam Thủy Tinh",
+        "rank": "Rare I",
+        "qty": 5,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "DEPOSIT-BEAR-POOL",
+        "acquired_turn": 115,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT083",
+        "name": "Lam Thủy Tinh tinh khiết",
+        "rank": "Rare II",
+        "qty": 1,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "DEPOSIT-BEAR-POOL",
+        "acquired_turn": 115,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT084",
+        "name": "Phiến đá khắc văn tự cổ",
+        "rank": "Document",
+        "qty": 1,
+        "kind": "document",
+        "owner": "PC001",
+        "source_id": "LOOT-ELF-WATER-STORAGE",
+        "acquired_turn": 121,
+        "contract": {
+          "translation": "Ancient Elf underground water regulation station; north chamber controls water and mana maintenance; no executable spell"
+        },
+        "equipped": false
+      },
+      {
+        "id": "IT085",
+        "name": "Hợp kim cổ đại",
+        "rank": "Unranked",
+        "qty": 8,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-ELF-WATER-STORAGE",
+        "acquired_turn": 121,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT086",
+        "name": "Bạc tinh luyện",
+        "rank": "Unranked",
+        "qty": 4,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-ELF-WATER-STORAGE",
+        "acquired_turn": 121,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT087",
+        "name": "Tinh thể ma lực",
+        "rank": "Unranked",
+        "qty": 2,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-ELF-WATER-STORAGE",
+        "acquired_turn": 121,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT088",
+        "name": "Vòng Tay Tĩnh Tâm",
+        "rank": "Rare II",
+        "qty": 1,
+        "kind": "accessory",
+        "owner": "PC001",
+        "source_id": "LOOT-ELF-WATER-STORAGE",
+        "acquired_turn": 121,
+        "contract": {
+          "slot": "bracelet",
+          "attribute_bonus": {
+            "WIL": 3
+          },
+          "safe_rest_mana_per_hour_bonus": 4
+        },
+        "equipped": true
+      },
+      {
+        "id": "IT089",
+        "name": "Bộ dụng cụ cơ khí cổ",
+        "rank": "Rare I",
+        "qty": 1,
+        "kind": "utility",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-ELF-WATER-CABINET",
+        "acquired_turn": 123,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT090",
+        "name": "Bánh răng hợp kim",
+        "rank": "Common III",
+        "qty": 3,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-ELF-WATER-CABINET",
+        "acquired_turn": 123,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT091",
+        "name": "Dầu bôi trơn",
+        "rank": "Common II",
+        "qty": 2,
+        "kind": "material",
+        "owner": "Larkwood merchants (Doran/Neris)",
+        "source_id": "LOOT-ELF-WATER-CABINET",
+        "acquired_turn": 123,
+        "contract": {},
+        "equipped": false
+      },
+      {
+        "id": "IT092",
+        "name": "Bản vẽ hệ thống điều tiết",
+        "rank": "Document",
+        "qty": 1,
+        "kind": "document",
+        "owner": "PC001",
+        "source_id": "LOOT-ELF-WATER-CABINET",
+        "acquired_turn": 123,
+        "contract": {
+          "translation": "Pipe I to reservoir closed; II bypass drain closed; III from deep level under pressure; wheel jammed by corrosion; tools/oil compatible; other lines not inspected"
+        },
+        "equipped": false
+      },
+      {
+        "id": "IT093",
+        "name": "Nhẫn Cộng Hưởng",
+        "rank": "Rare III",
+        "qty": 1,
+        "kind": "accessory",
+        "owner": "PC001",
+        "source_id": "MQ129-093",
+        "acquired_turn": 129,
+        "contract": {
+          "slot": "ring",
+          "elemental_damage_multiplier": 1.1,
+          "elemental_penetration_bonus_percent": 10
+        },
+        "equipped": true,
+        "source_quote": "MQ129-093",
+        "seller": "NPC008",
+        "purchase_price_per_unit": 420
+      },
+      {
+        "id": "IT094",
+        "name": "Trượng Nguyên Tố",
+        "rank": "Rare IV",
+        "qty": 1,
+        "kind": "weapon",
+        "owner": "PC001",
+        "source_id": "MQ129-094",
+        "acquired_turn": 129,
+        "contract": {
+          "slot": "main_weapon",
+          "damage_model": "weapon_scaling_v11",
+          "scaling_percent": {
+            "INT": 100
+          },
+          "bonus_damage_range": [
+            24,
+            32
+          ],
+          "elemental_spell_multiplier": 1.5,
+          "pure_magic_multiplier": 1.15,
+          "single_target_spell_range_bonus_m": 4,
+          "melee_range_m": 2.5,
+          "spell_focus": true,
+          "normal_damage_type": "physical",
+          "compatible_damage_skills": [
+            "future compatible learned damage spells",
+            "SK002"
+          ]
+        },
+        "equipped": true,
+        "source_quote": "MQ129-094",
+        "seller": "NPC007",
+        "purchase_price_per_unit": 680
+      },
+      {
+        "id": "IT095",
+        "name": "Ủng Lữ Phong",
+        "rank": "Rare I",
+        "qty": 1,
+        "kind": "clothing",
+        "owner": "PC001",
+        "source_id": "MQ129-095",
+        "acquired_turn": 129,
+        "contract": {
+          "slot": "feet",
+          "def": 2,
+          "max_hp": 15,
+          "move_bonus_m": 1
+        },
+        "equipped": true,
+        "source_quote": "MQ129-095",
+        "seller": "NPC007",
+        "purchase_price_per_unit": 160
+      },
+      {
+        "id": "IT096",
+        "name": "Khuyên Tai Linh Thức",
+        "rank": "Rare I",
+        "qty": 1,
+        "kind": "accessory",
+        "owner": "PC001",
+        "source_id": "MQ129-096",
+        "acquired_turn": 129,
+        "contract": {
+          "slot": "earring",
+          "attribute_bonus": {
+            "WIL": 2
+          },
+          "max_mana": 10
+        },
+        "equipped": true,
+        "source_quote": "MQ129-096",
+        "seller": "NPC008",
+        "purchase_price_per_unit": 140
+      },
+      {
+        "id": "IT097",
+        "name": "Thắt Lưng Sinh Mệnh",
+        "rank": "Rare I",
+        "qty": 1,
+        "kind": "accessory",
+        "owner": "PC001",
+        "source_id": "MQ129-097",
+        "acquired_turn": 129,
+        "contract": {
+          "slot": "belt",
+          "def": 1,
+          "max_hp": 30
+        },
+        "equipped": true,
+        "source_quote": "MQ129-097",
+        "seller": "NPC008",
+        "purchase_price_per_unit": 150
+      },
+      {
+        "id": "IT098",
+        "name": "Ma pháp Hỏa Cầu",
+        "rank": "Common II",
+        "qty": 1,
+        "kind": "formula_scroll",
+        "owner": "PC001",
+        "source_id": "MQ129-098",
+        "acquired_turn": 129,
+        "contract": {
+          "formula_id": "FORM008",
+          "element": "Hỏa",
+          "mana": 12,
+          "cd": 3,
+          "range_base_m": 12,
+          "aoe_radius_m": 2,
+          "damage_multiplier": 1.35,
+          "target": "area",
+          "friendly_fire": true
+        },
+        "equipped": false,
+        "source_quote": "MQ129-098",
+        "seller": "NPC006",
+        "purchase_price_per_unit": 45
+      },
+      {
+        "id": "IT099",
+        "name": "Ma pháp Lôi Tiễn",
+        "rank": "Rare I",
+        "qty": 1,
+        "kind": "formula_scroll",
+        "owner": "PC001",
+        "source_id": "MQ129-099",
+        "acquired_turn": 129,
+        "contract": {
+          "formula_id": "FORM012",
+          "element": "Lôi",
+          "mana": 12,
+          "cd": 3,
+          "range_base_m": 15,
+          "damage_multiplier": 1.5,
+          "target": "single",
+          "no_default_stun": true
+        },
+        "equipped": false,
+        "source_quote": "MQ129-099",
+        "seller": "NPC006",
+        "purchase_price_per_unit": 75
+      },
+      {
+        "id": "IT100",
+        "name": "Mũ Rune",
+        "rank": "Rare I",
+        "qty": 1,
+        "kind": "armor",
+        "owner": "PC001",
+        "source_id": "MQ129-100",
+        "acquired_turn": 129,
+        "contract": {
+          "slot": "head",
+          "def": 2,
+          "mr": 3,
+          "attribute_bonus": {
+            "INT": 2
+          }
+        },
+        "equipped": true,
+        "source_quote": "MQ129-100",
+        "seller": "NPC007",
+        "purchase_price_per_unit": 180
       }
     ],
     "organizations": [],
@@ -2259,10 +3060,6 @@
       "stacks": [
         {
           "item_id": "IT002",
-          "qty": 1
-        },
-        {
-          "item_id": "IT005",
           "qty": 1
         },
         {
@@ -2315,7 +3112,7 @@
         },
         {
           "item_id": "IT028",
-          "qty": 4
+          "qty": 3
         },
         {
           "item_id": "IT035",
@@ -2346,10 +3143,6 @@
           "qty": 1
         },
         {
-          "item_id": "IT059",
-          "qty": 1
-        },
-        {
           "item_id": "IT060",
           "qty": 2
         },
@@ -2367,6 +3160,66 @@
         },
         {
           "item_id": "IT064",
+          "qty": 1
+        },
+        {
+          "item_id": "IT070",
+          "qty": 1
+        },
+        {
+          "item_id": "IT076",
+          "qty": 1
+        },
+        {
+          "item_id": "IT080",
+          "qty": 1
+        },
+        {
+          "item_id": "IT081",
+          "qty": 1
+        },
+        {
+          "item_id": "IT084",
+          "qty": 1
+        },
+        {
+          "item_id": "IT088",
+          "qty": 1
+        },
+        {
+          "item_id": "IT092",
+          "qty": 1
+        },
+        {
+          "item_id": "IT093",
+          "qty": 1
+        },
+        {
+          "item_id": "IT094",
+          "qty": 1
+        },
+        {
+          "item_id": "IT095",
+          "qty": 1
+        },
+        {
+          "item_id": "IT096",
+          "qty": 1
+        },
+        {
+          "item_id": "IT097",
+          "qty": 1
+        },
+        {
+          "item_id": "IT098",
+          "qty": 1
+        },
+        {
+          "item_id": "IT099",
+          "qty": 1
+        },
+        {
+          "item_id": "IT100",
           "qty": 1
         }
       ]
@@ -2555,6 +3408,78 @@
         },
         {
           "item_id": "IT069",
+          "qty": 1
+        },
+        {
+          "item_id": "IT071",
+          "qty": 1
+        },
+        {
+          "item_id": "IT072",
+          "qty": 5
+        },
+        {
+          "item_id": "IT073",
+          "qty": 4
+        },
+        {
+          "item_id": "IT074",
+          "qty": 1
+        },
+        {
+          "item_id": "IT075",
+          "qty": 12
+        },
+        {
+          "item_id": "IT077",
+          "qty": 10
+        },
+        {
+          "item_id": "IT078",
+          "qty": 7
+        },
+        {
+          "item_id": "IT079",
+          "qty": 3
+        },
+        {
+          "item_id": "IT082",
+          "qty": 5
+        },
+        {
+          "item_id": "IT083",
+          "qty": 1
+        },
+        {
+          "item_id": "IT086",
+          "qty": 4
+        },
+        {
+          "item_id": "IT085",
+          "qty": 8
+        },
+        {
+          "item_id": "IT087",
+          "qty": 2
+        },
+        {
+          "item_id": "IT089",
+          "qty": 1
+        },
+        {
+          "item_id": "IT090",
+          "qty": 3
+        },
+        {
+          "item_id": "IT091",
+          "qty": 2
+        },
+        {
+          "item_id": "IT059",
+          "qty": 1
+        },
+        {
+          "item_id": "IT005",
           "qty": 1
         }
       ]
@@ -3054,16 +3979,16 @@
       "rank": "D",
       "issuer": "Hội Mạo Hiểm",
       "contact": "NPC004",
-      "status": "available",
+      "status": "completed",
       "offered_turn": 103,
-      "accepted_turn": null,
+      "accepted_turn": 105,
       "location": "R02",
       "objectives": [
         {
           "id": "Q014-O1",
           "type": "kill",
-          "target": "Nham Hùng occupying northern logging area",
-          "current": 0,
+          "target": "CRE009",
+          "current": 1,
           "target_count": 1
         }
       ],
@@ -3072,8 +3997,16 @@
         "xp": 150
       },
       "fee": 0,
-      "paid": false,
-      "eligibility": "PC001 eligible at T103"
+      "paid": true,
+      "eligibility": "PC001 eligible at T103",
+      "turn_in_ready": false,
+      "ready_turn": 112,
+      "completed_turn": 124,
+      "reward_receipts": [
+        "XP-T124-001",
+        "PAY-T124-001",
+        "LEDGER-T124-001"
+      ]
     },
     {
       "id": "Q015",
@@ -3162,7 +4095,7 @@
     }
   ],
   "world_pulses": {
-    "last_processed_minute": 660,
+    "last_processed_minute": 905,
     "active_regions": [
       "R02"
     ],
@@ -4000,6 +4933,251 @@
           }
         ],
         "balance_after": 379
+      },
+      {
+        "id": "LEDGER-T105-001",
+        "turn": 105,
+        "currency": "Gold",
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "amount": 240,
+        "item_id": "IT070",
+        "balance_after": 139
+      },
+      {
+        "id": "LEDGER-T111-001",
+        "turn": 111,
+        "currency": "Gold",
+        "type": "kill_reward",
+        "source_entity": "CRE009",
+        "payee": "PC001",
+        "amount": 60,
+        "balance_after": 199
+      },
+      {
+        "id": "LEDGER-T113-001",
+        "turn": 113,
+        "currency": "Gold",
+        "type": "found_currency",
+        "source_id": "LOOT-BEAR-DEN-FLOOR",
+        "payee": "PC001",
+        "amount": 11,
+        "balance_after": 210
+      },
+      {
+        "id": "LEDGER-T114-001",
+        "turn": 114,
+        "currency": "Gold",
+        "type": "found_currency",
+        "source_id": "LOOT-DEN-POUCH",
+        "payee": "PC001",
+        "amount": 23,
+        "balance_after": 233
+      },
+      {
+        "id": "LEDGER-T121-001",
+        "turn": 121,
+        "currency": "Gold",
+        "type": "found_currency",
+        "source_id": "LOOT-ELF-WATER-STORAGE",
+        "payee": "PC001",
+        "amount": 85,
+        "balance_after": 318
+      },
+      {
+        "id": "LEDGER-T124-001",
+        "turn": 124,
+        "currency": "Gold",
+        "type": "quest_reward",
+        "source_quest": "Q014",
+        "payee": "PC001",
+        "amount": 250,
+        "balance_after": 568
+      },
+      {
+        "id": "LEDGER-T128-001",
+        "turn": 128,
+        "currency": "Gold",
+        "type": "sale",
+        "payer": "Larkwood merchants (Doran/Neris)",
+        "payee": "PC001",
+        "amount": 1452,
+        "items": [
+          {
+            "item_id": "IT071",
+            "qty": 1
+          },
+          {
+            "item_id": "IT072",
+            "qty": 5
+          },
+          {
+            "item_id": "IT073",
+            "qty": 4
+          },
+          {
+            "item_id": "IT074",
+            "qty": 1
+          },
+          {
+            "item_id": "IT075",
+            "qty": 12
+          },
+          {
+            "item_id": "IT077",
+            "qty": 10
+          },
+          {
+            "item_id": "IT078",
+            "qty": 7
+          },
+          {
+            "item_id": "IT079",
+            "qty": 3
+          },
+          {
+            "item_id": "IT082",
+            "qty": 5
+          },
+          {
+            "item_id": "IT083",
+            "qty": 1
+          },
+          {
+            "item_id": "IT086",
+            "qty": 4
+          },
+          {
+            "item_id": "IT085",
+            "qty": 8
+          },
+          {
+            "item_id": "IT087",
+            "qty": 2
+          },
+          {
+            "item_id": "IT089",
+            "qty": 1
+          },
+          {
+            "item_id": "IT090",
+            "qty": 3
+          },
+          {
+            "item_id": "IT091",
+            "qty": 2
+          }
+        ],
+        "balance_after": 2020
+      },
+      {
+        "id": "LEDGER-T129-001",
+        "turn": 129,
+        "currency": "Gold",
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "amount": 420,
+        "item_id": "IT093",
+        "balance_after": 1600
+      },
+      {
+        "id": "LEDGER-T129-002",
+        "turn": 129,
+        "currency": "Gold",
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC007",
+        "amount": 680,
+        "item_id": "IT094",
+        "balance_after": 920
+      },
+      {
+        "id": "LEDGER-T129-003",
+        "turn": 129,
+        "currency": "Gold",
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC007",
+        "amount": 160,
+        "item_id": "IT095",
+        "balance_after": 760
+      },
+      {
+        "id": "LEDGER-T129-004",
+        "turn": 129,
+        "currency": "Gold",
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "amount": 140,
+        "item_id": "IT096",
+        "balance_after": 620
+      },
+      {
+        "id": "LEDGER-T129-005",
+        "turn": 129,
+        "currency": "Gold",
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "amount": 150,
+        "item_id": "IT097",
+        "balance_after": 470
+      },
+      {
+        "id": "LEDGER-T129-006",
+        "turn": 129,
+        "currency": "Gold",
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC006",
+        "amount": 45,
+        "item_id": "IT098",
+        "balance_after": 425
+      },
+      {
+        "id": "LEDGER-T129-007",
+        "turn": 129,
+        "currency": "Gold",
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC006",
+        "amount": 75,
+        "item_id": "IT099",
+        "balance_after": 350
+      },
+      {
+        "id": "LEDGER-T129-008",
+        "turn": 129,
+        "currency": "Gold",
+        "type": "purchase",
+        "payer": "PC001",
+        "payee": "NPC007",
+        "amount": 180,
+        "item_id": "IT100",
+        "balance_after": 170
+      },
+      {
+        "id": "LEDGER-T130-001",
+        "turn": 130,
+        "currency": "Gold",
+        "type": "sale",
+        "payer": "Larkwood merchants (Doran/Neris)",
+        "payee": "PC001",
+        "amount": 222,
+        "items": [
+          {
+            "item_id": "IT059",
+            "qty": 1
+          },
+          {
+            "item_id": "IT005",
+            "qty": 1
+          }
+        ],
+        "balance_after": 392
       }
     ],
     "market_quotes": [
@@ -4541,7 +5719,7 @@
         },
         "quoted_at_elapsed_seconds": 352500,
         "expiry_elapsed_seconds": null,
-        "status": "quoted"
+        "status": "superseded"
       },
       {
         "id": "MQ088-01",
@@ -4686,7 +5864,7 @@
         },
         "quoted_at_elapsed_seconds": 354600,
         "expiry_elapsed_seconds": null,
-        "status": "quoted"
+        "status": "superseded"
       },
       {
         "id": "MQ088-09",
@@ -4725,6 +5903,373 @@
           "no_default_stun": true
         },
         "quoted_at_elapsed_seconds": 354600,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "MQ104-04",
+        "seller": "NPC008",
+        "name": "Nhẫn Minh Triết",
+        "kind": "accessory",
+        "rank": "Rare II",
+        "location": "L05",
+        "stock": 0,
+        "unit_price": 240,
+        "currency": "Gold",
+        "contract": {
+          "slot": "ring",
+          "attribute_bonus": {
+            "INT": 4
+          }
+        },
+        "quoted_at_elapsed_seconds": 442818,
+        "expiry_elapsed_seconds": null,
+        "status": "purchased",
+        "purchased_turn": 105
+      },
+      {
+        "id": "MQ104-01",
+        "seller": "NPC007",
+        "name": "Ủng Lữ Phong",
+        "kind": "clothing",
+        "rank": "Rare I",
+        "location": "L05",
+        "stock": 1,
+        "unit_price": 160,
+        "currency": "Gold",
+        "contract": {
+          "move_bonus_m": 1
+        },
+        "quoted_at_elapsed_seconds": 442818,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "MQ104-02",
+        "seller": "NPC007",
+        "name": "Giáp Da Thạch Bì",
+        "kind": "armor",
+        "rank": "Rare II",
+        "location": "L05",
+        "stock": 1,
+        "unit_price": 230,
+        "currency": "Gold",
+        "contract": {
+          "def_delta": 3
+        },
+        "quoted_at_elapsed_seconds": 442818,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "MQ104-03",
+        "seller": "NPC007",
+        "name": "Áo Choàng Pháp Sư",
+        "kind": "clothing",
+        "rank": "Rare I",
+        "location": "L05",
+        "stock": 1,
+        "unit_price": 195,
+        "currency": "Gold",
+        "contract": {
+          "mr_delta": 2,
+          "max_mana_delta": 10
+        },
+        "quoted_at_elapsed_seconds": 442818,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "MQ129-093",
+        "seller": "NPC008",
+        "name": "Nhẫn Cộng Hưởng",
+        "kind": "accessory",
+        "rank": "Rare III",
+        "location": "L05",
+        "stock": 0,
+        "unit_price": 420,
+        "currency": "Gold",
+        "contract": {
+          "slot": "ring",
+          "elemental_damage_multiplier": 1.1,
+          "elemental_penetration_bonus_percent": 10
+        },
+        "quoted_at_elapsed_seconds": 524100,
+        "expiry_elapsed_seconds": null,
+        "status": "purchased",
+        "purchased_turn": 129
+      },
+      {
+        "id": "MQ129-094",
+        "seller": "NPC007",
+        "name": "Trượng Nguyên Tố",
+        "kind": "weapon",
+        "rank": "Rare IV",
+        "location": "L05",
+        "stock": 0,
+        "unit_price": 680,
+        "currency": "Gold",
+        "contract": {
+          "slot": "main_weapon",
+          "damage_model": "weapon_scaling_v11",
+          "scaling_percent": {
+            "INT": 100
+          },
+          "bonus_damage_range": [
+            24,
+            32
+          ],
+          "elemental_spell_multiplier": 1.5,
+          "pure_magic_multiplier": 1.15,
+          "single_target_spell_range_bonus_m": 4,
+          "melee_range_m": 2.5,
+          "spell_focus": true,
+          "normal_damage_type": "physical",
+          "compatible_damage_skills": [
+            "future compatible learned damage spells",
+            "SK002"
+          ]
+        },
+        "quoted_at_elapsed_seconds": 524100,
+        "expiry_elapsed_seconds": null,
+        "status": "purchased",
+        "purchased_turn": 129
+      },
+      {
+        "id": "MQ129-095",
+        "seller": "NPC007",
+        "name": "Ủng Lữ Phong",
+        "kind": "clothing",
+        "rank": "Rare I",
+        "location": "L05",
+        "stock": 0,
+        "unit_price": 160,
+        "currency": "Gold",
+        "contract": {
+          "slot": "feet",
+          "def": 2,
+          "max_hp": 15,
+          "move_bonus_m": 1
+        },
+        "quoted_at_elapsed_seconds": 524100,
+        "expiry_elapsed_seconds": null,
+        "status": "purchased",
+        "purchased_turn": 129
+      },
+      {
+        "id": "MQ129-096",
+        "seller": "NPC008",
+        "name": "Khuyên Tai Linh Thức",
+        "kind": "accessory",
+        "rank": "Rare I",
+        "location": "L05",
+        "stock": 0,
+        "unit_price": 140,
+        "currency": "Gold",
+        "contract": {
+          "slot": "earring",
+          "attribute_bonus": {
+            "WIL": 2
+          },
+          "max_mana": 10
+        },
+        "quoted_at_elapsed_seconds": 524100,
+        "expiry_elapsed_seconds": null,
+        "status": "purchased",
+        "purchased_turn": 129
+      },
+      {
+        "id": "MQ129-097",
+        "seller": "NPC008",
+        "name": "Thắt Lưng Sinh Mệnh",
+        "kind": "accessory",
+        "rank": "Rare I",
+        "location": "L05",
+        "stock": 0,
+        "unit_price": 150,
+        "currency": "Gold",
+        "contract": {
+          "slot": "belt",
+          "def": 1,
+          "max_hp": 30
+        },
+        "quoted_at_elapsed_seconds": 524100,
+        "expiry_elapsed_seconds": null,
+        "status": "purchased",
+        "purchased_turn": 129
+      },
+      {
+        "id": "MQ129-098",
+        "seller": "NPC006",
+        "name": "Ma pháp Hỏa Cầu",
+        "kind": "formula_scroll",
+        "rank": "Common II",
+        "location": "L05",
+        "stock": 0,
+        "unit_price": 45,
+        "currency": "Gold",
+        "contract": {
+          "formula_id": "FORM008",
+          "element": "Hỏa",
+          "mana": 12,
+          "cd": 3,
+          "range_base_m": 12,
+          "aoe_radius_m": 2,
+          "damage_multiplier": 1.35,
+          "target": "area",
+          "friendly_fire": true
+        },
+        "quoted_at_elapsed_seconds": 524100,
+        "expiry_elapsed_seconds": null,
+        "status": "purchased",
+        "purchased_turn": 129
+      },
+      {
+        "id": "MQ129-099",
+        "seller": "NPC006",
+        "name": "Ma pháp Lôi Tiễn",
+        "kind": "formula_scroll",
+        "rank": "Rare I",
+        "location": "L05",
+        "stock": 0,
+        "unit_price": 75,
+        "currency": "Gold",
+        "contract": {
+          "formula_id": "FORM012",
+          "element": "Lôi",
+          "mana": 12,
+          "cd": 3,
+          "range_base_m": 15,
+          "damage_multiplier": 1.5,
+          "target": "single",
+          "no_default_stun": true
+        },
+        "quoted_at_elapsed_seconds": 524100,
+        "expiry_elapsed_seconds": null,
+        "status": "purchased",
+        "purchased_turn": 129
+      },
+      {
+        "id": "MQ129-100",
+        "seller": "NPC007",
+        "name": "Mũ Rune",
+        "kind": "armor",
+        "rank": "Rare I",
+        "location": "L05",
+        "stock": 0,
+        "unit_price": 180,
+        "currency": "Gold",
+        "contract": {
+          "slot": "head",
+          "def": 2,
+          "mr": 3,
+          "attribute_bonus": {
+            "INT": 2
+          }
+        },
+        "quoted_at_elapsed_seconds": 524100,
+        "expiry_elapsed_seconds": null,
+        "status": "purchased",
+        "purchased_turn": 129
+      },
+      {
+        "id": "MQ129-A",
+        "seller": "NPC007",
+        "name": "Giáp Da Thạch Bì",
+        "kind": "armor",
+        "rank": "Rare II",
+        "location": "L05",
+        "stock": 1,
+        "unit_price": 230,
+        "currency": "Gold",
+        "contract": {
+          "slot": "body",
+          "def": 6,
+          "max_hp": 30
+        },
+        "quoted_at_elapsed_seconds": 524100,
+        "expiry_elapsed_seconds": null,
+        "status": "quoted"
+      },
+      {
+        "id": "MQ129-B",
+        "seller": "NPC007",
+        "name": "Áo Choàng Pháp Sư",
+        "kind": "clothing",
+        "rank": "Rare I",
+        "location": "L05",
+        "stock": 1,
+        "unit_price": 195,
+        "currency": "Gold",
+        "contract": {
+          "slot": "cloak",
+          "def": 2,
+          "mr": 4,
+          "max_mana": 20
+        },
+        "quoted_at_elapsed_seconds": 524100,
+        "expiry_elapsed_seconds": null,
+        "status": "quoted"
+      },
+      {
+        "id": "MQ129-C",
+        "seller": "NPC007",
+        "name": "Giáp Tay Khắc Ấn",
+        "kind": "armor",
+        "rank": "Rare II",
+        "location": "L05",
+        "stock": 1,
+        "unit_price": 210,
+        "currency": "Gold",
+        "contract": {
+          "slot": "hands",
+          "def": 3,
+          "max_hp": 15,
+          "attribute_bonus": {
+            "INT": 2
+          }
+        },
+        "quoted_at_elapsed_seconds": 524100,
+        "expiry_elapsed_seconds": null,
+        "status": "quoted"
+      },
+      {
+        "id": "MQ129-D",
+        "seller": "NPC007",
+        "name": "Giáp Chân Da Cứng",
+        "kind": "armor",
+        "rank": "Common III",
+        "location": "L05",
+        "stock": 1,
+        "unit_price": 110,
+        "currency": "Gold",
+        "contract": {
+          "slot": "legs",
+          "def": 3,
+          "max_hp": 20
+        },
+        "quoted_at_elapsed_seconds": 524100,
+        "expiry_elapsed_seconds": null,
+        "status": "quoted"
+      },
+      {
+        "id": "MQ129-E",
+        "seller": "NPC008",
+        "name": "Dây Chuyền Tinh Thạch",
+        "kind": "accessory",
+        "rank": "Rare II",
+        "location": "L05",
+        "stock": 1,
+        "unit_price": 290,
+        "currency": "Gold",
+        "contract": {
+          "slot": "necklace",
+          "attribute_bonus": {
+            "INT": 3
+          },
+          "max_mana": 25
+        },
+        "quoted_at_elapsed_seconds": 524100,
         "expiry_elapsed_seconds": null,
         "status": "quoted"
       }
@@ -5133,6 +6678,398 @@
         "expiry_elapsed_seconds": null,
         "status": "sold",
         "sold_turn": 103
+      },
+      {
+        "id": "BQ127-071",
+        "item_id": "IT071",
+        "unit_price": 110,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-072",
+        "item_id": "IT072",
+        "unit_price": 28,
+        "qty": 5,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-073",
+        "item_id": "IT073",
+        "unit_price": 18,
+        "qty": 4,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-074",
+        "item_id": "IT074",
+        "unit_price": 125,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-075",
+        "item_id": "IT075",
+        "unit_price": 4,
+        "qty": 12,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-077",
+        "item_id": "IT077",
+        "unit_price": 6,
+        "qty": 10,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-078",
+        "item_id": "IT078",
+        "unit_price": 4,
+        "qty": 7,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-079",
+        "item_id": "IT079",
+        "unit_price": 35,
+        "qty": 3,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-082",
+        "item_id": "IT082",
+        "unit_price": 30,
+        "qty": 5,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-083",
+        "item_id": "IT083",
+        "unit_price": 85,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-086",
+        "item_id": "IT086",
+        "unit_price": 22,
+        "qty": 4,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-085",
+        "item_id": "IT085",
+        "unit_price": 30,
+        "qty": 8,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-087",
+        "item_id": "IT087",
+        "unit_price": 45,
+        "qty": 2,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-089",
+        "item_id": "IT089",
+        "unit_price": 65,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-090",
+        "item_id": "IT090",
+        "unit_price": 12,
+        "qty": 3,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ127-091",
+        "item_id": "IT091",
+        "unit_price": 5,
+        "qty": 2,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 484302,
+        "expiry_elapsed_seconds": null,
+        "status": "superseded"
+      },
+      {
+        "id": "BQ128-071",
+        "item_id": "IT071",
+        "unit_price": 110,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-072",
+        "item_id": "IT072",
+        "unit_price": 28,
+        "qty": 5,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-073",
+        "item_id": "IT073",
+        "unit_price": 18,
+        "qty": 4,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-074",
+        "item_id": "IT074",
+        "unit_price": 125,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-075",
+        "item_id": "IT075",
+        "unit_price": 4,
+        "qty": 12,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-077",
+        "item_id": "IT077",
+        "unit_price": 6,
+        "qty": 10,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-078",
+        "item_id": "IT078",
+        "unit_price": 4,
+        "qty": 7,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-079",
+        "item_id": "IT079",
+        "unit_price": 35,
+        "qty": 3,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-082",
+        "item_id": "IT082",
+        "unit_price": 30,
+        "qty": 5,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-083",
+        "item_id": "IT083",
+        "unit_price": 85,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-086",
+        "item_id": "IT086",
+        "unit_price": 22,
+        "qty": 4,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-085",
+        "item_id": "IT085",
+        "unit_price": 30,
+        "qty": 8,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-087",
+        "item_id": "IT087",
+        "unit_price": 45,
+        "qty": 2,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-089",
+        "item_id": "IT089",
+        "unit_price": 65,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-090",
+        "item_id": "IT090",
+        "unit_price": 12,
+        "qty": 3,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ128-091",
+        "item_id": "IT091",
+        "unit_price": 5,
+        "qty": 2,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 522900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 128
+      },
+      {
+        "id": "BQ130-059",
+        "item_id": "IT059",
+        "unit_price": 210,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 525900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 130
+      },
+      {
+        "id": "BQ130-005",
+        "item_id": "IT005",
+        "unit_price": 12,
+        "qty": 1,
+        "currency": "Gold",
+        "buyer": "Larkwood merchants (Doran/Neris)",
+        "quoted_at_elapsed_seconds": 525900,
+        "expiry_elapsed_seconds": null,
+        "status": "sold",
+        "sold_turn": 130
       }
     ]
   },
@@ -5348,6 +7285,153 @@
       "evidence_ids": [
         "NOTE020"
       ]
+    },
+    {
+      "id": "PRJ008",
+      "name": "Học Hỏa Cầu",
+      "artifact_id": "ART001",
+      "status": "completed",
+      "started_turn": 130,
+      "completed_turn": 130,
+      "stage": 1,
+      "stage_count": 1,
+      "formula_id": "FORM008",
+      "source_skill_id": "SK015",
+      "learned_turn": 130,
+      "test": {
+        "elapsed_minutes": 40,
+        "mana": 6,
+        "success": true
+      },
+      "output_contract": {
+        "mastery": 0,
+        "action": "main",
+        "mana": 12,
+        "sta": 0,
+        "cd": 3,
+        "damage_type": "magic",
+        "penetration": 0,
+        "ready_at_elapsed_seconds": 534900,
+        "learned_turn": 130,
+        "learning_method": "ordinary",
+        "damage_source": "Compatible equipped spell focus, exact equipment multipliers by elemental tag.",
+        "id": "SK015",
+        "name": "Hỏa Cầu",
+        "rank": "Common II",
+        "threshold": 50,
+        "formula_id": "FORM008",
+        "elements": [
+          "Hỏa"
+        ],
+        "primary_element": "Hỏa",
+        "range_base_m": 12,
+        "aoe_radius_m": 2,
+        "target": "area",
+        "damage_multiplier": 1.35,
+        "staff_range_bonus": false,
+        "friendly_fire": true,
+        "contract": "One shared source roll for all targets in radius2m around legal visible point within12m, allies included. Can ignite flammable material when appropriate; no automatic burn."
+      }
+    },
+    {
+      "id": "PRJ009",
+      "name": "Học Lôi Tiễn",
+      "artifact_id": "ART001",
+      "status": "completed",
+      "started_turn": 130,
+      "completed_turn": 130,
+      "stage": 1,
+      "stage_count": 1,
+      "formula_id": "FORM012",
+      "source_skill_id": "SK016",
+      "learned_turn": 130,
+      "test": {
+        "elapsed_minutes": 40,
+        "mana": 6,
+        "success": true
+      },
+      "output_contract": {
+        "mastery": 0,
+        "action": "main",
+        "mana": 12,
+        "sta": 0,
+        "cd": 3,
+        "damage_type": "magic",
+        "penetration": 0,
+        "ready_at_elapsed_seconds": 534900,
+        "learned_turn": 130,
+        "learning_method": "ordinary",
+        "damage_source": "Compatible equipped spell focus, exact equipment multipliers by elemental tag.",
+        "id": "SK016",
+        "name": "Lôi Tiễn",
+        "rank": "Rare I",
+        "threshold": 90,
+        "formula_id": "FORM012",
+        "elements": [
+          "Lôi"
+        ],
+        "primary_element": "Lôi",
+        "range_base_m": 15,
+        "target": "single",
+        "damage_multiplier": 1.5,
+        "contract": "Single legal target, staff range bonus applies. No automatic stun or chaining."
+      }
+    },
+    {
+      "id": "PRJ010",
+      "name": "Sáng tạo Tứ Nguyên Cộng Hưởng",
+      "artifact_id": "ART001",
+      "status": "completed",
+      "started_turn": 131,
+      "completed_turn": 131,
+      "stage": 1,
+      "stage_count": 1,
+      "inputs": [
+        "understood elemental behavior and mana routing principles; independent trigger-memory-release architecture, not whole spell fusion"
+      ],
+      "formula_id": "FORM016",
+      "source_skill_id": "SK017",
+      "learned_turn": 131,
+      "test": {
+        "elapsed_minutes": 150,
+        "mana": 30,
+        "success": true
+      },
+      "output_contract": {
+        "id": "SK017",
+        "name": "Tứ Nguyên Cộng Hưởng",
+        "rank": "Rare I",
+        "mastery": 0,
+        "threshold": 90,
+        "action": "passive",
+        "mana": 0,
+        "sta": 0,
+        "cd": 4,
+        "ready_at_elapsed_seconds": 543900,
+        "learned_turn": 131,
+        "learning_method": "verified_original_structure",
+        "formula_id": "FORM016",
+        "elements": [
+          "Phong",
+          "Băng",
+          "Hỏa",
+          "Lôi"
+        ],
+        "primary_element": null,
+        "passive": true,
+        "executable_as_active": false,
+        "contract": "Successful paid manual offensive elemental cast in actual combat counts at most one of Phong/Băng/Hỏa/Lôi if it hits an eligible hostile living/active target; no accumulation from scenery, deliberate friendly hits or autonomous echoes. Count distinct elements in current and previous3 rounds within same encounter. Main+secondary uses primary only; equal multi-element uses first not already accumulated in formula-declared stable element order (if none, first listed; refresh that element timestamp). Upon third distinct eligible element, release one fixed extra hit of missing element at a surviving hostile target hit by triggering cast (if multiple, target chosen by player when declared, otherwise stable entity ID). floor(0.5 * triggering cast's outgoing pre-defense raw damage), do not roll again or reapply outgoing multipliers, apply current elemental penetration then target's MR, elemental resistance, reductions, shields and HP cap. No status, AoE, extra action, MP, mastery for echoed source spell, or recursive trigger. If all hit targets already down, no echo; consume accumulated cycle and start cooldown when trigger condition reached. Clear cycle on activation and encounter end; no accumulation during four-round cooldown from triggering round's start. Once cooldown ready, start new cycle. Passive mastery +5 once per distinct meaningful encounter; no automatic evolution without rank contract.",
+        "echo_damage_fraction": 0.5,
+        "window_rounds": 4,
+        "distinct_elements_required": 3,
+        "tracking": {
+          "encounter_id": null,
+          "accumulated": []
+        }
+      },
+      "evidence_ids": [
+        "NOTE021"
+      ]
     }
   ],
   "receipts": {
@@ -5486,6 +7570,22 @@
         "actor": "PC001",
         "source_quest": "Q011",
         "amount": 80,
+        "verified": true
+      },
+      {
+        "id": "XP-T111-001",
+        "turn": 111,
+        "actor": "PC001",
+        "source_entity": "CRE009",
+        "amount": 125,
+        "verified": true
+      },
+      {
+        "id": "XP-T124-001",
+        "turn": 124,
+        "actor": "PC001",
+        "source_quest": "Q014",
+        "amount": 150,
         "verified": true
       }
     ],
@@ -5773,6 +7873,202 @@
           }
         ],
         "gold": 17,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T112-001",
+        "turn": 112,
+        "actor": "PC001",
+        "source_id": "LOOT-CRE009",
+        "source": "LOOT-CRE009",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT071",
+            "qty": 1
+          },
+          {
+            "item_id": "IT072",
+            "qty": 5
+          },
+          {
+            "item_id": "IT073",
+            "qty": 4
+          },
+          {
+            "item_id": "IT074",
+            "qty": 1
+          },
+          {
+            "item_id": "IT075",
+            "qty": 12
+          }
+        ],
+        "gold": 0,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T113-001",
+        "turn": 113,
+        "actor": "PC001",
+        "source_id": "LOOT-BEAR-DEN-FLOOR",
+        "source": "LOOT-BEAR-DEN-FLOOR",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT076",
+            "qty": 1
+          }
+        ],
+        "gold": 11,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T113-002",
+        "turn": 113,
+        "actor": "PC001",
+        "source_id": "DEPOSIT-BEAR-DEN",
+        "source": "DEPOSIT-BEAR-DEN",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT077",
+            "qty": 6
+          },
+          {
+            "item_id": "IT078",
+            "qty": 4
+          },
+          {
+            "item_id": "IT079",
+            "qty": 2
+          }
+        ],
+        "gold": 0,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T114-001",
+        "turn": 114,
+        "actor": "PC001",
+        "source_id": "LOOT-DEN-POUCH",
+        "source": "LOOT-DEN-POUCH",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT080",
+            "qty": 1
+          },
+          {
+            "item_id": "IT081",
+            "qty": 1
+          }
+        ],
+        "gold": 23,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T114-002",
+        "turn": 114,
+        "actor": "PC001",
+        "source_id": "DEPOSIT-BEAR-DEN",
+        "source": "DEPOSIT-BEAR-DEN",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT077",
+            "qty": 4
+          },
+          {
+            "item_id": "IT078",
+            "qty": 3
+          },
+          {
+            "item_id": "IT079",
+            "qty": 1
+          }
+        ],
+        "gold": 0,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T115-001",
+        "turn": 115,
+        "actor": "PC001",
+        "source_id": "DEPOSIT-BEAR-POOL",
+        "source": "DEPOSIT-BEAR-POOL",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT082",
+            "qty": 5
+          },
+          {
+            "item_id": "IT083",
+            "qty": 1
+          }
+        ],
+        "gold": 0,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T121-001",
+        "turn": 121,
+        "actor": "PC001",
+        "source_id": "LOOT-ELF-WATER-STORAGE",
+        "source": "LOOT-ELF-WATER-STORAGE",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT084",
+            "qty": 1
+          },
+          {
+            "item_id": "IT085",
+            "qty": 8
+          },
+          {
+            "item_id": "IT086",
+            "qty": 4
+          },
+          {
+            "item_id": "IT087",
+            "qty": 2
+          },
+          {
+            "item_id": "IT088",
+            "qty": 1
+          }
+        ],
+        "gold": 85,
+        "verified": true
+      },
+      {
+        "id": "LOOT-T123-001",
+        "turn": 123,
+        "actor": "PC001",
+        "source_id": "LOOT-ELF-WATER-CABINET",
+        "source": "LOOT-ELF-WATER-CABINET",
+        "destination": "INV001",
+        "items": [
+          {
+            "item_id": "IT089",
+            "qty": 1
+          },
+          {
+            "item_id": "IT090",
+            "qty": 3
+          },
+          {
+            "item_id": "IT091",
+            "qty": 2
+          },
+          {
+            "item_id": "IT092",
+            "qty": 1
+          }
+        ],
+        "gold": 0,
         "verified": true
       }
     ],
@@ -6283,6 +8579,196 @@
           "IT067",
           "IT068",
           "IT069"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T105-001",
+        "turn": 105,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "currency": "Gold",
+        "amount": 240,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT070"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T111-001",
+        "turn": 111,
+        "actor": "PC001",
+        "source_entity": "CRE009",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 60,
+        "verified": true
+      },
+      {
+        "id": "PAY-T124-001",
+        "turn": 124,
+        "actor": "PC001",
+        "source_quest": "Q014",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 250,
+        "verified": true
+      },
+      {
+        "id": "PAY-T128-001",
+        "turn": 128,
+        "actor": "PC001",
+        "payer": "Larkwood merchants (Doran/Neris)",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 1452,
+        "purpose": "sale",
+        "item_ids": [
+          "IT071",
+          "IT072",
+          "IT073",
+          "IT074",
+          "IT075",
+          "IT077",
+          "IT078",
+          "IT079",
+          "IT082",
+          "IT083",
+          "IT086",
+          "IT085",
+          "IT087",
+          "IT089",
+          "IT090",
+          "IT091"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T129-001",
+        "turn": 129,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "currency": "Gold",
+        "amount": 420,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT093"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T129-002",
+        "turn": 129,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC007",
+        "currency": "Gold",
+        "amount": 680,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT094"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T129-003",
+        "turn": 129,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC007",
+        "currency": "Gold",
+        "amount": 160,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT095"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T129-004",
+        "turn": 129,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "currency": "Gold",
+        "amount": 140,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT096"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T129-005",
+        "turn": 129,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC008",
+        "currency": "Gold",
+        "amount": 150,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT097"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T129-006",
+        "turn": 129,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC006",
+        "currency": "Gold",
+        "amount": 45,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT098"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T129-007",
+        "turn": 129,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC006",
+        "currency": "Gold",
+        "amount": 75,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT099"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T129-008",
+        "turn": 129,
+        "actor": "PC001",
+        "payer": "PC001",
+        "payee": "NPC007",
+        "currency": "Gold",
+        "amount": 180,
+        "purpose": "purchase",
+        "item_ids": [
+          "IT100"
+        ],
+        "verified": true
+      },
+      {
+        "id": "PAY-T130-001",
+        "turn": 130,
+        "actor": "PC001",
+        "payer": "Larkwood merchants (Doran/Neris)",
+        "payee": "PC001",
+        "currency": "Gold",
+        "amount": 222,
+        "purpose": "sale",
+        "item_ids": [
+          "IT059",
+          "IT005"
         ],
         "verified": true
       }
@@ -7008,6 +9494,442 @@
           }
         ],
         "verified": true
+      },
+      {
+        "id": "TRANSFER-T105-001",
+        "turn": 105,
+        "actor": "PC001",
+        "source": "NPC008",
+        "destination": "INV001",
+        "source_owner": "NPC008",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT070",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T112-001",
+        "turn": 112,
+        "actor": "PC001",
+        "source": "LOOT-CRE009",
+        "destination": "INV001",
+        "source_owner": "LOOT-CRE009",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT071",
+            "qty": 1
+          },
+          {
+            "item_id": "IT072",
+            "qty": 5
+          },
+          {
+            "item_id": "IT073",
+            "qty": 4
+          },
+          {
+            "item_id": "IT074",
+            "qty": 1
+          },
+          {
+            "item_id": "IT075",
+            "qty": 12
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T113-001",
+        "turn": 113,
+        "actor": "PC001",
+        "source": "LOOT-BEAR-DEN-FLOOR",
+        "destination": "INV001",
+        "source_owner": "LOOT-BEAR-DEN-FLOOR",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT076",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T113-002",
+        "turn": 113,
+        "actor": "PC001",
+        "source": "DEPOSIT-BEAR-DEN",
+        "destination": "INV001",
+        "source_owner": "DEPOSIT-BEAR-DEN",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT077",
+            "qty": 6
+          },
+          {
+            "item_id": "IT078",
+            "qty": 4
+          },
+          {
+            "item_id": "IT079",
+            "qty": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T114-001",
+        "turn": 114,
+        "actor": "PC001",
+        "source": "LOOT-DEN-POUCH",
+        "destination": "INV001",
+        "source_owner": "LOOT-DEN-POUCH",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT080",
+            "qty": 1
+          },
+          {
+            "item_id": "IT081",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T114-002",
+        "turn": 114,
+        "actor": "PC001",
+        "source": "DEPOSIT-BEAR-DEN",
+        "destination": "INV001",
+        "source_owner": "DEPOSIT-BEAR-DEN",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT077",
+            "qty": 4
+          },
+          {
+            "item_id": "IT078",
+            "qty": 3
+          },
+          {
+            "item_id": "IT079",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T115-001",
+        "turn": 115,
+        "actor": "PC001",
+        "source": "DEPOSIT-BEAR-POOL",
+        "destination": "INV001",
+        "source_owner": "DEPOSIT-BEAR-POOL",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT082",
+            "qty": 5
+          },
+          {
+            "item_id": "IT083",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T121-001",
+        "turn": 121,
+        "actor": "PC001",
+        "source": "LOOT-ELF-WATER-STORAGE",
+        "destination": "INV001",
+        "source_owner": "LOOT-ELF-WATER-STORAGE",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT084",
+            "qty": 1
+          },
+          {
+            "item_id": "IT085",
+            "qty": 8
+          },
+          {
+            "item_id": "IT086",
+            "qty": 4
+          },
+          {
+            "item_id": "IT087",
+            "qty": 2
+          },
+          {
+            "item_id": "IT088",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T123-001",
+        "turn": 123,
+        "actor": "PC001",
+        "source": "LOOT-ELF-WATER-CABINET",
+        "destination": "INV001",
+        "source_owner": "LOOT-ELF-WATER-CABINET",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT089",
+            "qty": 1
+          },
+          {
+            "item_id": "IT090",
+            "qty": 3
+          },
+          {
+            "item_id": "IT091",
+            "qty": 2
+          },
+          {
+            "item_id": "IT092",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T128-001",
+        "turn": 128,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "INV005",
+        "source_owner": "PC001",
+        "destination_owner": "Larkwood merchants (Doran/Neris)",
+        "items": [
+          {
+            "item_id": "IT071",
+            "qty": 1
+          },
+          {
+            "item_id": "IT072",
+            "qty": 5
+          },
+          {
+            "item_id": "IT073",
+            "qty": 4
+          },
+          {
+            "item_id": "IT074",
+            "qty": 1
+          },
+          {
+            "item_id": "IT075",
+            "qty": 12
+          },
+          {
+            "item_id": "IT077",
+            "qty": 10
+          },
+          {
+            "item_id": "IT078",
+            "qty": 7
+          },
+          {
+            "item_id": "IT079",
+            "qty": 3
+          },
+          {
+            "item_id": "IT082",
+            "qty": 5
+          },
+          {
+            "item_id": "IT083",
+            "qty": 1
+          },
+          {
+            "item_id": "IT086",
+            "qty": 4
+          },
+          {
+            "item_id": "IT085",
+            "qty": 8
+          },
+          {
+            "item_id": "IT087",
+            "qty": 2
+          },
+          {
+            "item_id": "IT089",
+            "qty": 1
+          },
+          {
+            "item_id": "IT090",
+            "qty": 3
+          },
+          {
+            "item_id": "IT091",
+            "qty": 2
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T129-001",
+        "turn": 129,
+        "actor": "PC001",
+        "source": "NPC008",
+        "destination": "INV001",
+        "source_owner": "NPC008",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT093",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T129-002",
+        "turn": 129,
+        "actor": "PC001",
+        "source": "NPC007",
+        "destination": "INV001",
+        "source_owner": "NPC007",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT094",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T129-003",
+        "turn": 129,
+        "actor": "PC001",
+        "source": "NPC007",
+        "destination": "INV001",
+        "source_owner": "NPC007",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT095",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T129-004",
+        "turn": 129,
+        "actor": "PC001",
+        "source": "NPC008",
+        "destination": "INV001",
+        "source_owner": "NPC008",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT096",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T129-005",
+        "turn": 129,
+        "actor": "PC001",
+        "source": "NPC008",
+        "destination": "INV001",
+        "source_owner": "NPC008",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT097",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T129-006",
+        "turn": 129,
+        "actor": "PC001",
+        "source": "NPC006",
+        "destination": "INV001",
+        "source_owner": "NPC006",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT098",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T129-007",
+        "turn": 129,
+        "actor": "PC001",
+        "source": "NPC006",
+        "destination": "INV001",
+        "source_owner": "NPC006",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT099",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T129-008",
+        "turn": 129,
+        "actor": "PC001",
+        "source": "NPC007",
+        "destination": "INV001",
+        "source_owner": "NPC007",
+        "destination_owner": "PC001",
+        "items": [
+          {
+            "item_id": "IT100",
+            "qty": 1
+          }
+        ],
+        "verified": true
+      },
+      {
+        "id": "TRANSFER-T130-001",
+        "turn": 130,
+        "actor": "PC001",
+        "source": "INV001",
+        "destination": "INV005",
+        "source_owner": "PC001",
+        "destination_owner": "Larkwood merchants (Doran/Neris)",
+        "items": [
+          {
+            "item_id": "IT059",
+            "qty": 1
+          },
+          {
+            "item_id": "IT005",
+            "qty": 1
+          }
+        ],
+        "verified": true
       }
     ],
     "skill_mastery": [
@@ -7237,20 +10159,65 @@
         "delta": 5,
         "reason": "first distinct use against Lửng Hàm Đen in this encounter",
         "verified": true
+      },
+      {
+        "id": "MASTERY-T106-001",
+        "turn": 106,
+        "actor": "PC001",
+        "skill_id": "SK006",
+        "delta": 5,
+        "reason": "distinct effective application",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T107-001",
+        "turn": 107,
+        "actor": "PC001",
+        "skill_id": "SK008",
+        "delta": 5,
+        "reason": "distinct effective application",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T111-001",
+        "turn": 111,
+        "actor": "PC001",
+        "skill_id": "SK001",
+        "delta": 5,
+        "reason": "distinct effective application",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T116-001",
+        "turn": 116,
+        "actor": "PC001",
+        "skill_id": "SK003",
+        "delta": 5,
+        "reason": "distinct effective application",
+        "verified": true
+      },
+      {
+        "id": "MASTERY-T119-001",
+        "turn": 119,
+        "actor": "PC001",
+        "skill_id": "SK008",
+        "delta": 5,
+        "reason": "distinct effective application",
+        "verified": true
       }
     ]
   },
   "rng": {
     "algorithm": "xorshift32",
-    "seed": 2838295425,
-    "draw_index": 51
+    "seed": 3268900625,
+    "draw_index": 61
   },
   "journal": {
-    "last_event_id": "ASTER-T103",
-    "last_durable_turn": 103,
+    "last_event_id": "ASTER-T131",
+    "last_durable_turn": 131,
     "checkpoint_interval": 30,
-    "last_archived_turn": 90,
-    "next_periodic_checkpoint": 120,
+    "last_archived_turn": 120,
+    "next_periodic_checkpoint": 150,
     "turn_semantics_version": 6
   },
   "pending_questions": [],
@@ -7266,8 +10233,8 @@
       "item_id": "IT002",
       "owner": "PC001",
       "name": "Origin — Ma Điển Vô Hạn",
-      "stage": 2,
-      "stage_name": "Synthesis",
+      "stage": 3,
+      "stage_name": "Architect",
       "status": "evolved_bonded",
       "capacity": null,
       "formulas": [
@@ -7387,6 +10354,38 @@
           "accessible_from_turn": 93,
           "access_reason": "automatic v14",
           "optimized": false
+        },
+        {
+          "id": "FORM008",
+          "name": "Hỏa Cầu",
+          "source_skill_id": "SK015",
+          "status": "understood",
+          "research_basis": "IT098",
+          "learned_turn": 130,
+          "accessible_from_turn": 130,
+          "optimized": false
+        },
+        {
+          "id": "FORM012",
+          "name": "Lôi Tiễn",
+          "source_skill_id": "SK016",
+          "status": "understood",
+          "research_basis": "IT099",
+          "learned_turn": 130,
+          "accessible_from_turn": 130,
+          "optimized": false
+        },
+        {
+          "id": "FORM016",
+          "name": "Tứ Nguyên Cộng Hưởng",
+          "source_skill_id": "SK017",
+          "status": "understood",
+          "research_basis": "PRJ010",
+          "learned_turn": 131,
+          "accessible_from_turn": 131,
+          "optimized": false,
+          "passive": true,
+          "executable_as_active": false
         }
       ],
       "active_optimization": "FORM010",
@@ -7420,6 +10419,18 @@
         {
           "id": "PRJ007",
           "status": "completed"
+        },
+        {
+          "id": "PRJ008",
+          "status": "completed"
+        },
+        {
+          "id": "PRJ009",
+          "status": "completed"
+        },
+        {
+          "id": "PRJ010",
+          "status": "completed"
         }
       ],
       "capabilities": {
@@ -7427,8 +10438,8 @@
         "archive": "Unlimited automatic access to all genuinely understood magical formulas of the owner; formula index not a storage system. Verified unlearned research stays non-executable.",
         "optimization": "Optional one research project per eligible formula, applied immediately on success. Up to two active optimized formulas; shared formula cost policy and Metamagic stacking preserved.",
         "fusion": "A chosen research project includes verification and learning in one action on success; compatible genuinely understood formulas; establish inputs, effects, cost, time, and prerequisites. No separate repeat learning, no automatic rarity. Complex or incomplete research only when actual obstacles justify it.",
-        "creation": "Stage3 Kiến Tạo locked; one original structure research project may be undertaken at stage2 as qualification, using established principles. On success grant spell and automatic evolution if requirements met. No redundant test.",
-        "recast": "Main action; accessible understood executable learned formula only; actual formula cost and target limits; shared artifact recast CD4 (24 simulated seconds from activation) plus respect source cooldown; no extra attack or free duplication."
+        "creation": "Independent original spell design and component-level modification using established magical principles. Each project requires defined effects/cost/time; no free stats, extra actions or auto learning from mere proposals.",
+        "recast": "Main action; accessible understood executable learned formula only; actual formula cost and target limits; shared artifact recast CD4 (24 simulated seconds from activation) plus respect source cooldown; no extra attack or free duplication. Passive formulas are not active recast attacks; only actual contracted triggers apply."
       },
       "evolution": {
         "hard_cap": null,
@@ -7441,41 +10452,12 @@
         ],
         "policy": "Advance automatically on established meaningful demonstrated requirements, using existing real research, combat, exploration or other relevant evidence. No arbitrary test, ritual, shopping list or duplicate action. Define actual requirements and unlocks beforehand; genuine original-spell experiment may count toward stage3 and learn spell in same action; no automatic evolution from merely discussing or repeating completed evidence.",
         "next_stage_requirements": {
-          "stage": 3,
-          "name": "Architect",
-          "name_vi": "Kiến Tạo",
-          "status": "researching",
-          "requirements": [
-            {
-              "id": "ARC-R01",
-              "name": "Demonstrated compatible fusion",
-              "met": true,
-              "evidence": [
-                "PRJ002",
-                "PRJ003",
-                "PRJ005",
-                "PRJ006"
-              ]
-            },
-            {
-              "id": "ARC-R02",
-              "name": "Demonstrated formula modification/optimization",
-              "met": true,
-              "evidence": [
-                "PRJ004",
-                "PRJ007"
-              ]
-            },
-            {
-              "id": "ARC-R03",
-              "name": "Independently construct and verify a new magical structure from understood principles rather than simply combine complete spells",
-              "met": false
-            }
-          ],
-          "proposed_unlocks": {
-            "creation": "Independent spell design and component-level formula modification, using established magical principles; actual costs/limits in each contract; no storage capacity unlock"
-          },
-          "policy": "Meaningful research toward a real desired capability qualifies as evidence; no separate evolution exam, repeated verification, learning step, ritual or shopping list. One chosen original spell project is permitted as an exploratory stage2 project; if successful and all requirements met, learn resulting executable formula and evolve in that same action at no extra cost. No current automatic advancement without evidence of ARC-R03."
+          "stage": 4,
+          "name": "Dominion",
+          "name_vi": "Chi Phối",
+          "status": "not_yet_contracted",
+          "requirements": [],
+          "policy": "Define meaningful next-stage capability and actual prerequisites before progression; no automatic reward or arbitrary invented requirement."
         },
         "previous_proposal": {
           "superseded_turn": 52,
@@ -7567,6 +10549,62 @@
               "seconds": 0
             },
             "player_confirmed": true
+          },
+          {
+            "id": "EVOLVE-T131-001",
+            "turn": 131,
+            "from_stage": 2,
+            "to_stage": 3,
+            "evidence": "PRJ010",
+            "requirements": {
+              "stage": 3,
+              "name": "Architect",
+              "name_vi": "Kiến Tạo",
+              "status": "completed",
+              "requirements": [
+                {
+                  "id": "ARC-R01",
+                  "name": "Demonstrated compatible fusion",
+                  "met": true,
+                  "evidence": [
+                    "PRJ002",
+                    "PRJ003",
+                    "PRJ005",
+                    "PRJ006"
+                  ]
+                },
+                {
+                  "id": "ARC-R02",
+                  "name": "Demonstrated formula modification/optimization",
+                  "met": true,
+                  "evidence": [
+                    "PRJ004",
+                    "PRJ007"
+                  ]
+                },
+                {
+                  "id": "ARC-R03",
+                  "name": "Independently construct and verify a new magical structure from understood principles rather than simply combine complete spells",
+                  "met": true,
+                  "evidence": [
+                    "PRJ010",
+                    "NOTE021"
+                  ],
+                  "verified_turn": 131
+                }
+              ],
+              "proposed_unlocks": {
+                "creation": "Independent spell design and component-level formula modification, using established magical principles; actual costs/limits in each contract; no storage capacity unlock"
+              },
+              "policy": "Meaningful research toward a real desired capability qualifies as evidence; no separate evolution exam, repeated verification, learning step, ritual or shopping list. One chosen original spell project is permitted as an exploratory stage2 project; if successful and all requirements met, learn resulting executable formula and evolve in that same action at no extra cost. No current automatic advancement without evidence of ARC-R03."
+            },
+            "cost": {
+              "mana": 0,
+              "gold": 0,
+              "materials": [],
+              "seconds": 0
+            },
+            "automatic": true
           }
         ]
       },
@@ -7612,6 +10650,20 @@
           "name": "Quang Cầu",
           "status": "studied_ordinary",
           "acquired_turn": 89
+        },
+        {
+          "item_id": "IT098",
+          "formula_id": "FORM008",
+          "name": "Hỏa Cầu",
+          "status": "studied_ordinary",
+          "acquired_turn": 129
+        },
+        {
+          "item_id": "IT099",
+          "formula_id": "FORM012",
+          "name": "Lôi Tiễn",
+          "status": "studied_ordinary",
+          "acquired_turn": 129
         }
       ],
       "research_notes": [
@@ -7914,9 +10966,19 @@
             "Base12MP to effective11MP; no change to damage or other parameters."
           ],
           "limitations": "Both optimization slots now occupied; no additional discount."
+        },
+        {
+          "id": "NOTE021",
+          "turn": 131,
+          "name": "Tứ Nguyên Cộng Hưởng",
+          "type": "verified_original_structure",
+          "findings": [
+            "Independent element memory, one-tag-per-cast registration, missing-element release and lockout verified within chosen research"
+          ],
+          "limitations": "No separate combat proc yet; no mastery granted from development."
         }
       ],
-      "stage_name_vi": "Dung Hợp",
+      "stage_name_vi": "Kiến Tạo",
       "active_optimizations": [
         {
           "formula_id": "FORM010",

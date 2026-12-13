@@ -1,5 +1,5 @@
 {
-  "version": 17,
+  "version": 19,
   "combat": {
     "action_economy": {
       "move": 1,
@@ -23,7 +23,12 @@
     "round_seconds": 6,
     "action_economy_scope": "The move/main/minor/reaction limits apply per participant per 6-second combat round, not per numbered campaign turn. Reactions require a legal trigger. Run initiative and NPC actions for each round, including rounds inside a single campaign turn; a declared multi-round chain may continue only as long as its preconditions and authorization remain valid.",
     "spell_mana_cost": "From v10, follow progression.combined_attribute_traits.stacking.mana for eligible learned spells and artifact optimization. Preflight the actual cost before action; no extra discount on research or nonspell skills.",
-    "skill_potency": "Use progression.skill_effect_scaling v15 and explicit skill contract; proportional for appropriate potency, stepped/fixed/qualitative utility when appropriate. No blanket scaling requirement, no double counting or offensive bonuses on utility."
+    "skill_potency": "Use progression.skill_effect_scaling v15 and explicit skill contract; proportional for appropriate potency, stepped/fixed/qualitative utility when appropriate. No blanket scaling requirement, no double counting or offensive bonuses on utility.",
+    "elemental_composition": {
+      "effective_turn": 131,
+      "policy": "Elemental taxonomy for fusion: single-element, primary/secondary, equal dual/multi-element, or pure mana. Define actual elemental composition before learning; no forced primary element. Successful paid manual offensive elemental cast in actual combat counts at most one of Phong/Băng/Hỏa/Lôi if it hits an eligible hostile living/active target; no accumulation from scenery, deliberate friendly hits or autonomous echoes. Count distinct elements in current and previous3 rounds within same encounter. Main+secondary uses primary only; equal multi-element uses first not already accumulated in formula-declared stable element order (if none, first listed; refresh that element timestamp). Upon third distinct eligible element, release one fixed extra hit of missing element at a surviving hostile target hit by triggering cast (if multiple, target chosen by player when declared, otherwise stable entity ID). floor(0.5 * triggering cast's outgoing pre-defense raw damage), do not roll again or reapply outgoing multipliers, apply current elemental penetration then target's MR, elemental resistance, reductions, shields and HP cap. No status, AoE, extra action, MP, mastery for echoed source spell, or recursive trigger. If all hit targets already down, no echo; consume accumulated cycle and start cooldown when trigger condition reached. Clear cycle on activation and encounter end; no accumulation during four-round cooldown from triggering round's start. Once cooldown ready, start new cycle. Passive mastery +5 once per distinct meaningful encounter; no automatic evolution without rank contract.",
+      "penetration": "Add path15 and applicable equipped ring10 percentage points for eligible elemental attacks; clamp using existing AP cap0.8. Pure magic no elemental buffs. Gear multiplier only once; class ice slow adds1m once to existing slow effect, no automatic status on other spells."
+    }
   },
   "progression": {
     "starting_level": 1,
@@ -1191,18 +1196,36 @@
       "source_skill_id": "SK012"
     },
     {
-      "id": "FORM008",
+      "id": "SK015",
       "name": "Hỏa Cầu",
       "rank": "Common II",
       "mana": 12,
       "range_base_m": 12,
       "aoe_radius_m": 2,
       "damage_type": "magic",
-      "damage_multiplier": 1.4,
-      "damage_source": "Compatible equipped spell focus; otherwise documented unfocused source if legal. Use current source damage; applicable direct spell modifier. No double scaling.",
+      "damage_multiplier": 1.35,
+      "damage_source": "Compatible equipped spell focus, exact equipment multipliers by elemental tag.",
       "price": 45,
-      "status": "offered",
-      "learning": "not yet contracted"
+      "status": "learned",
+      "learning": "T130",
+      "mastery": 0,
+      "action": "main",
+      "sta": 0,
+      "cd": 3,
+      "penetration": 0,
+      "ready_at_elapsed_seconds": 534900,
+      "learned_turn": 130,
+      "learning_method": "ordinary",
+      "threshold": 50,
+      "formula_id": "FORM008",
+      "elements": [
+        "Hỏa"
+      ],
+      "primary_element": "Hỏa",
+      "target": "area",
+      "staff_range_bonus": false,
+      "friendly_fire": true,
+      "contract": "One shared source roll for all targets in radius2m around legal visible point within12m, allies included. Can ignite flammable material when appropriate; no automatic burn."
     },
     {
       "id": "FORM009",
@@ -1283,6 +1306,34 @@
         "additional_mana": 0,
         "additional_minutes": 0
       }
+    },
+    {
+      "mastery": 0,
+      "action": "main",
+      "mana": 12,
+      "sta": 0,
+      "cd": 3,
+      "damage_type": "magic",
+      "penetration": 0,
+      "ready_at_elapsed_seconds": 534900,
+      "learned_turn": 130,
+      "learning_method": "ordinary",
+      "damage_source": "Compatible equipped spell focus, exact equipment multipliers by elemental tag.",
+      "id": "FORM012",
+      "name": "Lôi Tiễn",
+      "rank": "Rare I",
+      "threshold": 90,
+      "formula_id": "FORM012",
+      "elements": [
+        "Lôi"
+      ],
+      "primary_element": "Lôi",
+      "range_base_m": 15,
+      "target": "single",
+      "damage_multiplier": 1.5,
+      "contract": "Single legal target, staff range bonus applies. No automatic stun or chaining.",
+      "source_skill_id": "SK016",
+      "status": "learned"
     }
   ],
   "research": {
@@ -1311,7 +1362,7 @@
         "optimization": "Optional, one chosen project, apply immediately; active capacity unchanged.",
         "artifact_evolution": "Use earned meaningful evidence, when documented requirements are all met automatically evolve in same action with no extra ceremony or payment.",
         "interface": "Do not repeatedly offer the same learning/confirmation/optimization menu for completed projects; keep world-first choices; allow legal ordered chains.",
-        "skill_growth": "Prioritize improvements and meaningful casting variations of existing magic rather than one extra standalone skill per fusion. A separate new skill requires distinct practical role/mechanic. Preserve v16 one-action successful learning; specify exact changes, mastery/rank/cooldown/cost relationship before commitment. No retroactive merge of existing spells."
+        "skill_growth": "Prioritize improvements and meaningful casting variations of existing magic rather than one extra standalone skill per fusion. A separate new skill requires distinct practical role/mechanic. Preserve v16 one-action successful learning; specify exact changes, mastery/rank/cooldown/cost relationship before commitment. No retroactive merge of existing spells. Passive original mechanisms and component-level changes allowed; one new role only when distinct."
       },
       "active_optimizations": 2
     },
@@ -1421,6 +1472,22 @@
       "effective_turn": 104,
       "decision": "Combat toolkit simplification: organize known combat skills into a small number of functional roles rather than displaying the full skill tree per turn. Four core combat role groups: Lưỡi Gió/default single attack with Ma Lực Xung fallback, Băng Thuật tactical single/line/area forms, Hộ Thuẫn general/projectile alternatives, Trị Liệu when useful. Cường Kích close-range fallback; minor sense/focus/analysis shown only when tactically meaningful; Quang Cầu/Quang Ấn mainly exploration light, still legal in combat when warranted. Offer normally 3–5 context-sensitive legal options with movement/terrain; not a mandatory cap. Do not hide an action needed for player intent or prevent free commands. This is grouping, not new skills or a mechanical merge: all individual formulas, mastery, rank, cooldowns, costs, optimizations, capabilities, and artifact unrestricted access remain intact; no shared CD, loadout slots, automatic casting, deletion or retroactive change. Future skill development prioritizes useful improvements or distinct modes of existing techniques rather than proliferating redundant names; a new independent ability only if meaningful new role/mechanic, and actual contract defined before research. v15 and v16 remain. No time/resource/RNG/turn change for revision.",
       "source": "User: tinh chỉnh skill lại vô danh đang mang nguyên 1 cái skill tree đi đánh nhau",
+      "elapsed_minutes": 0
+    },
+    {
+      "id": "ASTER-D018",
+      "version": 18,
+      "effective_turn": 129,
+      "decision": "Expand equipment slots: main/offhand1 each (actual weapon hand requirement applies), head/body/cloak/hands/legs/feet1 each, necklace1, ring2, bracelet2, earring2, belt1, special accessory1; artifact independent. Each armor/clothing piece should have appropriate basic DEF/MR/HP in new designs plus special effects, avoid automatic retrofit of old items. Distinct jewelry effects stack, duplicate unique effects do not. Equip only owned legal pieces; replacement removes old modifier; no automatic HP/MP refill from max increases. Attribute gear bonuses are effective for skills/source, not permanent milestones or allocation-derived stats.",
+      "source": "User equipment correction after T128; exact new stock and limits offered before T129 purchase",
+      "elapsed_minutes": 0
+    },
+    {
+      "id": "ASTER-D019",
+      "version": 19,
+      "effective_turn": 131,
+      "decision": "Elemental taxonomy for fusion: single-element, primary/secondary, equal dual/multi-element, or pure mana. Define actual elemental composition before learning; no forced primary element. Successful paid manual offensive elemental cast in actual combat counts at most one of Phong/Băng/Hỏa/Lôi if it hits an eligible hostile living/active target; no accumulation from scenery, deliberate friendly hits or autonomous echoes. Count distinct elements in current and previous3 rounds within same encounter. Main+secondary uses primary only; equal multi-element uses first not already accumulated in formula-declared stable element order (if none, first listed; refresh that element timestamp). Upon third distinct eligible element, release one fixed extra hit of missing element at a surviving hostile target hit by triggering cast (if multiple, target chosen by player when declared, otherwise stable entity ID). floor(0.5 * triggering cast's outgoing pre-defense raw damage), do not roll again or reapply outgoing multipliers, apply current elemental penetration then target's MR, elemental resistance, reductions, shields and HP cap. No status, AoE, extra action, MP, mastery for echoed source spell, or recursive trigger. If all hit targets already down, no echo; consume accumulated cycle and start cooldown when trigger condition reached. Clear cycle on activation and encounter end; no accumulation during four-round cooldown from triggering round's start. Once cooldown ready, start new cycle. Passive mastery +5 once per distinct meaningful encounter; no automatic evolution without rank contract.",
+      "source": "User accepted one element per Fusion cast and prior Tứ Nguyên Cộng Hưởng design; interpret Ok as approval to complete original research",
       "elapsed_minutes": 0
     }
   ],
@@ -1541,5 +1608,25 @@
         ]
       }
     }
+  },
+  "equipment": {
+    "slots": {
+      "main_weapon": 1,
+      "offhand": 1,
+      "head": 1,
+      "body": 1,
+      "cloak": 1,
+      "hands": 1,
+      "legs": 1,
+      "feet": 1,
+      "necklace": 1,
+      "ring": 2,
+      "bracelet": 2,
+      "earring": 2,
+      "belt": 1,
+      "special": 1,
+      "artifact": 1
+    },
+    "policy": "Expand equipment slots: main/offhand1 each (actual weapon hand requirement applies), head/body/cloak/hands/legs/feet1 each, necklace1, ring2, bracelet2, earring2, belt1, special accessory1; artifact independent. Each armor/clothing piece should have appropriate basic DEF/MR/HP in new designs plus special effects, avoid automatic retrofit of old items. Distinct jewelry effects stack, duplicate unique effects do not. Equip only owned legal pieces; replacement removes old modifier; no automatic HP/MP refill from max increases. Attribute gear bonuses are effective for skills/source, not permanent milestones or allocation-derived stats."
   }
 }
