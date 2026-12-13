@@ -11,7 +11,16 @@
       "rng_draws": [],
       "status": "initialized",
       "player_decisions": [],
-      "pending": "character creation"
+      "pending": "geography review and explicit approval, then character creation",
+      "design_decisions": [
+        {
+          "id": "ASTER-D001",
+          "scope": "design approval, not gameplay",
+          "decision": "User approved downstream systems but withheld geography design approval. Keep original geography as draft and block T001 until approval.",
+          "source": "user message: duyệt mấy cái dưới nhưng chưa duyệt thiết kế địa lý world",
+          "elapsed_minutes": 0
+        }
+      ]
     }
   ]
 }

@@ -14,7 +14,7 @@
   "scene": {
     "location": null,
     "combat": null,
-    "pending_choice": "create character and pick starting settlement",
+    "pending_choice": "Review and explicitly approve geography design before selecting starting settlement and playing T001.",
     "discovered_regions": [],
     "discovered_npcs": [],
     "discovered_species": []
@@ -30,7 +30,8 @@
         "motive": "recover cargo without losing crew",
         "disposition": "neutral",
         "status": "alive",
-        "known": false
+        "known": false,
+        "location_status": "PROVISIONAL_GEOGRAPHY"
       },
       {
         "id": "NPC002",
@@ -41,7 +42,8 @@
         "motive": "protect wildlife corridor",
         "disposition": "neutral",
         "status": "alive",
-        "known": false
+        "known": false,
+        "location_status": "PROVISIONAL_GEOGRAPHY"
       },
       {
         "id": "NPC003",
@@ -52,7 +54,8 @@
         "motive": "restore a broken production line",
         "disposition": "neutral",
         "status": "alive",
-        "known": false
+        "known": false,
+        "location_status": "PROVISIONAL_GEOGRAPHY"
       }
     ],
     "creatures": [],
@@ -142,6 +145,25 @@
     "last_durable_turn": 0,
     "checkpoint_interval": 20
   },
-  "pending_questions": [],
-  "old_world_imports": []
+  "pending_questions": [
+    "world geography design approval"
+  ],
+  "old_world_imports": [],
+  "design_gate": {
+    "geography": "DRAFT_NOT_APPROVED",
+    "gameplay_blocked": true,
+    "approved_scope": [
+      "species/ecology concepts",
+      "combat and progression rules",
+      "world simulation and GM protocol",
+      "structured persistence"
+    ],
+    "pending_scope": [
+      "global geography/topology",
+      "region boundaries and scale",
+      "settlement placements and route distances",
+      "species distribution and faction territorial placement",
+      "starting locations"
+    ]
+  }
 }

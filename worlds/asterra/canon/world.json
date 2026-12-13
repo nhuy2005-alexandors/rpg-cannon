@@ -391,5 +391,23 @@
       "premise": "Workshop apprenticeship and industrial salvage"
     }
   ],
-  "discovery_policy": "Only public map and discovered records shown in player view. No claim of omniscient player knowledge. All offscreen events use bounded GM simulation."
+  "discovery_policy": "Only public map and discovered records shown in player view. No claim of omniscient player knowledge. All offscreen events use bounded GM simulation.",
+  "design_approval": {
+    "status": "PARTIALLY_APPROVED",
+    "approved_scope": [
+      "species/ecology concepts",
+      "combat and progression rules",
+      "world simulation and GM protocol",
+      "structured persistence"
+    ],
+    "pending_scope": [
+      "global geography/topology",
+      "region boundaries and scale",
+      "settlement placements and route distances",
+      "species distribution and faction territorial placement",
+      "starting locations"
+    ],
+    "geography_status": "DRAFT_NOT_APPROVED",
+    "note": "Existing 8 regions, 8 settlements, 11 routes and their geographic references are provisional design data, not playable map canon. Species identities and ecology concepts retained; Rxx placements provisional. User explicitly withheld geography approval."
+  }
 }
