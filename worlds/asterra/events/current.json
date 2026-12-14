@@ -2,54 +2,40 @@
   "world_id": "asterra",
   "events": [
     {
-      "id": "ASTER-T180",
-      "turn": 180,
-      "action": "Absorb350min then eight distinct fire training exercises120min",
-      "elapsed_minutes": 470,
-      "elapsed_seconds": 28200,
+      "id": "ASTER-T210",
+      "turn": 210,
+      "action": "Award corrected boss XP once, dismiss ice wall, advance30m toward hall during enemy withdrawal from combat, hear surrender and mage offer",
+      "elapsed_minutes": 0.5,
+      "elapsed_seconds": 30,
       "changes": [
-        "MP120->295->199; Hấp Thụ15/90, Hỏa Cầu10->50 spent, successor Liệt Hỏa Cầu RareI0/90 learned immediately; no additional fee, XP or RNG."
+        "Lv10 HP324/385 MP71/345 STA126/160 EXP130/775 free10 cash454. T3 disarmed15m; mage armed negotiating20m; corpse passed but not looted. Ice wall dismissed, lava expired. Quang Cầu active. No further enemy attack/RNG or automatic spell. Fresh crack observed as old door revealed; truce pending, Q020 not ready."
       ],
       "receipts": [
-        "MASTERY-T180-001",
-        "MASTERY-T180-002",
-        "MASTERY-T180-003",
-        "MASTERY-T180-004",
-        "MASTERY-T180-005",
-        "MASTERY-T180-006",
-        "MASTERY-T180-007",
-        "MASTERY-T180-008",
-        "MASTERY-T180-009"
+        "XP-T210-001"
       ],
       "rng_draws": [],
       "status": "complete",
       "player_decisions": [
-        "Absorb350min then eight distinct fire training exercises120min"
+        "Award corrected boss XP once, dismiss ice wall, advance30m toward hall during enemy withdrawal from combat, hear surrender and mage offer"
       ],
       "substeps": [
         {
-          "id": "ASTER-T180-S01",
-          "elapsed_seconds": 28200,
-          "action": "Absorb350min then eight distinct fire training exercises120min",
+          "id": "ASTER-T210-S01",
+          "elapsed_seconds": 30,
+          "action": "Award corrected boss XP once, dismiss ice wall, advance30m toward hall during enemy withdrawal from combat, hear surrender and mage offer",
           "changes": [
-            "MP120->295->199; Hấp Thụ15/90, Hỏa Cầu10->50 spent, successor Liệt Hỏa Cầu RareI0/90 learned immediately; no additional fee, XP or RNG."
+            "Lv10 HP324/385 MP71/345 STA126/160 EXP130/775 free10 cash454. T3 disarmed15m; mage armed negotiating20m; corpse passed but not looted. Ice wall dismissed, lava expired. Quang Cầu active. No further enemy attack/RNG or automatic spell. Fresh crack observed as old door revealed; truce pending, Q020 not ready."
           ],
           "receipt_ids": [
-            "MASTERY-T180-001",
-            "MASTERY-T180-002",
-            "MASTERY-T180-003",
-            "MASTERY-T180-004",
-            "MASTERY-T180-005",
-            "MASTERY-T180-006",
-            "MASTERY-T180-007",
-            "MASTERY-T180-008",
-            "MASTERY-T180-009"
+            "XP-T210-001"
           ],
           "rng_draw_indices": []
         }
       ],
-      "pending": "T181 Day11 03:30, L22 friendly Hỏa Linh, HP295/305 MP199/295 STA118/145 EXP245/550 Gold141, Lv7 base INT30 effective43. Choose rest, pact, absorption evolution, egg transport, or return guild Q016/Q018 rewards900G560XP.",
-      "adjudications": []
+      "pending": "T211 Day13 12:31:12, mine main hall tense truce. Miner T3 surrendered15m, armed mage20m offers passage, old metal gate partly revealed by Rune, fresh wall crack. Boss corpse and T1/T2/V1/V2 unlooted; Q020 active/unpaid. Choices: question mage/worker, inspect Rune/door, demand disarm, allow departure, secure loot. PC Lv10 HP324/385 MP71/345 STA126/160 EXP130/775 gold454, free10. Ma Điển stage4; Quang Cầu16m expires13:10. Wagon outside with77kg newly loaded, total unweighed. No combat currently; all cooldowns elapsed.",
+      "adjudications": [
+        "T210 GM permits voluntary dismissal of own wall without cost and resolves 30m/30s approach after enemy disengagement; no skipped hostile turns or extra casts. User approved resonance casts at 50% with full hit effects and lava contact fix; actual echo spell range/target/CD retained, no retroactive change except T209 boss."
+      ]
     }
   ]
 }

@@ -871,6 +871,15 @@
       "role": "12m fissure beneath fire lizard den, chamber18x14m",
       "status": "partially explored",
       "discovered_turn": 176
+    },
+    {
+      "id": "L23",
+      "name": "Khu mỏ Goblin",
+      "region": "R02",
+      "parent_settlement": "S02",
+      "role": "Abandoned mine 12km northeast Larkwood; entrance, three-way junction, main hall and sealed gate.",
+      "status": "partially explored",
+      "discovered_turn": 192
     }
   ]
 }

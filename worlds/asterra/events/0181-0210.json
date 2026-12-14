@@ -1,0 +1,1323 @@
+{
+  "world_id": "asterra",
+  "events": [
+    {
+      "id": "ASTER-T181",
+      "turn": 181,
+      "action": "Research absorption evolution; build and charge incubator; collect eggs and rope; return and turn in Q016/Q018",
+      "elapsed_minutes": 375,
+      "elapsed_seconds": 22500,
+      "changes": [
+        "MP199→154, Rune10/50, ink1, fire crystals4, unfinished rune stones2, sold nothing yet; received900G560XP; Lv8 EXP255/625 gold1041 HP295/315 MP154/300 STA118/150 free5."
+      ],
+      "receipts": [
+        "TRANSFER-T181-001",
+        "LOOT-T181-001",
+        "TRANSFER-T181-002",
+        "MASTERY-T181-001",
+        "LEDGER-T181-001",
+        "XP-T181-001",
+        "LEDGER-T181-002",
+        "XP-T181-002"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Research absorption evolution; build and charge incubator; collect eggs and rope; return and turn in Q016/Q018"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T181-S01",
+          "elapsed_seconds": 22500,
+          "action": "Research absorption evolution; build and charge incubator; collect eggs and rope; return and turn in Q016/Q018",
+          "changes": [
+            "MP199→154, Rune10/50, ink1, fire crystals4, unfinished rune stones2, sold nothing yet; received900G560XP; Lv8 EXP255/625 gold1041 HP295/315 MP154/300 STA118/150 free5."
+          ],
+          "receipt_ids": [
+            "TRANSFER-T181-001",
+            "LOOT-T181-001",
+            "TRANSFER-T181-002",
+            "MASTERY-T181-001",
+            "LEDGER-T181-001",
+            "XP-T181-001",
+            "LEDGER-T181-002",
+            "XP-T181-002"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": [
+        "Incubator recipe 20MP construction +10MP charge, 90min, exact contract established. Absorption advancement not learned."
+      ]
+    },
+    {
+      "id": "ASTER-T182",
+      "turn": 182,
+      "action": "Allocate5 WIL, sell listed loot and inspect equipment",
+      "elapsed_minutes": 40,
+      "elapsed_seconds": 2400,
+      "changes": [
+        "WIL10 base/15 effective, MR23, Kiên Định5% post-MR reduction; cash2461; keep two lightning and two fire crystals, rare cores and eggs."
+      ],
+      "receipts": [
+        "TRANSFER-T182-001",
+        "LEDGER-T182-001",
+        "TRANSFER-T182-002",
+        "LEDGER-T182-002",
+        "TRANSFER-T182-003",
+        "LEDGER-T182-003",
+        "TRANSFER-T182-004",
+        "LEDGER-T182-004",
+        "TRANSFER-T182-005",
+        "LEDGER-T182-005",
+        "TRANSFER-T182-006",
+        "LEDGER-T182-006",
+        "TRANSFER-T182-007",
+        "LEDGER-T182-007",
+        "TRANSFER-T182-008",
+        "LEDGER-T182-008",
+        "TRANSFER-T182-009",
+        "LEDGER-T182-009",
+        "TRANSFER-T182-010",
+        "LEDGER-T182-010",
+        "TRANSFER-T182-011",
+        "LEDGER-T182-011",
+        "TRANSFER-T182-012",
+        "LEDGER-T182-012",
+        "TRANSFER-T182-013",
+        "LEDGER-T182-013",
+        "TRANSFER-T182-014",
+        "LEDGER-T182-014"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Allocate5 WIL, sell listed loot and inspect equipment"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T182-S01",
+          "elapsed_seconds": 2400,
+          "action": "Allocate5 WIL, sell listed loot and inspect equipment",
+          "changes": [
+            "WIL10 base/15 effective, MR23, Kiên Định5% post-MR reduction; cash2461; keep two lightning and two fire crystals, rare cores and eggs."
+          ],
+          "receipt_ids": [
+            "TRANSFER-T182-001",
+            "LEDGER-T182-001",
+            "TRANSFER-T182-002",
+            "LEDGER-T182-002",
+            "TRANSFER-T182-003",
+            "LEDGER-T182-003",
+            "TRANSFER-T182-004",
+            "LEDGER-T182-004",
+            "TRANSFER-T182-005",
+            "LEDGER-T182-005",
+            "TRANSFER-T182-006",
+            "LEDGER-T182-006",
+            "TRANSFER-T182-007",
+            "LEDGER-T182-007",
+            "TRANSFER-T182-008",
+            "LEDGER-T182-008",
+            "TRANSFER-T182-009",
+            "LEDGER-T182-009",
+            "TRANSFER-T182-010",
+            "LEDGER-T182-010",
+            "TRANSFER-T182-011",
+            "LEDGER-T182-011",
+            "TRANSFER-T182-012",
+            "LEDGER-T182-012",
+            "TRANSFER-T182-013",
+            "LEDGER-T182-013",
+            "TRANSFER-T182-014",
+            "LEDGER-T182-014"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T183",
+      "turn": 183,
+      "action": "Buy/equip five selected items plus ink, sell three live eggs",
+      "elapsed_minutes": 35,
+      "elapsed_seconds": 2100,
+      "changes": [
+        "Cash1311, INT51 WIL18 DEF28 MR31 HP295/365 MP154/335, incubator retained empty, Mũ Rune retained until T184."
+      ],
+      "receipts": [
+        "LEDGER-T183-001",
+        "PAY-T183-001",
+        "TRANSFER-T183-001",
+        "LEDGER-T183-002",
+        "PAY-T183-002",
+        "TRANSFER-T183-002",
+        "LEDGER-T183-003",
+        "PAY-T183-003",
+        "TRANSFER-T183-003",
+        "LEDGER-T183-004",
+        "PAY-T183-004",
+        "TRANSFER-T183-004",
+        "LEDGER-T183-005",
+        "PAY-T183-005",
+        "TRANSFER-T183-005",
+        "LEDGER-T183-006",
+        "PAY-T183-006",
+        "TRANSFER-T183-006",
+        "TRANSFER-T183-007",
+        "LEDGER-T183-007"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Buy/equip five selected items plus ink, sell three live eggs"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T183-S01",
+          "elapsed_seconds": 2100,
+          "action": "Buy/equip five selected items plus ink, sell three live eggs",
+          "changes": [
+            "Cash1311, INT51 WIL18 DEF28 MR31 HP295/365 MP154/335, incubator retained empty, Mũ Rune retained until T184."
+          ],
+          "receipt_ids": [
+            "LEDGER-T183-001",
+            "PAY-T183-001",
+            "TRANSFER-T183-001",
+            "LEDGER-T183-002",
+            "PAY-T183-002",
+            "TRANSFER-T183-002",
+            "LEDGER-T183-003",
+            "PAY-T183-003",
+            "TRANSFER-T183-003",
+            "LEDGER-T183-004",
+            "PAY-T183-004",
+            "TRANSFER-T183-004",
+            "LEDGER-T183-005",
+            "PAY-T183-005",
+            "TRANSFER-T183-005",
+            "LEDGER-T183-006",
+            "PAY-T183-006",
+            "TRANSFER-T183-006",
+            "TRANSFER-T183-007",
+            "LEDGER-T183-007"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": [
+        "Original selection was conveyed through UI and narrated as these exact six purchase rows; retain that adjudicated transaction."
+      ]
+    },
+    {
+      "id": "ASTER-T184",
+      "turn": 184,
+      "action": "Sell old Mũ Rune and inspect magic manuals",
+      "elapsed_minutes": 25,
+      "elapsed_seconds": 1500,
+      "changes": [
+        "Cash1396. Offered Hỏa Tiễn120, Băng Giáp230, Thạch Bích260, Phong Bộ280, Lôi Giáp350, Thanh Tẩy300, Ma Lực Liên Kết380; only later purchased two."
+      ],
+      "receipts": [
+        "TRANSFER-T184-001",
+        "LEDGER-T184-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Sell old Mũ Rune and inspect magic manuals"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T184-S01",
+          "elapsed_seconds": 1500,
+          "action": "Sell old Mũ Rune and inspect magic manuals",
+          "changes": [
+            "Cash1396. Offered Hỏa Tiễn120, Băng Giáp230, Thạch Bích260, Phong Bộ280, Lôi Giáp350, Thanh Tẩy300, Ma Lực Liên Kết380; only later purchased two."
+          ],
+          "receipt_ids": [
+            "TRANSFER-T184-001",
+            "LEDGER-T184-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T185",
+      "turn": 185,
+      "action": "Purchase and learn Phong Bộ and Thạch Bích",
+      "elapsed_minutes": 90,
+      "elapsed_seconds": 5400,
+      "changes": [
+        "No MP; two independent nonoffensive lineages; gold856."
+      ],
+      "receipts": [
+        "LEDGER-T185-001",
+        "PAY-T185-001",
+        "LEDGER-T185-002",
+        "PAY-T185-002",
+        "TRANSFER-T185-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Purchase and learn Phong Bộ and Thạch Bích"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T185-S01",
+          "elapsed_seconds": 5400,
+          "action": "Purchase and learn Phong Bộ and Thạch Bích",
+          "changes": [
+            "No MP; two independent nonoffensive lineages; gold856."
+          ],
+          "receipt_ids": [
+            "LEDGER-T185-001",
+            "PAY-T185-001",
+            "LEDGER-T185-002",
+            "PAY-T185-002",
+            "TRANSFER-T185-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T186",
+      "turn": 186,
+      "action": "Register tower notice, return and restore guardian",
+      "elapsed_minutes": 270,
+      "elapsed_seconds": 16200,
+      "changes": [
+        "MP114; all guardian materials consumed once, oil1 remains; no fee yet, official title day19 pending200G; guardian360HP active, Rune15/50."
+      ],
+      "receipts": [
+        "TRANSFER-T186-001",
+        "MASTERY-T186-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Register tower notice, return and restore guardian"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T186-S01",
+          "elapsed_seconds": 16200,
+          "action": "Register tower notice, return and restore guardian",
+          "changes": [
+            "MP114; all guardian materials consumed once, oil1 remains; no fee yet, official title day19 pending200G; guardian360HP active, Rune15/50."
+          ],
+          "receipt_ids": [
+            "TRANSFER-T186-001",
+            "MASTERY-T186-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T187",
+      "turn": 187,
+      "action": "Absorb450min to full MP; research six new fusion contracts120min",
+      "elapsed_minutes": 570,
+      "elapsed_seconds": 34200,
+      "changes": [
+        "MP114→335→315; no repeated absorption mastery. Six new formulas theory only; 20MP per creation90min."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Absorb450min to full MP; research six new fusion contracts120min"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T187-S01",
+          "elapsed_seconds": 34200,
+          "action": "Absorb450min to full MP; research six new fusion contracts120min",
+          "changes": [
+            "MP114→335→315; no repeated absorption mastery. Six new formulas theory only; 20MP per creation90min."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T188",
+      "turn": 188,
+      "action": "Construct and learn six fusion spells",
+      "elapsed_minutes": 540,
+      "elapsed_seconds": 32400,
+      "changes": [
+        "All six learned at mastery0/90; MP195; no components consumed."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Construct and learn six fusion spells"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T188-S01",
+          "elapsed_seconds": 32400,
+          "action": "Construct and learn six fusion spells",
+          "changes": [
+            "All six learned at mastery0/90; MP195; no components consumed."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T189",
+      "turn": 189,
+      "action": "Confirm Ma Pháp Trang Bị and prepare exact eight branches",
+      "elapsed_minutes": 10,
+      "elapsed_seconds": 600,
+      "changes": [
+        "6 elemental (Thủy2 Hỏa1 Thổ1 Phong1 Lôi1) and 2 support; no mana; all other learned spells available outside battle."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Confirm Ma Pháp Trang Bị and prepare exact eight branches"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T189-S01",
+          "elapsed_seconds": 600,
+          "action": "Confirm Ma Pháp Trang Bị and prepare exact eight branches",
+          "changes": [
+            "6 elemental (Thủy2 Hỏa1 Thổ1 Phong1 Lôi1) and 2 support; no mana; all other learned spells available outside battle."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T190",
+      "turn": 190,
+      "action": "Absorb280min, rest480min, research90min Origin",
+      "elapsed_minutes": 850,
+      "elapsed_seconds": 51000,
+      "changes": [
+        "Full HP365 STA150, MP315 after20 research; rations10, horse feed9; proposed stage4 needs3 distinct verified combat fusions."
+      ],
+      "receipts": [
+        "TRANSFER-T190-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Absorb280min, rest480min, research90min Origin"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T190-S01",
+          "elapsed_seconds": 51000,
+          "action": "Absorb280min, rest480min, research90min Origin",
+          "changes": [
+            "Full HP365 STA150, MP315 after20 research; rations10, horse feed9; proposed stage4 needs3 distinct verified combat fusions."
+          ],
+          "receipt_ids": [
+            "TRANSFER-T190-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T191",
+      "turn": 191,
+      "action": "Travel to guild and view C quests; confirm Origin redesign outside turn",
+      "elapsed_minutes": 345,
+      "elapsed_seconds": 20700,
+      "changes": [
+        "MP315 HP365 STA150 cash856; no quest accepted; new quests Q020–023."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Travel to guild and view C quests; confirm Origin redesign outside turn"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T191-S01",
+          "elapsed_seconds": 20700,
+          "action": "Travel to guild and view C quests; confirm Origin redesign outside turn",
+          "changes": [
+            "MP315 HP365 STA150 cash856; no quest accepted; new quests Q020–023."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": [
+        "User approved removal of research/optimization slots, environmental information only, no spell suggestions, independent Origin mastery. Subsequent discussion approves conscious assistant at stage4 with 35% ST/heal/shield/object HP and 100% utility. No extra action cost to discuss."
+      ]
+    },
+    {
+      "id": "ASTER-T192",
+      "turn": 192,
+      "action": "Buy supplies440G, accept Q020, travel12km and scout entrance",
+      "elapsed_minutes": 160,
+      "elapsed_seconds": 9600,
+      "changes": [
+        "Gold416, ration20 horse feed19 HP pot6 MP pot10; gaps22/24/32m; three Goblins unaware."
+      ],
+      "receipts": [
+        "LEDGER-T192-001",
+        "PAY-T192-001",
+        "TRANSFER-T192-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Buy supplies440G, accept Q020, travel12km and scout entrance"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T192-S01",
+          "elapsed_seconds": 9600,
+          "action": "Buy supplies440G, accept Q020, travel12km and scout entrance",
+          "changes": [
+            "Gold416, ration20 horse feed19 HP pot6 MP pot10; gaps22/24/32m; three Goblins unaware."
+          ],
+          "receipt_ids": [
+            "LEDGER-T192-001",
+            "PAY-T192-001",
+            "TRANSFER-T192-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T193",
+      "turn": 193,
+      "action": "Approach6m, observe guards and minerals",
+      "elapsed_minutes": 15,
+      "elapsed_seconds": 900,
+      "changes": [
+        "G1 Lv10 16m, G2 Lv11 18m, G3 Lv10 26m on2m platform; G1/G2 separation3m. No costs."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Approach6m, observe guards and minerals"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T193-S01",
+          "elapsed_seconds": 900,
+          "action": "Approach6m, observe guards and minerals",
+          "changes": [
+            "G1 Lv10 16m, G2 Lv11 18m, G3 Lv10 26m on2m platform; G1/G2 separation3m. No costs."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T194",
+      "turn": 194,
+      "action": "Initiate exterior combat, act first",
+      "elapsed_minutes": 0,
+      "elapsed_seconds": 0,
+      "changes": [
+        "Enemy HP210/260/185, initial gaps16/18/26m, all spells ready; no combat round yet."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Initiate exterior combat, act first"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T194-S01",
+          "elapsed_seconds": 0,
+          "action": "Initiate exterior combat, act first",
+          "changes": [
+            "Enemy HP210/260/185, initial gaps16/18/26m, all spells ready; no combat round yet."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T195",
+      "turn": 195,
+      "action": "Lôi Bộ, advance6m, Bão Lửa G1/G2",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "G1 dead raw312 MR9 actual210 XP110; G2 outside10m, advances to6m; G3 arrow1; HP364 MP277 EXP365; awakening1/3. No mastery Lôi Bộ because movement did not exceed base6."
+      ],
+      "receipts": [
+        "MASTERY-T195-001",
+        "XP-T195-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 84,
+          "seed_before": 2462266843,
+          "raw": 2071843591,
+          "seed_after": 2071843591,
+          "sides": 9,
+          "result": 5,
+          "purpose": "Bão Lửa vs G1"
+        },
+        {
+          "draw_index": 85,
+          "seed_before": 2071843591,
+          "raw": 3803652777,
+          "seed_after": 3803652777,
+          "sides": 11,
+          "result": 2,
+          "purpose": "G3 arrow"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Lôi Bộ, advance6m, Bão Lửa G1/G2"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T195-S01",
+          "elapsed_seconds": 6,
+          "action": "Lôi Bộ, advance6m, Bão Lửa G1/G2",
+          "changes": [
+            "G1 dead raw312 MR9 actual210 XP110; G2 outside10m, advances to6m; G3 arrow1; HP364 MP277 EXP365; awakening1/3. No mastery Lôi Bộ because movement did not exceed base6."
+          ],
+          "receipt_ids": [
+            "MASTERY-T195-001",
+            "XP-T195-001"
+          ],
+          "rng_draw_indices": [
+            84,
+            85
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T196",
+      "turn": 196,
+      "action": "Stay, Nham Hỏa G2",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "247 dmg G2 HP13; axe4 arrow0; HP360 MP253; G2 exits lava under old hazard policy, gap2m; awakening2/3."
+      ],
+      "receipts": [
+        "MASTERY-T196-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 86,
+          "seed_before": 3803652777,
+          "raw": 3668064984,
+          "seed_after": 3668064984,
+          "sides": 9,
+          "result": 1,
+          "purpose": "Nham Hỏa G2"
+        },
+        {
+          "draw_index": 87,
+          "seed_before": 3668064984,
+          "raw": 584577188,
+          "seed_after": 584577188,
+          "sides": 13,
+          "result": 1,
+          "purpose": "G2 axe"
+        },
+        {
+          "draw_index": 88,
+          "seed_before": 584577188,
+          "raw": 1151387237,
+          "seed_after": 1151387237,
+          "sides": 11,
+          "result": 1,
+          "purpose": "G3 arrow"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Stay, Nham Hỏa G2"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T196-S01",
+          "elapsed_seconds": 6,
+          "action": "Stay, Nham Hỏa G2",
+          "changes": [
+            "247 dmg G2 HP13; axe4 arrow0; HP360 MP253; G2 exits lava under old hazard policy, gap2m; awakening2/3."
+          ],
+          "receipt_ids": [
+            "MASTERY-T196-001"
+          ],
+          "rng_draw_indices": [
+            86,
+            87,
+            88
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T197",
+      "turn": 197,
+      "action": "Advance toward G2, normal attack",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Advance1m stops within reach; 61 physical damage kills G2 XP130, arrow8; HP352 EXP495 MP253, G3~20m."
+      ],
+      "receipts": [
+        "XP-T197-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 89,
+          "seed_before": 1151387237,
+          "raw": 3521462835,
+          "seed_after": 3521462835,
+          "sides": 9,
+          "result": 4,
+          "purpose": "Normal staff attack G2"
+        },
+        {
+          "draw_index": 90,
+          "seed_before": 3521462835,
+          "raw": 1304478370,
+          "seed_after": 1304478370,
+          "sides": 11,
+          "result": 9,
+          "purpose": "G3 arrow"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Advance toward G2, normal attack"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T197-S01",
+          "elapsed_seconds": 6,
+          "action": "Advance toward G2, normal attack",
+          "changes": [
+            "Advance1m stops within reach; 61 physical damage kills G2 XP130, arrow8; HP352 EXP495 MP253, G3~20m."
+          ],
+          "receipt_ids": [
+            "XP-T197-001"
+          ],
+          "rng_draw_indices": [
+            89,
+            90
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T198",
+      "turn": 198,
+      "action": "Advance6m, Băng Bão legal center12m hits G3",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "280 damage kills G3, XP110; MP233 EXP605/625; exterior clear. Ma Điển awakened stage4 through verified three fusion spells, no automatic cast yet."
+      ],
+      "receipts": [
+        "MASTERY-T198-001",
+        "XP-T198-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 91,
+          "seed_before": 1304478370,
+          "raw": 3875644776,
+          "seed_after": 3875644776,
+          "sides": 9,
+          "result": 4,
+          "purpose": "Băng Bão G3"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Advance6m, Băng Bão legal center12m hits G3"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T198-S01",
+          "elapsed_seconds": 6,
+          "action": "Advance6m, Băng Bão legal center12m hits G3",
+          "changes": [
+            "280 damage kills G3, XP110; MP233 EXP605/625; exterior clear. Ma Điển awakened stage4 through verified three fusion spells, no automatic cast yet."
+          ],
+          "receipt_ids": [
+            "MASTERY-T198-001",
+            "XP-T198-001"
+          ],
+          "rng_draw_indices": [
+            91
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T199",
+      "turn": 199,
+      "action": "Loot three Goblins, mine exposed deposits, load77kg on wagon, enter mine",
+      "elapsed_minutes": 74.6,
+      "elapsed_seconds": 4476,
+      "changes": [
+        "Gold454 MP224 STA126. Auto analysis5MP + light4MP; Quang Cầu16m until13:10. Exterior loot and ore carried to vehicle, no RNG."
+      ],
+      "receipts": [
+        "LOOT-T199-001",
+        "TRANSFER-T199-001",
+        "LEDGER-T199-001",
+        "LOOT-T199-002",
+        "TRANSFER-T199-002"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Loot three Goblins, mine exposed deposits, load77kg on wagon, enter mine"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T199-S01",
+          "elapsed_seconds": 4476,
+          "action": "Loot three Goblins, mine exposed deposits, load77kg on wagon, enter mine",
+          "changes": [
+            "Gold454 MP224 STA126. Auto analysis5MP + light4MP; Quang Cầu16m until13:10. Exterior loot and ore carried to vehicle, no RNG."
+          ],
+          "receipt_ids": [
+            "LOOT-T199-001",
+            "TRANSFER-T199-001",
+            "LEDGER-T199-001",
+            "LOOT-T199-002",
+            "TRANSFER-T199-002"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": [
+        "Preserve absolute clock by subtracting prior 24s combat from rounded 75min transition; explicit narration at12:10."
+      ]
+    },
+    {
+      "id": "ASTER-T200",
+      "turn": 200,
+      "action": "Follow main tunnel45m and scout hall",
+      "elapsed_minutes": 10,
+      "elapsed_seconds": 600,
+      "changes": [
+        "3 miners Lv8,2 guards Lv13,mage Lv16,leader Lv20. Remain hidden. Initial gaps18–22,24–26,30,32m."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Follow main tunnel45m and scout hall"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T200-S01",
+          "elapsed_seconds": 600,
+          "action": "Follow main tunnel45m and scout hall",
+          "changes": [
+            "3 miners Lv8,2 guards Lv13,mage Lv16,leader Lv20. Remain hidden. Initial gaps18–22,24–26,30,32m."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T201",
+      "turn": 201,
+      "action": "Observe mage and leader, approach8m behind cover",
+      "elapsed_minutes": 10,
+      "elapsed_seconds": 600,
+      "changes": [
+        "Gaps T1 10 T2 13 T3 17 V1 16 V2 21 P26 B24; sword charged, Rune pulse12s, no MP or RNG."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Observe mage and leader, approach8m behind cover"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T201-S01",
+          "elapsed_seconds": 600,
+          "action": "Observe mage and leader, approach8m behind cover",
+          "changes": [
+            "Gaps T1 10 T2 13 T3 17 V1 16 V2 21 P26 B24; sword charged, Rune pulse12s, no MP or RNG."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T202",
+      "turn": 202,
+      "action": "Start hall combat; confirm staff +6m universal target-range rule",
+      "elapsed_minutes": 0,
+      "elapsed_seconds": 0,
+      "changes": [
+        "HP values established for seven enemies; no attacks. Staff range revision effective T203; no damage/radius change."
+      ],
+      "receipts": [],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Start hall combat; confirm staff +6m universal target-range rule"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T202-S01",
+          "elapsed_seconds": 0,
+          "action": "Start hall combat; confirm staff +6m universal target-range rule",
+          "changes": [
+            "HP values established for seven enemies; no attacks. Staff range revision effective T203; no damage/radius change."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": [
+        "User asked use prior staff innate plus2m on original ranges, previous +4 replaced by +6."
+      ]
+    },
+    {
+      "id": "ASTER-T203",
+      "turn": 203,
+      "action": "Stand, Băng Bão T1/T2",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Raw282 MR6 actual150 each; XP160 Lv9 EXP140/700, free5 MP204 HP352/375 STA126/155. T3 flees21m, V1 10, V2 15, B17, P26; resonance Thủy."
+      ],
+      "receipts": [
+        "MASTERY-T203-001",
+        "XP-T203-001",
+        "XP-T203-002"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 92,
+          "seed_before": 3875644776,
+          "raw": 2788514686,
+          "seed_after": 2788514686,
+          "sides": 9,
+          "result": 2,
+          "purpose": "Băng Bão T1/T2"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Stand, Băng Bão T1/T2"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T203-S01",
+          "elapsed_seconds": 6,
+          "action": "Stand, Băng Bão T1/T2",
+          "changes": [
+            "Raw282 MR6 actual150 each; XP160 Lv9 EXP140/700, free5 MP204 HP352/375 STA126/155. T3 flees21m, V1 10, V2 15, B17, P26; resonance Thủy."
+          ],
+          "receipt_ids": [
+            "MASTERY-T203-001",
+            "XP-T203-001",
+            "XP-T203-002"
+          ],
+          "rng_draw_indices": [
+            92
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T204",
+      "turn": 204,
+      "action": "Stand, Nham Hỏa nearest V1",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "265 damage V1 HP75; MP180, hazard100 raw/round; V1 4m V2 9m B10m T3 21m P26m; resonance still Thủy, Thổ excluded. No incoming hits."
+      ],
+      "receipts": [
+        "MASTERY-T204-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 93,
+          "seed_before": 2788514686,
+          "raw": 2785617843,
+          "seed_after": 2785617843,
+          "sides": 9,
+          "result": 7,
+          "purpose": "Nham Hỏa V1"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Stand, Nham Hỏa nearest V1"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T204-S01",
+          "elapsed_seconds": 6,
+          "action": "Stand, Nham Hỏa nearest V1",
+          "changes": [
+            "265 damage V1 HP75; MP180, hazard100 raw/round; V1 4m V2 9m B10m T3 21m P26m; resonance still Thủy, Thổ excluded. No incoming hits."
+          ],
+          "receipt_ids": [
+            "MASTERY-T204-001"
+          ],
+          "rng_draw_indices": [
+            93
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T205",
+      "turn": 205,
+      "action": "Retreat6m, Sét Lan V1; retro-correct omitted assistant analysis",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "V1 dead XP170; raw266 MR15; MP162 then157 (5MP analysis), HP352 EXP310; B and V2 gap9m, T3 27m P32m. Resonance Thủy/Lôi; analyzed B DEF42 MR32 move7, effective MR24."
+      ],
+      "receipts": [
+        "MASTERY-T205-001",
+        "XP-T205-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 94,
+          "seed_before": 2785617843,
+          "raw": 3709853516,
+          "seed_after": 3709853516,
+          "sides": 9,
+          "result": 3,
+          "purpose": "Sét Lan V1"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Retreat6m, Sét Lan V1; retro-correct omitted assistant analysis"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T205-S01",
+          "elapsed_seconds": 6,
+          "action": "Retreat6m, Sét Lan V1; retro-correct omitted assistant analysis",
+          "changes": [
+            "V1 dead XP170; raw266 MR15; MP162 then157 (5MP analysis), HP352 EXP310; B and V2 gap9m, T3 27m P32m. Resonance Thủy/Lôi; analyzed B DEF42 MR32 move7, effective MR24."
+          ],
+          "receipt_ids": [
+            "MASTERY-T205-001",
+            "XP-T205-001"
+          ],
+          "rng_draw_indices": [
+            94
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": [
+        "T206 player noticed missed assistant cast; booked at end of T205, assistant next available round5, no RNG."
+      ]
+    },
+    {
+      "id": "ASTER-T206",
+      "turn": 206,
+      "action": "Retreat6m, Bão Lửa both, Phong echo, boss sword-energy counter",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Raw304, V2 dmg289 and echo137 actual51 kills XP170, B damage280 HP500. Sword60−31−1=28, HP324 MP135 EXP480. B gap8m, T3 33m P38m. Assistant cadence blocked shield."
+      ],
+      "receipts": [
+        "MASTERY-T206-001",
+        "XP-T206-001",
+        "MASTERY-T206-002"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 95,
+          "seed_before": 3709853516,
+          "raw": 4164930263,
+          "seed_after": 4164930263,
+          "sides": 9,
+          "result": 3,
+          "purpose": "Bão Lửa V2 and B"
+        },
+        {
+          "draw_index": 96,
+          "seed_before": 4164930263,
+          "raw": 767583941,
+          "seed_after": 767583941,
+          "sides": 16,
+          "result": 6,
+          "purpose": "B Kiếm Khí Ma Lực"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Retreat6m, Bão Lửa both, Phong echo, boss sword-energy counter"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T206-S01",
+          "elapsed_seconds": 6,
+          "action": "Retreat6m, Bão Lửa both, Phong echo, boss sword-energy counter",
+          "changes": [
+            "Raw304, V2 dmg289 and echo137 actual51 kills XP170, B damage280 HP500. Sword60−31−1=28, HP324 MP135 EXP480. B gap8m, T3 33m P38m. Assistant cadence blocked shield."
+          ],
+          "receipt_ids": [
+            "MASTERY-T206-001",
+            "XP-T206-001",
+            "MASTERY-T206-002"
+          ],
+          "rng_draw_indices": [
+            95,
+            96
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T207",
+      "turn": 207,
+      "action": "Retreat6m, Băng Bão boss",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "261 damage boss239 HP, slowed3m cast and next; boss closes4 to10m, MP115; T3 39 P44. No incoming attack, no repeated mastery."
+      ],
+      "receipts": [],
+      "rng_draws": [
+        {
+          "draw_index": 97,
+          "seed_before": 767583941,
+          "raw": 33693545,
+          "seed_after": 33693545,
+          "sides": 9,
+          "result": 3,
+          "purpose": "Băng Bão B"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Retreat6m, Băng Bão boss"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T207-S01",
+          "elapsed_seconds": 6,
+          "action": "Retreat6m, Băng Bão boss",
+          "changes": [
+            "261 damage boss239 HP, slowed3m cast and next; boss closes4 to10m, MP115; T3 39 P44. No incoming attack, no repeated mastery."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": [
+            97
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T208",
+      "turn": 208,
+      "action": "Retreat4m, create ice wall8m ahead across3m passage",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "Wall240HP DEF15 MR15, boss hits49 leaving191HP; remaining3 rounds, B gap10; MP95. Slow expires; T3 43 P48."
+      ],
+      "receipts": [
+        "MASTERY-T208-001"
+      ],
+      "rng_draws": [
+        {
+          "draw_index": 98,
+          "seed_before": 33693545,
+          "raw": 2081221726,
+          "seed_after": 2081221726,
+          "sides": 16,
+          "result": 15,
+          "purpose": "Boss strikes Băng Tường"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Retreat4m, create ice wall8m ahead across3m passage"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T208-S01",
+          "elapsed_seconds": 6,
+          "action": "Retreat4m, create ice wall8m ahead across3m passage",
+          "changes": [
+            "Wall240HP DEF15 MR15, boss hits49 leaving191HP; remaining3 rounds, B gap10; MP95. Slow expires; T3 43 P48."
+          ],
+          "receipt_ids": [
+            "MASTERY-T208-001"
+          ],
+          "rng_draw_indices": [
+            98
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": []
+    },
+    {
+      "id": "ASTER-T209",
+      "turn": 209,
+      "action": "Retreat2m, Nham Hỏa under boss; apply agreed corrected hazard rule",
+      "elapsed_minutes": 0.1,
+      "elapsed_seconds": 6,
+      "changes": [
+        "235 initial damage leaves4HP, hazard92 raw−24MR=68 kills on boss action before escape; XP deferred to T210 as narrated, boss corpse12m from PC. MP71, wall191HP remaining2 rounds, T3 45m P50m."
+      ],
+      "receipts": [],
+      "rng_draws": [
+        {
+          "draw_index": 99,
+          "seed_before": 2081221726,
+          "raw": 3513569085,
+          "seed_after": 3513569085,
+          "sides": 9,
+          "result": 1,
+          "purpose": "Nham Hỏa B"
+        }
+      ],
+      "status": "complete",
+      "player_decisions": [
+        "Retreat2m, Nham Hỏa under boss; apply agreed corrected hazard rule"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T209-S01",
+          "elapsed_seconds": 6,
+          "action": "Retreat2m, Nham Hỏa under boss; apply agreed corrected hazard rule",
+          "changes": [
+            "235 initial damage leaves4HP, hazard92 raw−24MR=68 kills on boss action before escape; XP deferred to T210 as narrated, boss corpse12m from PC. MP71, wall191HP remaining2 rounds, T3 45m P50m."
+          ],
+          "receipt_ids": [],
+          "rng_draw_indices": [
+            99
+          ]
+        }
+      ],
+      "pending": "Next choice",
+      "adjudications": [
+        "User explicitly corrected lava contact after initial report. Prior combat outcomes stand, no duplicate boss XP."
+      ]
+    },
+    {
+      "id": "ASTER-T210",
+      "turn": 210,
+      "action": "Award corrected boss XP once, dismiss ice wall, advance30m toward hall during enemy withdrawal from combat, hear surrender and mage offer",
+      "elapsed_minutes": 0.5,
+      "elapsed_seconds": 30,
+      "changes": [
+        "Lv10 HP324/385 MP71/345 STA126/160 EXP130/775 free10 cash454. T3 disarmed15m; mage armed negotiating20m; corpse passed but not looted. Ice wall dismissed, lava expired. Quang Cầu active. No further enemy attack/RNG or automatic spell. Fresh crack observed as old door revealed; truce pending, Q020 not ready."
+      ],
+      "receipts": [
+        "XP-T210-001"
+      ],
+      "rng_draws": [],
+      "status": "complete",
+      "player_decisions": [
+        "Award corrected boss XP once, dismiss ice wall, advance30m toward hall during enemy withdrawal from combat, hear surrender and mage offer"
+      ],
+      "substeps": [
+        {
+          "id": "ASTER-T210-S01",
+          "elapsed_seconds": 30,
+          "action": "Award corrected boss XP once, dismiss ice wall, advance30m toward hall during enemy withdrawal from combat, hear surrender and mage offer",
+          "changes": [
+            "Lv10 HP324/385 MP71/345 STA126/160 EXP130/775 free10 cash454. T3 disarmed15m; mage armed negotiating20m; corpse passed but not looted. Ice wall dismissed, lava expired. Quang Cầu active. No further enemy attack/RNG or automatic spell. Fresh crack observed as old door revealed; truce pending, Q020 not ready."
+          ],
+          "receipt_ids": [
+            "XP-T210-001"
+          ],
+          "rng_draw_indices": []
+        }
+      ],
+      "pending": "T211 Day13 12:31:12, mine main hall tense truce. Miner T3 surrendered15m, armed mage20m offers passage, old metal gate partly revealed by Rune, fresh wall crack. Boss corpse and T1/T2/V1/V2 unlooted; Q020 active/unpaid. Choices: question mage/worker, inspect Rune/door, demand disarm, allow departure, secure loot. PC Lv10 HP324/385 MP71/345 STA126/160 EXP130/775 gold454, free10. Ma Điển stage4; Quang Cầu16m expires13:10. Wagon outside with77kg newly loaded, total unweighed. No combat currently; all cooldowns elapsed.",
+      "adjudications": [
+        "T210 GM permits voluntary dismissal of own wall without cost and resolves 30m/30s approach after enemy disengagement; no skipped hostile turns or extra casts. User approved resonance casts at 50% with full hit effects and lava contact fix; actual echo spell range/target/CD retained, no retroactive change except T209 boss."
+      ]
+    }
+  ]
+}
